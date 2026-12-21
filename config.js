@@ -13,7 +13,7 @@ window.SITE_CONFIG = {
   siteUrl: "https://jornaldeboas.com.br",
 
   /* E-mail público de contato e pedidos de remoção (direitos autorais / LGPD) */
-  contactEmail: "contato@jornaldeboas.com.br",
+  contactEmail: "projectsrubens@gmail.com",
 
   /* ---------------- GOOGLE ADSENSE ----------------
      Deixe vazio ("") até sua conta AdSense ser aprovada.

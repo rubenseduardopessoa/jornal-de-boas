@@ -103,6 +103,15 @@ a{color:var(--accent)}
 .rel-card div{padding:14px 16px}
 .rel-card span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
 .rel-card strong{font-family:var(--font-serif);font-size:1.05rem;line-height:1.25;display:block}
+.contact-form{display:grid;gap:16px;margin-top:22px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:.86rem;font-weight:700;color:var(--ink)}
+.field input,.field select,.field textarea{width:100%;padding:12px 15px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:500 .95rem var(--font-sans);outline:none;transition:border-color .2s ease}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent);background:#fff}
+.field textarea{min-height:130px;resize:vertical}
+.form-status{display:none;padding:14px 18px;border-radius:12px;font-size:.92rem;font-weight:600}
+.form-status.ok{display:block;background:rgba(5,150,105,.12);color:#065f46;border:1px solid rgba(5,150,105,.3)}
+.form-status.err{display:block;background:rgba(220,38,38,.1);color:#991b1b;border:1px solid rgba(220,38,38,.25)}
 footer{max-width:960px;margin:0 auto;padding:0 24px 40px;color:var(--ink-3);font-size:.82rem;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center}
 footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;cursor:pointer;text-decoration:underline}
 """
@@ -237,19 +246,79 @@ def build_pages(cfg: dict) -> dict[str, str]:
 
     contato = page(
         "Contato",
-        "Fale com o Jornal De Boas: sugestões de pauta, parcerias, publicidade e pedidos de remoção.",
+        "Fale com o Jornal De Boas: envie sugestões de notícias, parcerias, publicidade ou pedidos de remoção.",
         f"""<article class="card">
     <h1>Fale com a gente</h1>
-    <p class="lead">Respondemos em até 24 horas úteis.</p>
-    <ul>
-      <li><strong>Sugestões de notícias que fazem bem</strong> — envie o link da fonte oficial.</li>
-      <li><strong>Parcerias e publicidade</strong> — marcas que combinam com jornalismo construtivo.</li>
-      <li><strong>Direitos autorais e remoção</strong> — ajuste de créditos ou retirada de chamadas e imagens.</li>
-      <li><strong>Privacidade (LGPD)</strong> — solicitações sobre dados pessoais.</li>
-    </ul>
-    <p>E-mail: {mail}</p>
-    <a class="btn" data-contact-email href="mailto:{email}">{email}</a>
-</article>""",
+    <p class="lead">Envie sua mensagem pelo formulário abaixo — respondemos em até 24 horas úteis.</p>
+
+    <form class="contact-form" name="contato" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contatoForm">
+      <input type="hidden" name="form-name" value="contato" />
+      <input type="hidden" name="subject" value="Contato Jornal De Boas — %{{submissionId}}" />
+      <p style="display:none"><label>Não preencha: <input name="bot-field" /></label></p>
+
+      <div class="field">
+        <label for="c-name">Seu nome</label>
+        <input id="c-name" name="name" type="text" required placeholder="Como podemos te chamar?" />
+      </div>
+
+      <div class="field">
+        <label for="c-email">Seu e-mail</label>
+        <input id="c-email" name="email" type="email" required placeholder="voce@exemplo.com" />
+      </div>
+
+      <div class="field">
+        <label for="c-topic">Assunto</label>
+        <select id="c-topic" name="assunto" required>
+          <option value="Sugestão de notícia">Sugestão de notícia que faz bem</option>
+          <option value="Parceria ou Publicidade">Parceria ou Publicidade</option>
+          <option value="Direitos autorais / Remoção">Direitos autorais / Ajuste de crédito</option>
+          <option value="Privacidade (LGPD)">Privacidade (LGPD)</option>
+          <option value="Outro">Outro assunto</option>
+        </select>
+      </div>
+
+      <div class="field">
+        <label for="c-msg">Mensagem</label>
+        <textarea id="c-msg" name="message" required placeholder="Escreva sua mensagem (se for sugestão de notícia, inclua o link da fonte)..."></textarea>
+      </div>
+
+      <div>
+        <button class="btn" type="submit" id="c-submit">Enviar mensagem</button>
+      </div>
+      <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+    </form>
+
+    <p style="margin-top:24px;font-size:.86rem;color:var(--ink-3)">Se preferir, também pode escrever diretamente para {mail}.</p>
+</article>
+<script>
+  (function(){{
+    var form = document.getElementById("contatoForm");
+    var status = document.getElementById("formStatus");
+    var btn = document.getElementById("c-submit");
+    form.addEventListener("submit", function(e){{
+      e.preventDefault();
+      btn.disabled = true;
+      btn.textContent = "Enviando...";
+      var body = new URLSearchParams(new FormData(form)).toString();
+      fetch("/", {{
+        method: "POST",
+        headers: {{ "Content-Type": "application/x-www-form-urlencoded" }},
+        body: body
+      }}).then(function(res){{
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        status.className = "form-status ok";
+        status.textContent = "✓ Mensagem enviada com sucesso! Obrigado por falar com o Jornal De Boas.";
+        form.reset();
+      }}).catch(function(){{
+        status.className = "form-status err";
+        status.innerHTML = 'Não foi possível enviar pelo formulário agora. Por favor, escreva diretamente para <a href="mailto:{email}">{email}</a>.';
+      }}).finally(function(){{
+        btn.disabled = false;
+        btn.textContent = "Enviar mensagem";
+      }});
+    }});
+  }})();
+</script>""",
     )
 
     erro = page(
