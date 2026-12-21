@@ -251,10 +251,10 @@ def build_pages(cfg: dict) -> dict[str, str]:
     <h1>Fale com a gente</h1>
     <p class="lead">Envie sua mensagem pelo formulário abaixo — respondemos em até 24 horas úteis.</p>
 
-    <form class="contact-form" name="contato" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="contatoForm">
-      <input type="hidden" name="form-name" value="contato" />
-      <input type="hidden" name="subject" value="Contato Jornal De Boas — %{{submissionId}}" />
-      <p style="display:none"><label>Não preencha: <input name="bot-field" /></label></p>
+    <form class="contact-form" id="contatoForm" method="POST">
+      <input type="hidden" name="_subject" value="Contato Jornal De Boas" />
+      <input type="hidden" name="_template" value="table" />
+      <input type="text" name="_honey" style="display:none" />
 
       <div class="field">
         <label for="c-name">Seu nome</label>
@@ -299,11 +299,11 @@ def build_pages(cfg: dict) -> dict[str, str]:
       e.preventDefault();
       btn.disabled = true;
       btn.textContent = "Enviando...";
-      var body = new URLSearchParams(new FormData(form)).toString();
-      fetch("/", {{
+      var fd = new FormData(form);
+      fetch("https://formsubmit.co/ajax/{email}", {{
         method: "POST",
-        headers: {{ "Content-Type": "application/x-www-form-urlencoded" }},
-        body: body
+        headers: {{ "Accept": "application/json" }},
+        body: fd
       }}).then(function(res){{
         if (!res.ok) throw new Error("HTTP " + res.status);
         status.className = "form-status ok";
@@ -711,6 +711,12 @@ def main() -> None:
     toml = (ROOT / "netlify.toml").read_text(encoding="utf-8")
     toml = re.sub(r'publish\s*=\s*"[^"]*"', 'publish = "."', toml)
     (PACK / "netlify.toml").write_text(toml, encoding="utf-8")
+
+    # CNAME para GitHub Pages (domínio próprio automático)
+    domain_host = re.sub(r"^https?://", "", cfg["siteUrl"]).split("/")[0]
+    if domain_host and not domain_host.endswith(".netlify.app") and not domain_host.endswith(".github.io"):
+        (PACK / "CNAME").write_text(domain_host + "\n", encoding="utf-8")
+        (PACK / ".nojekyll").write_text("", encoding="utf-8")
 
     # 4. Marca 4K (DB) e SEO completo
     build_brand_assets(PACK)
