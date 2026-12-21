@@ -92,60 +92,64 @@
   </script>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&family=Playfair+Display:ital,wght@0,700;0,800;0,900;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
 
   <style>
     :root {
-      --bg: #f7f9f8;
-      --surface: rgba(255, 255, 255, 0.84);
-      --surface-solid: #ffffff;
-      --surface-soft: rgba(255, 255, 255, 0.62);
-      --border: rgba(16, 36, 31, 0.08);
-      --border-hover: rgba(16, 185, 129, 0.34);
+      /* Papel Jornal Nobre (Vintage Broadsheet × 4K Moderno) */
+      --bg: #f5efe2;
+      --surface: rgba(252, 248, 239, 0.90);
+      --surface-solid: #fdfaf2;
+      --surface-soft: rgba(246, 239, 224, 0.80);
+      --border: rgba(34, 28, 21, 0.14);
+      --border-hover: rgba(13, 110, 82, 0.45);
+      --ink-rule: rgba(26, 23, 20, 0.78);
 
-      --ink: #0e1f1b;
-      --ink-2: #3d544e;
-      --ink-3: #6c827c;
+      --ink: #1a1714;
+      --ink-2: #463f37;
+      --ink-3: #756b5e;
 
-      --accent: #059669;
-      --accent-2: #0284c7;
-      --gold: #d97706;
+      --accent: #0d6e52;
+      --accent-2: #0369a1;
+      --gold: #9a6715;
 
-      --aurora-a: rgba(52, 211, 153, 0.16);
-      --aurora-b: rgba(56, 189, 248, 0.15);
-      --aurora-c: rgba(251, 191, 36, 0.12);
+      --aurora-a: rgba(16, 185, 129, 0.08);
+      --aurora-b: rgba(180, 130, 50, 0.09);
+      --aurora-c: rgba(56, 189, 248, 0.07);
 
-      --shadow-sm: 0 8px 28px -12px rgba(14, 31, 27, 0.10);
-      --shadow-lg: 0 28px 60px -20px rgba(14, 31, 27, 0.22);
+      --shadow-sm: 0 8px 24px -14px rgba(26, 23, 20, 0.14);
+      --shadow-lg: 0 26px 56px -22px rgba(26, 23, 20, 0.24);
       --sheen: linear-gradient(115deg, transparent 22%, rgba(255, 255, 255, 0.42) 50%, transparent 78%);
 
+      --font-masthead: "Playfair Display", Georgia, serif;
       --font-serif: "Newsreader", Georgia, serif;
       --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      --radius-xl: 26px;
-      --radius-lg: 20px;
-      --radius-md: 14px;
+      --radius-xl: 20px;
+      --radius-lg: 16px;
+      --radius-md: 12px;
       --max-w: 2080px;
     }
 
     [data-theme="dark"] {
-      --bg: #081213;
-      --surface: rgba(15, 29, 31, 0.78);
-      --surface-solid: #0f1d1f;
-      --surface-soft: rgba(18, 36, 39, 0.62);
-      --border: rgba(200, 240, 232, 0.09);
+      --bg: #0c1211;
+      --surface: rgba(17, 25, 23, 0.84);
+      --surface-solid: #131d1b;
+      --surface-soft: rgba(21, 32, 29, 0.72);
+      --border: rgba(232, 224, 206, 0.11);
       --border-hover: rgba(52, 211, 153, 0.40);
+      --ink-rule: rgba(232, 224, 206, 0.45);
 
-      --ink: #f1faf7;
-      --ink-2: #b4cec7;
-      --ink-3: #7d9d95;
+      --ink: #f3efe4;
+      --ink-2: #c2bcb0;
+      --ink-3: #8c867b;
 
       --accent: #34d399;
       --accent-2: #38bdf8;
       --gold: #fbbf24;
 
-      --aurora-a: rgba(16, 185, 129, 0.16);
-      --aurora-b: rgba(14, 165, 233, 0.14);
-      --aurora-c: rgba(245, 158, 11, 0.09);
+      --aurora-a: rgba(16, 185, 129, 0.13);
+      --aurora-b: rgba(245, 158, 11, 0.08);
+      --aurora-c: rgba(14, 165, 233, 0.10);
 
       --shadow-sm: 0 14px 36px -14px rgba(0, 0, 0, 0.55);
       --shadow-lg: 0 32px 72px -18px rgba(0, 0, 0, 0.75);
@@ -159,7 +163,9 @@
 
     body {
       font-family: var(--font-sans);
-      background: var(--bg);
+      background-color: var(--bg);
+      background-image: radial-gradient(rgba(26, 23, 20, 0.035) 1px, transparent 0);
+      background-size: 22px 22px;
       color: var(--ink);
       line-height: 1.55;
       min-height: 100vh;
@@ -206,10 +212,29 @@
       position: sticky;
       top: 0;
       z-index: 50;
-      backdrop-filter: blur(22px) saturate(160%);
-      -webkit-backdrop-filter: blur(22px) saturate(160%);
+      backdrop-filter: blur(22px) saturate(150%);
+      -webkit-backdrop-filter: blur(22px) saturate(150%);
       background: var(--surface);
+      border-top: 3px solid var(--ink-rule);
+      border-bottom: 3px double var(--ink-rule);
+    }
+
+    .edition-strip {
       border-bottom: 1px solid var(--border);
+      font-family: var(--font-serif);
+      font-size: 0.72rem;
+      letter-spacing: 0.11em;
+      text-transform: uppercase;
+      color: var(--ink-3);
+      padding: 5px 0;
+    }
+
+    .edition-strip-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
     }
 
     .masthead-inner {
@@ -470,10 +495,10 @@
     }
 
     .brand-name {
-      font-family: var(--font-serif);
-      font-size: 1.65rem;
-      font-weight: 700;
-      letter-spacing: -0.025em;
+      font-family: var(--font-masthead);
+      font-size: 1.85rem;
+      font-weight: 900;
+      letter-spacing: -0.02em;
       line-height: 1;
     }
 
@@ -852,14 +877,16 @@
       justify-content: space-between;
       gap: 16px;
       margin-bottom: 22px;
-      padding-bottom: 12px;
+      padding-bottom: 10px;
+      border-top: 2px solid var(--ink-rule);
       border-bottom: 1px solid var(--border);
+      padding-top: 10px;
     }
 
     .section-heading {
-      font-family: var(--font-serif);
-      font-size: clamp(1.5rem, 2vw, 2.15rem);
-      font-weight: 600;
+      font-family: var(--font-masthead);
+      font-size: clamp(1.5rem, 2.05vw, 2.2rem);
+      font-weight: 800;
       letter-spacing: -0.02em;
       display: flex;
       align-items: center;
@@ -1201,10 +1228,22 @@
     }
 
     .reader-body {
-      font-size: 1.02rem;
+      font-family: var(--font-serif);
+      font-size: 1.08rem;
       color: var(--ink);
       line-height: 1.8;
       margin-bottom: 28px;
+    }
+
+    .reader-body::first-letter {
+      font-family: var(--font-masthead);
+      font-size: 3.1rem;
+      font-weight: 800;
+      float: left;
+      line-height: 0.86;
+      padding-right: 10px;
+      padding-top: 4px;
+      color: var(--accent);
     }
 
     .reader-footer {
@@ -1329,9 +1368,12 @@
     @media (max-width: 680px) {
       html, body { overflow-x: clip; max-width: 100%; }
       .masthead { position: relative; }
+      .edition-strip { font-size: 0.62rem; letter-spacing: 0.08em; padding: 4px 0; }
+      .edition-strip-inner { justify-content: center; }
+      .edition-strip-inner span:last-child { display: none; }
       .container { padding: 0 14px; }
       .masthead-inner {
-        padding: 16px 0 12px;
+        padding: 12px 0 12px;
         gap: 10px 8px;
         align-items: center;
       }
@@ -1342,7 +1384,7 @@
       }
       .brand-orb { width: 38px; height: 38px; border-radius: 11px; }
       .brand-orb svg { width: 36px; height: 36px; }
-      .brand-name { font-size: 1.16rem; white-space: nowrap; }
+      .brand-name { font-size: 1.12rem; white-space: nowrap; }
       .brand-date { font-size: 0.66rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
       .masthead-actions { gap: 5px; flex-shrink: 0; }
       .lang-switcher { padding: 2px; gap: 1px; }
@@ -1392,8 +1434,14 @@
     <div class="ambient-glow c"></div>
   </div>
 
-  <!-- Cabeçalho Editorial -->
+  <!-- Cabeçalho Editorial Clássico × 4K Moderno -->
   <header class="masthead">
+    <div class="edition-strip">
+      <div class="container edition-strip-inner">
+        <span>Edição Digital · Ano I · Brasil &amp; Mundo</span>
+        <span>“Notícias que fazem bem — atualizadas a cada hora”</span>
+      </div>
+    </div>
     <div class="container masthead-inner">
       <a class="brand" href="#topo" id="brandHome">
         <div class="brand-orb" aria-hidden="true">
