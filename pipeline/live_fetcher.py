@@ -88,15 +88,6 @@ LIVE_FEEDS: list[dict[str, Any]] = [
         "open_license": False,
     },
     {
-        "name": "Só Notícia Boa",
-        "url": "https://www.sonoticiaboa.com.br/feed/",
-        "default_region": "Brasil",
-        "default_country": "Brasil",
-        "trust_tier": "high",
-        "always_positive_source": True,
-        "open_license": False,
-    },
-    {
         "name": "Jornal da USP",
         "url": "https://jornal.usp.br/feed/",
         "default_region": "Brasil",
@@ -470,7 +461,6 @@ FEED_HOME: dict[str, tuple[str, str]] = {
     "G1 Ciência e Saúde": ("Brasil", "Nacional"),
     "G1 Meio Ambiente": ("Brasil", "Nacional"),
     "CicloVivo": ("Brasil", "Nacional"),
-    "Só Notícia Boa": ("Brasil", "Nacional"),
     "Jornal da USP": ("Brasil", "São Paulo"),
     "MIT News": ("América do Norte", "Estados Unidos"),
     "NASA": ("América do Norte", "Estados Unidos"),

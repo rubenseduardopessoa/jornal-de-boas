@@ -252,6 +252,7 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
     try:
         if purge_seed:
             conn.execute("DELETE FROM articles WHERE id NOT LIKE 'live-%'")
+            conn.execute("DELETE FROM articles WHERE source_name = 'Só Notícia Boa'")
 
         existing_meta = {
             row[0]: (row[1], row[2])

@@ -140,7 +140,7 @@ def page(title: str, description: str, body: str, robots: str = "index, follow",
   <script src="/site.js" defer></script>
 </head>
 <body>
-  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><a class="back" href="/">← Voltar para a capa</a></div></header>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Capa</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/concursos.html">Concursos</a></div></div></header>
   <main>
 {body}
   </main>
@@ -339,6 +339,387 @@ def build_pages(cfg: dict) -> dict[str, str]:
         "contato.html": contato,
         "404.html": erro,
     }
+
+
+def build_entertainment_page(cfg: dict, ent_data: dict) -> str:
+    """Página /entretenimento.html — Shows, Orquestras, Teatro, Cultura por Estado + Newsletter."""
+    base = cfg["siteUrl"]
+    email = cfg["contactEmail"]
+    seed_json = json.dumps(ent_data, ensure_ascii=False)
+    schema = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": "Entretenimento, Shows, Orquestras e Teatro pelo Brasil — Jornal De Boas",
+        "url": f"{base}/entretenimento.html",
+        "description": "Agenda atualizada a cada hora com shows, orquestras, teatro, exposições e cultura em todo o Brasil, filtrável por estado.",
+    }
+    extra_head = f"""
+  <meta name="keywords" content="entretenimento Brasil, shows hoje, orquestras Brasil, teatro, exposições, agenda cultural por estado, Jornal De Boas" />
+  <meta property="og:title" content="Entretenimento & Agenda Cultural por Estado — Jornal De Boas" />
+  <meta property="og:description" content="Shows, orquestras, teatro, exposições e cultura pelo Brasil inteiro, filtrados por estado." />
+  <meta property="og:image" content="{base}/og-image.jpg" />
+  <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
+  <style>
+    main{{max-width:1320px!important}}
+    .mod-hero{{margin-bottom:24px}}
+    .mod-filters{{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;padding:18px;border-radius:18px;background:var(--surface);border:1px solid var(--border);margin-bottom:24px}}
+    .mod-filters select,.mod-filters input{{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:600 .88rem var(--font-sans);outline:none}}
+    .mod-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:20px}}
+    .m-card{{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);box-shadow:0 8px 24px -14px rgba(14,31,27,.12);transition:transform .22s ease,border-color .22s ease}}
+    .m-card:hover{{transform:translateY(-4px);border-color:var(--accent)}}
+    .m-card img{{width:100%;aspect-ratio:16/10;max-height:195px;object-fit:cover;display:block;background:#0d1c1d}}
+    .m-body{{padding:18px 20px;display:flex;flex-direction:column;flex:1;gap:8px}}
+    .m-badges{{display:flex;flex-wrap:wrap;gap:6px}}
+    .m-tag{{font-size:.7rem;font-weight:700;padding:3px 9px;border-radius:999px;background:rgba(5,150,105,.1);color:var(--accent);text-transform:uppercase;letter-spacing:.04em}}
+    .m-tag.st{{background:rgba(2,132,199,.1);color:#0284c7}}
+    .m-title{{font-family:var(--font-serif);font-size:1.18rem;font-weight:600;line-height:1.25}}
+    .m-sub{{font-size:.88rem;color:var(--ink-2);line-height:1.5}}
+    .m-foot{{margin-top:auto;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;font-size:.76rem;color:var(--ink-3)}}
+    .nl-box{{margin-top:42px;padding:28px;border-radius:22px;background:linear-gradient(125deg,rgba(5,150,105,.09),rgba(2,132,199,.08));border:1px solid rgba(5,150,105,.25)}}
+    .nl-row{{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}}
+    .nl-row input{{flex:1 1 240px;padding:12px 16px;border-radius:999px;border:1px solid var(--border);background:#fff;font:500 .92rem var(--font-sans)}}
+  </style>"""
+
+    body = f"""
+  <section class="card mod-hero">
+    <div class="kicker">● Agenda Cultural Atualizada a Cada Hora</div>
+    <h1>Entretenimento pelo Brasil</h1>
+    <p class="lead">Shows, orquestras, teatro, exposições, museus e festivais culturais em todo o país — filtre pelo seu estado e descubra o que há de bom para curtir.</p>
+  </section>
+
+  <section class="mod-filters" aria-label="Filtros de entretenimento">
+    <select id="entState" aria-label="Filtrar por estado"><option value="ALL">Todos os estados</option></select>
+    <select id="entCat" aria-label="Filtrar por tipo">
+      <option value="ALL">Todas as categorias</option>
+      <option value="Shows & Música">Shows &amp; Música</option>
+      <option value="Orquestra & Clássica">Orquestra &amp; Clássica</option>
+      <option value="Teatro & Dança">Teatro &amp; Dança</option>
+      <option value="Exposições & Museus">Exposições &amp; Museus</option>
+      <option value="Cultura & Festivais">Cultura &amp; Festivais</option>
+    </select>
+    <input id="entSearch" type="search" placeholder="Buscar show, orquestra, teatro, museu..." aria-label="Buscar entretenimento" />
+  </section>
+
+  <div id="entCount" style="font-size:.86rem;color:var(--ink-3);margin-bottom:16px;font-weight:600"></div>
+  <section class="mod-grid" id="entGrid"></section>
+
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
+
+  <section class="nl-box" aria-label="Newsletter cultural personalizada">
+    <h2 style="margin-top:0">Receba alertas culturais do seu estado</h2>
+    <p style="margin-bottom:6px">Cadastre seu e-mail para receber uma newsletter automática com os filtros que você selecionou acima (estado e categoria).</p>
+    <div id="entFilterPreview" style="font-size:.82rem;font-weight:700;color:var(--accent)"></div>
+    <form class="nl-row" id="entNlForm">
+      <input type="email" name="email" required placeholder="seuemail@exemplo.com" aria-label="Seu e-mail" />
+      <button class="btn" type="submit" id="entNlBtn">Quero receber alertas</button>
+    </form>
+    <div class="form-status" id="entNlStatus" style="margin-top:12px"></div>
+  </section>
+
+  <script id="ent-seed" type="application/json">{seed_json}</script>
+  <script>
+    (function(){{
+      var items = [];
+      var stSel = document.getElementById("entState");
+      var catSel = document.getElementById("entCat");
+      var qInp = document.getElementById("entSearch");
+      var grid = document.getElementById("entGrid");
+      var countEl = document.getElementById("entCount");
+      var preview = document.getElementById("entFilterPreview");
+
+      function load(data){{
+        items = (data && data.items) || [];
+        var states = Array.from(new Set(items.map(function(i){{ return i.state || "Nacional"; }}))).sort();
+        stSel.innerHTML = '<option value="ALL">Todos os estados (' + items.length + ')</option>' +
+          states.map(function(s){{ return '<option value="' + s + '">' + s + '</option>'; }}).join("");
+        render();
+      }}
+
+      function render(){{
+        var st = stSel.value, cat = catSel.value, q = qInp.value.trim().toLowerCase();
+        var list = items.filter(function(i){{
+          if (st !== "ALL" && i.state !== st) return false;
+          if (cat !== "ALL" && i.category !== cat) return false;
+          if (q && (i.title + " " + i.subtitle + " " + i.state + " " + i.category).toLowerCase().indexOf(q) === -1) return false;
+          return true;
+        }});
+        countEl.textContent = list.length + (list.length === 1 ? " evento / pauta cultural encontrada" : " eventos / pautas culturais encontradas");
+        preview.textContent = "Filtro salvo na newsletter: Estado = " + (st === "ALL" ? "Todos" : st) + " · Categoria = " + (cat === "ALL" ? "Todas" : cat);
+        if (!list.length) {{
+          grid.innerHTML = '<div class="card" style="grid-column:1/-1;text-align:center">Nenhum evento encontrado para este filtro agora.</div>';
+          return;
+        }}
+        grid.innerHTML = list.map(function(i){{
+          var img = i.image_url ? '<img src="' + i.image_url + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />' : '';
+          return '<a class="m-card" href="' + i.source_url + '" target="_blank" rel="noopener noreferrer">' + img +
+            '<div class="m-body"><div class="m-badges"><span class="m-tag">' + i.category + '</span><span class="m-tag st">' + i.state + '</span></div>' +
+            '<div class="m-title">' + i.title + '</div><div class="m-sub">' + i.subtitle + '</div>' +
+            '<div class="m-foot"><strong>' + i.source_name + '</strong><span>Ver detalhes ↗</span></div></div></a>';
+        }}).join("");
+      }}
+
+      stSel.onchange = render; catSel.onchange = render; qInp.oninput = render;
+
+      fetch("./data/entertainment.json", {{ cache: "no-store" }}).then(function(r){{ return r.ok ? r.json() : null; }}).then(function(d){{
+        if (d && d.items && d.items.length) load(d);
+        else load(JSON.parse(document.getElementById("ent-seed").textContent));
+      }}).catch(function(){{
+        load(JSON.parse(document.getElementById("ent-seed").textContent));
+      }});
+
+      document.getElementById("entNlForm").addEventListener("submit", function(e){{
+        e.preventDefault();
+        var btn = document.getElementById("entNlBtn"), stEl = document.getElementById("entNlStatus");
+        btn.disabled = true; btn.textContent = "Cadastrando...";
+        var fd = new FormData(e.target);
+        fd.append("_subject", "Newsletter Entretenimento — Jornal De Boas");
+        fd.append("modulo", "Entretenimento");
+        fd.append("filtro_estado", stSel.value);
+        fd.append("filtro_categoria", catSel.value);
+        fetch("https://formsubmit.co/ajax/{email}", {{ method: "POST", headers: {{ "Accept": "application/json" }}, body: fd }})
+          .then(function(r){{ if(!r.ok) throw new Error(); stEl.className="form-status ok"; stEl.textContent="✓ Cadastro recebido! Você receberá alertas de entretenimento com o seu filtro."; e.target.reset(); }})
+          .catch(function(){{ stEl.className="form-status err"; stEl.textContent="Não foi possível cadastrar agora. Tente novamente em instantes."; }})
+          .finally(function(){{ btn.disabled=false; btn.textContent="Quero receber alertas"; }});
+      }});
+    }})();
+  </script>"""
+
+    return page(
+        "Entretenimento, Shows, Orquestras e Teatro",
+        "Agenda cultural atualizada a cada hora com shows, orquestras, teatro e exposições em todo o Brasil, filtrável por estado.",
+        body,
+        extra_head=extra_head,
+    )
+
+
+def build_concursos_page(cfg: dict, conc_data: dict) -> str:
+    """Página /concursos.html — Balcão de Concursos Abertos, Autorizados e Previstos com filtros avançados + SEO."""
+    base = cfg["siteUrl"]
+    email = cfg["contactEmail"]
+    seed_json = json.dumps(conc_data, ensure_ascii=False)
+    schema = [
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "Concursos Abertos, Autorizados e Próximos Concursos — Jornal De Boas",
+            "url": f"{base}/concursos.html",
+            "description": "Balcão de concursos públicos atualizado a cada hora: filtre por salário (até 10 mil, 10 a 15 mil, 15 a 20 mil, acima de 20 mil e acima de 30 mil), estado ou nacional, edital publicado, autorizado e banca definida.",
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Onde ver concursos abertos e autorizados com filtro por salário?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No Balcão de Concursos do Jornal De Boas você filtra concursos abertos, autorizados e previstos por faixa salarial (até R$ 10 mil, R$ 10 a 15 mil, R$ 15 a 20 mil, acima de R$ 20 mil e acima de R$ 30 mil), estado ou abrangência nacional e banca definida."
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "Com que frequência os concursos públicos são atualizados?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Nossa base em SQLite + DuckDB busca automaticamente novos editais publicados, concursos autorizados e bancas definidas a cada hora."
+                    },
+                },
+            ],
+        },
+    ]
+    extra_head = f"""
+  <meta name="keywords" content="concursos abertos, quero concursos, balcão de concursos, concursos autorizados, próximos concursos, concursos banca definida, concursos salário acima de 10 mil, concursos salário acima de 20 mil, concursos salário acima de 30 mil, Jornal De Boas" />
+  <meta property="og:title" content="Concursos Abertos, Autorizados e Próximos Concursos — Jornal De Boas" />
+  <meta property="og:description" content="Filtre concursos públicos por salário (até 10k, 10–15k, 15–20k, +20k, +30k), estado/nacional, edital publicado, autorizado e banca definida." />
+  <meta property="og:image" content="{base}/og-image.jpg" />
+  <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
+  <style>
+    main{{max-width:1360px!important}}
+    .mod-hero{{margin-bottom:24px}}
+    .conc-filters{{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px;padding:20px;border-radius:18px;background:var(--surface);border:1px solid var(--border);margin-bottom:18px}}
+    .conc-filters select,.conc-filters input[type="search"]{{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:600 .86rem var(--font-sans);outline:none}}
+    .banca-toggle{{display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);font:700 .84rem var(--font-sans);cursor:pointer;user-select:none}}
+    .banca-toggle input{{width:17px;height:17px;accent-color:var(--accent)}}
+    .conc-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}}
+    .c-card{{display:flex;flex-direction:column;gap:10px;padding:20px 22px;border-radius:18px;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);box-shadow:0 8px 24px -14px rgba(14,31,27,.10);transition:transform .22s ease,border-color .22s ease}}
+    .c-card:hover{{transform:translateY(-4px);border-color:var(--accent)}}
+    .c-badges{{display:flex;flex-wrap:wrap;gap:6px}}
+    .c-pill{{font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.03em}}
+    .c-pill.pub{{background:rgba(5,150,105,.14);color:#047857}}
+    .c-pill.aut{{background:rgba(217,119,6,.14);color:#b45309}}
+    .c-pill.prev{{background:rgba(100,116,139,.14);color:#475569}}
+    .c-pill.uf{{background:rgba(2,132,199,.11);color:#0369a1}}
+    .c-pill.banca{{background:rgba(124,58,237,.12);color:#6d28d9}}
+    .c-sal{{font-size:.84rem;font-weight:800;color:#047857;background:rgba(16,185,129,.1);padding:5px 11px;border-radius:10px;align-self:flex-start}}
+    .c-title{{font-family:var(--font-serif);font-size:1.18rem;font-weight:600;line-height:1.26}}
+    .c-sub{{font-size:.87rem;color:var(--ink-2);line-height:1.5}}
+    .c-foot{{margin-top:auto;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;font-size:.76rem;color:var(--ink-3)}}
+    .nl-box{{margin-top:42px;padding:28px;border-radius:22px;background:linear-gradient(125deg,rgba(5,150,105,.09),rgba(2,132,199,.08));border:1px solid rgba(5,150,105,.25)}}
+    .nl-row{{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}}
+    .nl-row input{{flex:1 1 240px;padding:12px 16px;border-radius:999px;border:1px solid var(--border);background:#fff;font:500 .92rem var(--font-sans)}}
+  </style>"""
+
+    body = f"""
+  <section class="card mod-hero">
+    <div class="kicker">● Balcão de Concursos Atualizado a Cada Hora</div>
+    <h1>Concursos Abertos, Autorizados e Próximos Concursos</h1>
+    <p class="lead">Filtre oportunidades em todo o Brasil por <strong>faixa salarial</strong> (até R$ 10 mil até acima de R$ 30 mil), <strong>estado ou nacional</strong>, <strong>situação do edital</strong> e <strong>banca definida</strong>.</p>
+  </section>
+
+  <section class="conc-filters" aria-label="Filtros de concursos públicos">
+    <select id="cState" aria-label="Abrangência ou Estado"><option value="ALL">Nacional + Todos os estados</option></select>
+    <select id="cSalary" aria-label="Faixa salarial">
+      <option value="ALL">Todas as faixas salariais</option>
+      <option value="ate_10k">Até R$ 10 mil</option>
+      <option value="10k_15k">De R$ 10 mil a R$ 15 mil</option>
+      <option value="15k_20k">De R$ 15 mil a R$ 20 mil</option>
+      <option value="acima_20k">Acima de R$ 20 mil</option>
+      <option value="acima_30k">Acima de R$ 30 mil</option>
+    </select>
+    <select id="cStatus" aria-label="Situação do edital">
+      <option value="ALL">Todas as situações</option>
+      <option value="Edital Publicado">Edital Publicado (Abertos)</option>
+      <option value="Autorizado">Concurso Autorizado</option>
+      <option value="Previsto">Próximos / Previstos</option>
+    </select>
+    <select id="cBanca" aria-label="Filtrar por banca"><option value="ALL">Todas as bancas</option></select>
+    <label class="banca-toggle"><input type="checkbox" id="cOnlyBanca" /> Só com banca definida</label>
+    <input id="cSearch" type="search" placeholder="Buscar órgão, cargo, Receita, PF, TJ..." aria-label="Buscar concurso" />
+  </section>
+
+  <div id="concCount" style="font-size:.86rem;color:var(--ink-3);margin-bottom:16px;font-weight:600"></div>
+  <section class="conc-grid" id="concGrid"></section>
+
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
+
+  <section class="nl-box" aria-label="Newsletter personalizada de concursos">
+    <h2 style="margin-top:0">Receba alertas de concursos com o SEU filtro</h2>
+    <p style="margin-bottom:6px">Selecione os filtros que você quer acima (estado, salário, edital ou banca) e cadastre seu e-mail para receber os novos editais assim que saírem.</p>
+    <div id="concFilterPreview" style="font-size:.82rem;font-weight:700;color:var(--accent)"></div>
+    <form class="nl-row" id="concNlForm">
+      <input type="email" name="email" required placeholder="seuemail@exemplo.com" aria-label="Seu e-mail" />
+      <button class="btn" type="submit" id="concNlBtn">Ativar alerta de concursos</button>
+    </form>
+    <div class="form-status" id="concNlStatus" style="margin-top:12px"></div>
+  </section>
+
+  <script id="conc-seed" type="application/json">{seed_json}</script>
+  <script>
+    (function(){{
+      var items = [];
+      var stSel = document.getElementById("cState");
+      var salSel = document.getElementById("cSalary");
+      var statusSel = document.getElementById("cStatus");
+      var bancaSel = document.getElementById("cBanca");
+      var onlyBanca = document.getElementById("cOnlyBanca");
+      var qInp = document.getElementById("cSearch");
+      var grid = document.getElementById("concGrid");
+      var countEl = document.getElementById("concCount");
+      var preview = document.getElementById("concFilterPreview");
+
+      function fmtBRL(v){{
+        if (!v || v <= 0) return "";
+        return "Até R$ " + Number(v).toLocaleString("pt-BR", {{ maximumFractionDigits: 0 }});
+      }}
+
+      function matchesSalary(item, band){{
+        if (band === "ALL") return true;
+        var s = Number(item.salary_max || 0);
+        if (band === "ate_10k") return s > 0 && s <= 10000;
+        if (band === "10k_15k") return s > 10000 && s <= 15000;
+        if (band === "15k_20k") return s > 15000 && s <= 20000;
+        if (band === "acima_20k") return s > 20000;
+        if (band === "acima_30k") return s > 30000;
+        return true;
+      }}
+
+      function load(data){{
+        items = (data && data.items) || [];
+        var states = Array.from(new Set(items.map(function(i){{ return i.state || "Nacional"; }}))).sort(function(a,b){{
+          if (a === "Nacional") return -1; if (b === "Nacional") return 1; return a.localeCompare(b, "pt-BR");
+        }});
+        stSel.innerHTML = '<option value="ALL">Nacional + Todos os estados (' + items.length + ')</option>' +
+          states.map(function(s){{ return '<option value="' + s + '">' + s + '</option>'; }}).join("");
+
+        var bancas = Array.from(new Set(items.map(function(i){{ return i.banca_nome; }}).filter(Boolean))).sort();
+        bancaSel.innerHTML = '<option value="ALL">Todas as bancas</option>' +
+          bancas.map(function(b){{ return '<option value="' + b + '">' + b + '</option>'; }}).join("");
+        render();
+      }}
+
+      function render(){{
+        var st = stSel.value, sal = salSel.value, status = statusSel.value, banca = bancaSel.value;
+        var ob = onlyBanca.checked, q = qInp.value.trim().toLowerCase();
+
+        var list = items.filter(function(i){{
+          if (st !== "ALL" && i.state !== st) return false;
+          if (!matchesSalary(i, sal)) return false;
+          if (status !== "ALL" && i.status !== status) return false;
+          if (banca !== "ALL" && i.banca_nome !== banca) return false;
+          if (ob && !i.banca_definida) return false;
+          if (q && (i.title + " " + i.subtitle + " " + i.state + " " + i.banca_nome + " " + i.status).toLowerCase().indexOf(q) === -1) return false;
+          return true;
+        }});
+
+        countEl.textContent = list.length + (list.length === 1 ? " concurso encontrado" : " concursos encontrados");
+        var salLabel = salSel.options[salSel.selectedIndex].text;
+        preview.textContent = "Seu alerta: " + (st === "ALL" ? "Brasil todo" : st) + " · " + salLabel + " · " + (status === "ALL" ? "Qualquer edital" : status) + (ob ? " · Só banca definida" : "");
+
+        if (!list.length) {{
+          grid.innerHTML = '<div class="card" style="grid-column:1/-1;text-align:center">Nenhum concurso encontrado com essa combinação de filtros agora. Experimente ampliar a faixa salarial ou estado.</div>';
+          return;
+        }}
+
+        grid.innerHTML = list.map(function(i){{
+          var stCls = i.status === "Edital Publicado" ? "pub" : (i.status === "Autorizado" ? "aut" : "prev");
+          var salHtml = i.salary_max > 0 ? '<span class="c-sal">💰 ' + fmtBRL(i.salary_max) + '</span>' : '';
+          var bancaHtml = i.banca_definida ? '<span class="c-pill banca">Banca: ' + (i.banca_nome || "Definida") + '</span>' : '';
+          return '<a class="c-card" href="' + i.source_url + '" target="_blank" rel="noopener noreferrer">' +
+            '<div class="c-badges"><span class="c-pill ' + stCls + '">' + i.status + '</span><span class="c-pill uf">' + i.state + '</span>' + bancaHtml + '</div>' +
+            salHtml +
+            '<div class="c-title">' + i.title + '</div>' +
+            '<div class="c-sub">' + i.subtitle + '</div>' +
+            '<div class="c-foot"><strong>' + i.source_name + '</strong><span>Ver edital / detalhes ↗</span></div></a>';
+        }}).join("");
+      }}
+
+      stSel.onchange = render; salSel.onchange = render; statusSel.onchange = render;
+      bancaSel.onchange = render; onlyBanca.onchange = render; qInp.oninput = render;
+
+      fetch("./data/concursos.json", {{ cache: "no-store" }}).then(function(r){{ return r.ok ? r.json() : null; }}).then(function(d){{
+        if (d && d.items && d.items.length) load(d);
+        else load(JSON.parse(document.getElementById("conc-seed").textContent));
+      }}).catch(function(){{
+        load(JSON.parse(document.getElementById("conc-seed").textContent));
+      }});
+
+      document.getElementById("concNlForm").addEventListener("submit", function(e){{
+        e.preventDefault();
+        var btn = document.getElementById("concNlBtn"), stEl = document.getElementById("concNlStatus");
+        btn.disabled = true; btn.textContent = "Ativando...";
+        var fd = new FormData(e.target);
+        fd.append("_subject", "Alerta Personalizado de Concursos — Jornal De Boas");
+        fd.append("modulo", "Concursos Públicos");
+        fd.append("filtro_estado", stSel.value);
+        fd.append("filtro_salario", salSel.options[salSel.selectedIndex].text);
+        fd.append("filtro_status", statusSel.value);
+        fd.append("filtro_banca", bancaSel.value);
+        fd.append("so_banca_definida", onlyBanca.checked ? "Sim" : "Não");
+        fetch("https://formsubmit.co/ajax/{email}", {{ method: "POST", headers: {{ "Accept": "application/json" }}, body: fd }})
+          .then(function(r){{ if(!r.ok) throw new Error(); stEl.className="form-status ok"; stEl.textContent="✓ Alerta ativado! Salvamos seus filtros personalizados de concursos."; e.target.reset(); }})
+          .catch(function(){{ stEl.className="form-status err"; stEl.textContent="Não foi possível ativar agora. Tente novamente em instantes."; }})
+          .finally(function(){{ btn.disabled=false; btn.textContent="Ativar alerta de concursos"; }});
+      }});
+    }})();
+  </script>"""
+
+    return page(
+        "Concursos Abertos, Autorizados e Próximos Concursos",
+        "Balcão de concursos públicos atualizado a cada hora: filtre por salário (até 10 mil, 10–15 mil, 15–20 mil, +20 mil, +30 mil), estado ou nacional, edital publicado, autorizado e banca definida.",
+        body,
+        extra_head=extra_head,
+    )
 
 
 def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[dict]:
@@ -609,6 +990,8 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict]) -> None:
 
     static_urls = [
         ("/", today, "hourly", "1.0"),
+        ("/concursos.html", today, "hourly", "0.95"),
+        ("/entretenimento.html", today, "hourly", "0.9"),
         ("/sobre.html", today, "monthly", "0.6"),
         ("/contato.html", today, "monthly", "0.5"),
         ("/privacidade.html", today, "yearly", "0.3"),
@@ -699,11 +1082,20 @@ def main() -> None:
     (ROOT / "data" / "news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     shutil.copy2(ROOT / "data" / "news.json", PACK / "data" / "news.json")
 
-    # 2. Páginas institucionais
+    # 2. Páginas institucionais + módulos Entretenimento e Concursos Públicos
     pages = build_pages(cfg)
+    ent_data = json.loads((ROOT / "data" / "entertainment.json").read_text(encoding="utf-8")) if (ROOT / "data" / "entertainment.json").exists() else {"items": []}
+    conc_data = json.loads((ROOT / "data" / "concursos.json").read_text(encoding="utf-8")) if (ROOT / "data" / "concursos.json").exists() else {"items": []}
+    pages["entretenimento.html"] = build_entertainment_page(cfg, ent_data)
+    pages["concursos.html"] = build_concursos_page(cfg, conc_data)
     for name, content in pages.items():
         (ROOT / name).write_text(content, encoding="utf-8")
         (PACK / name).write_text(content, encoding="utf-8")
+
+    for extra_json in ("entertainment.json", "concursos.json"):
+        src_j = ROOT / "data" / extra_json
+        if src_j.exists():
+            shutil.copy2(src_j, PACK / "data" / extra_json)
 
     # 3. index.html atualizado com slugs e URLs
     index_html = localize_index((ROOT / "index.html").read_text(encoding="utf-8"), cfg, payload)

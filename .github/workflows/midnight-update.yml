@@ -36,7 +36,9 @@ jobs:
 
       - name: Coletar notícias reais, traduzir (PT/EN/ES) e atualizar via DuckDB -> SQLite
         if: github.event_name != 'push'
-        run: python pipeline/db_pipeline.py
+        run: |
+          python pipeline/db_pipeline.py
+          python pipeline/modules_fetcher.py
 
       - name: Montar site completo (páginas, ícones, sitemap, ads.txt, CNAME)
         run: python pipeline/build_netlify.py

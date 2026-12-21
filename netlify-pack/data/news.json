@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T10:37:09",
-    "active_documents": 20,
-    "high_impact_count": 10,
-    "standard_count": 10,
+    "generated_at": "2026-12-21T10:50:56",
+    "active_documents": 15,
+    "high_impact_count": 9,
+    "standard_count": 6,
     "update_mode": "full_refresh"
   },
   "articles": [
@@ -86,84 +86,6 @@
       "slug": "agencia-nacional-de-protecao-de-dados-abre-primeiro-processo-seletiv-16b24c"
     },
     {
-      "id": "live-05e3c4800927",
-      "title": "Concurso da ANPD abre 50 vagas com salário de R$ 17,7 mil em Brasília",
-      "subtitle": "Quem sonha com um cargo público em Brasília ganhou uma chance nova nesta segunda-feira, 21 de dezembro: o concurso ANPD abriu 50 vagas imediatas, com salário inicial de…",
-      "summary": "Quem sonha com um cargo público em Brasília ganhou uma chance nova nesta segunda-feira, 21 de dezembro: o concurso ANPD abriu 50 vagas imediatas, com salário inicial de R$ 17.726,42. A ANPD é a Agência Nacional de Proteção de Dados, o órgão federal que cuida da privacidade dos…",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Distrito Federal",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "standard",
-      "source_name": "Só Notícia Boa",
-      "source_url": "https://www.sonoticiaboa.com.br/2026/12/21/concurso-da-anpd-abre-50-vagas-com-salario-de-r-177-mil-em-brasilia",
-      "published_at": "2026-12-21",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/0f6cfc69-8650-4a95-9881-b52561bec692.jpeg",
-      "image_fallback": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/0f6cfc69-8650-4a95-9881-b52561bec692.jpeg",
-      "image_alt": "Concurso da ANPD abre 50 vagas com salário de R$ 17,7 mil em Brasília",
-      "retention_days": 3,
-      "age_days": 0,
-      "translations": {
-        "pt": {
-          "title": "Concurso da ANPD abre 50 vagas com salário de R$ 17,7 mil em Brasília",
-          "subtitle": "Quem sonha com um cargo público em Brasília ganhou uma chance nova nesta segunda-feira, 21 de dezembro: o concurso ANPD abriu 50 vagas imediatas, com salário inicial de…",
-          "summary": "Quem sonha com um cargo público em Brasília ganhou uma chance nova nesta segunda-feira, 21 de dezembro: o concurso ANPD abriu 50 vagas imediatas, com salário inicial de R$ 17.726,42. A ANPD é a Agência Nacional de Proteção de Dados, o órgão federal que cuida da privacidade dos…"
-        },
-        "en": {
-          "title": "ANPD competition opens 50 vacancies with a salary of R$17,700 in Brasília",
-          "subtitle": "Anyone who dreams of a public position in Brasília got a new chance this Monday, December 21st: the ANPD competition opened 50 immediate vacancies, with a starting salary of…",
-          "summary": "Anyone who dreams of a public position in Brasília got a new chance this Monday, December 21st: the ANPD competition opened 50 immediate vacancies, with a starting salary of R$17,726.42. ANPD is the National Data Protection Agency, the federal body that takes care of the privacy of…"
-        },
-        "es": {
-          "title": "Concurso de la ANPD abre 50 vacantes con salario de R$ 17.700 en Brasilia",
-          "subtitle": "Quien sueña con un cargo público en Brasilia tuvo una nueva oportunidad este lunes 21 de diciembre: el concurso de la ANPD abrió 50 vacantes inmediatas, con un salario inicial de…",
-          "summary": "Quien sueña con un cargo público en Brasilia tuvo una nueva oportunidad este lunes 21 de diciembre: el concurso de la ANPD abrió 50 vacantes inmediatas, con un salario inicial de R$ 17.726,42. La ANPD es la Agencia Nacional de Protección de Datos, el organismo federal que vela por la privacidad de…"
-        }
-      },
-      "slug": "concurso-da-anpd-abre-50-vagas-com-salario-de-r-17-7-mil-em-brasilia-800927"
-    },
-    {
-      "id": "live-27a378164741",
-      "title": "Verão começa hoje com calor acima da média; veja regiões favorecidas pelo El Niño nas férias",
-      "subtitle": "Prepare o protetor solar, a roupa de banho e aquela água de coco geladinha! O verão começa oficialmente nesta segunda-feira (21), às 17h50, no horário de Brasília. E a…",
-      "summary": "Prepare o protetor solar, a roupa de banho e aquela água de coco geladinha! O verão começa oficialmente nesta segunda-feira (21), às 17h50, no horário de Brasília. E a estação mais quente do ano promete temperaturas acima da média em quase todo o Brasil, com possibilidade de…",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Distrito Federal",
-      "category": "Energia Limpa",
-      "impact_level": "standard",
-      "source_name": "Só Notícia Boa",
-      "source_url": "https://www.sonoticiaboa.com.br/2026/12/21/verao-calor-acima-media-regioes-el-nino",
-      "published_at": "2026-12-21",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-21T081734.061.jpg",
-      "image_fallback": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-21T081734.061.jpg",
-      "image_alt": "Verão começa hoje com calor acima da média; veja regiões favorecidas pelo El Niño nas férias",
-      "retention_days": 3,
-      "age_days": 0,
-      "translations": {
-        "pt": {
-          "title": "Verão começa hoje com calor acima da média; veja regiões favorecidas pelo El Niño nas férias",
-          "subtitle": "Prepare o protetor solar, a roupa de banho e aquela água de coco geladinha! O verão começa oficialmente nesta segunda-feira (21), às 17h50, no horário de Brasília. E a…",
-          "summary": "Prepare o protetor solar, a roupa de banho e aquela água de coco geladinha! O verão começa oficialmente nesta segunda-feira (21), às 17h50, no horário de Brasília. E a estação mais quente do ano promete temperaturas acima da média em quase todo o Brasil, com possibilidade de…"
-        },
-        "en": {
-          "title": "Summer starts today with above average heat; see regions favored by El Niño on vacation",
-          "subtitle": "Prepare your sunscreen, swimwear and that cold coconut water! Summer officially starts this Monday (21), at 5:50 pm, Brasília time. And the…",
-          "summary": "Prepare your sunscreen, swimwear and that cold coconut water! Summer officially starts this Monday (21), at 5:50 pm, Brasília time. And the hottest season of the year promises above-average temperatures in almost all of Brazil, with the possibility of…"
-        },
-        "es": {
-          "title": "El verano comienza hoy con un calor superior al promedio; ver las regiones favorecidas por El Niño durante las vacaciones",
-          "subtitle": "¡Prepara tu protector solar, traje de baño y esa agua de coco fría! El verano comienza oficialmente este lunes (21), a las 17h50, hora de Brasilia. Y el…",
-          "summary": "¡Prepara tu protector solar, traje de baño y esa agua de coco fría! El verano comienza oficialmente este lunes (21), a las 17h50, hora de Brasilia. Y la estación más calurosa del año promete temperaturas superiores a la media en casi todo Brasil, con posibilidad de…"
-        }
-      },
-      "slug": "verao-comeca-hoje-com-calor-acima-da-media-veja-regioes-favorecidas-164741"
-    },
-    {
       "id": "live-d7fff05b51f1",
       "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
       "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
@@ -201,45 +123,6 @@
         }
       },
       "slug": "estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1"
-    },
-    {
-      "id": "live-4186966bdac1",
-      "title": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí; vídeo",
-      "subtitle": "Gabriel Medina saiu da água sorrindo e o Brasil voltou ao topo do surfe: Medina tetracampeão mundial garantiu o quarto título da carreira neste sábado, 19 de dezembro,…",
-      "summary": "Gabriel Medina saiu da água sorrindo e o Brasil voltou ao topo do surfe: Medina tetracampeão mundial garantiu o quarto título da carreira neste sábado, 19 de dezembro, em Pipeline, no Havaí, nos Estados Unidos. O surfista de Maresias, no litoral de São Paulo, venceu o…",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Clima & Natureza",
-      "impact_level": "standard",
-      "source_name": "Só Notícia Boa",
-      "source_url": "https://www.sonoticiaboa.com.br/2026/12/20/medina-tetracampeao-mundial-surfe-havai",
-      "published_at": "2026-12-20",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/0f4d14f0-6ee2-48d1-86b7-bddda6743a57.jpeg",
-      "image_fallback": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/0f4d14f0-6ee2-48d1-86b7-bddda6743a57.jpeg",
-      "image_alt": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí; vídeo",
-      "retention_days": 3,
-      "age_days": 1,
-      "translations": {
-        "pt": {
-          "title": "Gabriel Medina conquista tetracampeonato mundial de surfe no Havaí; vídeo",
-          "subtitle": "Gabriel Medina saiu da água sorrindo e o Brasil voltou ao topo do surfe: Medina tetracampeão mundial garantiu o quarto título da carreira neste sábado, 19 de dezembro,…",
-          "summary": "Gabriel Medina saiu da água sorrindo e o Brasil voltou ao topo do surfe: Medina tetracampeão mundial garantiu o quarto título da carreira neste sábado, 19 de dezembro, em Pipeline, no Havaí, nos Estados Unidos. O surfista de Maresias, no litoral de São Paulo, venceu o…"
-        },
-        "en": {
-          "title": "Gabriel Medina wins fourth world surfing championship in Hawaii; video",
-          "subtitle": "Gabriel Medina came out of the water smiling and Brazil returned to the top of surfing: Four-time world champion Medina secured the fourth title of his career this Saturday, December 19,…",
-          "summary": "Gabriel Medina came out of the water smiling and Brazil returned to the top of surfing: Four-time world champion Medina secured the fourth title of his career this Saturday, December 19, at Pipeline, in Hawaii, in the United States. The surfer from Maresias, on the coast of São Paulo, won the…"
-        },
-        "es": {
-          "title": "Gabriel Medina gana cuarto campeonato mundial de surf en Hawaii; vídeo",
-          "subtitle": "Gabriel Medina salió sonriente del agua y Brasil volvió a la cima del surf: El cuatro veces campeón mundial Medina consiguió el cuarto título de su carrera este sábado 19 de diciembre…",
-          "summary": "Gabriel Medina salió sonriente del agua y Brasil volvió a la cima del surf: el cuatro veces campeón del mundo Medina consiguió el cuarto título de su carrera este sábado 19 de diciembre en Pipeline, en Hawaii, Estados Unidos. El surfista de Maresias, en la costa de São Paulo, ganó el…"
-        }
-      },
-      "slug": "gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai-v-6bdac1"
     },
     {
       "id": "live-d04dd0787fc2",
@@ -476,45 +359,6 @@
       "slug": "fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044"
     },
     {
-      "id": "live-25d60b18317a",
-      "title": "Pix terá proteção contra golpes e devolução de dinheiro facilitada em 2027",
-      "subtitle": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação…",
-      "summary": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação de dinheiro enviado por engano e outra para detectar possíveis fraudes antes mesmo de o dinheiro sair da…",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Política & Cidadania",
-      "impact_level": "standard",
-      "source_name": "Só Notícia Boa",
-      "source_url": "https://www.sonoticiaboa.com.br/2026/12/18/pix-2027-protecao-golpes-devolucao-dinheiro",
-      "published_at": "2026-12-18",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-18T084304.299.jpg",
-      "image_fallback": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-18T084304.299.jpg",
-      "image_alt": "Pix terá proteção contra golpes e devolução de dinheiro facilitada em 2027",
-      "retention_days": 3,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "Pix terá proteção contra golpes e devolução de dinheiro facilitada em 2027",
-          "subtitle": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação…",
-          "summary": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação de dinheiro enviado por engano e outra para detectar possíveis fraudes antes mesmo de o dinheiro sair da…"
-        },
-        "en": {
-          "title": "Pix will have protection against scams and easy money returns in 2027",
-          "subtitle": "Good news about Pix for 2027: the Central Bank is preparing two new features that will help protect Brazilians’ pockets: a tool to facilitate recovery…",
-          "summary": "Good news about Pix for 2027: the Central Bank is preparing two new features that will help protect Brazilians' pockets: a tool to facilitate the recovery of money sent by mistake and another to detect possible fraud before the money even leaves the…"
-        },
-        "es": {
-          "title": "Pix tendrá protección contra estafas y devolución de dinero fácil en 2027",
-          "subtitle": "Buenas noticias sobre Pix para 2027: el Banco Central está preparando dos nuevas funciones que ayudarán a proteger los bolsillos de los brasileños: una herramienta para facilitar la recuperación...",
-          "summary": "Buenas noticias sobre Pix para 2027: el Banco Central prepara dos nuevas funciones que ayudarán a proteger el bolsillo de los brasileños: una herramienta para facilitar la recuperación del dinero enviado por error y otra para detectar posibles fraudes antes de que el dinero salga del…"
-        }
-      },
-      "slug": "pix-tera-protecao-contra-golpes-e-devolucao-de-dinheiro-facilitada-e-18317a"
-    },
-    {
       "id": "live-5024def99ecf",
       "title": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
       "subtitle": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e…",
@@ -669,45 +513,6 @@
         }
       },
       "slug": "as-primeiras-imagens-de-nova-especie-de-macaco-descoberta-em-mato-gr-c26d29"
-    },
-    {
-      "id": "live-d1f66c6a3259",
-      "title": "Idoso de 98 anos faz 25 flexões seguidas e entra para o Guinness; vídeo",
-      "subtitle": "Nem gente com a metade da idade dele consegue fazer isso! Aos 98 anos, o idoso britânico Bill Kober entrou para o Guinness World Records como o homem mais velho do mundo…",
-      "summary": "Nem gente com a metade da idade dele consegue fazer isso! Aos 98 anos, o idoso britânico Bill Kober entrou para o Guinness World Records como o homem mais velho do mundo a realizar 25 flexões consecutivas. E, depois de conquistar o título, o idoso fortão ainda disse que achou…",
-      "region": "Europa",
-      "continent": "Europa",
-      "country": "Reino Unido",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Só Notícia Boa",
-      "source_url": "https://www.sonoticiaboa.com.br/2026/12/15/idoso-98-anos-flexoes-recorde-guinness",
-      "published_at": "2026-12-15",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-15T120813.128.jpg",
-      "image_fallback": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-15T120813.128.jpg",
-      "image_alt": "Idoso de 98 anos faz 25 flexões seguidas e entra para o Guinness; vídeo",
-      "retention_days": 30,
-      "age_days": 6,
-      "translations": {
-        "pt": {
-          "title": "Idoso de 98 anos faz 25 flexões seguidas e entra para o Guinness; vídeo",
-          "subtitle": "Nem gente com a metade da idade dele consegue fazer isso! Aos 98 anos, o idoso britânico Bill Kober entrou para o Guinness World Records como o homem mais velho do mundo…",
-          "summary": "Nem gente com a metade da idade dele consegue fazer isso! Aos 98 anos, o idoso britânico Bill Kober entrou para o Guinness World Records como o homem mais velho do mundo a realizar 25 flexões consecutivas. E, depois de conquistar o título, o idoso fortão ainda disse que achou…"
-        },
-        "en": {
-          "title": "98-year-old man does 25 push-ups in a row and enters the Guinness Book of Records; video",
-          "subtitle": "Not even people half his age can do that! At 98 years old, elderly British man Bill Kober entered the Guinness World Records as the oldest man in the world…",
-          "summary": "Not even people half his age can do that! At 98 years old, elderly British man Bill Kober entered the Guinness World Records as the oldest man in the world to perform 25 consecutive push-ups. And, after winning the title, the strong elderly man still said he thought…"
-        },
-        "es": {
-          "title": "Hombre de 98 años hace 25 flexiones seguidas y entra en el Libro Guinness de los Récords; vídeo",
-          "subtitle": "¡Ni siquiera la gente de la mitad de su edad puede hacer eso! A los 98 años, el anciano británico Bill Kober entró en el Libro Guinness de los Récords como el hombre más viejo del mundo...",
-          "summary": "¡Ni siquiera la gente de la mitad de su edad puede hacer eso! A los 98 años, el anciano británico Bill Kober entró en el Libro Guinness de los Récords como el hombre de mayor edad del mundo en realizar 25 flexiones consecutivas. Y, después de ganar el título, el anciano fuerte todavía decía que pensaba..."
-        }
-      },
-      "slug": "idoso-de-98-anos-faz-25-flexoes-seguidas-e-entra-para-o-guinness-vid-6a3259"
     },
     {
       "id": "live-4f7ed39d19ef",
