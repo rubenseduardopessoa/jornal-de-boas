@@ -1,128 +1,50 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T19:38:13",
-    "active_documents": 20,
-    "high_impact_count": 12,
-    "standard_count": 8,
+    "generated_at": "2026-12-21T19:33:30",
+    "active_documents": 26,
+    "high_impact_count": 15,
+    "standard_count": 11,
     "update_mode": "full_refresh"
   },
   "articles": [
     {
-      "id": "live-91a491d98f4c",
-      "title": "Nav. ed. pt Retrospectiva 2026 Vacina",
-      "subtitle": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe…",
-      "summary": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Rio de Janeiro",
-      "category": "Política & Cidadania",
-      "impact_level": "high",
-      "source_name": "Agência Fiocruz",
-      "source_url": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-vacina",
-      "published_at": "2026-12-21",
-      "read_time_min": 2,
-      "verified": 1,
-      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemNavegacaoEditorial/vacina_BernardoPortella_m_0.jpg",
-      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemNavegacaoEditorial/vacina_BernardoPortella_m_0.jpg",
-      "image_alt": "Nav. ed. pt Retrospectiva 2026 Vacina",
-      "retention_days": 30,
-      "age_days": 0,
-      "translations": {
-        "pt": {
-          "title": "Nav. ed. pt Retrospectiva 2026 Vacina",
-          "subtitle": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe…",
-          "summary": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm"
-        },
-        "en": {
-          "title": "Nav. ed. en Retrospective 2026 Vaccine",
-          "subtitle": "Nav. ed. pt Retrospective 2026 Vaccine renata.moehlecke Mon, 21/12/2026 - 16:31 Box type Double horizontal Title Brazilian mRNA vaccine Image Call Fiocruz receives…",
-          "summary": "Nav. ed. pt Retrospective 2026 Renata.moehlecke vaccine Mon, 12/21/2026 - 16:31 Box type Double horizontal Title Brazilian mRNA vaccine Image Call Fiocruz receives authorization from Anvisa for clinical trials of the first mRNA vaccine"
-        },
-        "es": {
-          "title": "Navegación. ed. es Vacuna retrospectiva 2026",
-          "subtitle": "Navegación. ed. pt Retrospectiva 2026 Vacuna renata.moehlecke Lun, 21/12/2026 - 16:31 Tipo de caja Doble horizontal Título Vacuna brasileña de ARNm Imagen Llamada Fiocruz recibe…",
-          "summary": "Navegación. ed. pt Retrospectiva 2026 Vacuna Renata.moehlecke Lun, 21/12/2026 - 16:31 Tipo de cuadro Doble horizontal Título Vacuna brasileña de ARNm Image Call Fiocruz recibe autorización de Anvisa para ensayos clínicos de la primera vacuna de ARNm"
-        }
-      },
-      "slug": "nav-ed-pt-retrospectiva-2026-vacina-d98f4c"
-    },
-    {
-      "id": "live-b067787f8906",
-      "title": "Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas",
-      "subtitle": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. Apitar detectores de fumaça é particularmente difícil…",
-      "summary": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. O sinal sonoro dos detectores de fumaça é particularmente difícil porque o som contém apenas uma frequência. Se você tiver vários detectores em sua casa, pode ser difícil…",
+      "id": "live-3139b81164b9",
+      "title": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
+      "subtitle": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando o…",
+      "summary": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando a Lua até cerca de 2040. Graças à engenharia inovadora que transformou um desafio em uma oportunidade, o LRO tem…",
       "region": "América do Norte",
       "continent": "América do Norte",
       "country": "Estados Unidos",
-      "category": "Curas & Medicina",
+      "category": "Ciência & Tecnologia",
       "impact_level": "high",
-      "source_name": "MIT News",
-      "source_url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
       "published_at": "2026-12-21",
       "read_time_min": 6,
       "verified": 1,
-      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Perception-Confidence-01-press.jpg?itok=juYCdp-5",
-      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Perception-Confidence-01-press.jpg?itok=juYCdp-5",
-      "image_alt": "Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
+      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
+      "image_alt": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
       "retention_days": 30,
       "age_days": 0,
       "translations": {
         "pt": {
-          "title": "Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas",
-          "subtitle": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. Apitar detectores de fumaça é particularmente difícil…",
-          "summary": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. O sinal sonoro dos detectores de fumaça é particularmente difícil porque o som contém apenas uma frequência. Se você tiver vários detectores em sua casa, pode ser difícil…"
+          "title": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
+          "subtitle": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando o…",
+          "summary": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando a Lua até cerca de 2040. Graças à engenharia inovadora que transformou um desafio em uma oportunidade, o LRO tem…"
         },
         "en": {
-          "title": "Study finds the brain knows when its sensory perceptions may be off",
-          "subtitle": "Figuring out the source of a sound — say, a smoke detector beeping because the battery is low — is not always easy. Beeping smoke detectors are particularly difficult…",
-          "summary": "Figuring out the source of a sound — say, a smoke detector beeping because the battery is low — is not always easy. Beeping smoke detectors are particularly difficult because the sound contains just one frequency. If you have multiple detectors in your house, it can be hard to…"
+          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+          "subtitle": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the…",
+          "summary": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has…"
         },
         "es": {
-          "title": "Un estudio encuentra que el cerebro sabe cuándo sus percepciones sensoriales pueden estar apagadas",
-          "subtitle": "Averiguar la fuente de un sonido (por ejemplo, un detector de humo que emite un pitido porque la batería está baja) no siempre es fácil. Los detectores de humo que emiten pitidos son particularmente difíciles...",
-          "summary": "Averiguar la fuente de un sonido (por ejemplo, un detector de humo que emite un pitido porque la batería está baja) no siempre es fácil. Los detectores de humo que emiten pitidos son particularmente difíciles porque el sonido contiene una sola frecuencia. Si tiene varios detectores en su casa, puede ser difícil..."
+          "title": "La NASA aprendió a volar naves espaciales durante décadas con un solo tanque de combustible",
+          "subtitle": "Casi dos décadas después de una misión planeada para durar solo tres años, al LRO (Lunar Reconnaissance Orbiter) de la NASA le queda suficiente combustible en el tanque para continuar explorando…",
+          "summary": "Casi dos décadas después de una misión planeada para durar solo tres años, al LRO (Lunar Reconnaissance Orbiter) de la NASA le queda suficiente combustible en el tanque para continuar explorando la Luna hasta aproximadamente 2040. Gracias a una ingeniería innovadora que convirtió un desafío en una oportunidad, LRO ha..."
         }
       },
-      "slug": "estudo-descobre-que-o-cerebro-sabe-quando-suas-percepcoes-sensoriais-7f8906"
-    },
-    {
-      "id": "live-04b78b178c6d",
-      "title": "O sensor de visão AI de última geração vê e processa informações como o olho humano",
-      "subtitle": "Uma equipe de pesquisa conjunta desenvolveu um sensor de visão inteligente de última geração, ou fotodiodo, capaz de detectar luz e processar informações visuais dentro…",
-      "summary": "Uma equipe de pesquisa conjunta desenvolveu um sensor de visão inteligente de próxima geração, ou fotodiodo, capaz de detectar luz e processar informações visuais dentro do próprio sensor. As descobertas são publicadas na Advanced Science. Hai Phuong Duong da SKKU e Vu Khac Dat da…",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html",
-      "published_at": "2026-12-21",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/skku-develops-next-gen-2.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/skku-develops-next-gen-2.jpg",
-      "image_alt": "O sensor de visão AI de última geração vê e processa informações como o olho humano",
-      "retention_days": 30,
-      "age_days": 0,
-      "translations": {
-        "pt": {
-          "title": "O sensor de visão AI de última geração vê e processa informações como o olho humano",
-          "subtitle": "Uma equipe de pesquisa conjunta desenvolveu um sensor de visão inteligente de última geração, ou fotodiodo, capaz de detectar luz e processar informações visuais dentro…",
-          "summary": "Uma equipe de pesquisa conjunta desenvolveu um sensor de visão inteligente de próxima geração, ou fotodiodo, capaz de detectar luz e processar informações visuais dentro do próprio sensor. As descobertas são publicadas na Advanced Science. Hai Phuong Duong da SKKU e Vu Khac Dat da…"
-        },
-        "en": {
-          "title": "Next-generation AI vision sensor sees and processes information like the human eye",
-          "subtitle": "A joint research team has developed a next-generation intelligent vision sensor, or photodiode, capable of both detecting light and processing visual information within…",
-          "summary": "A joint research team has developed a next-generation intelligent vision sensor, or photodiode, capable of both detecting light and processing visual information within the sensor itself. The findings are published in Advanced Science. Hai Phuong Duong of SKKU and Vu Khac Dat of…"
-        },
-        "es": {
-          "title": "El sensor de visión AI de próxima generación ve y procesa información como el ojo humano",
-          "subtitle": "Un equipo de investigación conjunto ha desarrollado un sensor de visión inteligente de próxima generación, o fotodiodo, capaz de detectar luz y procesar información visual dentro...",
-          "summary": "Un equipo de investigación conjunto ha desarrollado un sensor de visión inteligente de próxima generación, o fotodiodo, capaz de detectar luz y procesar información visual dentro del propio sensor. Los hallazgos se publican en Advanced Science. Hai Phuong Duong de SKKU y Vu Khac Dat de…"
-        }
-      },
-      "slug": "o-sensor-de-visao-ai-de-ultima-geracao-ve-e-processa-informacoes-com-178c6d"
+      "slug": "nasa-aprendeu-a-pilotar-naves-espaciais-por-decadas-com-um-unico-tan-1164b9"
     },
     {
       "id": "live-2af335e4a152",
@@ -164,43 +86,199 @@
       "slug": "sensor-magnetico-quantico-permite-navegacao-em-ambientes-sem-gps-e4a152"
     },
     {
-      "id": "live-d7fff05b51f1",
-      "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
-      "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
-      "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…",
+      "id": "live-04b78b178c6d",
+      "title": "O sensor de visão AI de última geração vê e processa informações como o olho humano",
+      "subtitle": "Uma equipe de pesquisa conjunta desenvolveu um sensor de visão inteligente de última geração, ou fotodiodo, capaz de detectar luz e processar informações visuais dentro…",
+      "summary": "Uma equipe de pesquisa conjunta desenvolveu um sensor de visão inteligente de próxima geração, ou fotodiodo, capaz de detectar luz e processar informações visuais dentro do próprio sensor. As descobertas são publicadas na Advanced Science. Hai Phuong Duong da SKKU e Vu Khac Dat da…",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "Phys.org Tech",
+      "source_url": "https://techxplore.com/news/2026-12-generation-ai-vision-sensor-human.html",
+      "published_at": "2026-12-21",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/skku-develops-next-gen-2.jpg",
+      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/skku-develops-next-gen-2.jpg",
+      "image_alt": "O sensor de visão AI de última geração vê e processa informações como o olho humano",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "O sensor de visão AI de última geração vê e processa informações como o olho humano",
+          "subtitle": "Uma equipe de pesquisa conjunta desenvolveu um sensor de visão inteligente de última geração, ou fotodiodo, capaz de detectar luz e processar informações visuais dentro…",
+          "summary": "Uma equipe de pesquisa conjunta desenvolveu um sensor de visão inteligente de próxima geração, ou fotodiodo, capaz de detectar luz e processar informações visuais dentro do próprio sensor. As descobertas são publicadas na Advanced Science. Hai Phuong Duong da SKKU e Vu Khac Dat da…"
+        },
+        "en": {
+          "title": "Next-generation AI vision sensor sees and processes information like the human eye",
+          "subtitle": "A joint research team has developed a next-generation intelligent vision sensor, or photodiode, capable of both detecting light and processing visual information within…",
+          "summary": "A joint research team has developed a next-generation intelligent vision sensor, or photodiode, capable of both detecting light and processing visual information within the sensor itself. The findings are published in Advanced Science. Hai Phuong Duong of SKKU and Vu Khac Dat of…"
+        },
+        "es": {
+          "title": "El sensor de visión AI de próxima generación ve y procesa información como el ojo humano",
+          "subtitle": "Un equipo de investigación conjunto ha desarrollado un sensor de visión inteligente de próxima generación, o fotodiodo, capaz de detectar luz y procesar información visual dentro...",
+          "summary": "Un equipo de investigación conjunto ha desarrollado un sensor de visión inteligente de próxima generación, o fotodiodo, capaz de detectar luz y procesar información visual dentro del propio sensor. Los hallazgos se publican en Advanced Science. Hai Phuong Duong de SKKU y Vu Khac Dat de…"
+        }
+      },
+      "slug": "o-sensor-de-visao-ai-de-ultima-geracao-ve-e-processa-informacoes-com-178c6d"
+    },
+    {
+      "id": "live-54a0d4d8da8f",
+      "title": "Sensor vestível mostra o que os músculos estão fazendo, não apenas com que força eles puxam",
+      "subtitle": "Sensores de movimento podem dizer a um robô vestível onde está a perna do usuário e com que velocidade ela está se movendo. O que eles não conseguem dizer é o que os músculos subjacentes estão fazendo para fazer isso...",
+      "summary": "Sensores de movimento podem dizer a um robô vestível onde está a perna do usuário e com que velocidade ela está se movendo. O que eles não conseguem dizer é o que os músculos subjacentes estão fazendo para realizar esse movimento.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "Phys.org Tech",
+      "source_url": "https://techxplore.com/news/2026-12-wearable-sensor-muscles-hard.html",
+      "published_at": "2026-12-21",
+      "read_time_min": 2,
+      "verified": 1,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/wearable-sensor-shows.jpg",
+      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/wearable-sensor-shows.jpg",
+      "image_alt": "Sensor vestível mostra o que os músculos estão fazendo, não apenas com que força eles puxam",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Sensor vestível mostra o que os músculos estão fazendo, não apenas com que força eles puxam",
+          "subtitle": "Sensores de movimento podem dizer a um robô vestível onde está a perna do usuário e com que velocidade ela está se movendo. O que eles não conseguem dizer é o que os músculos subjacentes estão fazendo para fazer isso...",
+          "summary": "Sensores de movimento podem dizer a um robô vestível onde está a perna do usuário e com que velocidade ela está se movendo. O que eles não conseguem dizer é o que os músculos subjacentes estão fazendo para realizar esse movimento."
+        },
+        "en": {
+          "title": "Wearable sensor shows what muscles are doing, not just how hard they pull",
+          "subtitle": "Motion sensors can tell a wearable robot where a user's leg is and how fast it is moving. What they can't tell is what the muscles underneath are doing to make that…",
+          "summary": "Motion sensors can tell a wearable robot where a user's leg is and how fast it is moving. What they can't tell is what the muscles underneath are doing to make that movement"
+        },
+        "es": {
+          "title": "Un sensor portátil muestra qué están haciendo los músculos, no solo con qué fuerza tiran",
+          "subtitle": "Los sensores de movimiento pueden indicarle a un robot portátil dónde está la pierna de un usuario y qué tan rápido se mueve. Lo que no pueden decir es qué están haciendo los músculos debajo para hacer eso...",
+          "summary": "Los sensores de movimiento pueden indicarle a un robot portátil dónde está la pierna de un usuario y qué tan rápido se mueve. Lo que no pueden decir es qué están haciendo los músculos debajo para realizar ese movimiento."
+        }
+      },
+      "slug": "sensor-vestivel-mostra-o-que-os-musculos-estao-fazendo-nao-apenas-co-d8da8f"
+    },
+    {
+      "id": "live-b067787f8906",
+      "title": "Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas",
+      "subtitle": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. Apitar detectores de fumaça é particularmente difícil…",
+      "summary": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. O sinal sonoro dos detectores de fumaça é particularmente difícil porque o som contém apenas uma frequência. Se você tiver vários detectores em sua casa, pode ser difícil…",
       "region": "América do Norte",
       "continent": "América do Norte",
       "country": "Estados Unidos",
       "category": "Curas & Medicina",
-      "impact_level": "standard",
+      "impact_level": "high",
       "source_name": "MIT News",
-      "source_url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+      "source_url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
       "published_at": "2026-12-21",
       "read_time_min": 6,
       "verified": 1,
-      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
-      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
-      "image_alt": "Estudo abre caminho para uma produção de amônia mais sustentável",
+      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Perception-Confidence-01-press.jpg?itok=juYCdp-5",
+      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Perception-Confidence-01-press.jpg?itok=juYCdp-5",
+      "image_alt": "Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas",
+          "subtitle": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. Apitar detectores de fumaça é particularmente difícil…",
+          "summary": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. O sinal sonoro dos detectores de fumaça é particularmente difícil porque o som contém apenas uma frequência. Se você tiver vários detectores em sua casa, pode ser difícil…"
+        },
+        "en": {
+          "title": "Study finds the brain knows when its sensory perceptions may be off",
+          "subtitle": "Figuring out the source of a sound — say, a smoke detector beeping because the battery is low — is not always easy. Beeping smoke detectors are particularly difficult…",
+          "summary": "Figuring out the source of a sound — say, a smoke detector beeping because the battery is low — is not always easy. Beeping smoke detectors are particularly difficult because the sound contains just one frequency. If you have multiple detectors in your house, it can be hard to…"
+        },
+        "es": {
+          "title": "Un estudio encuentra que el cerebro sabe cuándo sus percepciones sensoriales pueden estar apagadas",
+          "subtitle": "Averiguar la fuente de un sonido (por ejemplo, un detector de humo que emite un pitido porque la batería está baja) no siempre es fácil. Los detectores de humo que emiten pitidos son particularmente difíciles...",
+          "summary": "Averiguar la fuente de un sonido (por ejemplo, un detector de humo que emite un pitido porque la batería está baja) no siempre es fácil. Los detectores de humo que emiten pitidos son particularmente difíciles porque el sonido contiene una sola frecuencia. Si tiene varios detectores en su casa, puede ser difícil..."
+        }
+      },
+      "slug": "estudo-descobre-que-o-cerebro-sabe-quando-suas-percepcoes-sensoriais-7f8906"
+    },
+    {
+      "id": "live-91a491d98f4c",
+      "title": "Nav. ed. pt Retrospectiva 2026 Vacina",
+      "subtitle": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe…",
+      "summary": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Rio de Janeiro",
+      "category": "Política & Cidadania",
+      "impact_level": "high",
+      "source_name": "Agência Fiocruz",
+      "source_url": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-vacina",
+      "published_at": "2026-12-21",
+      "read_time_min": 2,
+      "verified": 1,
+      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemNavegacaoEditorial/vacina_BernardoPortella_m_0.jpg",
+      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemNavegacaoEditorial/vacina_BernardoPortella_m_0.jpg",
+      "image_alt": "Nav. ed. pt Retrospectiva 2026 Vacina",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Nav. ed. pt Retrospectiva 2026 Vacina",
+          "subtitle": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe…",
+          "summary": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm"
+        },
+        "en": {
+          "title": "Nav. ed. en Retrospective 2026 Vaccine",
+          "subtitle": "Nav. ed. pt Retrospective 2026 Vaccine renata.moehlecke Mon, 21/12/2026 - 16:31 Box type Double horizontal Title Brazilian mRNA vaccine Image Call Fiocruz receives…",
+          "summary": "Nav. ed. pt Retrospective 2026 Renata.moehlecke vaccine Mon, 12/21/2026 - 16:31 Box type Double horizontal Title Brazilian mRNA vaccine Image Call Fiocruz receives authorization from Anvisa for clinical trials of the first mRNA vaccine"
+        },
+        "es": {
+          "title": "Navegación. ed. es Vacuna retrospectiva 2026",
+          "subtitle": "Navegación. ed. pt Retrospectiva 2026 Vacuna renata.moehlecke Lun, 21/12/2026 - 16:31 Tipo de caja Doble horizontal Título Vacuna brasileña de ARNm Imagen Llamada Fiocruz recibe…",
+          "summary": "Navegación. ed. pt Retrospectiva 2026 Vacuna Renata.moehlecke Lun, 21/12/2026 - 16:31 Tipo de cuadro Doble horizontal Título Vacuna brasileña de ARNm Image Call Fiocruz recibe autorización de Anvisa para ensayos clínicos de la primera vacuna de ARNm"
+        }
+      },
+      "slug": "nav-ed-pt-retrospectiva-2026-vacina-d98f4c"
+    },
+    {
+      "id": "live-7d18bd3a050a",
+      "title": "Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo",
+      "subtitle": "5 minutos de leitura dos dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea…",
+      "summary": "5 min Leia os dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea é diferenciado com base em dados do Telescópio Espacial Hubble da NASA. O conceito deste artista mostra um modelo do…",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "standard",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "published_at": "2026-12-21",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
+      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
+      "image_alt": "Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo",
       "retention_days": 3,
       "age_days": 0,
       "translations": {
         "pt": {
-          "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
-          "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
-          "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…"
+          "title": "Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo",
+          "subtitle": "5 minutos de leitura dos dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea…",
+          "summary": "5 min Leia os dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea é diferenciado com base em dados do Telescópio Espacial Hubble da NASA. O conceito deste artista mostra um modelo do…"
         },
         "en": {
-          "title": "Study opens a route toward more sustainable ammonia production",
-          "subtitle": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas…",
-          "summary": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas emission every year. This energy is used primarily to make hydrogen from natural gas, which then reacts with…"
+          "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
+          "subtitle": "5 Min Read NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior A team of astronomers has confirmed that the interior of the egg-shaped dwarf planet Haumea…",
+          "summary": "5 Min Read NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior A team of astronomers has confirmed that the interior of the egg-shaped dwarf planet Haumea is differentiated based on data from NASA’s Hubble Space Telescope. This artist’s concept shows a model of the…"
         },
         "es": {
-          "title": "Un estudio abre una ruta hacia una producción de amoníaco más sostenible",
-          "subtitle": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de los gases de efecto invernadero globales...",
-          "summary": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de las emisiones globales de gases de efecto invernadero cada año. Esta energía se utiliza principalmente para producir hidrógeno a partir de gas natural, que luego reacciona con..."
+          "title": "Los datos del Hubble de la NASA ayudan a descifrar el interior de un planeta enano con forma de huevo",
+          "subtitle": "Lectura de 5 minutos Los datos del Hubble de la NASA ayudan a descifrar el interior del planeta enano con forma de huevo Un equipo de astrónomos ha confirmado que el interior del planeta enano con forma de huevo Haumea...",
+          "summary": "5 minutos de lectura Los datos del Hubble de la NASA ayudan a descifrar el interior del planeta enano con forma de huevo Un equipo de astrónomos ha confirmado que el interior del planeta enano con forma de huevo Haumea se diferencia según los datos del Telescopio Espacial Hubble de la NASA. El concepto de este artista muestra un modelo del…"
         }
       },
-      "slug": "estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1"
+      "slug": "dados-do-hubble-da-nasa-ajudam-a-quebrar-o-interior-do-planeta-anao-3a050a"
     },
     {
       "id": "live-c2511438a581",
@@ -242,43 +320,121 @@
       "slug": "imagens-finais-de-marte-da-nasa-odyssey-mostram-paisagem-de-crateras-38a581"
     },
     {
-      "id": "live-7d18bd3a050a",
-      "title": "Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo",
-      "subtitle": "5 minutos de leitura dos dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea…",
-      "summary": "5 min Leia os dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea é diferenciado com base em dados do Telescópio Espacial Hubble da NASA. O conceito deste artista mostra um modelo do…",
+      "id": "live-902666763456",
+      "title": "Exposição ‘Moon Joy’ da NASA compartilha Artemis II com viajantes de Orlando",
+      "subtitle": "Fotos tiradas pela tripulação do Artemis II da NASA durante sua jornada ao redor da Lua estão agora em exibição no Aeroporto Internacional de Orlando, na Flórida, como parte de uma exposição intitulada…",
+      "summary": "Fotos tiradas pela tripulação do Artemis II da NASA durante sua jornada ao redor da Lua estão agora em exibição no Aeroporto Internacional de Orlando, na Flórida, como parte de uma exposição intitulada “Moon Joy”. NASA / Wayne Saxer Os visitantes do Aeroporto Internacional de Orlando, na Flórida, podem ver a Lua…",
       "region": "América do Norte",
       "continent": "América do Norte",
       "country": "Estados Unidos",
       "category": "Ciência & Tecnologia",
       "impact_level": "standard",
       "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-data-helps-crack-egg-shaped-dwarf-planets-interior/",
+      "source_url": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
       "published_at": "2026-12-21",
       "read_time_min": 6,
       "verified": 1,
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
-      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M9ZSM10K0Q3HS7Q1QBWN955D.tif?w=1536&h=1536&fit=clip",
-      "image_alt": "Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo",
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
+      "image_fallback": "https://www.nasa.gov/wp-content/uploads/2026/12/original-bd5248a0-b286-4945-b85d-57d5fce5cb6e.jpeg?w=1024",
+      "image_alt": "Exposição ‘Moon Joy’ da NASA compartilha Artemis II com viajantes de Orlando",
       "retention_days": 3,
       "age_days": 0,
       "translations": {
         "pt": {
-          "title": "Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo",
-          "subtitle": "5 minutos de leitura dos dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea…",
-          "summary": "5 min Leia os dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea é diferenciado com base em dados do Telescópio Espacial Hubble da NASA. O conceito deste artista mostra um modelo do…"
+          "title": "Exposição ‘Moon Joy’ da NASA compartilha Artemis II com viajantes de Orlando",
+          "subtitle": "Fotos tiradas pela tripulação do Artemis II da NASA durante sua jornada ao redor da Lua estão agora em exibição no Aeroporto Internacional de Orlando, na Flórida, como parte de uma exposição intitulada…",
+          "summary": "Fotos tiradas pela tripulação do Artemis II da NASA durante sua jornada ao redor da Lua estão agora em exibição no Aeroporto Internacional de Orlando, na Flórida, como parte de uma exposição intitulada “Moon Joy”. NASA / Wayne Saxer Os visitantes do Aeroporto Internacional de Orlando, na Flórida, podem ver a Lua…"
         },
         "en": {
-          "title": "NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior",
-          "subtitle": "5 Min Read NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior A team of astronomers has confirmed that the interior of the egg-shaped dwarf planet Haumea…",
-          "summary": "5 Min Read NASA’s Hubble Data Helps Crack Egg-Shaped Dwarf Planet’s Interior A team of astronomers has confirmed that the interior of the egg-shaped dwarf planet Haumea is differentiated based on data from NASA’s Hubble Space Telescope. This artist’s concept shows a model of the…"
+          "title": "NASA ‘Moon Joy’ Exhibit Shares Artemis II with Orlando Travelers",
+          "subtitle": "Photos taken by NASA’s Artemis II crew during their journey around the Moon are now on display at Orlando International Airport in Florida as part of an exhibit titled…",
+          "summary": "Photos taken by NASA’s Artemis II crew during their journey around the Moon are now on display at Orlando International Airport in Florida as part of an exhibit titled “Moon Joy.” NASA/Wayne Saxer Visitors to Orlando International Airport in Florida can experience the Moon…"
         },
         "es": {
-          "title": "Los datos del Hubble de la NASA ayudan a descifrar el interior de un planeta enano con forma de huevo",
-          "subtitle": "Lectura de 5 minutos Los datos del Hubble de la NASA ayudan a descifrar el interior del planeta enano con forma de huevo Un equipo de astrónomos ha confirmado que el interior del planeta enano con forma de huevo Haumea...",
-          "summary": "5 minutos de lectura Los datos del Hubble de la NASA ayudan a descifrar el interior del planeta enano con forma de huevo Un equipo de astrónomos ha confirmado que el interior del planeta enano con forma de huevo Haumea se diferencia según los datos del Telescopio Espacial Hubble de la NASA. El concepto de este artista muestra un modelo del…"
+          "title": "La exhibición 'Moon Joy' de la NASA comparte Artemis II con los viajeros de Orlando",
+          "subtitle": "Las fotografías tomadas por la tripulación Artemis II de la NASA durante su viaje alrededor de la Luna ahora se exhiben en el Aeropuerto Internacional de Orlando en Florida como parte de una exhibición titulada…",
+          "summary": "Las fotografías tomadas por la tripulación Artemis II de la NASA durante su viaje alrededor de la Luna ahora se exhiben en el Aeropuerto Internacional de Orlando en Florida como parte de una exhibición titulada “Moon Joy”. NASA/Wayne Saxer Los visitantes del Aeropuerto Internacional de Orlando en Florida pueden experimentar la Luna…"
         }
       },
-      "slug": "dados-do-hubble-da-nasa-ajudam-a-quebrar-o-interior-do-planeta-anao-3a050a"
+      "slug": "exposicao-moon-joy-da-nasa-compartilha-artemis-ii-com-viajantes-de-o-763456"
+    },
+    {
+      "id": "live-bd01c2ae5899",
+      "title": "NASA concede contratos para expandir o desenvolvimento da base lunar",
+      "subtitle": "Crédito: NASA A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA desenvolvida pela Northrop Grumman para…",
+      "summary": "Crédito: NASA A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA desenvolvida pela Northrop Grumman para a região lunar do Pólo Sul como parte da primeira fase de desenvolvimento da Base Lunar. O contrato, incluindo dois…",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "standard",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
+      "published_at": "2026-12-21",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+      "image_fallback": "https://www.nasa.gov/wp-content/uploads/2022/02/nasa_meatball_large.jpg?w=2048",
+      "image_alt": "NASA concede contratos para expandir o desenvolvimento da base lunar",
+      "retention_days": 3,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "NASA concede contratos para expandir o desenvolvimento da base lunar",
+          "subtitle": "Crédito: NASA A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA desenvolvida pela Northrop Grumman para…",
+          "summary": "Crédito: NASA A NASA concedeu à Voyager Technologies um contrato para entregar a carga útil LID-1 (Lunar Infrastructure Demonstration-1) da NASA desenvolvida pela Northrop Grumman para a região lunar do Pólo Sul como parte da primeira fase de desenvolvimento da Base Lunar. O contrato, incluindo dois…"
+        },
+        "en": {
+          "title": "NASA Awards Contracts to Expand Moon Base Development",
+          "subtitle": "Credit: NASA NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the…",
+          "summary": "Credit: NASA NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 ( Lunar Infrastructure Demonstration-1 ) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including two…"
+        },
+        "es": {
+          "title": "La NASA adjudica contratos para ampliar el desarrollo de bases lunares",
+          "subtitle": "Crédito: NASA La NASA otorgó a Voyager Technologies un contrato para entregar la carga útil LID-1 (Demostración de infraestructura lunar-1) de la NASA desarrollada por Northrop Grumman al…",
+          "summary": "Crédito: NASA La NASA otorgó a Voyager Technologies un contrato para entregar la carga útil LID-1 (Demostración de Infraestructura Lunar-1) de la NASA desarrollada por Northrop Grumman a la región del Polo Sur lunar como parte de la primera fase del desarrollo de la Base Lunar. El contrato, que incluye dos…"
+        }
+      },
+      "slug": "nasa-concede-contratos-para-expandir-o-desenvolvimento-da-base-lunar-ae5899"
+    },
+    {
+      "id": "live-d7fff05b51f1",
+      "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
+      "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
+      "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "MIT News",
+      "source_url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+      "published_at": "2026-12-21",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
+      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
+      "image_alt": "Estudo abre caminho para uma produção de amônia mais sustentável",
+      "retention_days": 3,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
+          "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
+          "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…"
+        },
+        "en": {
+          "title": "Study opens a route toward more sustainable ammonia production",
+          "subtitle": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas…",
+          "summary": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas emission every year. This energy is used primarily to make hydrogen from natural gas, which then reacts with…"
+        },
+        "es": {
+          "title": "Un estudio abre una ruta hacia una producción de amoníaco más sostenible",
+          "subtitle": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de los gases de efecto invernadero globales...",
+          "summary": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de las emisiones globales de gases de efecto invernadero cada año. Esta energía se utiliza principalmente para producir hidrógeno a partir de gas natural, que luego reacciona con..."
+        }
+      },
+      "slug": "estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1"
     },
     {
       "id": "live-677df116b24c",
@@ -398,6 +554,45 @@
       "slug": "governo-federal-edita-medida-provisoria-para-proteger-depositos-no-b-44e3ac"
     },
     {
+      "id": "live-51a307925c1e",
+      "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+      "subtitle": "Pontos de conexão à internet gratuitos foram instalados, desde 2023, em 2.845 municípios dos 26 estados e do Distrito Federal, por meio do programa Wi-Fi Brasil, do…",
+      "summary": "Pontos de conexão à internet gratuitos foram instalados, desde 2023, em 2.845 municípios dos 26 estados e do Distrito Federal, por meio do programa Wi-Fi Brasil, do Ministério das Comunicações. Ao todo, 23,8 mil estruturas chegaram a localidades com dificuldades de acesso à…",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Distrito Federal",
+      "category": "Curas & Medicina",
+      "impact_level": "high",
+      "source_name": "Agência Brasil Economia",
+      "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/wi-fi-brasil-leva-internet-2845-municipios-e-amplia-acesso-saude",
+      "published_at": "2026-12-19",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712592&o=rss",
+      "image_fallback": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712592&o=rss",
+      "image_alt": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+      "retention_days": 30,
+      "age_days": 2,
+      "translations": {
+        "pt": {
+          "title": "Wi-Fi Brasil leva internet a 2.845 municípios e amplia acesso à saúde",
+          "subtitle": "Pontos de conexão à internet gratuitos foram instalados, desde 2023, em 2.845 municípios dos 26 estados e do Distrito Federal, por meio do programa Wi-Fi Brasil, do…",
+          "summary": "Pontos de conexão à internet gratuitos foram instalados, desde 2023, em 2.845 municípios dos 26 estados e do Distrito Federal, por meio do programa Wi-Fi Brasil, do Ministério das Comunicações. Ao todo, 23,8 mil estruturas chegaram a localidades com dificuldades de acesso à…"
+        },
+        "en": {
+          "title": "Wi-Fi Brazil brings internet to 2,845 municipalities and expands access to healthcare",
+          "subtitle": "Free internet connection points have been installed, since 2023, in 2,845 municipalities in the 26 states and the Federal District, through the Wi-Fi Brasil program,…",
+          "summary": "Free internet connection points have been installed, since 2023, in 2,845 municipalities in the 26 states and the Federal District, through the Wi-Fi Brasil program, from the Ministry of Communications. In total, 23,800 structures arrived in locations with difficult access to…"
+        },
+        "es": {
+          "title": "Wi-Fi Brasil lleva internet a 2.845 municipios y amplía el acceso a la salud",
+          "subtitle": "Se instalaron puntos de conexión gratuita a internet, desde 2023, en 2.845 municipios de los 26 estados y el Distrito Federal, a través del programa Wi-Fi Brasil,…",
+          "summary": "Se instalaron puntos de conexión gratuita a internet, desde 2023, en 2.845 municipios de los 26 estados y el Distrito Federal, a través del programa Wi-Fi Brasil, del Ministerio de Comunicaciones. En total, llegaron 23.800 estructuras a localidades de difícil acceso..."
+        }
+      },
+      "slug": "wi-fi-brasil-leva-internet-a-2-845-municipios-e-amplia-acesso-a-saud-925c1e"
+    },
+    {
       "id": "live-74ab0f7bf73c",
       "title": "APOD: 2026, 19 de dezembro – Pinhole Panorama Solargraph",
       "subtitle": "APOD Science APOD APOD: 2026 19 de dezembro -… Índice de envios do arquivo APOD de hoje Calendário de pesquisa RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra…",
@@ -437,13 +632,52 @@
       "slug": "apod-2026-19-de-dezembro-pinhole-panorama-solargraph-7bf73c"
     },
     {
+      "id": "live-14e2516987b7",
+      "title": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
+      "subtitle": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões…",
+      "summary": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões alarmantes sobre a verdadeira segurança dos nossos dados pessoais. E, com o aumento dos receios em relação à…",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "standard",
+      "source_name": "G1 Tecnologia",
+      "source_url": "https://g1.globo.com/tecnologia/ciberseguranca/noticia/2026/12/19/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pela-internet.ghtml",
+      "published_at": "2026-12-19",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://s2-g1.glbimg.com/S9UJJ4Ofay9tW9Qv2vqwaWyc_9U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/N5lDtbRpmxCHOC98YBBw/foto-01-materia-sorteio-de-natal.png",
+      "image_fallback": "https://s2-g1.glbimg.com/S9UJJ4Ofay9tW9Qv2vqwaWyc_9U=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/E/A/N5lDtbRpmxCHOC98YBBw/foto-01-materia-sorteio-de-natal.png",
+      "image_alt": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
+      "retention_days": 3,
+      "age_days": 2,
+      "translations": {
+        "pt": {
+          "title": "Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet",
+          "subtitle": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões…",
+          "summary": "Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões alarmantes sobre a verdadeira segurança dos nossos dados pessoais. E, com o aumento dos receios em relação à…"
+        },
+        "en": {
+          "title": "How to protect your personal data when purchasing a vacation online",
+          "subtitle": "How to protect accounts with password managers and access keys From supermarkets and banks to government agencies, the recent wave of cyberattacks has raised questions…",
+          "summary": "How to protect accounts with password managers and access keys From supermarkets and banks to government agencies, the recent wave of cyberattacks has raised alarming questions about the true security of our personal data. And, with increasing fears about…"
+        },
+        "es": {
+          "title": "Cómo proteger tus datos personales al comprar unas vacaciones online",
+          "subtitle": "Cómo proteger cuentas con administradores de contraseñas y claves de acceso Desde supermercados y bancos hasta agencias gubernamentales, la reciente ola de ciberataques ha planteado preguntas…",
+          "summary": "Cómo proteger cuentas con gestores de contraseñas y claves de acceso Desde supermercados y bancos hasta agencias gubernamentales, la reciente ola de ciberataques ha planteado dudas alarmantes sobre la verdadera seguridad de nuestros datos personales. Y, con temores crecientes sobre..."
+        }
+      },
+      "slug": "como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pe-6987b7"
+    },
+    {
       "id": "live-8ebc6f0ae82e",
       "title": "Carros elétricos superam modelos a gasolina em 12 países da UE",
       "subtitle": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a…",
       "summary": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a bateria superaram os modelos a gasolina nos novos registros da União Europeia (UE) ao longo de um ano. Nos 12…",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
+      "region": "Europa",
+      "continent": "Europa",
+      "country": "União Europeia",
       "category": "Energia Limpa",
       "impact_level": "high",
       "source_name": "CicloVivo",
@@ -554,45 +788,6 @@
       "slug": "fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044"
     },
     {
-      "id": "live-5024def99ecf",
-      "title": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
-      "subtitle": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e…",
-      "summary": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o Ministério da Saúde, são 3 mil casos…",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "São Paulo",
-      "category": "Curas & Medicina",
-      "impact_level": "high",
-      "source_name": "Agência Brasil Saúde",
-      "source_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
-      "published_at": "2026-12-17",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712805&o=rss",
-      "image_fallback": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712805&o=rss",
-      "image_alt": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
-      "retention_days": 30,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
-          "subtitle": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e…",
-          "summary": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o Ministério da Saúde, são 3 mil casos…"
-        },
-        "en": {
-          "title": "Mpox: understand symptoms, transmission, vaccination and treatment",
-          "subtitle": "The increase in the number of mpox cases in Brazil in 2026 raised alarms. Despite being under control, the disease killed five people in Rio de Janeiro and São Paulo and…",
-          "summary": "The increase in the number of mpox cases in Brazil in 2026 raised alarms. Despite being under control, the disease killed five people in Rio de Janeiro and São Paulo and forced authorities to reinforce surveillance actions. According to the Ministry of Health, there are 3 thousand cases…"
-        },
-        "es": {
-          "title": "Mpox: comprenda los síntomas, la transmisión, la vacunación y el tratamiento",
-          "subtitle": "El aumento del número de casos de mox en Brasil en 2026 encendió las alarmas. A pesar de estar bajo control, la enfermedad mató a cinco personas en Río de Janeiro y São Paulo y…",
-          "summary": "El aumento del número de casos de mox en Brasil en 2026 encendió las alarmas. Pese a estar bajo control, la enfermedad mató a cinco personas en Río de Janeiro y São Paulo y obligó a las autoridades a reforzar las acciones de vigilancia. Según el Ministerio de Salud, son 3 mil casos…"
-        }
-      },
-      "slug": "mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento-f99ecf"
-    },
-    {
       "id": "live-a5a0b0b5dfaa",
       "title": "Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta",
       "subtitle": "O Ministério da Saúde vai distribuir mais 25 mil doses da vacina contra a mpox. Em um primeiro momento, serão encaminhadas 13.120 doses para 18 estados, a partir desta…",
@@ -630,6 +825,45 @@
         }
       },
       "slug": "saude-distribuira-25-mil-doses-da-vacina-contra-mpox-a-partir-de-sex-b5dfaa"
+    },
+    {
+      "id": "live-5024def99ecf",
+      "title": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+      "subtitle": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e…",
+      "summary": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o Ministério da Saúde, são 3 mil casos…",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "São Paulo",
+      "category": "Curas & Medicina",
+      "impact_level": "high",
+      "source_name": "Agência Brasil Saúde",
+      "source_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento",
+      "published_at": "2026-12-17",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712805&o=rss",
+      "image_fallback": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712805&o=rss",
+      "image_alt": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+      "retention_days": 30,
+      "age_days": 4,
+      "translations": {
+        "pt": {
+          "title": "Mpox: entenda sintomas, transmissão, vacinação e tratamento",
+          "subtitle": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e…",
+          "summary": "O aumento do número de casos de mpox no Brasil em 2026 despertou alerta. Apesar de estar sob controle, a doença vitimou cinco pessoas no Rio de Janeiro e em São Paulo e obrigou autoridades a reforçarem ações de vigilância. De acordo com o Ministério da Saúde, são 3 mil casos…"
+        },
+        "en": {
+          "title": "Mpox: understand symptoms, transmission, vaccination and treatment",
+          "subtitle": "The increase in the number of mpox cases in Brazil in 2026 raised alarms. Despite being under control, the disease killed five people in Rio de Janeiro and São Paulo and…",
+          "summary": "The increase in the number of mpox cases in Brazil in 2026 raised alarms. Despite being under control, the disease killed five people in Rio de Janeiro and São Paulo and forced authorities to reinforce surveillance actions. According to the Ministry of Health, there are 3 thousand cases…"
+        },
+        "es": {
+          "title": "Mpox: comprenda los síntomas, la transmisión, la vacunación y el tratamiento",
+          "subtitle": "El aumento del número de casos de mox en Brasil en 2026 encendió las alarmas. A pesar de estar bajo control, la enfermedad mató a cinco personas en Río de Janeiro y São Paulo y…",
+          "summary": "El aumento del número de casos de mox en Brasil en 2026 encendió las alarmas. Pese a estar bajo control, la enfermedad mató a cinco personas en Río de Janeiro y São Paulo y obligó a las autoridades a reforzar las acciones de vigilancia. Según el Ministerio de Salud, son 3 mil casos…"
+        }
+      },
+      "slug": "mpox-entenda-sintomas-transmissao-vacinacao-e-tratamento-f99ecf"
     },
     {
       "id": "live-c249e3ad519b",

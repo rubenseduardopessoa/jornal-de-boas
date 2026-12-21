@@ -370,7 +370,7 @@ def build_entertainment_page(cfg: dict, ent_data: dict) -> str:
         "description": "Agenda atualizada a cada hora com shows, orquestras, teatro, exposições e cultura em todo o Brasil, filtrável por estado.",
     }
     extra_head = f"""
-  <meta name="keywords" content="entretenimento Brasil, shows hoje, orquestras Brasil, teatro, exposições, agenda cultural por estado, Jornal De Boas" />
+  <meta name="keywords" content="entretenimento Brasil, shows hoje, shows perto de mim, orquestras Brasil, musica classica, música clássica, teatro, espetaculos, espetáculos, exposições, exposicoes, programacao cultural, programação cultural, agenda cultural por estado, eventos culturais, Jornal De Boas" />
   <meta property="og:title" content="Entretenimento & Agenda Cultural por Estado — Jornal De Boas" />
   <meta property="og:description" content="Shows, orquestras, teatro, exposições e cultura pelo Brasil inteiro, filtrados por estado." />
   <meta property="og:image" content="{base}/og-image.jpg" />
@@ -846,7 +846,7 @@ def build_promocoes_page(cfg: dict, promo_data: dict) -> str:
         },
     ]
     extra_head = f"""
-  <meta name="keywords" content="promoções de milhas, transferência bonificada Livelo Esfera Smiles, passagens aéreas em promoção, pacotes de viagem baratos, cupons cashback vouchers, caçador de promoções confiáveis, Jornal De Boas" />
+  <meta name="keywords" content="promoções de milhas, promocoes de milhas, promocoes, promoções, transferência bonificada, transferencia bonificada, Livelo, Esfera, Smiles, Latam Pass, Azul, passagens aéreas em promoção, passagens aereas em promocao, passagens baratas, pacotes de viagem baratos, cupons, cashback, vouchers, caçador de promoções, cacador de promocoes, descontos hoje, Jornal De Boas" />
   <meta property="og:title" content="Caçador de Promoções Confiáveis: Milhas, Passagens e Descontos — Jornal De Boas" />
   <meta property="og:description" content="Promoções reais de milhas, passagens aéreas, pacotes de viagem, cashback e vouchers de fontes confiáveis, atualizadas a cada hora." />
   <meta property="og:image" content="{base}/og-image.jpg" />
