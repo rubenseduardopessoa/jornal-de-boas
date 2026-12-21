@@ -3780,7 +3780,14 @@
       cafeModal.classList.remove("open");
       document.body.style.overflow = "";
     }
-    document.getElementById("openCafeBtn").addEventListener("click", openCafeModal);
+    const openCafeBtnEl = document.getElementById("openCafeBtn");
+    if (openCafeBtnEl) {
+      if (new Date().getHours() >= 10) {
+        openCafeBtnEl.style.display = "none";
+      } else {
+        openCafeBtnEl.addEventListener("click", openCafeModal);
+      }
+    }
     document.getElementById("cafeCloseBtn").addEventListener("click", closeCafeModal);
     cafeModal.addEventListener("click", (e) => { if (e.target === cafeModal) closeCafeModal(); });
     document.getElementById("cafeSpeakBtn").addEventListener("click", (e) => {
@@ -3900,7 +3907,7 @@
       }
     }
 
-    // Óculos terminam de abaixar em ~4.27s (0.5s delay + 82% de 4.6s) -> +1s = 5.27s
+    // Toca o "qwé-qwé" exatamente quando o patinho levanta os óculos ao abrir/atualizar (~1.15s)
     setTimeout(() => {
       const played = playDuckQuack(true);
       if (!played) {
@@ -3913,9 +3920,20 @@
         window.addEventListener("pointerdown", unlock, { capture: true, once: true });
         window.addEventListener("keydown", unlock, { capture: true, once: true });
       }
-    }, 5270);
+    }, 1150);
 
-    // Clicar no patinho também faz ele dar o "qwé-qwé" na hora!
+    // Sempre que passar o mouse ou clicar no patinho (levantando os óculos), toca o "qwé-qwé"
+    let _lastHoverQuack = 0;
+    const brandHomeEl = document.getElementById("brandHome");
+    if (brandHomeEl) {
+      brandHomeEl.addEventListener("mouseenter", () => {
+        const now = Date.now();
+        if (now - _lastHoverQuack > 1800) {
+          _lastHoverQuack = now;
+          setTimeout(() => playDuckQuack(false), 260);
+        }
+      });
+    }
     const brandOrbEl = document.querySelector(".brand-orb");
     if (brandOrbEl) {
       brandOrbEl.title = "Qwé-qwé! Jornal De Boas";
