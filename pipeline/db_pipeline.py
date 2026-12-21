@@ -67,11 +67,21 @@ HARD_BLOCK_TERMS = {
     "manchas de óleo", "vazamento de óleo", "fúria", "epstein", "inquérito",
     "vaivém de decisões", "deslocados", "lança apelo", "maioridade penal",
     "ameaça paz", "corrói instituições", "surto e novas",
-    # EN — violence, crime, tragic health warnings, scandals
+    # PT — fofoca, celebridades, novela, shows políticos/partidários, loterias
+    "ator ", "atriz ", "atores", "atrizes", "novela", "novelas", "famoso ", "famosos",
+    "celebridade", "celebridades", "bbb", "big brother", "reality show", "se declara ao marido",
+    "se declara à esposa", "cantar na posse", "show na posse", "posse presidencial",
+    "mega da virada", "mega-sena", "loteria", "sorteio da mega", "tapete vermelho",
+    "estreia nos cinemas", "clássico com ", "turnê", "turne ", "palco do", "casamento de ",
+    "namorado", "namorada", "ex-bbb", "influenciador", "influenciadora", "sabrina sato",
+    "pabllo vittar", "ney matogrosso", "barbra streisand",
+    # EN — violence, crime, tragic health warnings, scandals, celebrity/showbiz
     "shooting", "murder", "killed in", "massacre", "homicide", "suicide",
     "terror attack", "deadly crash", "fatal crash", "stabbing", "gunman",
     "police shoot", "police kill", "kidnapping", "rape", "brutal crime",
     "deceased", "degenerative brain", "fuel inflammation", "epstein",
+    "actor ", "actress ", "actors", "actresses", "soap opera", "celebrity", "celebrities",
+    "red carpet", "hollywood", "reality tv", "lottery", "box office", "concert tour",
 }
 
 SENSITIVE_CONTEXT_TERMS = {
@@ -160,7 +170,9 @@ def evaluate_editorial_fit(
             "score": 0,
         }
 
-    if trusted_positive_source and not sensitive_hits:
+    # Fontes dedicadas a boas notícias ainda exigem ao menos 1 sinal real de
+    # ciência, tecnologia, saúde, meio ambiente, educação, solidariedade ou paz
+    if trusted_positive_source and not sensitive_hits and len(positive_hits) > 0:
         return {
             "approved": True,
             "reason": "trusted_constructive_source",
@@ -290,6 +302,14 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
                 ),
             )
             upserted += cur.rowcount
+
+        # Reavalia também notícias já salvas no SQLite caso a política editorial fique mais rígida
+        for row_id, r_title, r_sub, r_sum, r_src in conn.execute(
+            "SELECT id, title, subtitle, summary, source_name FROM articles"
+        ).fetchall():
+            trusted = r_src in {"Positive News", "Good News Network", "CicloVivo", "Só Notícia Boa"}
+            if not evaluate_editorial_fit(r_title, r_sub, r_sum, trusted)["approved"]:
+                conn.execute("DELETE FROM articles WHERE id = ?", (row_id,))
 
         # Reclassifica TODAS as notícias (novas e antigas) por continente > país / Brasil > estado,
         # usando o texto em PT e EN para máxima precisão
