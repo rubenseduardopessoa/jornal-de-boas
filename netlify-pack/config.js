@@ -10,7 +10,7 @@
 window.SITE_CONFIG = {
   /* Endereço oficial do site (sem barra no final).
      Troque quando tiver domínio próprio, ex.: "https://jornaldeboas.com.br" */
-  siteUrl: "https://jornaldeboas.netlify.app",
+  siteUrl: "https://jornaldeboas.com.br",
 
   /* E-mail público de contato e pedidos de remoção (direitos autorais / LGPD) */
   contactEmail: "contato@jornaldeboas.com.br",
