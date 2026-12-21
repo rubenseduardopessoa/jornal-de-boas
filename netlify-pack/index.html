@@ -301,6 +301,22 @@
       85%, 100% { transform: rotate(4deg); }
     }
 
+    .duck-beak {
+      transform-origin: 70px 84px;
+    }
+
+    .brand-orb.is-quacking .duck-beak {
+      animation: duckQuackBeak 0.48s ease-in-out 1;
+    }
+
+    @keyframes duckQuackBeak {
+      0%, 100% { transform: scaleY(1); }
+      18% { transform: scaleY(1.38) translateY(1px); }
+      38% { transform: scaleY(0.95); }
+      62% { transform: scaleY(1.42) translateY(1px); }
+      82% { transform: scaleY(1); }
+    }
+
     /* Faixa Giro Rápido (Últimas) */
     .quick-strip {
       margin-top: 26px;
@@ -1480,9 +1496,11 @@
               <circle cx="75" cy="74" r="2.7" fill="#0f172a"/>
               <circle cx="63" cy="73" r="0.9" fill="#ffffff"/>
               <circle cx="76" cy="73" r="0.9" fill="#ffffff"/>
-              <!-- Bico laranja sorrindo -->
-              <ellipse cx="70" cy="84" rx="10" ry="5.2" fill="#f97316"/>
-              <path d="M63 84 Q70 88 77 84" stroke="#9a3412" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              <!-- Bico laranja sorrindo (abre no qwé-qwé!) -->
+              <g class="duck-beak">
+                <ellipse cx="70" cy="84" rx="10" ry="5.2" fill="#f97316"/>
+                <path d="M63 84 Q70 88 77 84" stroke="#9a3412" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+              </g>
               <!-- Óculos escuros que sobem e descem suavemente -->
               <g class="duck-shades">
                 <rect x="52" y="68" width="15" height="10" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
@@ -3053,6 +3071,110 @@
     document.getElementById("readerClose").addEventListener("click", closeReader);
     modal.addEventListener("click", (e) => { if (e.target === modal) closeReader(); });
     document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeReader(); });
+
+    /* =========================================================================
+       PATINHO DE BOAS — SOM AUTORAL "QWÉ-QWÉ" (WEB AUDIO API)
+       Toca 1 segundo após o patinho abaixar os óculos escuros ao carregar/atualizar.
+       ========================================================================= */
+    let _duckAudioCtx = null;
+    let _duckQuackedOnce = false;
+
+    function _synthSingleQuack(ctx, startTime, baseFreq, peakFormant) {
+      const osc = ctx.createOscillator();
+      const osc2 = ctx.createOscillator();
+      const bp = ctx.createBiquadFilter();
+      const lp = ctx.createBiquadFilter();
+      const gain = ctx.createGain();
+
+      osc.type = "sawtooth";
+      osc2.type = "triangle";
+      osc.frequency.setValueAtTime(baseFreq, startTime);
+      osc.frequency.exponentialRampToValueAtTime(baseFreq * 1.22, startTime + 0.045);
+      osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.78, startTime + 0.13);
+
+      osc2.frequency.setValueAtTime(baseFreq * 1.5, startTime);
+      osc2.frequency.exponentialRampToValueAtTime(baseFreq * 1.15, startTime + 0.13);
+
+      bp.type = "bandpass";
+      bp.Q.setValueAtTime(5.2, startTime);
+      bp.frequency.setValueAtTime(760, startTime);
+      bp.frequency.exponentialRampToValueAtTime(peakFormant, startTime + 0.045);
+      bp.frequency.exponentialRampToValueAtTime(680, startTime + 0.135);
+
+      lp.type = "lowpass";
+      lp.frequency.setValueAtTime(2400, startTime);
+
+      gain.gain.setValueAtTime(0.0001, startTime);
+      gain.gain.linearRampToValueAtTime(0.16, startTime + 0.018);
+      gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.14);
+
+      osc.connect(bp);
+      osc2.connect(bp);
+      bp.connect(lp);
+      lp.connect(gain);
+      gain.connect(ctx.destination);
+
+      osc.start(startTime);
+      osc2.start(startTime);
+      osc.stop(startTime + 0.15);
+      osc2.stop(startTime + 0.15);
+    }
+
+    function playDuckQuack(isAuto) {
+      try {
+        const AC = window.AudioContext || window.webkitAudioContext;
+        if (!AC) return false;
+        if (!_duckAudioCtx) _duckAudioCtx = new AC();
+        const trigger = () => {
+          if (isAuto && _duckQuackedOnce) return;
+          if (isAuto) _duckQuackedOnce = true;
+          const now = _duckAudioCtx.currentTime + 0.01;
+          _synthSingleQuack(_duckAudioCtx, now, 385, 1620);
+          _synthSingleQuack(_duckAudioCtx, now + 0.19, 415, 1740);
+          const orb = document.querySelector(".brand-orb");
+          if (orb) {
+            orb.classList.remove("is-quacking");
+            void orb.offsetWidth;
+            orb.classList.add("is-quacking");
+            setTimeout(() => orb.classList.remove("is-quacking"), 540);
+          }
+        };
+        if (_duckAudioCtx.state === "running") {
+          trigger();
+          return true;
+        }
+        _duckAudioCtx.resume().then(() => {
+          if (_duckAudioCtx.state === "running") trigger();
+        }).catch(() => {});
+        return false;
+      } catch {
+        return false;
+      }
+    }
+
+    // Óculos terminam de abaixar em ~4.27s (0.5s delay + 82% de 4.6s) -> +1s = 5.27s
+    setTimeout(() => {
+      const played = playDuckQuack(true);
+      if (!played) {
+        // Se o navegador bloqueou autoplay antes da 1ª interação, toca no 1º clique/toque
+        const unlock = () => {
+          playDuckQuack(true);
+          window.removeEventListener("pointerdown", unlock, true);
+          window.removeEventListener("keydown", unlock, true);
+        };
+        window.addEventListener("pointerdown", unlock, { capture: true, once: true });
+        window.addEventListener("keydown", unlock, { capture: true, once: true });
+      }
+    }, 5270);
+
+    // Clicar no patinho também faz ele dar o "qwé-qwé" na hora!
+    const brandOrbEl = document.querySelector(".brand-orb");
+    if (brandOrbEl) {
+      brandOrbEl.title = "Qwé-qwé! Jornal De Boas";
+      brandOrbEl.addEventListener("click", () => {
+        playDuckQuack(false);
+      });
+    }
 
     init();
   </script>
