@@ -61,12 +61,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/fiocruz-e-censipam-regional-manaus-discutem-parceria-no-fornecimento-b5f946.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/carros-eletricos-superam-modelos-a-gasolina-em-12-paises-da-ue-0ae82e.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
@@ -103,7 +97,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/fiocruz-e-censipam-regional-manaus-discutem-parceria-no-fornecimento-b5f946.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -116,6 +110,12 @@
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/japan-favored-by-ai-models-when-tested-on-thousands-of-open-ended-cu-d690f2.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
