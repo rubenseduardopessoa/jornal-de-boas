@@ -19,7 +19,7 @@ window.SITE_CONFIG = {
      Deixe vazio ("") até sua conta AdSense ser aprovada.
      Quando aprovar, cole aqui o seu código "ca-pub-XXXXXXXXXXXXXXXX".
      Os espaços de anúncio aparecem automaticamente só depois disso. */
-  adsenseClient: "",
+  adsenseClient: "ca-pub-8710315114355854",
 
   /* IDs dos blocos de anúncio criados no painel do AdSense (opcional).
      Se ficarem vazios, o site usa apenas os Anúncios Automáticos do Google. */

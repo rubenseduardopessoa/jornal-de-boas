@@ -155,10 +155,12 @@
   /* ---------------- Google AdSense ---------------- */
   function setupAds() {
     if (!CFG.adsenseClient) return;
-    loadScript(
-      "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + encodeURIComponent(CFG.adsenseClient),
-      { crossorigin: "anonymous" }
-    );
+    if (!document.querySelector('script[src*="pagead2.googlesyndication.com/pagead/js/adsbygoogle.js"]')) {
+      loadScript(
+        "https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=" + encodeURIComponent(CFG.adsenseClient),
+        { crossorigin: "anonymous" }
+      );
+    }
     var slots = CFG.adSlots || {};
     document.querySelectorAll(".ad-slot[data-slot]").forEach(function (el) {
       var slotId = slots[el.getAttribute("data-slot")];

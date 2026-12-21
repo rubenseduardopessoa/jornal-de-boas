@@ -126,6 +126,7 @@ def page(title: str, description: str, body: str, robots: str = "index, follow",
   <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   {extra_head}
   <style>{PAGE_CSS}</style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8710315114355854" crossorigin="anonymous"></script>
   <script src="/config.js"></script>
   <script src="/site.js" defer></script>
 </head>
