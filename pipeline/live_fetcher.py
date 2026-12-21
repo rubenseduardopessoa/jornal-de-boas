@@ -383,6 +383,27 @@ def _is_tiny_thumbnail(url: str) -> bool:
     )
 
 
+def _is_valid_photo_url(url: str | None) -> bool:
+    """Aceita apenas URLs de fotografias reais — bloqueia logos, SVGs, ícones e homepages."""
+    if not url or not url.startswith("http"):
+        return False
+    low = url.lower().split("?")[0]
+    if low.endswith((".svg", ".ico", ".gif")) or low.rstrip("/") in ("https://agencia.fiocruz.br", "http://agencia.fiocruz.br"):
+        return False
+    bad_parts = (
+        "logo", "marca", "brand", "default-share", "placeholder", "avatar",
+        "icon", "pixel", "tracker", "1x1", "gravatar", "emoji", "assets-ebc",
+        "favicon", "banner-padrao",
+    )
+    if any(b in url.lower() for b in bad_parts):
+        return False
+    # Rejeita URLs genéricas sem caminho de arquivo
+    path_part = re.sub(r"^https?://[^/]+", "", low).strip("/")
+    if not path_part:
+        return False
+    return True
+
+
 def _extract_image_from_xml(item: ET.Element, raw_desc: str) -> str | None:
     # 1. media:content / media:thumbnail
     for elem in item.iter():
@@ -392,21 +413,23 @@ def _extract_image_from_xml(item: ET.Element, raw_desc: str) -> str | None:
             medium = elem.attrib.get("medium", "").lower()
             mtype = elem.attrib.get("type", "").lower()
             if url and (not mtype or "image" in mtype or medium == "image"):
-                if url.startswith("http"):
-                    return _upgrade_real_image_url(url)
+                up = _upgrade_real_image_url(url)
+                if _is_valid_photo_url(up):
+                    return up
         if tag.endswith("enclosure"):
             url = elem.attrib.get("url")
             mtype = elem.attrib.get("type", "").lower()
-            if url and url.startswith("http") and ("image" in mtype or re.search(r"\.(jpe?g|png|webp)(\?|$)", url, re.I)):
-                return _upgrade_real_image_url(url)
+            if url and ("image" in mtype or re.search(r"\.(jpe?g|png|webp)(\?|$)", url, re.I)):
+                up = _upgrade_real_image_url(url)
+                if _is_valid_photo_url(up):
+                    return up
 
     # 2. <img src="..."> dentro do HTML da descrição/content:encoded
     if raw_desc:
-        m = re.search(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', raw_desc, re.I)
-        if m:
-            url = html.unescape(m.group(1))
-            if not any(bad in url.lower() for bad in ("pixel", "tracker", "1x1", "gravatar", "emoji")):
-                return _upgrade_real_image_url(url)
+        for m in re.finditer(r'<img[^>]+src=["\'](https?://[^"\']+)["\']', raw_desc, re.I):
+            up = _upgrade_real_image_url(html.unescape(m.group(1)))
+            if _is_valid_photo_url(up):
+                return up
     return None
 
 
@@ -424,9 +447,9 @@ def _fetch_og_image(article_url: str) -> str | None:
     for pat in patterns:
         m = re.search(pat, head_chunk, re.I)
         if m:
-            url = html.unescape(m.group(1))
-            if not any(bad in url.lower() for bad in ("logo", "default-share", "placeholder", "icon")):
-                return url
+            up = _upgrade_real_image_url(html.unescape(m.group(1)))
+            if _is_valid_photo_url(up):
+                return up
     return None
 
 
@@ -569,9 +592,10 @@ def fetch_live_articles(
                 og_lookups_used += 1
                 image_url = _fetch_og_image(link)
 
-            # Só aceita matérias com foto real compatível da fonte original
-            if not image_url:
+            # Se não houver foto real (apenas logo/SVG), permite fontes oficiais sem imagem (card editorial limpo)
+            if not image_url and not feed.get("open_license"):
                 continue
+            image_url = image_url or ""
 
             pub_el = item.find("pubDate")
             if pub_el is None:

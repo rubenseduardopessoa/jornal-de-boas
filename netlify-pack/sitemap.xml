@@ -37,6 +37,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/agencia-nacional-de-protecao-de-dados-abre-primeiro-processo-seletiv-16b24c.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/concurso-da-anpd-abre-50-vagas-com-salario-de-r-17-7-mil-em-brasilia-800927.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
@@ -55,12 +61,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-b-44e3ac.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/gabriel-medina-conquista-tetracampeonato-mundial-de-surfe-no-havai-v-6bdac1.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
@@ -68,6 +68,12 @@
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/as-decisoes-que-salvaram-os-sobreviventes-do-acidente-aereo-nos-ande-787fc2.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-b-44e3ac.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>

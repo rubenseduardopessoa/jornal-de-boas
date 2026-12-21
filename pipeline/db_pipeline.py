@@ -25,7 +25,7 @@ from typing import Any
 
 import duckdb
 
-from live_fetcher import fetch_live_articles, infer_region
+from live_fetcher import _is_valid_photo_url, fetch_live_articles, infer_region
 from translator import is_valid_bundle, translate_article_bundle, translate_articles_batch
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -340,6 +340,11 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
             if not evaluate_editorial_fit(r_title, r_sub, r_sum, trusted)["approved"]:
                 conn.execute("DELETE FROM articles WHERE id = ?", (row_id,))
 
+        # Remove URLs de logos/SVGs/inválidas de registros já salvos (deixa sem foto em vez de logo cortado)
+        for row_id, img_u in conn.execute("SELECT id, image_url FROM articles WHERE image_url != ''").fetchall():
+            if not _is_valid_photo_url(img_u):
+                conn.execute("UPDATE articles SET image_url = '', image_fallback = '' WHERE id = ?", (row_id,))
+
         # Reclassifica TODAS as notícias (novas e antigas) por continente > país / Brasil > estado,
         # usando o texto em PT e EN para máxima precisão
         for row_id, src, t_json, t_title, t_sub in conn.execute(
@@ -392,7 +397,6 @@ def query_with_duckdb(sqlite_path: Path = SQLITE_PATH) -> dict[str, Any]:
                     ) AS days_shown
                 FROM news_db.articles
                 WHERE verified = 1
-                  AND image_url LIKE 'http%'
             )
             SELECT
                 id, title, subtitle, summary, region, continent, country,

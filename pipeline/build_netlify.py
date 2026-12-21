@@ -376,18 +376,20 @@ def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[
             rpt = (r.get("translations") or {}).get("pt") or {}
             rtitle = rpt.get("title") or r["title"]
             rslug = r.get("slug") or slugify(rtitle, r["id"])
+            rimg = f'<img src="{esc(r["image_url"])}" alt="{esc(rtitle)}" loading="lazy" referrerpolicy="no-referrer" />' if r.get("image_url") else ""
             rel_cards.append(
                 f'<a class="rel-card" href="/noticia/{rslug}.html">'
-                f'<img src="{esc(r["image_url"])}" alt="{esc(rtitle)}" loading="lazy" referrerpolicy="no-referrer" />'
+                f'{rimg}'
                 f'<div><span>{esc(r["category"])}</span><strong>{esc(rtitle)}</strong></div></a>'
             )
 
+        og_img = art["image_url"] if art.get("image_url") else f"{base}/og-image.jpg"
         schema = {
             "@context": "https://schema.org",
             "@type": "NewsArticle",
             "headline": title,
             "description": subtitle,
-            "image": [art["image_url"]],
+            "image": [og_img],
             "datePublished": art["published_at"],
             "dateModified": art["published_at"],
             "inLanguage": "pt-BR",
@@ -404,13 +406,20 @@ def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[
   <meta property="og:site_name" content="Jornal De Boas" />
   <meta property="og:title" content="{esc(title)}" />
   <meta property="og:description" content="{esc(subtitle)}" />
-  <meta property="og:image" content="{esc(art['image_url'])}" />
+  <meta property="og:image" content="{esc(og_img)}" />
   <meta property="og:url" content="{esc(full_url)}" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="{esc(title)}" />
   <meta name="twitter:description" content="{esc(subtitle)}" />
-  <meta name="twitter:image" content="{esc(art['image_url'])}" />
+  <meta name="twitter:image" content="{esc(og_img)}" />
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>"""
+
+        hero_media_html = (
+            f'<div class="article-hero"><img src="{esc(art["image_url"])}" alt="{esc(title)}" referrerpolicy="no-referrer" /></div>'
+            f'<div class="photo-credit">Foto / Imagem: {esc(art["source_name"])}</div>'
+            if art.get("image_url")
+            else ""
+        )
 
         wa_text = esc(f"{title} — Leia no Jornal De Boas: {full_url}")
         x_text = esc(title)
@@ -432,10 +441,7 @@ def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[
       </div>
     </div>
 
-    <div class="article-hero">
-      <img src="{esc(art['image_url'])}" alt="{esc(title)}" referrerpolicy="no-referrer" />
-    </div>
-    <div class="photo-credit">Foto / Imagem: {esc(art['source_name'])}</div>
+    {hero_media_html}
 
     <div class="article-body" id="articleBody">
       <p>{esc(summary)}</p>
