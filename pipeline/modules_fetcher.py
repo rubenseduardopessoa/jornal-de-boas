@@ -193,6 +193,8 @@ def detect_banca(text: str) -> tuple[int, str]:
 
 def detect_career_area(text: str) -> str:
     low = text.lower()
+    if any(k in low for k in ("diplomata", "cacd", "itamaraty", "comércio exterior", "comercio exterior", "mdic", "ipea", "ibge", "inpe", "embrapa", "pesquisador", "cnpq", "capes", "bacen", "banco central", "cvm", "bndes", "relações internacionais")):
+        return "Diplomacia, Comércio Ext. & Pesquisa"
     if any(k in low for k in ("juiz", "magistratura", "promotor", "ministério público", "mp-", "mp/", "defensor", "procurador", "agu", "pge", "pgm", "delegado", "oab", "cartório", "jurídic", "advogado público")):
         return "Carreiras Jurídicas"
     if any(k in low for k in ("receita federal", "sefaz", "auditor fiscal", "auditor-fiscal", "fiscal", "tcu", "tce", "cgu", "iss ", "tributári", "controle externo", "fazenda")):
