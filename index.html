@@ -3219,7 +3219,14 @@
 
     function renderNav() {
       const nav = document.getElementById("regionNav");
-      nav.innerHTML = REGION_KEYS.map((key) => `
+      const visibleRegions = REGION_KEYS.filter((key) => {
+        if (key === "ALL") return true;
+        if (key === "Mundo") return state.articles.some((a) => a.region !== "Brasil");
+        return state.articles.some((a) => a.region === key);
+      });
+      if (!visibleRegions.includes(state.region)) state.region = "ALL";
+
+      nav.innerHTML = visibleRegions.map((key) => `
         <button class="nav-btn ${state.region === key ? "active" : ""}" data-region="${key}" type="button">
           ${regionLabel(key)}
         </button>
@@ -3229,6 +3236,7 @@
         btn.addEventListener("click", () => {
           state.region = btn.dataset.region;
           renderNav();
+          renderCategories();
           renderContent();
           window.scrollTo({ top: 0, behavior: "smooth" });
         });
@@ -3249,7 +3257,17 @@
 
     function renderCategories() {
       const strip = document.getElementById("categoryStrip");
-      strip.innerHTML = CATEGORY_KEYS.map((key) => `
+      const inRegion = state.articles.filter((a) => {
+        if (state.region === "ALL") return true;
+        if (state.region === "Mundo") return a.region !== "Brasil";
+        return a.region === state.region;
+      });
+      const visibleCats = CATEGORY_KEYS.filter((key) =>
+        key === "Tudo" || inRegion.some((a) => a.category === key)
+      );
+      if (!visibleCats.includes(state.category)) state.category = "Tudo";
+
+      strip.innerHTML = visibleCats.map((key) => `
         <button class="cat-chip ${state.category === key ? "active" : ""}" data-cat="${key}" type="button">
           ${categoryLabel(key)}
         </button>
