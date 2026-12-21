@@ -3385,7 +3385,8 @@
       const cfg = window.SITE_CONFIG || {};
       const sec = document.getElementById("picksSection");
       const grid = document.getElementById("picksGrid");
-      if (!sec || !grid || (!cfg.amazonTag && !cfg.mlBestSellersUrl)) return;
+      const mlLinks = Array.isArray(cfg.mlTrendingLinks) ? cfg.mlTrendingLinks : [];
+      if (!sec || !grid || (!cfg.amazonTag && mlLinks.length === 0)) return;
 
       const TRENDING_POOL = [
         { name: "Starlink Mini", desc: "Internet via satélite portátil entre as buscas mais desejadas do Brasil.", query: "Starlink Mini" },
@@ -3400,26 +3401,27 @@
       ];
 
       let trendIdx = Math.floor(Math.random() * TRENDING_POOL.length);
+      let mlIdx = mlLinks.length ? Math.floor(Math.random() * mlLinks.length) : 0;
 
       function drawCards() {
         const cards = [];
+        if (mlLinks.length > 0) {
+          const ml = mlLinks[mlIdx];
+          cards.push({
+            badge: "🔥 Tendência · Mercado Livre",
+            name: ml.name,
+            desc: ml.desc,
+            url: ml.url
+          });
+        }
         if (cfg.amazonTag) {
           const tag = encodeURIComponent(cfg.amazonTag);
           const trend = TRENDING_POOL[trendIdx];
           cards.push(
-            { badge: "🔥 Tendência em Alta Agora", name: trend.name, desc: trend.desc, url: `https://www.amazon.com.br/s?k=${encodeURIComponent(trend.query)}&tag=${tag}`, isTrend: true },
+            { badge: "🔥 Tendência · Amazon", name: trend.name, desc: trend.desc, url: `https://www.amazon.com.br/s?k=${encodeURIComponent(trend.query)}&tag=${tag}` },
             { badge: "Amazon · Tempo real", name: "Mais Vendidos da Hora", desc: "Os produtos em alta agora em toda a Amazon Brasil.", url: `https://www.amazon.com.br/gp/bestsellers/?tag=${tag}` },
-            { badge: "Amazon · Leitura", name: "Livros Mais Vendidos", desc: "Ciência, biografias, bem-estar e literatura em destaque.", url: `https://www.amazon.com.br/gp/bestsellers/books/?tag=${tag}` },
-            { badge: "Amazon · Inovação", name: "Tecnologia & Eletrônicos", desc: "Gadgets úteis, casa inteligente e acessórios mais buscados.", url: `https://www.amazon.com.br/gp/bestsellers/electronics/?tag=${tag}` }
+            { badge: "Amazon · Leitura", name: "Livros Mais Vendidos", desc: "Ciência, biografias, bem-estar e literatura em destaque.", url: `https://www.amazon.com.br/gp/bestsellers/books/?tag=${tag}` }
           );
-        }
-        if (cfg.mlBestSellersUrl) {
-          cards.push({
-            badge: "Mercado Livre · Tempo real",
-            name: "Ofertas no Mercado Livre",
-            desc: "Tendências e ofertas reais atualizadas a cada hora.",
-            url: cfg.mlBestSellersUrl
-          });
         }
 
         grid.innerHTML = cards.map((c) => `
@@ -3435,15 +3437,16 @@
 
       const subEl = document.getElementById("picksSub");
       if (subEl && !document.getElementById("spinTrendBtn")) {
-        subEl.innerHTML = `Rankings oficiais + tendência aleatória · <button type="button" id="spinTrendBtn" style="background:none;border:0;color:var(--accent);font:700 .82rem var(--font-sans);cursor:pointer;text-decoration:underline;">Ver outra tendência ↻</button>`;
+        subEl.innerHTML = `Amazon &amp; Mercado Livre em tempo real · <button type="button" id="spinTrendBtn" style="background:none;border:0;color:var(--accent);font:700 .82rem var(--font-sans);cursor:pointer;text-decoration:underline;">Ver outras tendências ↻</button>`;
         document.getElementById("spinTrendBtn").addEventListener("click", () => {
           trendIdx = (trendIdx + 1) % TRENDING_POOL.length;
+          if (mlLinks.length > 0) mlIdx = (mlIdx + 1) % mlLinks.length;
           drawCards();
         });
       }
 
       document.getElementById("picksDisclosure").textContent =
-        "Transparência: como Associado da Amazon e parceiro de afiliados, o Jornal De Boas recebe uma pequena comissão por compras qualificadas feitas através destes links, sem nenhum custo extra para você.";
+        "Transparência: como Associado da Amazon e parceiro do Mercado Livre, o Jornal De Boas recebe uma pequena comissão por compras qualificadas feitas através destes links, sem nenhum custo extra para você.";
       sec.style.display = "block";
     }
 

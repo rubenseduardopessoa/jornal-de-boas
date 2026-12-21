@@ -43,5 +43,11 @@ window.SITE_CONFIG = {
 
   /* ---------------- AFILIADOS (AMAZON & MERCADO LIVRE) ---------------- */
   amazonTag: "jornaldeboas-20",
-  mlBestSellersUrl: ""
+  mlTrendingLinks: [
+    { name: "Destaque em Alta #1 · Mercado Livre", desc: "Produto de alto valor entre os mais desejados do Brasil agora.", url: "https://meli.la/2osJUGW" },
+    { name: "Destaque em Alta #2 · Mercado Livre", desc: "Campeão de buscas em tecnologia e inovação com entrega rápida.", url: "https://meli.la/2DXdMsD" },
+    { name: "Destaque em Alta #3 · Mercado Livre", desc: "Um dos itens mais procurados da semana em loja confiável.", url: "https://meli.la/2CzGUkF" },
+    { name: "Destaque em Alta #4 · Mercado Livre", desc: "Tendência de alto desempenho em destaque no Mercado Livre.", url: "https://meli.la/2un8sbG" },
+    { name: "Destaque em Alta #5 · Mercado Livre", desc: "Escolha popular em alta nas buscas brasileiras de hoje.", url: "https://meli.la/33kBPhX" }
+  ]
 };
