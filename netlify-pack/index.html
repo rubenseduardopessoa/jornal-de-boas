@@ -3387,32 +3387,60 @@
       const grid = document.getElementById("picksGrid");
       if (!sec || !grid || (!cfg.amazonTag && !cfg.mlBestSellersUrl)) return;
 
-      const cards = [];
-      if (cfg.amazonTag) {
-        const tag = encodeURIComponent(cfg.amazonTag);
-        cards.push(
-          { badge: "Amazon · Tempo real", name: "Mais Vendidos da Hora", desc: "Os produtos em alta agora em toda a Amazon Brasil.", url: `https://www.amazon.com.br/gp/bestsellers/?tag=${tag}` },
-          { badge: "Amazon · Leitura", name: "Livros Mais Vendidos", desc: "Ciência, biografias, bem-estar e literatura em destaque.", url: `https://www.amazon.com.br/gp/bestsellers/books/?tag=${tag}` },
-          { badge: "Amazon · Inovação", name: "Tecnologia & Eletrônicos", desc: "Gadgets úteis, casa inteligente e acessórios mais buscados.", url: `https://www.amazon.com.br/gp/bestsellers/electronics/?tag=${tag}` },
-          { badge: "Amazon · Bem-Estar", name: "Saúde & Qualidade de Vida", desc: "Itens de cuidado pessoal e rotina saudável em alta.", url: `https://www.amazon.com.br/gp/bestsellers/hpc/?tag=${tag}` }
-        );
-      }
-      if (cfg.mlBestSellersUrl) {
-        cards.push({
-          badge: "Mercado Livre · Tempo real",
-          name: "Mais Vendidos no Mercado Livre",
-          desc: "Tendências e ofertas reais atualizadas a cada hora.",
-          url: cfg.mlBestSellersUrl
-        });
+      const TRENDING_POOL = [
+        { name: "Starlink Mini", desc: "Internet via satélite portátil entre as buscas mais desejadas do Brasil.", query: "Starlink Mini" },
+        { name: "PlayStation 5 Slim", desc: "Console no topo das buscas mais desejadas do momento.", query: "PlayStation 5 Slim" },
+        { name: "Cadeira Ergonômica & Gamer", desc: "Conforto e postura entre os maiores crescimentos de busca.", query: "cadeira ergonomica gamer" },
+        { name: "Creatina Pura", desc: "Suplemento de saúde e energia no topo das tendências.", query: "creatina pura 100" },
+        { name: "Kindle", desc: "Leitor digital leve para ler livros sem cansar a vista.", query: "Kindle Amazon" },
+        { name: "Smartwatch Saúde", desc: "Monitoramento de sono, batimentos e caminhadas no dia a dia.", query: "smartwatch monitor saude" },
+        { name: "Fone com Cancelamento de Ruído", desc: "Foco e tranquilidade para trabalhar, estudar ou viajar.", query: "fone cancelamento de ruido" },
+        { name: "Carregador Solar Portátil", desc: "Energia limpa de bolso para celular e viagens.", query: "carregador solar portatil power bank" },
+        { name: "Air Fryer Digital", desc: "Praticidade e culinária mais leve no dia a dia.", query: "air fryer digital" }
+      ];
+
+      let trendIdx = Math.floor(Math.random() * TRENDING_POOL.length);
+
+      function drawCards() {
+        const cards = [];
+        if (cfg.amazonTag) {
+          const tag = encodeURIComponent(cfg.amazonTag);
+          const trend = TRENDING_POOL[trendIdx];
+          cards.push(
+            { badge: "🔥 Tendência em Alta Agora", name: trend.name, desc: trend.desc, url: `https://www.amazon.com.br/s?k=${encodeURIComponent(trend.query)}&tag=${tag}`, isTrend: true },
+            { badge: "Amazon · Tempo real", name: "Mais Vendidos da Hora", desc: "Os produtos em alta agora em toda a Amazon Brasil.", url: `https://www.amazon.com.br/gp/bestsellers/?tag=${tag}` },
+            { badge: "Amazon · Leitura", name: "Livros Mais Vendidos", desc: "Ciência, biografias, bem-estar e literatura em destaque.", url: `https://www.amazon.com.br/gp/bestsellers/books/?tag=${tag}` },
+            { badge: "Amazon · Inovação", name: "Tecnologia & Eletrônicos", desc: "Gadgets úteis, casa inteligente e acessórios mais buscados.", url: `https://www.amazon.com.br/gp/bestsellers/electronics/?tag=${tag}` }
+          );
+        }
+        if (cfg.mlBestSellersUrl) {
+          cards.push({
+            badge: "Mercado Livre · Tempo real",
+            name: "Ofertas no Mercado Livre",
+            desc: "Tendências e ofertas reais atualizadas a cada hora.",
+            url: cfg.mlBestSellersUrl
+          });
+        }
+
+        grid.innerHTML = cards.map((c) => `
+          <a class="pick-card" href="${c.url}" target="_blank" rel="sponsored noopener noreferrer">
+            <span class="pick-badge">${c.badge}</span>
+            <strong class="pick-name">${c.name} ↗</strong>
+            <span class="pick-desc">${c.desc}</span>
+          </a>
+        `).join("");
       }
 
-      grid.innerHTML = cards.map((c) => `
-        <a class="pick-card" href="${c.url}" target="_blank" rel="sponsored noopener noreferrer">
-          <span class="pick-badge">${c.badge}</span>
-          <strong class="pick-name">${c.name} ↗</strong>
-          <span class="pick-desc">${c.desc}</span>
-        </a>
-      `).join("");
+      drawCards();
+
+      const subEl = document.getElementById("picksSub");
+      if (subEl && !document.getElementById("spinTrendBtn")) {
+        subEl.innerHTML = `Rankings oficiais + tendência aleatória · <button type="button" id="spinTrendBtn" style="background:none;border:0;color:var(--accent);font:700 .82rem var(--font-sans);cursor:pointer;text-decoration:underline;">Ver outra tendência ↻</button>`;
+        document.getElementById("spinTrendBtn").addEventListener("click", () => {
+          trendIdx = (trendIdx + 1) % TRENDING_POOL.length;
+          drawCards();
+        });
+      }
 
       document.getElementById("picksDisclosure").textContent =
         "Transparência: como Associado da Amazon e parceiro de afiliados, o Jornal De Boas recebe uma pequena comissão por compras qualificadas feitas através destes links, sem nenhum custo extra para você.";
