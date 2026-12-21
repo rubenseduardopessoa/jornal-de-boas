@@ -96,30 +96,30 @@
 
   <style>
     :root {
-      /* Papel Jornal Nobre (Vintage Broadsheet × 4K Moderno) */
-      --bg: #f5efe2;
-      --surface: rgba(252, 248, 239, 0.90);
-      --surface-solid: #fdfaf2;
-      --surface-soft: rgba(246, 239, 224, 0.80);
-      --border: rgba(34, 28, 21, 0.14);
-      --border-hover: rgba(13, 110, 82, 0.45);
-      --ink-rule: rgba(26, 23, 20, 0.78);
+      /* Editorial 4K Luminoso + Marca d'Água Sutil de Jornal Clássico */
+      --bg: #f7faf9;
+      --surface: rgba(255, 255, 255, 0.90);
+      --surface-solid: #ffffff;
+      --surface-soft: rgba(255, 255, 255, 0.78);
+      --border: rgba(15, 23, 42, 0.09);
+      --border-hover: rgba(5, 150, 105, 0.38);
+      --ink-rule: rgba(15, 23, 42, 0.65);
 
-      --ink: #1a1714;
-      --ink-2: #463f37;
-      --ink-3: #756b5e;
+      --ink: #0f172a;
+      --ink-2: #334155;
+      --ink-3: #64748b;
 
-      --accent: #0d6e52;
-      --accent-2: #0369a1;
-      --gold: #9a6715;
+      --accent: #059669;
+      --accent-2: #0284c7;
+      --gold: #d97706;
 
-      --aurora-a: rgba(16, 185, 129, 0.08);
-      --aurora-b: rgba(180, 130, 50, 0.09);
-      --aurora-c: rgba(56, 189, 248, 0.07);
+      --aurora-a: rgba(16, 185, 129, 0.13);
+      --aurora-b: rgba(14, 165, 233, 0.11);
+      --aurora-c: rgba(245, 158, 11, 0.07);
 
-      --shadow-sm: 0 8px 24px -14px rgba(26, 23, 20, 0.14);
-      --shadow-lg: 0 26px 56px -22px rgba(26, 23, 20, 0.24);
-      --sheen: linear-gradient(115deg, transparent 22%, rgba(255, 255, 255, 0.42) 50%, transparent 78%);
+      --shadow-sm: 0 8px 28px -12px rgba(15, 23, 42, 0.08);
+      --shadow-lg: 0 28px 64px -20px rgba(15, 23, 42, 0.16);
+      --sheen: linear-gradient(115deg, transparent 22%, rgba(255, 255, 255, 0.45) 50%, transparent 78%);
 
       --font-masthead: "Playfair Display", Georgia, serif;
       --font-serif: "Newsreader", Georgia, serif;
@@ -164,14 +164,33 @@
     body {
       font-family: var(--font-sans);
       background-color: var(--bg);
-      background-image: radial-gradient(rgba(26, 23, 20, 0.035) 1px, transparent 0);
-      background-size: 22px 22px;
       color: var(--ink);
       line-height: 1.55;
       min-height: 100vh;
       overflow-x: hidden;
       -webkit-font-smoothing: antialiased;
       transition: background 0.45s ease, color 0.35s ease;
+    }
+
+    /* Papel de parede sutil e elegante de jornal impresso bem apagadinho no topo */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 540px;
+      z-index: -1;
+      pointer-events: none;
+      opacity: 0.045;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='300' viewBox='0 0 420 300'%3E%3Cg fill='none' stroke='%230f172a' stroke-width='1'%3E%3Cline x1='16' y1='18' x2='404' y2='18' stroke-width='2.2'/%3E%3Cline x1='16' y1='23' x2='404' y2='23'/%3E%3Ctext x='210' y='52' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='22' letter-spacing='5' fill='%230f172a' stroke='none'%3EJORNAL DE BOAS · EDIÇÃO%3C/text%3E%3Cline x1='16' y1='64' x2='404' y2='64'/%3E%3Cline x1='144' y1='76' x2='144' y2='284'/%3E%3Cline x1='276' y1='76' x2='276' y2='284'/%3E%3Crect x='22' y='82' width='112' height='58' rx='2'/%3E%3Cpath d='M22 156h112M22 168h98M22 180h112M22 192h88M22 212h112M22 224h104M22 236h94M22 248h112M22 260h82'/%3E%3Cpath d='M156 88h108M156 102h92M156 122h108M156 134h102M156 146h86M156 164h108M156 176h96M156 188h108M156 206h108M156 218h90M156 230h108M156 242h100M156 254h84'/%3E%3Cpath d='M288 88h108M288 102h94M288 122h108M288 134h98M288 146h108M288 164h88'/%3E%3Crect x='288' y='182' width='108' height='76' rx='2'/%3E%3Cline x1='16' y1='290' x2='404' y2='290'/%3E%3C/g%3E%3C/svg%3E");
+      background-size: 420px 300px;
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.35) 60%, transparent 100%);
+      mask-image: linear-gradient(to bottom, rgba(0, 0, 0, 1) 0%, rgba(0, 0, 0, 0.35) 60%, transparent 100%);
+    }
+    [data-theme="dark"] body::before {
+      opacity: 0.06;
+      filter: invert(1);
     }
 
     /* Luz ambiente futurista sutil e acolhedora */
