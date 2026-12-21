@@ -146,6 +146,10 @@ def page(title: str, description: str, body: str, robots: str = "index, follow",
   </main>
   <footer>
     <span>© {year} Jornal De Boas</span>
+    <a href="/">Notícias que fazem bem</a>
+    <a href="/concursos.html">Concursos Abertos</a>
+    <a href="/promocoes.html">Promoções &amp; Milhas</a>
+    <a href="/entretenimento.html">Entretenimento</a>
     <a href="/sobre.html">Sobre</a>
     <a href="/privacidade.html">Privacidade</a>
     <a href="/termos.html">Termos de Uso</a>
@@ -629,6 +633,13 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
     <div class="form-status" id="concNlStatus" style="margin-top:12px"></div>
   </section>
 
+  <section class="card" style="margin-top:28px">
+    <h2 style="margin-top:0">Perguntas frequentes sobre o Balcão de Concursos</h2>
+    <p><strong>Quais concursos abertos têm salário acima de R$ 10 mil, R$ 20 mil ou R$ 30 mil?</strong><br />Use o filtro de <em>Faixa Salarial</em> no topo desta página para listar na hora todos os concursos abertos, autorizados ou previstos com remuneração até R$ 10 mil, de R$ 10 mil a R$ 15 mil, de R$ 15 mil a R$ 20 mil, acima de R$ 20 mil e acima de R$ 30 mil.</p>
+    <p><strong>Como ver só concursos autorizados ou com banca definida?</strong><br />Selecione <em>Concurso Autorizado</em> ou <em>Edital Publicado</em> em Situação do Edital e marque a opção <em>Só com banca definida</em> (ou escolha diretamente Cebraspe, FGV, FCC, Vunesp e outras bancas).</p>
+    <p><strong>Posso filtrar por carreiras jurídicas, fiscal, policial e escolaridade?</strong><br />Sim! Basta marcar ou desmarcar os filtros de <em>Carreiras</em> (Jurídicas, Fiscal &amp; Controle, Policial, Administrativa &amp; Tribunais, Saúde &amp; Educação, Tecnologia) e <em>Formação</em> (Nível Médio, Nível Superior ou Todas as Formações).</p>
+  </section>
+
   <script id="conc-seed" type="application/json">{seed_json}</script>
   <script>
     (function(){{
@@ -859,6 +870,12 @@ def build_promocoes_page(cfg: dict, promo_data: dict) -> str:
     </form>
     <div class="form-status" id="promoNlStatus" style="margin-top:12px"></div>
     <p style="margin-top:14px;font-size:.76rem;color:var(--ink-3)">Aviso: prazos, bônus de transferência, tarifas aéreas e cupons podem ser encerrados a qualquer momento pelo emissor. Sempre confirme as regras diretamente na fonte original.</p>
+  </section>
+
+  <section class="card" style="margin-top:28px">
+    <h2 style="margin-top:0">Perguntas frequentes sobre Promoções, Milhas e Passagens</h2>
+    <p><strong>Como acompanhar promoções de transferência de milhas (Livelo, Esfera, Smiles, Latam Pass e Azul)?</strong><br />Marque o filtro <em>Milhas &amp; Pontos</em> no topo desta página para ver apenas bônus de transferência, compra de pontos e ofertas confiáveis atualizadas a cada hora.</p>
+    <p><strong>Onde encontrar descontos de passagens aéreas, pacotes de viagem, cashback e vouchers?</strong><br />Você pode combinar livremente os filtros de <em>Passagens Aéreas</em>, <em>Pacotes &amp; Hotéis</em>, <em>Cashback, Cupons &amp; Vouchers</em> e <em>Só prazo curto / bônus</em> — e ativar o alerta por e-mail com suas escolhas.</p>
   </section>
 
   <script id="promo-seed" type="application/json">{seed_json}</script>
