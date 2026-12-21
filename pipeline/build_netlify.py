@@ -1,0 +1,662 @@
+"""
+Jornal De Boas — Construtor do pacote Netlify
+=============================================
+Gera o site completo pronto para produção, Google Search/Discover e AdSense:
+  - Emblema jornalístico robusto (monograma editorial DB em SVG e PNG/4K)
+  - Páginas individuais por notícia (/noticia/<slug>.html) com NewsArticle JSON-LD,
+    og:image própria para WhatsApp, A-/A+, Ouvir notícia e compartilhar em 1 clique
+  - Páginas institucionais: sobre, privacidade (LGPD + AdSense), termos, contato, 404
+  - manifest.webmanifest, robots.txt, sitemap.xml (com todas as matérias), feed.xml, ads.txt
+  - Empacota em jornal-de-boas-netlify.zip (padrão POSIX aceito pelo Netlify)
+
+Uso:  python pipeline/build_netlify.py
+"""
+
+from __future__ import annotations
+
+import html as html_lib
+import json
+import re
+import shutil
+import unicodedata
+import zipfile
+from datetime import date, datetime
+from pathlib import Path
+from xml.sax.saxutils import escape as xml_escape
+
+ROOT = Path(__file__).resolve().parent.parent
+PACK = ROOT / "netlify-pack"
+ZIP_PATH = ROOT / "jornal-de-boas-netlify.zip"
+
+
+# ----------------------------------------------------------------------------- helpers
+def read_config() -> dict:
+    raw = (ROOT / "config.js").read_text(encoding="utf-8")
+
+    def grab(key: str, default: str = "") -> str:
+        m = re.search(rf'{key}\s*:\s*"([^"]*)"', raw)
+        return m.group(1).strip() if m else default
+
+    return {
+        "siteUrl": grab("siteUrl", "https://jornaldeboas.netlify.app").rstrip("/"),
+        "contactEmail": grab("contactEmail", "contato@jornaldeboas.com.br"),
+        "adsenseClient": grab("adsenseClient"),
+        "whatsappChannelUrl": grab("whatsappChannelUrl"),
+    }
+
+
+def slugify(text: str, suffix: str = "") -> str:
+    norm = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    norm = re.sub(r"[^a-zA-Z0-9]+", "-", norm.lower()).strip("-")
+    norm = re.sub(r"-{2,}", "-", norm)[:68].strip("-")
+    short_id = re.sub(r"[^a-z0-9]", "", suffix.lower())[-6:]
+    return f"{norm}-{short_id}" if short_id else (norm or "noticia")
+
+
+def esc(text: str) -> str:
+    return html_lib.escape(str(text or ""), quote=True)
+
+
+# ----------------------------------------------------------------------------- pages
+PAGE_CSS = """
+:root{--bg:#f7f9f8;--surface:#fff;--border:rgba(16,36,31,.09);--ink:#0e1f1b;--ink-2:#3d544e;--ink-3:#6c827c;--accent:#059669;--accent-2:#0284c7;
+--font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans);background:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+header{background:rgba(255,255,255,.92);backdrop-filter:blur(18px);border-bottom:1px solid var(--border);position:sticky;top:0;z-index:20}
+.nav{max-width:960px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--font-serif);font-size:1.45rem;font-weight:700;color:var(--ink);text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:8px;display:block}
+.back{font-size:.88rem;font-weight:600;color:var(--accent);text-decoration:none}
+.back:hover{text-decoration:underline}
+main{max-width:960px;margin:36px auto 56px;padding:0 24px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:clamp(24px,4vw,48px);box-shadow:0 12px 36px -18px rgba(14,31,27,.12)}
+h1{font-family:var(--font-serif);font-size:clamp(1.85rem,3.1vw,2.65rem);line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
+.updated{color:var(--ink-3);font-size:.85rem;margin-bottom:24px}
+.lead{color:var(--ink-2);font-size:1.08rem;margin-bottom:24px;line-height:1.6}
+h2{font-family:var(--font-serif);font-size:1.4rem;margin:28px 0 10px}
+p,li{color:var(--ink-2);font-size:.98rem}
+p{margin-bottom:14px}
+ul{margin:6px 0 18px 22px}
+li{margin-bottom:6px}
+a{color:var(--accent)}
+.box{margin-top:22px;padding:18px 22px;border-radius:14px;background:rgba(5,150,105,.07);border:1px solid rgba(5,150,105,.22)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:linear-gradient(135deg,#059669,#0284c7);color:#fff;font-weight:700;font-size:.9rem;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{opacity:.94}
+.kicker{font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.article-hero{margin:20px 0 8px;border-radius:16px;overflow:hidden;background:#0d1c1d;max-height:520px;display:flex;justify-content:center}
+.article-hero img{width:100%;height:auto;max-height:520px;object-fit:cover;display:block}
+.photo-credit{font-size:.76rem;color:var(--ink-3);text-align:right;margin-bottom:22px}
+.tools-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;margin:18px 0 24px;border-radius:14px;background:var(--bg);border:1px solid var(--border)}
+.tool-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tool-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:600 .8rem var(--font-sans);cursor:pointer;text-decoration:none}
+.tool-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tool-btn.wa{background:#16a34a;color:#fff;border-color:transparent}
+.tool-btn.wa:hover{opacity:.92;color:#fff}
+.article-body{font-size:var(--art-size,1.06rem);color:var(--ink);line-height:1.82;margin-bottom:26px}
+.related{margin-top:42px}
+.related h2{margin:0 0 18px}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.rel-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);transition:transform .2s ease}
+.rel-card:hover{transform:translateY(-3px)}
+.rel-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.rel-card div{padding:14px 16px}
+.rel-card span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.rel-card strong{font-family:var(--font-serif);font-size:1.05rem;line-height:1.25;display:block}
+footer{max-width:960px;margin:0 auto;padding:0 24px 40px;color:var(--ink-3);font-size:.82rem;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center}
+footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;cursor:pointer;text-decoration:underline}
+"""
+
+
+def page(title: str, description: str, body: str, robots: str = "index, follow", extra_head: str = "") -> str:
+    year = date.today().year
+    return f"""<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{esc(title)} — Jornal De Boas</title>
+  <meta name="description" content="{esc(description)}" />
+  <meta name="robots" content="{robots}" />
+  <meta name="theme-color" content="#0d2822" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  {extra_head}
+  <style>{PAGE_CSS}</style>
+  <script src="/config.js"></script>
+  <script src="/site.js" defer></script>
+</head>
+<body>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><a class="back" href="/">← Voltar para a capa</a></div></header>
+  <main>
+{body}
+  </main>
+  <footer>
+    <span>© {year} Jornal De Boas</span>
+    <a href="/sobre.html">Sobre</a>
+    <a href="/privacidade.html">Privacidade</a>
+    <a href="/termos.html">Termos de Uso</a>
+    <a href="/contato.html">Contato</a>
+    <button type="button" data-cookie-prefs>Preferências de cookies</button>
+  </footer>
+</body>
+</html>
+"""
+
+
+def build_pages(cfg: dict) -> dict[str, str]:
+    email = cfg["contactEmail"]
+    today = date.today().strftime("%d/%m/%Y")
+    mail = f'<a data-contact-email href="mailto:{email}">{email}</a>'
+
+    sobre = page(
+        "Sobre & Política Editorial",
+        "Linha editorial, curadoria, créditos e direitos autorais do Jornal De Boas.",
+        f"""<article class="card">
+    <h1>Sobre o Jornal De Boas</h1>
+    <p class="lead">Um jornal digital dedicado a <strong>notícias que fazem bem</strong>: avanços reais em ciência, saúde, inovação tecnológica, meio ambiente, paz e cidadania, livres de violência — no Brasil (por estado) e no mundo (por continente e país).</p>
+
+    <h2>Linha editorial</h2>
+    <p>Reconhecemos e valorizamos o papel essencial do jornalismo tradicional em cobrir todos os acontecimentos. O Jornal De Boas é um espaço <strong>complementar</strong>: selecionamos avanços reais e verificáveis, sem violência gratuita, sensacionalismo ou disputas partidárias.</p>
+
+    <h2>Como as notícias são selecionadas</h2>
+    <ul>
+      <li>Coleta automática contínua (a cada hora) em canais públicos (RSS) de instituições e veículos reconhecidos, como Agência Brasil, ONU News, NASA, MIT News, BBC News Brasil e publicações científicas.</li>
+      <li>Filtro editorial que prioriza curas, descobertas, inovação, acordos de paz, resgates e políticas públicas com resultado concreto.</li>
+      <li>Notícias comuns ficam no ar por até 3 dias; avanços de altíssimo impacto, por até 30 dias.</li>
+      <li>Tradução automática para português, inglês e espanhol — a versão original sempre está no link da fonte.</li>
+    </ul>
+
+    <h2>Créditos e direitos autorais</h2>
+    <ul>
+      <li>Não reproduzimos matérias na íntegra: exibimos título, uma síntese curta e o link para a leitura completa na fonte original.</li>
+      <li>Toda chamada e imagem traz a identificação do veículo ou instituição de origem.</li>
+      <li>Todos os direitos sobre textos e imagens pertencem aos seus respectivos autores e veículos.</li>
+    </ul>
+
+    <div class="box"><strong>Remoção rápida:</strong> se você representa um veículo, fotógrafo ou instituição e deseja ajustar um crédito ou remover uma chamada/imagem, escreva para {mail}. Atendemos em até 24 horas úteis.</div>
+</article>""",
+    )
+
+    privacidade = page(
+        "Política de Privacidade e Cookies",
+        "Como o Jornal De Boas trata dados pessoais, cookies, estatísticas e publicidade, conforme a LGPD.",
+        f"""<article class="card">
+    <h1>Política de Privacidade e Cookies</h1>
+    <p class="updated">Última atualização: {today}</p>
+    <p>Esta política explica como o <strong>Jornal De Boas</strong> trata informações dos visitantes, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
+
+    <h2>1. Dados que coletamos</h2>
+    <ul>
+      <li><strong>Não exigimos cadastro</strong> e não pedimos nome, CPF ou telefone para ler o jornal.</li>
+      <li><strong>Preferências locais:</strong> idioma (PT/EN/ES), tema claro/escuro e sua escolha de cookies ficam salvos apenas no seu navegador (armazenamento local).</li>
+      <li><strong>Dados técnicos:</strong> nossa hospedagem (Netlify) pode registrar dados técnicos de acesso, como endereço IP e tipo de navegador, para segurança e funcionamento do site.</li>
+      <li><strong>Contato:</strong> se você nos enviar um e-mail, usaremos seus dados apenas para responder.</li>
+    </ul>
+
+    <h2>2. Cookies</h2>
+    <p>Ao entrar no site, você escolhe entre <strong>“Aceitar todos”</strong> ou <strong>“Apenas essenciais”</strong>. Você pode mudar a escolha a qualquer momento pelo link “Preferências de cookies” no rodapé.</p>
+    <ul>
+      <li><strong>Essenciais:</strong> necessários para lembrar suas preferências. Sempre ativos.</li>
+      <li><strong>Estatísticas (Google Analytics):</strong> nos ajudam a entender, de forma agregada, quais conteúdos são mais lidos. Só são ativados com o seu consentimento.</li>
+      <li><strong>Publicidade (Google AdSense):</strong> permitem exibir anúncios que mantêm o jornal gratuito. Sem consentimento, podem ser exibidos anúncios não personalizados.</li>
+    </ul>
+
+    <h2>3. Publicidade do Google</h2>
+    <p>O Jornal De Boas pode exibir anúncios do Google AdSense. Fornecedores terceiros, incluindo o Google, usam cookies para veicular anúncios com base em visitas anteriores do usuário a este e a outros sites.</p>
+    <p>Você pode desativar a publicidade personalizada em <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de anúncios do Google</a> e conhecer como o Google usa dados em <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
+
+    <h2>4. Links e imagens de terceiros</h2>
+    <p>As chamadas levam para sites de outros veículos e instituições, que possuem suas próprias políticas de privacidade. Algumas imagens são carregadas diretamente dos servidores das fontes originais.</p>
+
+    <h2>5. Seus direitos (LGPD)</h2>
+    <p>Você pode solicitar confirmação, acesso, correção, anonimização, portabilidade ou exclusão de dados pessoais, além de revogar consentimentos, pelo e-mail {mail}.</p>
+</article>""",
+    )
+
+    termos = page(
+        "Termos de Uso",
+        "Condições de uso do Jornal De Boas.",
+        f"""<article class="card">
+    <h1>Termos de Uso</h1>
+    <p class="updated">Última atualização: {today}</p>
+    <h2>1. Sobre o serviço</h2>
+    <p>O Jornal De Boas é um jornal digital gratuito de curadoria de notícias que fazem bem, com chamadas curtas e links para as publicações originais.</p>
+    <h2>2. Conteúdo de terceiros</h2>
+    <p>Títulos, sínteses e imagens exibidos pertencem aos seus respectivos veículos e autores, sempre creditados. A leitura completa acontece no site da fonte original.</p>
+    <h2>3. Precisão e traduções</h2>
+    <p>Trabalhamos apenas com fontes reconhecidas, mas traduções automáticas podem conter imprecisões; em caso de dúvida, prevalece o texto original. O conteúdo é informativo e não substitui orientação médica ou profissional.</p>
+    <h2>4. Publicidade e Contato</h2>
+    <p>Anúncios são identificados como “Publicidade”. Dúvidas e solicitações: {mail}. Estes termos são regidos pelas leis do Brasil.</p>
+</article>""",
+    )
+
+    contato = page(
+        "Contato",
+        "Fale com o Jornal De Boas: sugestões de pauta, parcerias, publicidade e pedidos de remoção.",
+        f"""<article class="card">
+    <h1>Fale com a gente</h1>
+    <p class="lead">Respondemos em até 24 horas úteis.</p>
+    <ul>
+      <li><strong>Sugestões de notícias que fazem bem</strong> — envie o link da fonte oficial.</li>
+      <li><strong>Parcerias e publicidade</strong> — marcas que combinam com jornalismo construtivo.</li>
+      <li><strong>Direitos autorais e remoção</strong> — ajuste de créditos ou retirada de chamadas e imagens.</li>
+      <li><strong>Privacidade (LGPD)</strong> — solicitações sobre dados pessoais.</li>
+    </ul>
+    <p>E-mail: {mail}</p>
+    <a class="btn" data-contact-email href="mailto:{email}">{email}</a>
+</article>""",
+    )
+
+    erro = page(
+        "Página não encontrada",
+        "A página que você procurou não existe no Jornal De Boas.",
+        """<article class="card">
+    <h1>Essa página tirou o dia de folga</h1>
+    <p class="lead">O endereço que você acessou não existe ou foi alterado. Mas tem muita notícia que faz bem esperando por você na capa.</p>
+    <a class="btn" href="/">Ir para a capa</a>
+</article>""",
+        robots="noindex, follow",
+    )
+
+    return {
+        "sobre.html": sobre,
+        "privacidade.html": privacidade,
+        "termos.html": termos,
+        "contato.html": contato,
+        "404.html": erro,
+    }
+
+
+def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[dict]:
+    """Gera /noticia/<slug>.html para cada matéria com NewsArticle JSON-LD e prévia própria no WhatsApp."""
+    base = cfg["siteUrl"]
+    art_dir = out_dir / "noticia"
+    art_dir.mkdir(parents=True, exist_ok=True)
+    generated: list[dict] = []
+
+    for art in articles:
+        pt = (art.get("translations") or {}).get("pt") or {}
+        title = pt.get("title") or art["title"]
+        subtitle = pt.get("subtitle") or art["subtitle"]
+        summary = pt.get("summary") or art["summary"]
+        slug = art.get("slug") or slugify(title, art["id"])
+        art["slug"] = slug
+        rel_path = f"/noticia/{slug}.html"
+        full_url = f"{base}{rel_path}"
+
+        place = art.get("country") or art.get("region") or "Mundo"
+        region = art.get("region") or "Mundo"
+        place_line = region if place in ("Nacional", "Global") else f"{place}, {region}"
+
+        # 3 matérias relacionadas
+        related = [a for a in articles if a["id"] != art["id"] and (a.get("category") == art.get("category") or a.get("region") == region)][:3]
+        if len(related) < 3:
+            for a in articles:
+                if a["id"] != art["id"] and a not in related:
+                    related.append(a)
+                if len(related) == 3:
+                    break
+
+        rel_cards = []
+        for r in related:
+            rpt = (r.get("translations") or {}).get("pt") or {}
+            rtitle = rpt.get("title") or r["title"]
+            rslug = r.get("slug") or slugify(rtitle, r["id"])
+            rel_cards.append(
+                f'<a class="rel-card" href="/noticia/{rslug}.html">'
+                f'<img src="{esc(r["image_url"])}" alt="{esc(rtitle)}" loading="lazy" referrerpolicy="no-referrer" />'
+                f'<div><span>{esc(r["category"])}</span><strong>{esc(rtitle)}</strong></div></a>'
+            )
+
+        schema = {
+            "@context": "https://schema.org",
+            "@type": "NewsArticle",
+            "headline": title,
+            "description": subtitle,
+            "image": [art["image_url"]],
+            "datePublished": art["published_at"],
+            "dateModified": art["published_at"],
+            "inLanguage": "pt-BR",
+            "mainEntityOfPage": full_url,
+            "publisher": {
+                "@type": "NewsMediaOrganization",
+                "name": "Jornal De Boas",
+                "logo": {"@type": "ImageObject", "url": f"{base}/icon-512.png"},
+            },
+        }
+
+        extra_head = f"""
+  <meta property="og:type" content="article" />
+  <meta property="og:site_name" content="Jornal De Boas" />
+  <meta property="og:title" content="{esc(title)}" />
+  <meta property="og:description" content="{esc(subtitle)}" />
+  <meta property="og:image" content="{esc(art['image_url'])}" />
+  <meta property="og:url" content="{esc(full_url)}" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="{esc(title)}" />
+  <meta name="twitter:description" content="{esc(subtitle)}" />
+  <meta name="twitter:image" content="{esc(art['image_url'])}" />
+  <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>"""
+
+        wa_text = esc(f"{title} — Leia no Jornal De Boas: {full_url}")
+        x_text = esc(title)
+        body = f"""<article class="card">
+    <div class="kicker">{esc(place_line)} · {esc(art['category'])} · {esc(art['published_at'])}</div>
+    <h1>{esc(title)}</h1>
+    <p class="lead">{esc(subtitle)}</p>
+
+    <div class="tools-bar">
+      <div class="tool-group">
+        <button type="button" class="tool-btn" id="btnSmaller" aria-label="Diminuir letra">A-</button>
+        <button type="button" class="tool-btn" id="btnLarger" aria-label="Aumentar letra">A+</button>
+        <button type="button" class="tool-btn" id="btnSpeak">🔊 Ouvir notícia</button>
+      </div>
+      <div class="tool-group">
+        <a class="tool-btn wa" href="https://wa.me/?text={wa_text}" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="tool-btn" href="https://twitter.com/intent/tweet?text={x_text}&url={esc(full_url)}" target="_blank" rel="noopener">X</a>
+        <button type="button" class="tool-btn" id="btnCopy">Copiar link</button>
+      </div>
+    </div>
+
+    <div class="article-hero">
+      <img src="{esc(art['image_url'])}" alt="{esc(title)}" referrerpolicy="no-referrer" />
+    </div>
+    <div class="photo-credit">Foto / Imagem: {esc(art['source_name'])}</div>
+
+    <div class="article-body" id="articleBody">
+      <p>{esc(summary)}</p>
+    </div>
+
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--border)">
+      <span style="font-size:.88rem;color:var(--ink-2)">Fonte verificada: <strong>{esc(art['source_name'])}</strong></span>
+      <a class="btn" href="{esc(art['source_url'])}" target="_blank" rel="noopener noreferrer">Ler matéria completa na fonte original ↗</a>
+    </div>
+  </article>
+
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
+
+  <section class="related">
+    <h2>Outras notícias que fazem bem</h2>
+    <div class="rel-grid">{''.join(rel_cards)}</div>
+  </section>
+
+  <script>
+    (function(){{
+      var size = 1.06;
+      var body = document.getElementById("articleBody");
+      document.getElementById("btnSmaller").onclick = function(){{ size = Math.max(0.9, size - 0.1); body.style.setProperty("--art-size", size + "rem"); }};
+      document.getElementById("btnLarger").onclick = function(){{ size = Math.min(1.5, size + 0.1); body.style.setProperty("--art-size", size + "rem"); }};
+      var speakBtn = document.getElementById("btnSpeak");
+      speakBtn.onclick = function(){{
+        if (!("speechSynthesis" in window)) return;
+        if (window.speechSynthesis.speaking) {{ window.speechSynthesis.cancel(); speakBtn.textContent = "🔊 Ouvir notícia"; return; }}
+        var u = new SpeechSynthesisUtterance(document.querySelector("h1").textContent + ". " + document.querySelector(".lead").textContent + " " + body.textContent);
+        u.lang = "pt-BR";
+        u.onend = function(){{ speakBtn.textContent = "🔊 Ouvir notícia"; }};
+        speakBtn.textContent = "⏹ Parar áudio";
+        window.speechSynthesis.speak(u);
+      }};
+      var copyBtn = document.getElementById("btnCopy");
+      copyBtn.onclick = function(){{
+        navigator.clipboard && navigator.clipboard.writeText(window.location.href).then(function(){{
+          copyBtn.textContent = "✓ Link copiado!";
+          setTimeout(function(){{ copyBtn.textContent = "Copiar link"; }}, 2200);
+        }});
+      }};
+    }})();
+  </script>"""
+
+        html_out = page(title, subtitle, body, extra_head=extra_head)
+        (art_dir / f"{slug}.html").write_text(html_out, encoding="utf-8")
+        generated.append({"path": rel_path, "lastmod": art["published_at"], "url": full_url, "title": title, "subtitle": subtitle, "category": art["category"], "id": art["id"]})
+
+    return generated
+
+
+# ----------------------------------------------------------------------------- brand assets (Emblema Editorial DB 4K)
+FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b221d"/>
+      <stop offset="1" stop-color="#133d34"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset=".55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#fbbf24"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#bg)" stroke="url(#gold)" stroke-width="5"/>
+  <rect x="22" y="24" width="84" height="5" rx="2.5" fill="url(#gold)"/>
+  <text x="64" y="88" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="60" letter-spacing="-2" fill="#ffffff">DB</text>
+  <rect x="22" y="100" width="84" height="3" rx="1.5" fill="rgba(255,255,255,0.28)"/>
+</svg>
+"""
+
+
+def _font(size: int, bold: bool = True):
+    from PIL import ImageFont
+
+    candidates = (
+        ["C:/Windows/Fonts/georgiab.ttf", "C:/Windows/Fonts/timesbd.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSerif-Bold.ttf"]
+        if bold
+        else ["C:/Windows/Fonts/segoeui.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"]
+    )
+    for c in candidates:
+        if Path(c).exists():
+            return ImageFont.truetype(c, size)
+    return ImageFont.load_default()
+
+
+def _render_monogram_icon(size: int):
+    """Renderiza o emblema jornalístico robusto DB em super-sampling 4x para nitidez 4K."""
+    from PIL import Image, ImageDraw
+
+    hi = max(size * 4, 512)
+    img = Image.new("RGB", (hi, hi), (11, 34, 29))
+    d = ImageDraw.Draw(img)
+
+    # Gradiente sutil de fundo editorial escuro
+    for y in range(hi):
+        k = y / max(hi - 1, 1)
+        c = (int(11 + 8 * k), int(34 + 27 * k), int(29 + 23 * k))
+        d.line([(0, y), (hi, y)], fill=c)
+
+    # Moldura editorial fina em verde-esmeralda luminoso
+    pad = int(hi * 0.055)
+    bw = max(4, int(hi * 0.032))
+    d.rounded_rectangle([pad, pad, hi - pad, hi - pad], radius=int(hi * 0.18), outline=(52, 211, 153), width=bw)
+
+    # Filete jornalístico superior (tricolor esmeralda -> ciano -> ouro)
+    bar_x1, bar_x2 = int(hi * 0.18), int(hi * 0.82)
+    bar_y1, bar_y2 = int(hi * 0.19), int(hi * 0.235)
+    span = max(bar_x2 - bar_x1, 1)
+    for x in range(bar_x1, bar_x2):
+        t = (x - bar_x1) / span
+        if t < 0.55:
+            k = t / 0.55
+            col = (int(52 + (56 - 52) * k), int(211 + (189 - 211) * k), int(153 + (248 - 153) * k))
+        else:
+            k = (t - 0.55) / 0.45
+            col = (int(56 + (251 - 56) * k), int(189 + (191 - 189) * k), int(248 + (36 - 248) * k))
+        d.line([(x, bar_y1), (x, bar_y2)], fill=col)
+
+    # Monograma editorial "DB" em serifa clássica de jornal
+    font = _font(int(hi * 0.46), bold=True)
+    bbox = d.textbbox((0, 0), "DB", font=font)
+    tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
+    tx = (hi - tw) // 2 - bbox[0]
+    ty = int(hi * 0.55) - th // 2 - bbox[1]
+    d.text((tx, ty), "DB", font=font, fill=(255, 255, 255))
+
+    # Filete inferior discreto
+    d.rectangle([bar_x1, int(hi * 0.80), bar_x2, int(hi * 0.82)], fill=(120, 175, 160))
+
+    return img.resize((size, size), Image.Resampling.LANCZOS)
+
+
+def build_brand_assets(out: Path) -> None:
+    from PIL import Image, ImageDraw
+
+    (out / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
+    for name, size in (("favicon-32.png", 32), ("apple-touch-icon.png", 180), ("icon-192.png", 192), ("icon-512.png", 512)):
+        _render_monogram_icon(size).save(out / name)
+
+    # Imagem de compartilhamento 1200x630 (estilo capa editorial 4K)
+    og = Image.new("RGB", (1200, 630), (10, 28, 24))
+    d = ImageDraw.Draw(og)
+    for y in range(630):
+        k = y / 629
+        d.line([(0, y), (1200, y)], fill=(int(9 + 10 * k), int(28 + 24 * k), int(24 + 22 * k)))
+
+    badge = _render_monogram_icon(144)
+    og.paste(badge, (90, 108))
+    d.text((90, 290), "Jornal De Boas", font=_font(96, bold=True), fill=(255, 255, 255))
+    d.text((92, 412), "Notícias que fazem bem · Brasil e mundo", font=_font(38, bold=False), fill=(209, 250, 229))
+    d.text((92, 472), "Ciência · Curas · Inovação · Paz · Natureza", font=_font(30, bold=False), fill=(110, 231, 183))
+    og.save(out / "og-image.jpg", quality=92)
+
+
+# ----------------------------------------------------------------------------- seo files
+def build_seo_files(out: Path, cfg: dict, article_entries: list[dict]) -> None:
+    base = cfg["siteUrl"]
+    today = date.today().isoformat()
+
+    (out / "robots.txt").write_text(
+        f"User-agent: *\nAllow: /\nDisallow: /404.html\n\nUser-agent: Googlebot-News\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n\nSitemap: {base}/sitemap.xml\n",
+        encoding="utf-8",
+    )
+
+    static_urls = [
+        ("/", today, "hourly", "1.0"),
+        ("/sobre.html", today, "monthly", "0.6"),
+        ("/contato.html", today, "monthly", "0.5"),
+        ("/privacidade.html", today, "yearly", "0.3"),
+        ("/termos.html", today, "yearly", "0.3"),
+    ]
+    all_urls = static_urls + [(a["path"], a["lastmod"], "daily", "0.85") for a in article_entries]
+    body = "\n".join(
+        f"  <url>\n    <loc>{base}{p}</loc>\n    <lastmod>{lm}</lastmod>\n    <changefreq>{f}</changefreq>\n    <priority>{pr}</priority>\n  </url>"
+        for p, lm, f, pr in all_urls
+    )
+    (out / "sitemap.xml").write_text(
+        f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n{body}\n</urlset>\n',
+        encoding="utf-8",
+    )
+
+    # Atualiza feed.xml apontando para as páginas próprias das matérias
+    rss_items = "\n".join(
+        f"""    <item>
+      <title>{xml_escape(a['title'])}</title>
+      <link>{xml_escape(a['url'])}</link>
+      <description>{xml_escape(a['subtitle'])}</description>
+      <category>{xml_escape(a['category'])}</category>
+      <guid isPermaLink="true">{xml_escape(a['url'])}</guid>
+    </item>"""
+        for a in article_entries[:30]
+    )
+    rss_xml = f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Jornal De Boas</title>
+    <link>{base}/</link>
+    <description>Notícias que fazem bem: ciência, curas, inovação tecnológica, paz e natureza.</description>
+    <language>pt-BR</language>
+    <lastBuildDate>{datetime.now().strftime('%a, %d %b %Y %H:%M:%S +0000')}</lastBuildDate>
+{rss_items}
+  </channel>
+</rss>
+"""
+    (out / "feed.xml").write_text(rss_xml, encoding="utf-8")
+
+    manifest = {
+        "name": "Jornal De Boas",
+        "short_name": "De Boas",
+        "description": "Notícias que fazem bem do Brasil e do mundo.",
+        "start_url": "/",
+        "display": "standalone",
+        "background_color": "#f7f9f8",
+        "theme_color": "#0d2822",
+        "lang": "pt-BR",
+        "icons": [
+            {"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"},
+            {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"},
+        ],
+    }
+    (out / "manifest.webmanifest").write_text(json.dumps(manifest, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    if cfg["adsenseClient"].startswith("ca-pub-"):
+        pub = cfg["adsenseClient"].replace("ca-", "")
+        (out / "ads.txt").write_text(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
+
+
+def localize_index(html: str, cfg: dict, payload: dict) -> str:
+    base = cfg["siteUrl"]
+    html = re.sub(r"https://[a-z0-9.-]+/og-image\.jpg", f"{base}/og-image.jpg", html)
+    html = re.sub(r'(<meta property="og:url" content=")[^"]*(")', rf"\g<1>{base}/\2", html)
+    # Atualiza o JSON embutido com os slugs gerados
+    pattern = re.compile(
+        r"(<!-- DE_BOAS_DATA_START -->\s*<script id=\"de-boas-seed\" type=\"application/json\">)(.*?)(</script>\s*<!-- DE_BOAS_DATA_END -->)",
+        re.DOTALL,
+    )
+    if pattern.search(html):
+        compact_json = json.dumps(payload, ensure_ascii=False, indent=2)
+        html = pattern.sub(rf"\1\n{compact_json}\n\3", html, count=1)
+    return html
+
+
+# ----------------------------------------------------------------------------- main
+def main() -> None:
+    cfg = read_config()
+    payload = json.loads((ROOT / "data" / "news.json").read_text(encoding="utf-8"))
+    articles = payload.get("articles", [])
+
+    shutil.rmtree(PACK, ignore_errors=True)
+    (PACK / "data").mkdir(parents=True, exist_ok=True)
+
+    # 1. Páginas individuais das matérias (/noticia/<slug>.html) + injeta slug no payload
+    article_entries = build_article_pages(articles, cfg, PACK)
+    (ROOT / "data" / "news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    shutil.copy2(ROOT / "data" / "news.json", PACK / "data" / "news.json")
+
+    # 2. Páginas institucionais
+    pages = build_pages(cfg)
+    for name, content in pages.items():
+        (ROOT / name).write_text(content, encoding="utf-8")
+        (PACK / name).write_text(content, encoding="utf-8")
+
+    # 3. index.html atualizado com slugs e URLs
+    index_html = localize_index((ROOT / "index.html").read_text(encoding="utf-8"), cfg, payload)
+    (ROOT / "index.html").write_text(index_html, encoding="utf-8")
+    (PACK / "index.html").write_text(index_html, encoding="utf-8")
+
+    for name in ("config.js", "site.js"):
+        if (ROOT / name).exists():
+            shutil.copy2(ROOT / name, PACK / name)
+
+    toml = (ROOT / "netlify.toml").read_text(encoding="utf-8")
+    toml = re.sub(r'publish\s*=\s*"[^"]*"', 'publish = "."', toml)
+    (PACK / "netlify.toml").write_text(toml, encoding="utf-8")
+
+    # 4. Marca 4K (DB) e SEO completo
+    build_brand_assets(PACK)
+    build_seo_files(PACK, cfg, article_entries)
+    for name in ("robots.txt", "sitemap.xml", "feed.xml", "manifest.webmanifest", "ads.txt", "favicon.svg"):
+        if (PACK / name).exists():
+            shutil.copy2(PACK / name, ROOT / name)
+
+    with zipfile.ZipFile(ZIP_PATH, "w", zipfile.ZIP_DEFLATED) as z:
+        for p in sorted(PACK.rglob("*")):
+            if p.is_file():
+                z.write(p, p.relative_to(PACK).as_posix())
+
+    print(f"[Build] Site: {cfg['siteUrl']} | Páginas de notícias geradas: {len(article_entries)}")
+    print(f"[Build] ZIP: {ZIP_PATH} ({ZIP_PATH.stat().st_size // 1024} KB)")
+
+
+if __name__ == "__main__":
+    main()

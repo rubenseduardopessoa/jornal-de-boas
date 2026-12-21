@@ -1,0 +1,37 @@
+name: Atualização Contínua a Cada Hora (Jornal De Boas)
+
+on:
+  schedule:
+    # Roda automaticamente de hora em hora (minuto 00)
+    - cron: "0 * * * *"
+  workflow_dispatch:
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Instalar dependências
+        run: pip install duckdb pillow
+
+      - name: Coletar notícias reais, traduzir (PT/EN/ES) e atualizar via DuckDB -> SQLite
+        run: python pipeline/db_pipeline.py
+
+      - name: Montar site completo (páginas, ícones, sitemap, ads.txt)
+        run: python pipeline/build_netlify.py
+
+      - name: Publicar atualização automática
+        run: |
+          git config user.name "Jornal De Boas Bot"
+          git config user.email "bot@jornaldeboas.local"
+          git add -A index.html data netlify-pack sitemap.xml feed.xml robots.txt
+          git diff --staged --quiet || git commit -m "chore: atualização diária 00:00"
+          git push
