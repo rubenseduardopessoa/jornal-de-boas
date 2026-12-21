@@ -151,7 +151,7 @@ def page(title: str, description: str, body: str, robots: str = "index, follow",
   <script src="/site.js" defer></script>
 </head>
 <body>
-  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Capa</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/promocoes.html">Promoções</a></div></div></header>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a></div></div></header>
   <main>
 {body}
   </main>
@@ -545,7 +545,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
         },
     ]
     extra_head = f"""
-  <meta name="keywords" content="concursos abertos, quero concursos, balcão de concursos, concursos autorizados, próximos concursos, concursos banca definida, concursos salário acima de 10 mil, concursos salário acima de 20 mil, concursos salário acima de 30 mil, Jornal De Boas" />
+  <meta name="keywords" content="concursos abertos, concursos abertos 2026, concursos previstos 2027, quero concursos, balcão de concursos, concursos autorizados, próximos concursos, editais abertos, concursos federais, concursos estaduais, banca Cebraspe FGV FCC Vunesp, notícias de concursos Gran Cursos Estratégia Concursos, concursos salário acima de 10 mil, concursos salário acima de 20 mil, concursos salário acima de 30 mil, carreiras jurídicas fiscal policial diplomacia, Jornal De Boas" />
   <meta property="og:title" content="Concursos Abertos, Autorizados e Próximos Concursos — Jornal De Boas" />
   <meta property="og:description" content="Filtre concursos públicos por salário (até 10k, 10–15k, 15–20k, +20k, +30k), estado/nacional, edital publicado, autorizado e banca definida." />
   <meta property="og:image" content="{base}/og-image.jpg" />
@@ -649,7 +649,8 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
     <h2 style="margin-top:0">Perguntas frequentes sobre o Balcão de Concursos</h2>
     <p><strong>Quais concursos abertos têm salário acima de R$ 10 mil, R$ 20 mil ou R$ 30 mil?</strong><br />Use o filtro de <em>Faixa Salarial</em> no topo desta página para listar na hora todos os concursos abertos, autorizados ou previstos com remuneração até R$ 10 mil, de R$ 10 mil a R$ 15 mil, de R$ 15 mil a R$ 20 mil, acima de R$ 20 mil e acima de R$ 30 mil.</p>
     <p><strong>Como ver só concursos autorizados ou com banca definida?</strong><br />Selecione <em>Concurso Autorizado</em> ou <em>Edital Publicado</em> em Situação do Edital e marque a opção <em>Só com banca definida</em> (ou escolha diretamente Cebraspe, FGV, FCC, Vunesp e outras bancas).</p>
-    <p><strong>Posso filtrar por carreiras jurídicas, fiscal, policial e escolaridade?</strong><br />Sim! Basta marcar ou desmarcar os filtros de <em>Carreiras</em> (Jurídicas, Fiscal &amp; Controle, Policial, Administrativa &amp; Tribunais, Saúde &amp; Educação, Tecnologia) e <em>Formação</em> (Nível Médio, Nível Superior ou Todas as Formações).</p>
+    <p><strong>Posso filtrar por carreiras jurídicas, fiscal, policial, diplomacia e escolaridade?</strong><br />Sim! Basta marcar ou desmarcar os filtros de <em>Carreiras</em> (Jurídicas, Fiscal &amp; Controle, Policial, Diplomacia, Comércio Exterior &amp; Pesquisa, Administrativa &amp; Tribunais, Saúde &amp; Educação, Tecnologia) e <em>Formação</em> (Nível Médio, Nível Superior ou Todas as Formações).</p>
+    <p><strong>De onde vêm os editais e notícias de concursos do Jornal De Boas?</strong><br />Nossa busca automática reúne e organiza em um só lugar, a cada hora, atualizações públicas de grandes referências para concurseiros — como <em>Gran Cursos</em>, <em>Estratégia Concursos</em> e <em>Concursos no Brasil</em> — além de editais das principais bancas do país (<em>Cebraspe, FGV, FCC, Vunesp, Cesgranrio, IBFC</em> e outras), sempre com link direto para a fonte original.</p>
   </section>
 
   <script id="conc-seed" type="application/json">{seed_json}</script>
