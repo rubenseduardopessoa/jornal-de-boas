@@ -1,12 +1,168 @@
 {
   "meta": {
-    "generated_at": "2026-12-21T09:53:53",
-    "active_documents": 23,
-    "high_impact_count": 15,
-    "standard_count": 8,
+    "generated_at": "2026-12-21T09:54:16",
+    "active_documents": 19,
+    "high_impact_count": 10,
+    "standard_count": 9,
     "update_mode": "full_refresh"
   },
   "articles": [
+    {
+      "id": "live-b067787f8906",
+      "title": "Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas",
+      "subtitle": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. Apitar detectores de fumaça é particularmente difícil…",
+      "summary": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. O sinal sonoro dos detectores de fumaça é particularmente difícil porque o som contém apenas uma frequência. Se você tiver vários detectores em sua casa, pode ser difícil…",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Curas & Medicina",
+      "impact_level": "high",
+      "source_name": "MIT News",
+      "source_url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
+      "published_at": "2026-12-21",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Perception-Confidence-01-press.jpg?itok=juYCdp-5",
+      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-Perception-Confidence-01-press.jpg?itok=juYCdp-5",
+      "image_alt": "Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas",
+          "subtitle": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. Apitar detectores de fumaça é particularmente difícil…",
+          "summary": "Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. O sinal sonoro dos detectores de fumaça é particularmente difícil porque o som contém apenas uma frequência. Se você tiver vários detectores em sua casa, pode ser difícil…"
+        },
+        "en": {
+          "title": "Study finds the brain knows when its sensory perceptions may be off",
+          "subtitle": "Figuring out the source of a sound — say, a smoke detector beeping because the battery is low — is not always easy. Beeping smoke detectors are particularly difficult…",
+          "summary": "Figuring out the source of a sound — say, a smoke detector beeping because the battery is low — is not always easy. Beeping smoke detectors are particularly difficult because the sound contains just one frequency. If you have multiple detectors in your house, it can be hard to…"
+        },
+        "es": {
+          "title": "Un estudio encuentra que el cerebro sabe cuándo sus percepciones sensoriales pueden estar apagadas",
+          "subtitle": "Averiguar la fuente de un sonido (por ejemplo, un detector de humo que emite un pitido porque la batería está baja) no siempre es fácil. Los detectores de humo que emiten pitidos son particularmente difíciles...",
+          "summary": "Averiguar la fuente de un sonido (por ejemplo, un detector de humo que emite un pitido porque la batería está baja) no siempre es fácil. Los detectores de humo que emiten pitidos son particularmente difíciles porque el sonido contiene una sola frecuencia. Si tiene varios detectores en su casa, puede ser difícil..."
+        }
+      },
+      "slug": "estudo-descobre-que-o-cerebro-sabe-quando-suas-percepcoes-sensoriais-7f8906"
+    },
+    {
+      "id": "live-05e3c4800927",
+      "title": "Concurso da ANPD abre 50 vagas com salário de R$ 17,7 mil em Brasília",
+      "subtitle": "Quem sonha com um cargo público em Brasília ganhou uma chance nova nesta segunda-feira, 21 de dezembro: o concurso ANPD abriu 50 vagas imediatas, com salário inicial de…",
+      "summary": "Quem sonha com um cargo público em Brasília ganhou uma chance nova nesta segunda-feira, 21 de dezembro: o concurso ANPD abriu 50 vagas imediatas, com salário inicial de R$ 17.726,42. A ANPD é a Agência Nacional de Proteção de Dados, o órgão federal que cuida da privacidade dos…",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Distrito Federal",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "standard",
+      "source_name": "Só Notícia Boa",
+      "source_url": "https://www.sonoticiaboa.com.br/2026/12/21/concurso-da-anpd-abre-50-vagas-com-salario-de-r-177-mil-em-brasilia",
+      "published_at": "2026-12-21",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/0f6cfc69-8650-4a95-9881-b52561bec692.jpeg",
+      "image_fallback": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/0f6cfc69-8650-4a95-9881-b52561bec692.jpeg",
+      "image_alt": "Concurso da ANPD abre 50 vagas com salário de R$ 17,7 mil em Brasília",
+      "retention_days": 3,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Concurso da ANPD abre 50 vagas com salário de R$ 17,7 mil em Brasília",
+          "subtitle": "Quem sonha com um cargo público em Brasília ganhou uma chance nova nesta segunda-feira, 21 de dezembro: o concurso ANPD abriu 50 vagas imediatas, com salário inicial de…",
+          "summary": "Quem sonha com um cargo público em Brasília ganhou uma chance nova nesta segunda-feira, 21 de dezembro: o concurso ANPD abriu 50 vagas imediatas, com salário inicial de R$ 17.726,42. A ANPD é a Agência Nacional de Proteção de Dados, o órgão federal que cuida da privacidade dos…"
+        },
+        "en": {
+          "title": "ANPD competition opens 50 vacancies with a salary of R$17,700 in Brasília",
+          "subtitle": "Anyone who dreams of a public position in Brasília got a new chance this Monday, December 21st: the ANPD competition opened 50 immediate vacancies, with a starting salary of…",
+          "summary": "Anyone who dreams of a public position in Brasília got a new chance this Monday, December 21st: the ANPD competition opened 50 immediate vacancies, with a starting salary of R$17,726.42. ANPD is the National Data Protection Agency, the federal body that takes care of the privacy of…"
+        },
+        "es": {
+          "title": "Concurso de la ANPD abre 50 vacantes con salario de R$ 17.700 en Brasilia",
+          "subtitle": "Quien sueña con un cargo público en Brasilia tuvo una nueva oportunidad este lunes 21 de diciembre: el concurso de la ANPD abrió 50 vacantes inmediatas, con un salario inicial de…",
+          "summary": "Quien sueña con un cargo público en Brasilia tuvo una nueva oportunidad este lunes 21 de diciembre: el concurso de la ANPD abrió 50 vacantes inmediatas, con un salario inicial de R$ 17.726,42. La ANPD es la Agencia Nacional de Protección de Datos, el organismo federal que vela por la privacidad de…"
+        }
+      },
+      "slug": "concurso-da-anpd-abre-50-vagas-com-salario-de-r-17-7-mil-em-brasilia-800927"
+    },
+    {
+      "id": "live-27a378164741",
+      "title": "Verão começa hoje com calor acima da média; veja regiões favorecidas pelo El Niño nas férias",
+      "subtitle": "Prepare o protetor solar, a roupa de banho e aquela água de coco geladinha! O verão começa oficialmente nesta segunda-feira (21), às 17h50, no horário de Brasília. E a…",
+      "summary": "Prepare o protetor solar, a roupa de banho e aquela água de coco geladinha! O verão começa oficialmente nesta segunda-feira (21), às 17h50, no horário de Brasília. E a estação mais quente do ano promete temperaturas acima da média em quase todo o Brasil, com possibilidade de…",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Distrito Federal",
+      "category": "Energia Limpa",
+      "impact_level": "standard",
+      "source_name": "Só Notícia Boa",
+      "source_url": "https://www.sonoticiaboa.com.br/2026/12/21/verao-calor-acima-media-regioes-el-nino",
+      "published_at": "2026-12-21",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-21T081734.061.jpg",
+      "image_fallback": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-21T081734.061.jpg",
+      "image_alt": "Verão começa hoje com calor acima da média; veja regiões favorecidas pelo El Niño nas férias",
+      "retention_days": 3,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Verão começa hoje com calor acima da média; veja regiões favorecidas pelo El Niño nas férias",
+          "subtitle": "Prepare o protetor solar, a roupa de banho e aquela água de coco geladinha! O verão começa oficialmente nesta segunda-feira (21), às 17h50, no horário de Brasília. E a…",
+          "summary": "Prepare o protetor solar, a roupa de banho e aquela água de coco geladinha! O verão começa oficialmente nesta segunda-feira (21), às 17h50, no horário de Brasília. E a estação mais quente do ano promete temperaturas acima da média em quase todo o Brasil, com possibilidade de…"
+        },
+        "en": {
+          "title": "Summer starts today with above average heat; see regions favored by El Niño on vacation",
+          "subtitle": "Prepare your sunscreen, swimwear and that cold coconut water! Summer officially starts this Monday (21), at 5:50 pm, Brasília time. And the…",
+          "summary": "Prepare your sunscreen, swimwear and that cold coconut water! Summer officially starts this Monday (21), at 5:50 pm, Brasília time. And the hottest season of the year promises above-average temperatures in almost all of Brazil, with the possibility of…"
+        },
+        "es": {
+          "title": "El verano comienza hoy con un calor superior al promedio; ver las regiones favorecidas por El Niño durante las vacaciones",
+          "subtitle": "¡Prepara tu protector solar, traje de baño y esa agua de coco fría! El verano comienza oficialmente este lunes (21), a las 17h50, hora de Brasilia. Y el…",
+          "summary": "¡Prepara tu protector solar, traje de baño y esa agua de coco fría! El verano comienza oficialmente este lunes (21), a las 17h50, hora de Brasilia. Y la estación más calurosa del año promete temperaturas superiores a la media en casi todo Brasil, con posibilidad de…"
+        }
+      },
+      "slug": "verao-comeca-hoje-com-calor-acima-da-media-veja-regioes-favorecidas-164741"
+    },
+    {
+      "id": "live-d7fff05b51f1",
+      "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
+      "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
+      "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "MIT News",
+      "source_url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+      "published_at": "2026-12-21",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
+      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
+      "image_alt": "Estudo abre caminho para uma produção de amônia mais sustentável",
+      "retention_days": 3,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
+          "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
+          "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…"
+        },
+        "en": {
+          "title": "Study opens a route toward more sustainable ammonia production",
+          "subtitle": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas…",
+          "summary": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas emission every year. This energy is used primarily to make hydrogen from natural gas, which then reacts with…"
+        },
+        "es": {
+          "title": "Un estudio abre una ruta hacia una producción de amoníaco más sostenible",
+          "subtitle": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de los gases de efecto invernadero globales...",
+          "summary": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de las emisiones globales de gases de efecto invernadero cada año. Esta energía se utiliza principalmente para producir hidrógeno a partir de gas natural, que luego reacciona con..."
+        }
+      },
+      "slug": "estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1"
+    },
     {
       "id": "live-b851e244e3ac",
       "title": "Governo federal edita Medida Provisória para proteger depósitos no BRB",
@@ -125,45 +281,6 @@
       "slug": "as-decisoes-que-salvaram-os-sobreviventes-do-acidente-aereo-nos-ande-787fc2"
     },
     {
-      "id": "live-23e5ec878712",
-      "title": "New salt battery design cuts reliance on critical materials for grid storage",
-      "subtitle": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal…",
-      "summary": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal Laboratories for Materials Science and Technology (Empa) and the battery manufacturer HORIEN, a research team…",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Energia Limpa",
-      "impact_level": "standard",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-salt-battery-reliance-critical-materials.html",
-      "published_at": "2026-12-19",
-      "read_time_min": 4,
-      "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-materials-for-trie.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/new-materials-for-trie.jpg",
-      "image_alt": "New salt battery design cuts reliance on critical materials for grid storage",
-      "retention_days": 3,
-      "age_days": 2,
-      "translations": {
-        "pt": {
-          "title": "New salt battery design cuts reliance on critical materials for grid storage",
-          "subtitle": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal…",
-          "summary": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal Laboratories for Materials Science and Technology (Empa) and the battery manufacturer HORIEN, a research team…"
-        },
-        "en": {
-          "title": "New salt battery design cuts reliance on critical materials for grid storage",
-          "subtitle": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal…",
-          "summary": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal Laboratories for Materials Science and Technology (Empa) and the battery manufacturer HORIEN, a research team…"
-        },
-        "es": {
-          "title": "New salt battery design cuts reliance on critical materials for grid storage",
-          "subtitle": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal…",
-          "summary": "High-performance power storage systems that use as few critical raw materials as possible are a prerequisite for the energy transition. Together with the Swiss Federal Laboratories for Materials Science and Technology (Empa) and the battery manufacturer HORIEN, a research team…"
-        }
-      },
-      "slug": "new-salt-battery-design-cuts-reliance-on-critical-materials-for-grid-878712"
-    },
-    {
       "id": "live-74ab0f7bf73c",
       "title": "APOD: 2026, 19 de dezembro – Pinhole Panorama Solargraph",
       "subtitle": "APOD Science APOD APOD: 2026 19 de dezembro -… Índice de envios do arquivo APOD de hoje Calendário de pesquisa RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra…",
@@ -201,240 +318,6 @@
         }
       },
       "slug": "apod-2026-19-de-dezembro-pinhole-panorama-solargraph-7bf73c"
-    },
-    {
-      "id": "live-8ebc6f0ae82e",
-      "title": "Carros elétricos superam modelos a gasolina em 12 países da UE",
-      "subtitle": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a…",
-      "summary": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a bateria superaram os modelos a gasolina nos novos registros da União Europeia (UE) ao longo de um ano. Nos 12…",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Energia Limpa",
-      "impact_level": "high",
-      "source_name": "CicloVivo",
-      "source_url": "https://ciclovivo.com.br/planeta/energia/carros-eletricos-superam-modelos-a-gasolina-em-12-paises-da-ue/",
-      "published_at": "2026-12-18",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://ciclovivo.com.br/wp-content/uploads/2023/12/recarga-veiculo-carro-eletrico-1024x683.jpg",
-      "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2023/12/recarga-veiculo-carro-eletrico-1024x683.jpg",
-      "image_alt": "Carros elétricos superam modelos a gasolina em 12 países da UE",
-      "retention_days": 30,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "Carros elétricos superam modelos a gasolina em 12 países da UE",
-          "subtitle": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a…",
-          "summary": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a bateria superaram os modelos a gasolina nos novos registros da União Europeia (UE) ao longo de um ano. Nos 12…"
-        },
-        "en": {
-          "title": "Electric cars outperform gasoline models in 12 EU countries",
-          "subtitle": "European drivers' preference for electric cars is changing the continent's automobile market. For the first time, vehicles powered exclusively by…",
-          "summary": "European drivers' preference for electric cars is changing the continent's automobile market. For the first time, exclusively battery-powered vehicles outperformed gasoline models in new European Union (EU) registrations over the course of a year. In the 12…"
-        },
-        "es": {
-          "title": "Los coches eléctricos superan a los de gasolina en 12 países de la UE",
-          "subtitle": "La preferencia de los conductores europeos por los coches eléctricos está cambiando el mercado automovilístico del continente. Por primera vez, vehículos propulsados exclusivamente por...",
-          "summary": "La preferencia de los conductores europeos por los coches eléctricos está cambiando el mercado automovilístico del continente. Por primera vez, los vehículos propulsados ​​exclusivamente por baterías superaron a los modelos de gasolina en nuevas matriculaciones en la Unión Europea (UE) en el transcurso de un año. En el 12…"
-        }
-      },
-      "slug": "carros-eletricos-superam-modelos-a-gasolina-em-12-paises-da-ue-0ae82e"
-    },
-    {
-      "id": "live-061464f50e7b",
-      "title": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips",
-      "subtitle": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools.…",
-      "summary": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools. Assistant Professor of Electrical and Computer Engineering Jason Eshraghian led a team of researchers that created…",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Curas & Medicina",
-      "impact_level": "high",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-world-energy-efficient-billion-parameter.html",
-      "published_at": "2026-12-18",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/intel-neuromorphic-chi.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/intel-neuromorphic-chi.jpg",
-      "image_alt": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips",
-      "retention_days": 30,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips",
-          "subtitle": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools.…",
-          "summary": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools. Assistant Professor of Electrical and Computer Engineering Jason Eshraghian led a team of researchers that created…"
-        },
-        "en": {
-          "title": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips",
-          "subtitle": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools.…",
-          "summary": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools. Assistant Professor of Electrical and Computer Engineering Jason Eshraghian led a team of researchers that created…"
-        },
-        "es": {
-          "title": "World's most energy-efficient billion-parameter LLM uses brain-inspired chips",
-          "subtitle": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools.…",
-          "summary": "As AI use becomes more widespread, engineers at the University of California, Santa Cruz, are searching for ways to reduce the energy consumption of these tools. Assistant Professor of Electrical and Computer Engineering Jason Eshraghian led a team of researchers that created…"
-        }
-      },
-      "slug": "world-s-most-energy-efficient-billion-parameter-llm-uses-brain-inspi-f50e7b"
-    },
-    {
-      "id": "live-37dfad62aef6",
-      "title": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature",
-      "subtitle": "Snap your fingers. That took about 7 milliseconds. Now, if you blink your eyes, another 150 milliseconds will pass. In a fifth of a millisecond, a new robot leg from…",
-      "summary": "Snap your fingers. That took about 7 milliseconds. Now, if you blink your eyes, another 150 milliseconds will pass. In a fifth of a millisecond, a new robot leg from roboticists at the Max Planck Institute for Intelligent Systems (MPI-IS) uses bioinspired circuitry to decide how…",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-faster-snap-robot-leg-reacts.html",
-      "published_at": "2026-12-18",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/faster-than-a-snap-rob.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/faster-than-a-snap-rob.jpg",
-      "image_alt": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature",
-      "retention_days": 30,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature",
-          "subtitle": "Snap your fingers. That took about 7 milliseconds. Now, if you blink your eyes, another 150 milliseconds will pass. In a fifth of a millisecond, a new robot leg from…",
-          "summary": "Snap your fingers. That took about 7 milliseconds. Now, if you blink your eyes, another 150 milliseconds will pass. In a fifth of a millisecond, a new robot leg from roboticists at the Max Planck Institute for Intelligent Systems (MPI-IS) uses bioinspired circuitry to decide how…"
-        },
-        "en": {
-          "title": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature",
-          "subtitle": "Snap your fingers. That took about 7 milliseconds. Now, if you blink your eyes, another 150 milliseconds will pass. In a fifth of a millisecond, a new robot leg from…",
-          "summary": "Snap your fingers. That took about 7 milliseconds. Now, if you blink your eyes, another 150 milliseconds will pass. In a fifth of a millisecond, a new robot leg from roboticists at the Max Planck Institute for Intelligent Systems (MPI-IS) uses bioinspired circuitry to decide how…"
-        },
-        "es": {
-          "title": "Faster than a snap: Robot leg reacts up to 1,000 times faster than nature",
-          "subtitle": "Snap your fingers. That took about 7 milliseconds. Now, if you blink your eyes, another 150 milliseconds will pass. In a fifth of a millisecond, a new robot leg from…",
-          "summary": "Snap your fingers. That took about 7 milliseconds. Now, if you blink your eyes, another 150 milliseconds will pass. In a fifth of a millisecond, a new robot leg from roboticists at the Max Planck Institute for Intelligent Systems (MPI-IS) uses bioinspired circuitry to decide how…"
-        }
-      },
-      "slug": "faster-than-a-snap-robot-leg-reacts-up-to-1-000-times-faster-than-na-62aef6"
-    },
-    {
-      "id": "live-872f20d3ed44",
-      "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
-      "subtitle": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the…",
-      "summary": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the tough-yet-flexible material enables the robot to swim faster and more efficiently than other swimming machines that have…",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Curas & Medicina",
-      "impact_level": "high",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-tough-hydrogels-soft-robotic-fish.html",
-      "published_at": "2026-12-18",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/tough-hydrogels-help-s.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/tough-hydrogels-help-s.jpg",
-      "image_alt": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
-      "retention_days": 30,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
-          "subtitle": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the…",
-          "summary": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the tough-yet-flexible material enables the robot to swim faster and more efficiently than other swimming machines that have…"
-        },
-        "en": {
-          "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
-          "subtitle": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the…",
-          "summary": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the tough-yet-flexible material enables the robot to swim faster and more efficiently than other swimming machines that have…"
-        },
-        "es": {
-          "title": "Tough hydrogels help soft robotic fish swim faster, more efficiently",
-          "subtitle": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the…",
-          "summary": "Jaws had sharp teeth. Flipper had a big brain. Now, a soft robotic fish has skin made of stiff-core patterned hydrogel. It may not sound as iconic, but the tough-yet-flexible material enables the robot to swim faster and more efficiently than other swimming machines that have…"
-        }
-      },
-      "slug": "tough-hydrogels-help-soft-robotic-fish-swim-faster-more-efficiently-d3ed44"
-    },
-    {
-      "id": "live-36b2ca66343c",
-      "title": "AI recreates 500 million years of color vision evolution to inspire new cameras",
-      "subtitle": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an…",
-      "summary": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an international research team has developed a new way to investigate how animals adapted their vision—and to design a…",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-ai-recreates-million-years-vision.html",
-      "published_at": "2026-12-18",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-recreates-500-milli.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/ai-recreates-500-milli.jpg",
-      "image_alt": "AI recreates 500 million years of color vision evolution to inspire new cameras",
-      "retention_days": 30,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "AI recreates 500 million years of color vision evolution to inspire new cameras",
-          "subtitle": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an…",
-          "summary": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an international research team has developed a new way to investigate how animals adapted their vision—and to design a…"
-        },
-        "en": {
-          "title": "AI recreates 500 million years of color vision evolution to inspire new cameras",
-          "subtitle": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an…",
-          "summary": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an international research team has developed a new way to investigate how animals adapted their vision—and to design a…"
-        },
-        "es": {
-          "title": "AI recreates 500 million years of color vision evolution to inspire new cameras",
-          "subtitle": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an…",
-          "summary": "What if the best camera for artificial intelligence does not see the world as humans do? By revisiting more than 500 million years of color vision evolution, an international research team has developed a new way to investigate how animals adapted their vision—and to design a…"
-        }
-      },
-      "slug": "ai-recreates-500-million-years-of-color-vision-evolution-to-inspire-66343c"
-    },
-    {
-      "id": "live-c558cdabd302",
-      "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
-      "subtitle": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the…",
-      "summary": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the typeface on a car's display can affect how quickly and accurately drivers process",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Curas & Medicina",
-      "impact_level": "high",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-typeface-choice-affects-quickly-accurately.html",
-      "published_at": "2026-12-18",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/vehicles-dashboard.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/vehicles-dashboard.jpg",
-      "image_alt": "Typeface choice affects how quickly, accurately drivers read in-car screens",
-      "retention_days": 30,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
-          "subtitle": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the…",
-          "summary": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the typeface on a car's display can affect how quickly and accurately drivers process"
-        },
-        "en": {
-          "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
-          "subtitle": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the…",
-          "summary": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the typeface on a car's display can affect how quickly and accurately drivers process"
-        },
-        "es": {
-          "title": "Typeface choice affects how quickly, accurately drivers read in-car screens",
-          "subtitle": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the…",
-          "summary": "A brief glance at a vehicle's dashboard display can take a driver's attention away from the road. Researchers at the University of Central Florida have found that the typeface on a car's display can affect how quickly and accurately drivers process"
-        }
-      },
-      "slug": "typeface-choice-affects-how-quickly-accurately-drivers-read-in-car-s-abd302"
     },
     {
       "id": "live-e4b4abb5f946",
@@ -476,82 +359,43 @@
       "slug": "fiocruz-e-censipam-regional-manaus-discutem-parceria-no-fornecimento-b5f946"
     },
     {
-      "id": "live-25d60b18317a",
-      "title": "Pix terá proteção contra golpes e devolução de dinheiro facilitada em 2027",
-      "subtitle": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação…",
-      "summary": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação de dinheiro enviado por engano e outra para detectar possíveis fraudes antes mesmo de o dinheiro sair da…",
+      "id": "live-8ebc6f0ae82e",
+      "title": "Carros elétricos superam modelos a gasolina em 12 países da UE",
+      "subtitle": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a…",
+      "summary": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a bateria superaram os modelos a gasolina nos novos registros da União Europeia (UE) ao longo de um ano. Nos 12…",
       "region": "Brasil",
       "continent": "América do Sul",
       "country": "Nacional",
-      "category": "Política & Cidadania",
-      "impact_level": "standard",
-      "source_name": "Só Notícia Boa",
-      "source_url": "https://www.sonoticiaboa.com.br/2026/12/18/pix-2027-protecao-golpes-devolucao-dinheiro",
+      "category": "Energia Limpa",
+      "impact_level": "high",
+      "source_name": "CicloVivo",
+      "source_url": "https://ciclovivo.com.br/planeta/energia/carros-eletricos-superam-modelos-a-gasolina-em-12-paises-da-ue/",
       "published_at": "2026-12-18",
       "read_time_min": 6,
       "verified": 1,
-      "image_url": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-18T084304.299.jpg",
-      "image_fallback": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-18T084304.299.jpg",
-      "image_alt": "Pix terá proteção contra golpes e devolução de dinheiro facilitada em 2027",
-      "retention_days": 3,
+      "image_url": "https://ciclovivo.com.br/wp-content/uploads/2023/12/recarga-veiculo-carro-eletrico-1024x683.jpg",
+      "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2023/12/recarga-veiculo-carro-eletrico-1024x683.jpg",
+      "image_alt": "Carros elétricos superam modelos a gasolina em 12 países da UE",
+      "retention_days": 30,
       "age_days": 3,
       "translations": {
         "pt": {
-          "title": "Pix terá proteção contra golpes e devolução de dinheiro facilitada em 2027",
-          "subtitle": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação…",
-          "summary": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação de dinheiro enviado por engano e outra para detectar possíveis fraudes antes mesmo de o dinheiro sair da…"
+          "title": "Carros elétricos superam modelos a gasolina em 12 países da UE",
+          "subtitle": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a…",
+          "summary": "A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a bateria superaram os modelos a gasolina nos novos registros da União Europeia (UE) ao longo de um ano. Nos 12…"
         },
         "en": {
-          "title": "Pix will have protection against scams and easy money returns in 2027",
-          "subtitle": "Good news about Pix for 2027: the Central Bank is preparing two new features that will help protect Brazilians’ pockets: a tool to facilitate recovery…",
-          "summary": "Good news about Pix for 2027: the Central Bank is preparing two new features that will help protect Brazilians' pockets: a tool to facilitate the recovery of money sent by mistake and another to detect possible fraud before the money even leaves the…"
+          "title": "Electric cars outperform gasoline models in 12 EU countries",
+          "subtitle": "European drivers' preference for electric cars is changing the continent's automobile market. For the first time, vehicles powered exclusively by…",
+          "summary": "European drivers' preference for electric cars is changing the continent's automobile market. For the first time, exclusively battery-powered vehicles outperformed gasoline models in new European Union (EU) registrations over the course of a year. In the 12…"
         },
         "es": {
-          "title": "Pix tendrá protección contra estafas y devolución de dinero fácil en 2027",
-          "subtitle": "Buenas noticias sobre Pix para 2027: el Banco Central está preparando dos nuevas funciones que ayudarán a proteger los bolsillos de los brasileños: una herramienta para facilitar la recuperación...",
-          "summary": "Buenas noticias sobre Pix para 2027: el Banco Central prepara dos nuevas funciones que ayudarán a proteger el bolsillo de los brasileños: una herramienta para facilitar la recuperación del dinero enviado por error y otra para detectar posibles fraudes antes de que el dinero salga del…"
+          "title": "Los coches eléctricos superan a los de gasolina en 12 países de la UE",
+          "subtitle": "La preferencia de los conductores europeos por los coches eléctricos está cambiando el mercado automovilístico del continente. Por primera vez, vehículos propulsados exclusivamente por...",
+          "summary": "La preferencia de los conductores europeos por los coches eléctricos está cambiando el mercado automovilístico del continente. Por primera vez, los vehículos propulsados ​​exclusivamente por baterías superaron a los modelos de gasolina en nuevas matriculaciones en la Unión Europea (UE) en el transcurso de un año. En el 12…"
         }
       },
-      "slug": "pix-tera-protecao-contra-golpes-e-devolucao-de-dinheiro-facilitada-e-18317a"
-    },
-    {
-      "id": "live-4b377cd690f2",
-      "title": "Japan favored by AI models when tested on thousands of open-ended cultural questions, study finds",
-      "subtitle": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study…",
-      "summary": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study shows. The paper, \"Why are all LLMs Obsessed with Japanese Culture? On the Hidden Cultural and Regional…",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "standard",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-japan-favored-ai-thousands-cultural.html",
-      "published_at": "2026-12-18",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2021/japans-park.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2021/japans-park.jpg",
-      "image_alt": "Japan favored by AI models when tested on thousands of open-ended cultural questions, study finds",
-      "retention_days": 3,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "Japan favored by AI models when tested on thousands of open-ended cultural questions, study finds",
-          "subtitle": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study…",
-          "summary": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study shows. The paper, \"Why are all LLMs Obsessed with Japanese Culture? On the Hidden Cultural and Regional…"
-        },
-        "en": {
-          "title": "Japan favored by AI models when tested on thousands of open-ended cultural questions, study finds",
-          "subtitle": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study…",
-          "summary": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study shows. The paper, \"Why are all LLMs Obsessed with Japanese Culture? On the Hidden Cultural and Regional…"
-        },
-        "es": {
-          "title": "Japan favored by AI models when tested on thousands of open-ended cultural questions, study finds",
-          "subtitle": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study…",
-          "summary": "AI models do not select cultural references evenly from around the world, favoring instead a small number of countries including Japan and the United States, a new study shows. The paper, \"Why are all LLMs Obsessed with Japanese Culture? On the Hidden Cultural and Regional…"
-        }
-      },
-      "slug": "japan-favored-by-ai-models-when-tested-on-thousands-of-open-ended-cu-d690f2"
+      "slug": "carros-eletricos-superam-modelos-a-gasolina-em-12-paises-da-ue-0ae82e"
     },
     {
       "id": "live-8c4d7c0cb044",
@@ -591,6 +435,45 @@
         }
       },
       "slug": "fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044"
+    },
+    {
+      "id": "live-25d60b18317a",
+      "title": "Pix terá proteção contra golpes e devolução de dinheiro facilitada em 2027",
+      "subtitle": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação…",
+      "summary": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação de dinheiro enviado por engano e outra para detectar possíveis fraudes antes mesmo de o dinheiro sair da…",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Política & Cidadania",
+      "impact_level": "standard",
+      "source_name": "Só Notícia Boa",
+      "source_url": "https://www.sonoticiaboa.com.br/2026/12/18/pix-2027-protecao-golpes-devolucao-dinheiro",
+      "published_at": "2026-12-18",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-18T084304.299.jpg",
+      "image_fallback": "https://d281e75zdqqlon.cloudfront.net/wp-content/uploads/2026/12/Design-sem-nome-2026-12-18T084304.299.jpg",
+      "image_alt": "Pix terá proteção contra golpes e devolução de dinheiro facilitada em 2027",
+      "retention_days": 3,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "Pix terá proteção contra golpes e devolução de dinheiro facilitada em 2027",
+          "subtitle": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação…",
+          "summary": "Notícia boa sobre o Pix para 2027: o Banco Central prepara duas novidades que vão ajudar a proteger o bolso dos brasileiros: uma ferramenta para facilitar a recuperação de dinheiro enviado por engano e outra para detectar possíveis fraudes antes mesmo de o dinheiro sair da…"
+        },
+        "en": {
+          "title": "Pix will have protection against scams and easy money returns in 2027",
+          "subtitle": "Good news about Pix for 2027: the Central Bank is preparing two new features that will help protect Brazilians’ pockets: a tool to facilitate recovery…",
+          "summary": "Good news about Pix for 2027: the Central Bank is preparing two new features that will help protect Brazilians' pockets: a tool to facilitate the recovery of money sent by mistake and another to detect possible fraud before the money even leaves the…"
+        },
+        "es": {
+          "title": "Pix tendrá protección contra estafas y devolución de dinero fácil en 2027",
+          "subtitle": "Buenas noticias sobre Pix para 2027: el Banco Central está preparando dos nuevas funciones que ayudarán a proteger los bolsillos de los brasileños: una herramienta para facilitar la recuperación...",
+          "summary": "Buenas noticias sobre Pix para 2027: el Banco Central prepara dos nuevas funciones que ayudarán a proteger el bolsillo de los brasileños: una herramienta para facilitar la recuperación del dinero enviado por error y otra para detectar posibles fraudes antes de que el dinero salga del…"
+        }
+      },
+      "slug": "pix-tera-protecao-contra-golpes-e-devolucao-de-dinheiro-facilitada-e-18317a"
     },
     {
       "id": "live-5024def99ecf",
@@ -864,45 +747,6 @@
         }
       },
       "slug": "descoberta-na-etiopia-revela-que-ancestrais-humanos-comiam-elefantes-573a3c"
-    },
-    {
-      "id": "live-315fb775dc30",
-      "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-      "subtitle": "A new technique developed by MIT researchers could help engineers use artificial intelligence to streamline the design and innovation of analog integrated circuits,…",
-      "summary": "A new technique developed by MIT researchers could help engineers use artificial intelligence to streamline the design and innovation of analog integrated circuits, semiconductor chips that perform vital functions like communication and power management in electronic devices. In…",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "MIT News",
-      "source_url": "https://news.mit.edu/2026/ai-driven-technique-could-help-engineers-design-analog-chips-faster-and-less-expensive-1123",
-      "published_at": "2026-11-23",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-AnalogOptimize-01-Press.jpg?itok=826Fvg7c",
-      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202611/MIT-AnalogOptimize-01-Press.jpg?itok=826Fvg7c",
-      "image_alt": "AI-driven technique could help engineers design analog chips faster and with less expense",
-      "retention_days": 30,
-      "age_days": 28,
-      "translations": {
-        "pt": {
-          "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-          "subtitle": "A new technique developed by MIT researchers could help engineers use artificial intelligence to streamline the design and innovation of analog integrated circuits,…",
-          "summary": "A new technique developed by MIT researchers could help engineers use artificial intelligence to streamline the design and innovation of analog integrated circuits, semiconductor chips that perform vital functions like communication and power management in electronic devices. In…"
-        },
-        "en": {
-          "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-          "subtitle": "A new technique developed by MIT researchers could help engineers use artificial intelligence to streamline the design and innovation of analog integrated circuits,…",
-          "summary": "A new technique developed by MIT researchers could help engineers use artificial intelligence to streamline the design and innovation of analog integrated circuits, semiconductor chips that perform vital functions like communication and power management in electronic devices. In…"
-        },
-        "es": {
-          "title": "AI-driven technique could help engineers design analog chips faster and with less expense",
-          "subtitle": "A new technique developed by MIT researchers could help engineers use artificial intelligence to streamline the design and innovation of analog integrated circuits,…",
-          "summary": "A new technique developed by MIT researchers could help engineers use artificial intelligence to streamline the design and innovation of analog integrated circuits, semiconductor chips that perform vital functions like communication and power management in electronic devices. In…"
-        }
-      },
-      "slug": "ai-driven-technique-could-help-engineers-design-analog-chips-faster-75dc30"
     }
   ]
 }

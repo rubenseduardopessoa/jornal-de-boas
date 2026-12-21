@@ -26,7 +26,7 @@ from typing import Any
 import duckdb
 
 from live_fetcher import fetch_live_articles, infer_region
-from translator import translate_articles_batch
+from translator import is_valid_bundle, translate_article_bundle, translate_articles_batch
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATA_DIR = BASE_DIR / "data"
@@ -74,7 +74,7 @@ HARD_BLOCK_TERMS = {
     "mega da virada", "mega-sena", "loteria", "sorteio da mega", "tapete vermelho",
     "estreia nos cinemas", "clássico com ", "turnê", "turne ", "palco do", "casamento de ",
     "namorado", "namorada", "ex-bbb", "influenciador", "influenciadora", "sabrina sato",
-    "pabllo vittar", "ney matogrosso", "barbra streisand",
+    "pabllo vittar", "ney matogrosso", "barbra streisand", "megashow", "xuxa",
     # EN — violence, crime, tragic health warnings, scandals, celebrity/showbiz
     "shooting", "murder", "killed in", "massacre", "homicide", "suicide",
     "terror attack", "deadly crash", "fatal crash", "stabbing", "gunman",
@@ -262,7 +262,9 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
         for art in live_items:
             if art["id"] in existing_meta and existing_meta[art["id"]][0] not in (None, "", "{}"):
                 try:
-                    art["translations"] = json.loads(existing_meta[art["id"]][0])
+                    cached = json.loads(existing_meta[art["id"]][0])
+                    if is_valid_bundle(cached):
+                        art["translations"] = cached
                 except Exception:
                     art["translations"] = None
 
@@ -273,7 +275,10 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
         upserted = 0
         for art in live_items:
             translations = art.get("translations") or {}
-            pt_ver = translations.get("pt") or {}
+            # Só salva/publica se tiver tradução PT validada (nunca mistura inglês na capa em português!)
+            if not is_valid_bundle(translations):
+                continue
+            pt_ver = translations["pt"]
             prev_first_seen = existing_meta.get(art["id"], (None, ""))[1]
             first_seen = prev_first_seen if prev_first_seen else today_iso
             cur = conn.execute(
@@ -302,6 +307,30 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
                 ),
             )
             upserted += cur.rowcount
+
+        # Revalida traduções já salvas no SQLite: retraduz qualquer item cujo PT ainda esteja em inglês
+        for row_id, r_title, r_sub, r_sum, r_tjson in conn.execute(
+            "SELECT id, title, subtitle, summary, translations_json FROM articles"
+        ).fetchall():
+            try:
+                tr = json.loads(r_tjson or "{}")
+            except Exception:
+                tr = {}
+            if not is_valid_bundle(tr):
+                en = tr.get("en") or {}
+                src_t = en.get("title") or r_title
+                src_sub = en.get("subtitle") or r_sub
+                src_sum = en.get("summary") or r_sum
+                fixed = translate_article_bundle(src_t, src_sub, src_sum)
+                if is_valid_bundle(fixed):
+                    pt_v = fixed["pt"]
+                    conn.execute(
+                        "UPDATE articles SET title = ?, subtitle = ?, summary = ?, image_alt = ?, translations_json = ? WHERE id = ?",
+                        (pt_v["title"], pt_v["subtitle"], pt_v["summary"], pt_v["title"], json.dumps(fixed, ensure_ascii=False), row_id),
+                    )
+                else:
+                    # Nunca deixa notícia sem tradução PT misturada na capa
+                    conn.execute("DELETE FROM articles WHERE id = ?", (row_id,))
 
         # Reavalia também notícias já salvas no SQLite caso a política editorial fique mais rígida
         for row_id, r_title, r_sub, r_sum, r_src in conn.execute(
