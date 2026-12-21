@@ -518,6 +518,13 @@
       color: var(--bg);
     }
 
+    .nav-module-group {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      flex-shrink: 0;
+    }
+
     .nav-module-link {
       padding: 7px 13px;
       border-radius: 999px;
@@ -1290,17 +1297,60 @@
       color: var(--ink-2);
     }
 
-    @media (max-width: 1024px) {
+    @media (max-width: 1120px) {
+      .masthead-inner {
+        height: auto;
+        flex-wrap: wrap;
+        padding: 10px 0 12px;
+        gap: 10px;
+      }
+      .brand { order: 1; }
+      .masthead-actions { order: 2; margin-left: auto; }
+      .nav-module-group {
+        order: 3;
+        width: 100%;
+        overflow-x: auto;
+        scrollbar-width: none;
+        padding-bottom: 2px;
+      }
+      .nav-module-group::-webkit-scrollbar { display: none; }
+      .nav-regions {
+        order: 4;
+        display: flex;
+        width: 100%;
+        padding-top: 6px;
+        border-top: 1px solid var(--border);
+      }
       .hero-grid { grid-template-columns: 1fr; }
-      .photo-feature { min-height: 400px; }
+      .photo-feature { min-height: 360px; max-height: 440px; }
       .hero-side-stack { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
-      .nav-regions { display: none; }
     }
 
     @media (max-width: 680px) {
-      .hero-side-stack { grid-template-columns: 1fr; }
+      html, body { overflow-x: clip; max-width: 100%; }
+      .container { padding: 0 14px; }
+      .brand-orb { width: 42px; height: 42px; border-radius: 12px; }
+      .brand-orb svg { width: 40px; height: 40px; }
+      .brand-name { font-size: 1.32rem; }
+      .brand-date { font-size: 0.68rem; }
+      .lang-btn { padding: 4px 7px; font-size: 0.7rem; }
+      .icon-btn { width: 34px; height: 34px; }
       .search-wrap { display: none; }
-      .photo-feature { min-height: 360px; }
+      .nav-module-link { padding: 6px 11px; font-size: 0.78rem; }
+      .nav-btn { padding: 6px 11px; font-size: 0.8rem; }
+      .editorial-ribbon { padding: 14px 16px; gap: 12px; }
+      .hero-side-stack { grid-template-columns: 1fr; }
+      .photo-feature { min-height: 320px; max-height: 380px; border-radius: 18px; }
+      .hero-side-stack .photo-feature { min-height: 220px; }
+      .hero-headline { font-size: 1.45rem; }
+      .magazine-grid { grid-template-columns: 1fr; gap: 16px; }
+      .story-card.is-compact-photo { flex-direction: column; padding: 0; gap: 0; }
+      .story-card.is-compact-photo .card-media { width: 100%; height: 170px; max-height: 170px; border-radius: 0; margin-top: 0; }
+      .story-card.is-compact-photo .card-body { padding: 16px; }
+      .picks-section { padding: 20px 16px; border-radius: 18px; }
+      .footer-links { justify-content: flex-start; }
+      .reader-sheet { border-radius: 18px; max-height: 92vh; }
+      .reader-tools { padding: 8px 10px; }
     }
   </style>
 </head>
@@ -1373,7 +1423,7 @@
 
       <nav class="nav-regions" id="regionNav" aria-label="Seções por região"></nav>
 
-      <div style="display:flex;align-items:center;gap:6px;flex-shrink:0;">
+      <div class="nav-module-group">
         <a class="nav-module-link" href="./entretenimento.html">Entretenimento</a>
         <a class="nav-module-link" href="./concursos.html">Concursos</a>
         <a class="nav-module-link" href="./promocoes.html">Promoções</a>

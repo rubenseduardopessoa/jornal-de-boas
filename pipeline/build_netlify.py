@@ -114,6 +114,17 @@ a{color:var(--accent)}
 .form-status.err{display:block;background:rgba(220,38,38,.1);color:#991b1b;border:1px solid rgba(220,38,38,.25)}
 footer{max-width:960px;margin:0 auto;padding:0 24px 40px;color:var(--ink-3);font-size:.82rem;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center}
 footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;cursor:pointer;text-decoration:underline}
+@media(max-width:680px){
+  html,body{overflow-x:clip;max-width:100%}
+  .nav{padding:12px 14px;flex-wrap:wrap;gap:10px}
+  .brand{font-size:1.25rem}
+  main{margin:20px auto 40px;padding:0 14px}
+  .card{padding:20px 18px;border-radius:16px}
+  .tools-bar{padding:10px 12px}
+  .conc-filters,.mod-filters{grid-template-columns:1fr!important;padding:14px}
+  .conc-grid,.mod-grid,.promo-grid,.rel-grid{grid-template-columns:1fr!important}
+  .nl-box{padding:20px 16px;border-radius:16px}
+}
 """
 
 
@@ -1355,7 +1366,7 @@ def main() -> None:
     (ROOT / "index.html").write_text(index_html, encoding="utf-8")
     (PACK / "index.html").write_text(index_html, encoding="utf-8")
 
-    for name in ("config.js", "site.js"):
+    for name in ("config.js", "site.js", "jdb2026organicgrowthindexnowkey88.txt"):
         if (ROOT / name).exists():
             shutil.copy2(ROOT / name, PACK / name)
 
