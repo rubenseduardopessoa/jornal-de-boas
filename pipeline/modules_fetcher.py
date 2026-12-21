@@ -35,6 +35,15 @@ DATA_DIR = BASE_DIR / "data"
 SQLITE_PATH = DATA_DIR / "de_boas.sqlite"
 ENTERTAINMENT_JSON = DATA_DIR / "entertainment.json"
 CONCURSOS_JSON = DATA_DIR / "concursos.json"
+PROMOCOES_JSON = DATA_DIR / "promocoes.json"
+
+PROMOCOES_FEEDS = [
+    {"name": "Melhores Destinos", "url": "https://www.melhoresdestinos.com.br/feed", "default_cat": "Passagens Aéreas"},
+    {"name": "Passageiro de Primeira", "url": "https://passageirodeprimeira.com/feed/", "default_cat": "Milhas & Pontos"},
+    {"name": "Melhores Cartões", "url": "https://www.melhorescartoes.com.br/feed", "default_cat": "Descontos, Cashback & Vouchers"},
+    {"name": "Império das Milhas", "url": "https://imperiodasmilhas.com/feed/", "default_cat": "Milhas & Pontos"},
+    {"name": "Mestre das Milhas", "url": "https://mestredasmilhas.com/feed/", "default_cat": "Milhas & Pontos"},
+]
 
 ENTERTAINMENT_FEEDS = [
     {"name": "Revista Concerto", "url": "https://www.concerto.com.br/rss.xml", "default_cat": "Orquestra & Clássica"},
@@ -182,6 +191,53 @@ def detect_banca(text: str) -> tuple[int, str]:
     return 0, ""
 
 
+def detect_career_area(text: str) -> str:
+    low = text.lower()
+    if any(k in low for k in ("juiz", "magistratura", "promotor", "ministério público", "mp-", "mp/", "defensor", "procurador", "agu", "pge", "pgm", "delegado", "oab", "cartório", "jurídic", "advogado público")):
+        return "Carreiras Jurídicas"
+    if any(k in low for k in ("receita federal", "sefaz", "auditor fiscal", "auditor-fiscal", "fiscal", "tcu", "tce", "cgu", "iss ", "tributári", "controle externo", "fazenda")):
+        return "Carreira Fiscal & Controle"
+    if any(k in low for k in ("polícia", "policia", "pm-", "pm/", "pc-", "pc/", "pf ", "prf", "bombeiro", "policial", "penal", "guarda municipal", "perito criminal", "escrivão", "agente de polícia", "abin")):
+        return "Carreira Policial"
+    if any(k in low for k in ("médico", "medico", "enferm", "saúde", "saude", "ebserh", "fiocruz", "professor", "docente", "educação", "educacao", "universidade", "instituto federal", "hospital")):
+        return "Saúde & Educação"
+    if any(k in low for k in ("tecnologia", "ti ", "dados", "desenvolvedor", "engenheiro", "engenharia", "petrobras", "anpd", "serpro", "dataprev", "sistemas")):
+        return "Tecnologia & Engenharia"
+    return "Administrativa & Tribunais"
+
+
+def detect_education_levels(text: str) -> str:
+    low = text.lower()
+    tags: list[str] = []
+    if any(k in low for k in ("nível médio", "nivel medio", "ensino médio", "ensino medio", "técnico judiciário", "técnico administrativo", "assistente administrativo", "níveis médio")):
+        tags.append("Nível Médio")
+    if any(k in low for k in ("nível superior", "nivel superior", "ensino superior", "graduação", "analista", "auditor", "delegado", "juiz", "promotor", "procurador", "médico", "engenheiro", "professor")):
+        tags.append("Nível Superior")
+    if any(k in low for k in ("qualquer área", "qualquer area", "qualquer formação", "qualquer formacao", "todas as áreas", "todas as formações", "formação em qualquer", "receita federal", "polícia federal", "prf", "cnu", "inss", "banco do brasil", "caixa")):
+        tags.append("Todas as Formações")
+    if not tags:
+        tags.append("Nível Superior")
+    return ",".join(tags)
+
+
+def detect_promo_category(text: str, default_cat: str) -> str:
+    low = text.lower()
+    if any(k in low for k in ("milhas", "pontos", "livelo", "esfera", "smiles", "latam pass", "azul fidelidade", "tudoazul", "transferência bonificada", "bônus de até", "bonus de ate", "clube ")):
+        return "Milhas & Pontos"
+    if any(k in low for k in ("passagem", "passagens", "voo", "voos", "aérea", "aerea", "voando", "ida e volta", "bilhete", "companhia aérea")):
+        return "Passagens Aéreas"
+    if any(k in low for k in ("pacote", "pacotes", "hotel", "hotéis", "hoteis", "resort", "diária", "diarias", "hospedagem", "all inclusive", "cruzeiro")):
+        return "Pacotes & Hotéis"
+    if any(k in low for k in ("cashback", "cupom", "voucher", "desconto", "off", "cartão", "cartao", "anuidade grátis", "anuidade gratis", "oferta", "promoção", "promocao")):
+        return "Descontos, Cashback & Vouchers"
+    return default_cat
+
+
+def detect_promo_deadline(text: str) -> int:
+    low = text.lower()
+    return 1 if any(k in low for k in ("só hoje", "so hoje", "último dia", "ultimo dia", "últimos dias", "ultimos dias", "até hoje", "ate hoje", "até o dia", "ate o dia", "tempo limitado", "corre", "expira", "bônus", "cupom", "voucher")) else 0
+
+
 def init_module_tables(sqlite_path: Path = SQLITE_PATH) -> None:
     sqlite_path.parent.mkdir(parents=True, exist_ok=True)
     conn = sqlite3.connect(sqlite_path)
@@ -214,6 +270,31 @@ def init_module_tables(sqlite_path: Path = SQLITE_PATH) -> None:
                 status TEXT NOT NULL,
                 banca_definida INTEGER NOT NULL DEFAULT 0,
                 banca_nome TEXT NOT NULL DEFAULT '',
+                career_area TEXT NOT NULL DEFAULT 'Administrativa & Tribunais',
+                education_level TEXT NOT NULL DEFAULT 'Nível Superior',
+                source_name TEXT NOT NULL,
+                source_url TEXT NOT NULL,
+                image_url TEXT NOT NULL,
+                published_at TEXT NOT NULL,
+                ingested_at TEXT NOT NULL
+            )
+            """
+        )
+        # Migração segura de colunas novas em public_exams
+        exam_cols = {r[1] for r in conn.execute("PRAGMA table_info(public_exams)").fetchall()}
+        if "career_area" not in exam_cols:
+            conn.execute("ALTER TABLE public_exams ADD COLUMN career_area TEXT NOT NULL DEFAULT 'Administrativa & Tribunais'")
+        if "education_level" not in exam_cols:
+            conn.execute("ALTER TABLE public_exams ADD COLUMN education_level TEXT NOT NULL DEFAULT 'Nível Superior'")
+
+        conn.execute(
+            """
+            CREATE TABLE IF NOT EXISTS promotions (
+                id TEXT PRIMARY KEY,
+                title TEXT NOT NULL,
+                subtitle TEXT NOT NULL,
+                category TEXT NOT NULL,
+                has_deadline INTEGER NOT NULL DEFAULT 0,
                 source_name TEXT NOT NULL,
                 source_url TEXT NOT NULL,
                 image_url TEXT NOT NULL,
@@ -341,24 +422,87 @@ def collect_concursos(conn: sqlite3.Connection) -> int:
             salary_band = classify_salary_band(salary_max)
             status = detect_exam_status(full_text)
             banca_def, banca_nome = detect_banca(full_text)
+            career_area = detect_career_area(full_text)
+            education_level = detect_education_levels(full_text)
             exam_id = "conc-" + hashlib.sha1(link.encode("utf-8")).hexdigest()[:12]
 
             cur = conn.execute(
                 """
                 INSERT OR REPLACE INTO public_exams (
                     id, title, subtitle, state, salary_max, salary_band, status,
-                    banca_definida, banca_nome, source_name, source_url,
-                    image_url, published_at, ingested_at
-                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                    banca_definida, banca_nome, career_area, education_level,
+                    source_name, source_url, image_url, published_at, ingested_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
                 """,
                 (
                     exam_id, title, subtitle, state, salary_max, salary_band, status,
-                    banca_def, banca_nome, feed["name"], link, image_url, published_at, now_iso,
+                    banca_def, banca_nome, career_area, education_level,
+                    feed["name"], link, image_url, published_at, now_iso,
                 ),
             )
             upserted += cur.rowcount
             count += 1
         print(f"[Concursos] {feed['name']}: {count} concursos coletados")
+    return upserted
+
+
+def collect_promotions(conn: sqlite3.Connection) -> int:
+    now_iso = datetime.now().isoformat(timespec="seconds")
+    upserted = 0
+    for feed in PROMOCOES_FEEDS:
+        items = _parse_feed_items(feed["url"])
+        count = 0
+        for item in items[:15]:
+            title_el = item.find("title")
+            link_el = item.find("link")
+            desc_el = item.find("description")
+            pub_el = item.find("pubDate")
+            title = _strip_html(title_el.text if title_el is not None and title_el.text else "")
+            link = (link_el.text or (link_el.attrib.get("href") if link_el is not None else "") or "").strip() if link_el is not None else ""
+            if not title or len(title) < 16 or not link.startswith("http"):
+                continue
+            raw_desc = desc_el.text if desc_el is not None and desc_el.text else ""
+            for ch in item:
+                if ch.tag.lower().endswith("encoded") and ch.text:
+                    raw_desc = ch.text + " " + raw_desc
+                    break
+            clean = _strip_html(raw_desc) or title
+            low = f"{title} {clean}".lower()
+            if any(bad in low for bad in ENT_BLOCKED):
+                continue
+
+            # Exige sinal real de promoção, desconto, milhas, passagem, pacote, bônus ou voucher
+            promo_hits = (
+                "promoção", "promocao", "desconto", "off", "milhas", "pontos", "bônus", "bonus",
+                "passagem", "passagens", "voo", "voos", "pacote", "hotel", "hotéis", "resort",
+                "cashback", "cupom", "voucher", "grátis", "gratis", "barato", "baratas",
+                "livelo", "esfera", "smiles", "latam", "azul", "cartão", "cartao", "oferta",
+                "a partir de r$", "por r$",
+            )
+            if not any(k in low for k in promo_hits):
+                continue
+
+            subtitle = clean[:190].rsplit(" ", 1)[0] + ("…" if len(clean) > 190 else "")
+            image_url = _extract_image_from_xml(item, raw_desc) or ""
+            if not _is_valid_photo_url(image_url):
+                image_url = ""
+            published_at = _parse_date(pub_el.text if pub_el is not None else None)
+            category = detect_promo_category(f"{title} {subtitle}", feed["default_cat"])
+            has_deadline = detect_promo_deadline(f"{title} {subtitle}")
+            promo_id = "promo-" + hashlib.sha1(link.encode("utf-8")).hexdigest()[:12]
+
+            cur = conn.execute(
+                """
+                INSERT OR REPLACE INTO promotions (
+                    id, title, subtitle, category, has_deadline, source_name,
+                    source_url, image_url, published_at, ingested_at
+                ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                (promo_id, title, subtitle, category, has_deadline, feed["name"], link, image_url, published_at, now_iso),
+            )
+            upserted += cur.rowcount
+            count += 1
+        print(f"[Promoções] {feed['name']}: {count} promoções confiáveis")
     return upserted
 
 
@@ -394,8 +538,8 @@ def export_modules_via_duckdb(sqlite_path: Path = SQLITE_PATH) -> tuple[dict[str
         conc_rows = con.execute(
             f"""
             SELECT id, title, subtitle, state, salary_max, salary_band, status,
-                   banca_definida, banca_nome, source_name, source_url,
-                   image_url, published_at,
+                   banca_definida, banca_nome, career_area, education_level,
+                   source_name, source_url, image_url, published_at,
                    GREATEST(DATE_DIFF('day', CAST(published_at AS DATE), CAST('{today_str}' AS DATE)), 0) AS age_days
             FROM mod_db.public_exams
             WHERE DATE_DIFF('day', CAST(published_at AS DATE), CAST('{today_str}' AS DATE)) <= 30
@@ -408,8 +552,8 @@ def export_modules_via_duckdb(sqlite_path: Path = SQLITE_PATH) -> tuple[dict[str
         ).fetchall()
         conc_cols = [
             "id", "title", "subtitle", "state", "salary_max", "salary_band", "status",
-            "banca_definida", "banca_nome", "source_name", "source_url",
-            "image_url", "published_at", "age_days",
+            "banca_definida", "banca_nome", "career_area", "education_level",
+            "source_name", "source_url", "image_url", "published_at", "age_days",
         ]
         conc_payload = {
             "generated_at": datetime.now().isoformat(timespec="seconds"),
@@ -417,9 +561,31 @@ def export_modules_via_duckdb(sqlite_path: Path = SQLITE_PATH) -> tuple[dict[str
             "items": [dict(zip(conc_cols, r)) for r in conc_rows],
         }
 
+        promo_rows = con.execute(
+            f"""
+            SELECT id, title, subtitle, category, has_deadline, source_name,
+                   source_url, image_url, published_at,
+                   GREATEST(DATE_DIFF('day', CAST(published_at AS DATE), CAST('{today_str}' AS DATE)), 0) AS age_days
+            FROM mod_db.promotions
+            WHERE DATE_DIFF('day', CAST(published_at AS DATE), CAST('{today_str}' AS DATE)) <= 7
+            ORDER BY age_days ASC, has_deadline DESC, ingested_at DESC
+            LIMIT 80
+            """
+        ).fetchall()
+        promo_cols = [
+            "id", "title", "subtitle", "category", "has_deadline", "source_name",
+            "source_url", "image_url", "published_at", "age_days",
+        ]
+        promo_payload = {
+            "generated_at": datetime.now().isoformat(timespec="seconds"),
+            "total": len(promo_rows),
+            "items": [dict(zip(promo_cols, r)) for r in promo_rows],
+        }
+
         ENTERTAINMENT_JSON.write_text(json.dumps(ent_payload, ensure_ascii=False, indent=2), encoding="utf-8")
         CONCURSOS_JSON.write_text(json.dumps(conc_payload, ensure_ascii=False, indent=2), encoding="utf-8")
-        return ent_payload, conc_payload
+        PROMOCOES_JSON.write_text(json.dumps(promo_payload, ensure_ascii=False, indent=2), encoding="utf-8")
+        return ent_payload, conc_payload, promo_payload
     finally:
         con.close()
 
@@ -430,14 +596,15 @@ def run_modules_pipeline() -> None:
     try:
         ent_n = collect_entertainment(conn)
         conc_n = collect_concursos(conn)
+        promo_n = collect_promotions(conn)
         conn.commit()
     finally:
         conn.close()
 
-    ent_payload, conc_payload = export_modules_via_duckdb(SQLITE_PATH)
+    ent_payload, conc_payload, promo_payload = export_modules_via_duckdb(SQLITE_PATH)
     print(
-        f"[Módulos | SQLite -> DuckDB] OK | Entretenimento: {ent_payload['total']} ativos "
-        f"(+{ent_n}) | Concursos: {conc_payload['total']} ativos (+{conc_n})"
+        f"[Módulos | SQLite -> DuckDB] OK | Entretenimento: {ent_payload['total']} (+{ent_n}) | "
+        f"Concursos: {conc_payload['total']} (+{conc_n}) | Promoções: {promo_payload['total']} (+{promo_n})"
     )
 
 

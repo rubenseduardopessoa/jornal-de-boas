@@ -140,7 +140,7 @@ def page(title: str, description: str, body: str, robots: str = "index, follow",
   <script src="/site.js" defer></script>
 </head>
 <body>
-  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Capa</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/concursos.html">Concursos</a></div></div></header>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Capa</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/promocoes.html">Promoções</a></div></div></header>
   <main>
 {body}
   </main>
@@ -237,10 +237,11 @@ def build_pages(cfg: dict) -> dict[str, str]:
     <p>O Jornal De Boas é um jornal digital gratuito de curadoria de notícias que fazem bem, com chamadas curtas e links para as publicações originais.</p>
     <h2>2. Conteúdo de terceiros</h2>
     <p>Títulos, sínteses e imagens exibidos pertencem aos seus respectivos veículos e autores, sempre creditados. A leitura completa acontece no site da fonte original.</p>
-    <h2>3. Precisão e traduções</h2>
-    <p>Trabalhamos apenas com fontes reconhecidas, mas traduções automáticas podem conter imprecisões; em caso de dúvida, prevalece o texto original. O conteúdo é informativo e não substitui orientação médica ou profissional.</p>
-    <h2>4. Publicidade e Contato</h2>
-    <p>Anúncios são identificados como “Publicidade”. Dúvidas e solicitações: {mail}. Estes termos são regidos pelas leis do Brasil.</p>
+    <h2>3. Precisão, Concursos, Promoções e Traduções</h2>
+    <p>Trabalhamos apenas com fontes públicas e reconhecidas, mas traduções automáticas podem conter imprecisões; em caso de dúvida, prevalece o texto original. O conteúdo é informativo e não substitui orientação médica ou profissional.</p>
+    <p><strong>Concursos Públicos, Eventos e Promoções:</strong> prazos de inscrição, valores de salários, bancas, datas de espetáculos, preços de passagens aéreas, regras de troca de milhas, pontos, cupons e descontos podem mudar a qualquer momento sem aviso prévio. Confirme sempre as condições finais diretamente no edital oficial, na organizadora do evento ou no site do anunciante/parceiro antes de tomar qualquer decisão ou compra.</p>
+    <h2>4. Publicidade, Links de Afiliado e Contato</h2>
+    <p>Anúncios são identificados como “Publicidade”. Alguns links podem gerar comissão de afiliado (como Amazon Associados e Mercado Livre), sem nenhum custo extra para o leitor. Dúvidas, pedidos de remoção ou contato: {mail}. Estes termos são regidos pelas leis do Brasil.</p>
 </article>""",
     )
 
@@ -541,6 +542,12 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
     .conc-filters select,.conc-filters input[type="search"]{{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:600 .86rem var(--font-sans);outline:none}}
     .banca-toggle{{display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);font:700 .84rem var(--font-sans);cursor:pointer;user-select:none}}
     .banca-toggle input{{width:17px;height:17px;accent-color:var(--accent)}}
+    .check-panel{{padding:16px 20px;border-radius:18px;background:var(--surface);border:1px solid var(--border);margin-bottom:18px;display:flex;flex-direction:column;gap:12px}}
+    .check-group{{display:flex;flex-wrap:wrap;align-items:center;gap:8px}}
+    .check-label{{font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);margin-right:6px}}
+    .chk-chip{{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--border);background:var(--bg);font:600 .8rem var(--font-sans);color:var(--ink-2);cursor:pointer;user-select:none;transition:all .18s ease}}
+    .chk-chip input{{width:15px;height:15px;accent-color:var(--accent)}}
+    .chk-chip:has(input:checked){{background:rgba(5,150,105,.12);border-color:var(--accent);color:var(--ink)}}
     .conc-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}}
     .c-card{{display:flex;flex-direction:column;gap:10px;padding:20px 22px;border-radius:18px;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);box-shadow:0 8px 24px -14px rgba(14,31,27,.10);transition:transform .22s ease,border-color .22s ease}}
     .c-card:hover{{transform:translateY(-4px);border-color:var(--accent)}}
@@ -586,6 +593,24 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
     <select id="cBanca" aria-label="Filtrar por banca"><option value="ALL">Todas as bancas</option></select>
     <label class="banca-toggle"><input type="checkbox" id="cOnlyBanca" /> Só com banca definida</label>
     <input id="cSearch" type="search" placeholder="Buscar órgão, cargo, Receita, PF, TJ..." aria-label="Buscar concurso" />
+  </section>
+
+  <section class="check-panel" aria-label="Filtros por carreira e formação">
+    <div class="check-group">
+      <span class="check-label">Carreiras:</span>
+      <label class="chk-chip"><input type="checkbox" name="career" value="Carreiras Jurídicas" /> Carreiras Jurídicas</label>
+      <label class="chk-chip"><input type="checkbox" name="career" value="Carreira Fiscal & Controle" /> Carreira Fiscal &amp; Controle</label>
+      <label class="chk-chip"><input type="checkbox" name="career" value="Carreira Policial" /> Carreira Policial</label>
+      <label class="chk-chip"><input type="checkbox" name="career" value="Administrativa & Tribunais" /> Administrativa &amp; Tribunais</label>
+      <label class="chk-chip"><input type="checkbox" name="career" value="Saúde & Educação" /> Saúde &amp; Educação</label>
+      <label class="chk-chip"><input type="checkbox" name="career" value="Tecnologia & Engenharia" /> Tecnologia &amp; Engenharia</label>
+    </div>
+    <div class="check-group">
+      <span class="check-label">Formação:</span>
+      <label class="chk-chip"><input type="checkbox" name="edu" value="Nível Médio" /> Nível Médio</label>
+      <label class="chk-chip"><input type="checkbox" name="edu" value="Nível Superior" /> Nível Superior</label>
+      <label class="chk-chip"><input type="checkbox" name="edu" value="Todas as Formações" /> Todas as Formações</label>
+    </div>
   </section>
 
   <div id="concCount" style="font-size:.86rem;color:var(--ink-3);margin-bottom:16px;font-weight:600"></div>
@@ -651,6 +676,8 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
       function render(){{
         var st = stSel.value, sal = salSel.value, status = statusSel.value, banca = bancaSel.value;
         var ob = onlyBanca.checked, q = qInp.value.trim().toLowerCase();
+        var checkedCareers = Array.from(document.querySelectorAll('input[name="career"]:checked')).map(function(el){{ return el.value; }});
+        var checkedEdus = Array.from(document.querySelectorAll('input[name="edu"]:checked')).map(function(el){{ return el.value; }});
 
         var list = items.filter(function(i){{
           if (st !== "ALL" && i.state !== st) return false;
@@ -658,16 +685,24 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
           if (status !== "ALL" && i.status !== status) return false;
           if (banca !== "ALL" && i.banca_nome !== banca) return false;
           if (ob && !i.banca_definida) return false;
-          if (q && (i.title + " " + i.subtitle + " " + i.state + " " + i.banca_nome + " " + i.status).toLowerCase().indexOf(q) === -1) return false;
+          if (checkedCareers.length && checkedCareers.indexOf(i.career_area) === -1) return false;
+          if (checkedEdus.length) {{
+            var edList = String(i.education_level || "").split(",");
+            if (!checkedEdus.some(function(e){{ return edList.indexOf(e) !== -1; }})) return false;
+          }}
+          if (q && (i.title + " " + i.subtitle + " " + i.state + " " + i.banca_nome + " " + i.status + " " + (i.career_area||"")).toLowerCase().indexOf(q) === -1) return false;
           return true;
         }});
 
         countEl.textContent = list.length + (list.length === 1 ? " concurso encontrado" : " concursos encontrados");
         var salLabel = salSel.options[salSel.selectedIndex].text;
-        preview.textContent = "Seu alerta: " + (st === "ALL" ? "Brasil todo" : st) + " · " + salLabel + " · " + (status === "ALL" ? "Qualquer edital" : status) + (ob ? " · Só banca definida" : "");
+        preview.textContent = "Seu alerta: " + (st === "ALL" ? "Brasil todo" : st) + " · " + salLabel + " · " + (status === "ALL" ? "Qualquer edital" : status) +
+          (checkedCareers.length ? " · " + checkedCareers.join(", ") : "") +
+          (checkedEdus.length ? " · " + checkedEdus.join(", ") : "") +
+          (ob ? " · Só banca definida" : "");
 
         if (!list.length) {{
-          grid.innerHTML = '<div class="card" style="grid-column:1/-1;text-align:center">Nenhum concurso encontrado com essa combinação de filtros agora. Experimente ampliar a faixa salarial ou estado.</div>';
+          grid.innerHTML = '<div class="card" style="grid-column:1/-1;text-align:center">Nenhum concurso encontrado com essa combinação de filtros agora. Experimente desmarcar algum filtro ou ampliar a faixa salarial.</div>';
           return;
         }}
 
@@ -675,8 +710,10 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
           var stCls = i.status === "Edital Publicado" ? "pub" : (i.status === "Autorizado" ? "aut" : "prev");
           var salHtml = i.salary_max > 0 ? '<span class="c-sal">💰 ' + fmtBRL(i.salary_max) + '</span>' : '';
           var bancaHtml = i.banca_definida ? '<span class="c-pill banca">Banca: ' + (i.banca_nome || "Definida") + '</span>' : '';
+          var carHtml = i.career_area ? '<span class="c-pill prev">' + i.career_area + '</span>' : '';
+          var eduHtml = i.education_level ? '<span class="c-pill prev">' + String(i.education_level).replace(/,/g, " / ") + '</span>' : '';
           return '<a class="c-card" href="' + i.source_url + '" target="_blank" rel="noopener noreferrer">' +
-            '<div class="c-badges"><span class="c-pill ' + stCls + '">' + i.status + '</span><span class="c-pill uf">' + i.state + '</span>' + bancaHtml + '</div>' +
+            '<div class="c-badges"><span class="c-pill ' + stCls + '">' + i.status + '</span><span class="c-pill uf">' + i.state + '</span>' + bancaHtml + carHtml + eduHtml + '</div>' +
             salHtml +
             '<div class="c-title">' + i.title + '</div>' +
             '<div class="c-sub">' + i.subtitle + '</div>' +
@@ -686,6 +723,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
 
       stSel.onchange = render; salSel.onchange = render; statusSel.onchange = render;
       bancaSel.onchange = render; onlyBanca.onchange = render; qInp.oninput = render;
+      document.querySelectorAll('input[name="career"], input[name="edu"]').forEach(function(el){{ el.onchange = render; }});
 
       fetch("./data/concursos.json", {{ cache: "no-store" }}).then(function(r){{ return r.ok ? r.json() : null; }}).then(function(d){{
         if (d && d.items && d.items.length) load(d);
@@ -706,6 +744,8 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
         fd.append("filtro_status", statusSel.value);
         fd.append("filtro_banca", bancaSel.value);
         fd.append("so_banca_definida", onlyBanca.checked ? "Sim" : "Não");
+        fd.append("filtro_carreiras", Array.from(document.querySelectorAll('input[name="career"]:checked')).map(function(el){{ return el.value; }}).join(", ") || "Todas");
+        fd.append("filtro_formacao", Array.from(document.querySelectorAll('input[name="edu"]:checked')).map(function(el){{ return el.value; }}).join(", ") || "Todas");
         fetch("https://formsubmit.co/ajax/{email}", {{ method: "POST", headers: {{ "Accept": "application/json" }}, body: fd }})
           .then(function(r){{ if(!r.ok) throw new Error(); stEl.className="form-status ok"; stEl.textContent="✓ Alerta ativado! Salvamos seus filtros personalizados de concursos."; e.target.reset(); }})
           .catch(function(){{ stEl.className="form-status err"; stEl.textContent="Não foi possível ativar agora. Tente novamente em instantes."; }})
@@ -717,6 +757,186 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
     return page(
         "Concursos Abertos, Autorizados e Próximos Concursos",
         "Balcão de concursos públicos atualizado a cada hora: filtre por salário (até 10 mil, 10–15 mil, 15–20 mil, +20 mil, +30 mil), estado ou nacional, edital publicado, autorizado e banca definida.",
+        body,
+        extra_head=extra_head,
+    )
+
+
+def build_promocoes_page(cfg: dict, promo_data: dict) -> str:
+    """Página /promocoes.html — Caçador de Promoções Confiáveis (Milhas, Passagens, Pacotes, Vouchers) + Newsletter."""
+    base = cfg["siteUrl"]
+    email = cfg["contactEmail"]
+    seed_json = json.dumps(promo_data, ensure_ascii=False)
+    schema = [
+        {
+            "@context": "https://schema.org",
+            "@type": "CollectionPage",
+            "name": "Promoções de Milhas, Passagens Aéreas, Pacotes e Descontos — Jornal De Boas",
+            "url": f"{base}/promocoes.html",
+            "description": "Caçador de promoções confiáveis atualizado a cada hora: transferência bonificada de milhas (Livelo, Esfera, Smiles, Latam Pass, Azul), passagens aéreas baratas, pacotes de viagem, cashback e vouchers.",
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Como receber alertas de promoções de milhas e passagens aéreas?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Na aba Promoções do Jornal De Boas você marca exatamente o que deseja acompanhar (Milhas & Pontos, Passagens Aéreas, Pacotes & Hotéis ou Cashback & Vouchers) e ativa sua newsletter personalizada gratuitamente."
+                    },
+                }
+            ],
+        },
+    ]
+    extra_head = f"""
+  <meta name="keywords" content="promoções de milhas, transferência bonificada Livelo Esfera Smiles, passagens aéreas em promoção, pacotes de viagem baratos, cupons cashback vouchers, caçador de promoções confiáveis, Jornal De Boas" />
+  <meta property="og:title" content="Caçador de Promoções Confiáveis: Milhas, Passagens e Descontos — Jornal De Boas" />
+  <meta property="og:description" content="Promoções reais de milhas, passagens aéreas, pacotes de viagem, cashback e vouchers de fontes confiáveis, atualizadas a cada hora." />
+  <meta property="og:image" content="{base}/og-image.jpg" />
+  <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
+  <style>
+    main{{max-width:1360px!important}}
+    .mod-hero{{margin-bottom:24px}}
+    .promo-bar{{padding:18px 20px;border-radius:18px;background:var(--surface);border:1px solid var(--border);margin-bottom:18px;display:flex;flex-direction:column;gap:14px}}
+    .promo-top-row{{display:flex;gap:12px;flex-wrap:wrap;align-items:center}}
+    .promo-top-row input[type="search"]{{flex:1 1 260px;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:600 .88rem var(--font-sans);outline:none}}
+    .check-group{{display:flex;flex-wrap:wrap;align-items:center;gap:8px}}
+    .check-label{{font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);margin-right:4px}}
+    .chk-chip{{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid var(--border);background:var(--bg);font:600 .82rem var(--font-sans);color:var(--ink-2);cursor:pointer;user-select:none}}
+    .chk-chip input{{width:15px;height:15px;accent-color:var(--accent)}}
+    .chk-chip:has(input:checked){{background:rgba(5,150,105,.12);border-color:var(--accent);color:var(--ink)}}
+    .promo-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,330px),1fr));gap:18px}}
+    .p-card{{display:flex;flex-direction:column;border-radius:18px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);box-shadow:0 8px 24px -14px rgba(14,31,27,.10);transition:transform .22s ease,border-color .22s ease}}
+    .p-card:hover{{transform:translateY(-4px);border-color:var(--accent)}}
+    .p-card img{{width:100%;aspect-ratio:16/10;max-height:190px;object-fit:cover;display:block;background:#0d1c1d}}
+    .p-body{{padding:18px 20px;display:flex;flex-direction:column;flex:1;gap:8px}}
+    .p-badges{{display:flex;flex-wrap:wrap;gap:6px}}
+    .p-tag{{font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:999px;background:rgba(5,150,105,.12);color:#047857;text-transform:uppercase;letter-spacing:.03em}}
+    .p-tag.hot{{background:rgba(217,119,6,.15);color:#b45309}}
+    .p-title{{font-family:var(--font-serif);font-size:1.16rem;font-weight:600;line-height:1.26}}
+    .p-sub{{font-size:.87rem;color:var(--ink-2);line-height:1.5}}
+    .p-foot{{margin-top:auto;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;font-size:.76rem;color:var(--ink-3)}}
+    .nl-box{{margin-top:42px;padding:28px;border-radius:22px;background:linear-gradient(125deg,rgba(5,150,105,.09),rgba(217,119,6,.08));border:1px solid rgba(5,150,105,.25)}}
+    .nl-row{{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}}
+    .nl-row input{{flex:1 1 240px;padding:12px 16px;border-radius:999px;border:1px solid var(--border);background:#fff;font:500 .92rem var(--font-sans)}}
+  </style>"""
+
+    body = f"""
+  <section class="card mod-hero">
+    <div class="kicker">● Caçador de Promoções Confiáveis · Atualizado a Cada Hora</div>
+    <h1>Promoções de Milhas, Passagens, Pacotes &amp; Descontos</h1>
+    <p class="lead">Monitoramento automático em fontes confiáveis de <strong>troca bonificada de milhas (Livelo, Esfera, Smiles, Latam Pass, Azul)</strong>, <strong>passagens aéreas</strong>, <strong>pacotes de viagem</strong>, <strong>cashback e vouchers</strong> — apenas ofertas recentes dos últimos 7 dias.</p>
+  </section>
+
+  <section class="promo-bar" aria-label="Filtros de promoções">
+    <div class="check-group">
+      <span class="check-label">Marque o que deseja ver:</span>
+      <label class="chk-chip"><input type="checkbox" name="pcat" value="Milhas & Pontos" /> Milhas &amp; Pontos</label>
+      <label class="chk-chip"><input type="checkbox" name="pcat" value="Passagens Aéreas" /> Passagens Aéreas</label>
+      <label class="chk-chip"><input type="checkbox" name="pcat" value="Pacotes & Hotéis" /> Pacotes &amp; Hotéis</label>
+      <label class="chk-chip"><input type="checkbox" name="pcat" value="Descontos, Cashback & Vouchers" /> Cashback, Cupons &amp; Vouchers</label>
+      <label class="chk-chip"><input type="checkbox" id="pOnlyHot" /> ⏰ Só prazo curto / bônus</label>
+    </div>
+    <div class="promo-top-row">
+      <input id="pSearch" type="search" placeholder="Buscar Livelo, Esfera, Smiles, Azul, Latam, Europa, cashback, cupom..." aria-label="Buscar promoções" />
+    </div>
+  </section>
+
+  <div id="promoCount" style="font-size:.86rem;color:var(--ink-3);margin-bottom:16px;font-weight:600"></div>
+  <section class="promo-grid" id="promoGrid"></section>
+
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
+
+  <section class="nl-box" aria-label="Newsletter personalizada de promoções">
+    <h2 style="margin-top:0">Alerta de Promoções (Milheiros, Viajantes &amp; Descontos)</h2>
+    <p style="margin-bottom:6px">Marque acima as categorias que você quer receber (por exemplo, só <strong>Milhas &amp; Pontos</strong> e <strong>Passagens Aéreas</strong>) e cadastre seu e-mail para ser avisado quando abrir promoção.</p>
+    <div id="promoFilterPreview" style="font-size:.82rem;font-weight:700;color:var(--accent)"></div>
+    <form class="nl-row" id="promoNlForm">
+      <input type="email" name="email" required placeholder="seuemail@exemplo.com" aria-label="Seu e-mail" />
+      <button class="btn" type="submit" id="promoNlBtn">Receber alertas de promoções</button>
+    </form>
+    <div class="form-status" id="promoNlStatus" style="margin-top:12px"></div>
+    <p style="margin-top:14px;font-size:.76rem;color:var(--ink-3)">Aviso: prazos, bônus de transferência, tarifas aéreas e cupons podem ser encerrados a qualquer momento pelo emissor. Sempre confirme as regras diretamente na fonte original.</p>
+  </section>
+
+  <script id="promo-seed" type="application/json">{seed_json}</script>
+  <script>
+    (function(){{
+      var items = [];
+      var qInp = document.getElementById("pSearch");
+      var onlyHot = document.getElementById("pOnlyHot");
+      var grid = document.getElementById("promoGrid");
+      var countEl = document.getElementById("promoCount");
+      var preview = document.getElementById("promoFilterPreview");
+
+      function load(data){{
+        items = (data && data.items) || [];
+        render();
+      }}
+
+      function render(){{
+        var checkedCats = Array.from(document.querySelectorAll('input[name="pcat"]:checked')).map(function(el){{ return el.value; }});
+        var hot = onlyHot.checked;
+        var q = qInp.value.trim().toLowerCase();
+
+        var list = items.filter(function(i){{
+          if (checkedCats.length && checkedCats.indexOf(i.category) === -1) return false;
+          if (hot && !i.has_deadline) return false;
+          if (q && (i.title + " " + i.subtitle + " " + i.category + " " + i.source_name).toLowerCase().indexOf(q) === -1) return false;
+          return true;
+        }});
+
+        countEl.textContent = list.length + (list.length === 1 ? " promoção confiável ativa" : " promoções confiáveis ativas");
+        preview.textContent = "Seu alerta: " + (checkedCats.length ? checkedCats.join(" · ") : "Todas as promoções") + (hot ? " · Só prazo curto / bônus" : "");
+
+        if (!list.length) {{
+          grid.innerHTML = '<div class="card" style="grid-column:1/-1;text-align:center">Nenhuma promoção encontrada para essa combinação agora. Tente desmarcar algum filtro.</div>';
+          return;
+        }}
+
+        grid.innerHTML = list.map(function(i){{
+          var img = i.image_url ? '<img src="' + i.image_url + '" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()" />' : '';
+          var hotBadge = i.has_deadline ? '<span class="p-tag hot">⏰ Prazo / Bônus</span>' : '';
+          return '<a class="p-card" href="' + i.source_url + '" target="_blank" rel="noopener noreferrer">' + img +
+            '<div class="p-body"><div class="p-badges"><span class="p-tag">' + i.category + '</span>' + hotBadge + '</div>' +
+            '<div class="p-title">' + i.title + '</div><div class="p-sub">' + i.subtitle + '</div>' +
+            '<div class="p-foot"><strong>' + i.source_name + '</strong><span>Ver oferta na fonte ↗</span></div></div></a>';
+        }}).join("");
+      }}
+
+      qInp.oninput = render;
+      onlyHot.onchange = render;
+      document.querySelectorAll('input[name="pcat"]').forEach(function(el){{ el.onchange = render; }});
+
+      fetch("./data/promocoes.json", {{ cache: "no-store" }}).then(function(r){{ return r.ok ? r.json() : null; }}).then(function(d){{
+        if (d && d.items && d.items.length) load(d);
+        else load(JSON.parse(document.getElementById("promo-seed").textContent));
+      }}).catch(function(){{
+        load(JSON.parse(document.getElementById("promo-seed").textContent));
+      }});
+
+      document.getElementById("promoNlForm").addEventListener("submit", function(e){{
+        e.preventDefault();
+        var btn = document.getElementById("promoNlBtn"), stEl = document.getElementById("promoNlStatus");
+        btn.disabled = true; btn.textContent = "Ativando...";
+        var fd = new FormData(e.target);
+        fd.append("_subject", "Alerta de Promoções & Milhas — Jornal De Boas");
+        fd.append("modulo", "Promoções");
+        fd.append("categorias", Array.from(document.querySelectorAll('input[name="pcat"]:checked')).map(function(el){{ return el.value; }}).join(", ") || "Todas");
+        fd.append("so_prazo_curto", onlyHot.checked ? "Sim" : "Não");
+        fetch("https://formsubmit.co/ajax/{email}", {{ method: "POST", headers: {{ "Accept": "application/json" }}, body: fd }})
+          .then(function(r){{ if(!r.ok) throw new Error(); stEl.className="form-status ok"; stEl.textContent="✓ Alerta ativado! Você receberá as novas promoções conforme suas marcações."; e.target.reset(); }})
+          .catch(function(){{ stEl.className="form-status err"; stEl.textContent="Não foi possível ativar agora. Tente novamente em instantes."; }})
+          .finally(function(){{ btn.disabled=false; btn.textContent="Receber alertas de promoções"; }});
+      }});
+    }})();
+  </script>"""
+
+    return page(
+        "Promoções de Milhas, Passagens Aéreas e Descontos",
+        "Caçador de promoções confiáveis atualizado a cada hora: milhas (Livelo, Esfera, Smiles), passagens aéreas, pacotes de viagem, cashback e vouchers.",
         body,
         extra_head=extra_head,
     )
@@ -991,6 +1211,7 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict]) -> None:
     static_urls = [
         ("/", today, "hourly", "1.0"),
         ("/concursos.html", today, "hourly", "0.95"),
+        ("/promocoes.html", today, "hourly", "0.95"),
         ("/entretenimento.html", today, "hourly", "0.9"),
         ("/sobre.html", today, "monthly", "0.6"),
         ("/contato.html", today, "monthly", "0.5"),
@@ -1082,17 +1303,19 @@ def main() -> None:
     (ROOT / "data" / "news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     shutil.copy2(ROOT / "data" / "news.json", PACK / "data" / "news.json")
 
-    # 2. Páginas institucionais + módulos Entretenimento e Concursos Públicos
+    # 2. Páginas institucionais + módulos Entretenimento, Concursos Públicos e Promoções
     pages = build_pages(cfg)
     ent_data = json.loads((ROOT / "data" / "entertainment.json").read_text(encoding="utf-8")) if (ROOT / "data" / "entertainment.json").exists() else {"items": []}
     conc_data = json.loads((ROOT / "data" / "concursos.json").read_text(encoding="utf-8")) if (ROOT / "data" / "concursos.json").exists() else {"items": []}
+    promo_data = json.loads((ROOT / "data" / "promocoes.json").read_text(encoding="utf-8")) if (ROOT / "data" / "promocoes.json").exists() else {"items": []}
     pages["entretenimento.html"] = build_entertainment_page(cfg, ent_data)
     pages["concursos.html"] = build_concursos_page(cfg, conc_data)
+    pages["promocoes.html"] = build_promocoes_page(cfg, promo_data)
     for name, content in pages.items():
         (ROOT / name).write_text(content, encoding="utf-8")
         (PACK / name).write_text(content, encoding="utf-8")
 
-    for extra_json in ("entertainment.json", "concursos.json"):
+    for extra_json in ("entertainment.json", "concursos.json", "promocoes.json"):
         src_j = ROOT / "data" / extra_json
         if src_j.exists():
             shutil.copy2(src_j, PACK / "data" / extra_json)
