@@ -119,7 +119,13 @@
       "text-transform:uppercase;color:var(--ink-3,#6c827c);margin-bottom:6px}" +
       ".ad-slot .ad-box{min-height:100px;border-radius:14px;overflow:hidden}" +
       "@media(min-width:768px){.ad-slot .ad-box{min-height:120px}}" +
-      ".jdb-prefs-link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}";
+      ".jdb-prefs-link{background:none;border:0;padding:0;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}" +
+      ".jdb-pwa-bar{position:fixed;right:16px;bottom:16px;z-index:110;display:flex;align-items:center;gap:10px;padding:10px 14px;" +
+      "border-radius:999px;background:#1a1714;color:#f5efe2;font:700 .78rem 'Plus Jakarta Sans',system-ui,sans-serif;" +
+      "box-shadow:0 16px 40px -12px rgba(0,0,0,.45);border:1px solid rgba(255,255,255,.16)}" +
+      ".jdb-pwa-bar button{border:0;border-radius:999px;padding:6px 12px;font:700 .76rem inherit;cursor:pointer}" +
+      ".jdb-pwa-install{background:#0d6e52;color:#fff}" +
+      ".jdb-pwa-close{background:transparent;color:#d6cfc2;padding:4px 6px!important;font-size:1rem!important}";
     var st = document.createElement("style");
     st.textContent = css;
     document.head.appendChild(st);
@@ -174,9 +180,40 @@
     });
   }
 
+  /* ---------------- PWA: Service Worker + Botão Instalar App ---------------- */
+  function setupPWA() {
+    if ("serviceWorker" in navigator && location.protocol === "https:") {
+      navigator.serviceWorker.register("/service-worker.js").catch(function () {});
+    }
+    var deferredPrompt = null;
+    window.addEventListener("beforeinstallprompt", function (e) {
+      e.preventDefault();
+      deferredPrompt = e;
+      if (localStorage.getItem("jdb-pwa-dismissed") === "1") return;
+      if (document.querySelector(".jdb-pwa-bar") || document.querySelector(".jdb-consent")) return;
+      var bar = document.createElement("div");
+      bar.className = "jdb-pwa-bar";
+      bar.innerHTML =
+        '<span>📲 App Jornal De Boas</span>' +
+        '<button type="button" class="jdb-pwa-install">Instalar</button>' +
+        '<button type="button" class="jdb-pwa-close" aria-label="Fechar">&times;</button>';
+      document.body.appendChild(bar);
+      bar.querySelector(".jdb-pwa-install").addEventListener("click", function () {
+        if (!deferredPrompt) return;
+        deferredPrompt.prompt();
+        deferredPrompt.userChoice.finally(function () { deferredPrompt = null; bar.remove(); });
+      });
+      bar.querySelector(".jdb-pwa-close").addEventListener("click", function () {
+        localStorage.setItem("jdb-pwa-dismissed", "1");
+        bar.remove();
+      });
+    });
+  }
+
   function init() {
     injectStyles();
     setupSEO();
+    setupPWA();
     var saved = null;
     try { saved = JSON.parse(localStorage.getItem(CONSENT_KEY) || "null"); } catch (e) {}
     if (saved && saved.choice) applyConsent(saved.choice);

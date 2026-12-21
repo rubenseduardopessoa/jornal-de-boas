@@ -128,7 +128,7 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
 """
 
 
-def page(title: str, description: str, body: str, robots: str = "index, follow", extra_head: str = "") -> str:
+def page(title: str, description: str, body: str, robots: str = "index, follow, max-image-preview:large, max-snippet:-1", extra_head: str = "") -> str:
     year = date.today().year
     return f"""<!DOCTYPE html>
 <html lang="pt-BR">
@@ -645,6 +645,37 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
     <div class="form-status" id="concNlStatus" style="margin-top:12px"></div>
   </section>
 
+  <section class="card" style="margin-top:26px">
+    <h2 style="margin-top:0">📚 Essenciais mais vendidos para concurseiros</h2>
+    <p style="font-size:.9rem;margin-bottom:14px">Equipamentos e livros mais procurados por quem estuda para concursos públicos (links oficiais Amazon e Mercado Livre):</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px">
+      <a class="c-card" href="https://www.amazon.com.br/s?k=kindle+leitor+digital&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>📖 Kindle &amp; Leitura</strong><span class="c-sub">Leia PDFs, leis secas e apostilas sem cansar a vista</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver ofertas na Amazon ↗</span></a>
+      <a class="c-card" href="https://www.amazon.com.br/s?k=fone+cancelamento+de+ruido+estudo&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>🎧 Fones com Cancelamento de Ruído</strong><span class="c-sub">Foco total em videoaulas e simulados</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver ofertas na Amazon ↗</span></a>
+      <a class="c-card" href="https://www.amazon.com.br/s?k=livros+concursos+publicos+vade+mecum&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>⚖️ Vade Mecum &amp; Livros p/ Concursos</strong><span class="c-sub">Edições atualizadas 2026 com maior procura</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver ofertas na Amazon ↗</span></a>
+      <a class="c-card" href="https://meli.la/2osJUGW" target="_blank" rel="noopener sponsored"><strong>💻 Destaque Mercado Livre</strong><span class="c-sub">Oferta em alta para sua rotina de estudos</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver no Mercado Livre ↗</span></a>
+    </div>
+    <p style="font-size:.74rem;color:var(--ink-3);margin:12px 0 0">Como associado Amazon e afiliado Mercado Livre, o Jornal De Boas pode receber comissão por compras qualificadas, sem custo extra para você.</p>
+  </section>
+
+  <section class="card" style="margin-top:26px">
+    <h2 style="margin-top:0">🔎 Atalhos Rápidos de Concursos (SEO por Salário, Carreira e Estado)</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <a class="tool-btn" href="/concursos/edital-publicado.html">Edital Publicado</a>
+      <a class="tool-btn" href="/concursos/autorizados.html">Concursos Autorizados</a>
+      <a class="tool-btn" href="/concursos/acima-20-mil.html">Salário acima de R$ 20 mil</a>
+      <a class="tool-btn" href="/concursos/acima-10-mil.html">Salário acima de R$ 10 mil</a>
+      <a class="tool-btn" href="/concursos/carreira-fiscal.html">Carreira Fiscal</a>
+      <a class="tool-btn" href="/concursos/carreira-policial.html">Carreira Policial</a>
+      <a class="tool-btn" href="/concursos/carreira-juridica.html">Carreira Jurídica</a>
+      <a class="tool-btn" href="/concursos/comercio-exterior.html">Comércio Exterior &amp; Diplomacia</a>
+      <a class="tool-btn" href="/concursos/nacional.html">Concursos Nacionais</a>
+      <a class="tool-btn" href="/concursos/sp.html">Concursos SP</a>
+      <a class="tool-btn" href="/concursos/rj.html">Concursos RJ</a>
+      <a class="tool-btn" href="/concursos/df.html">Concursos DF</a>
+      <a class="tool-btn" href="/concursos/mg.html">Concursos MG</a>
+    </div>
+  </section>
+
   <section class="card" style="margin-top:28px">
     <h2 style="margin-top:0">Perguntas frequentes sobre o Balcão de Concursos</h2>
     <p><strong>Quais concursos abertos têm salário acima de R$ 10 mil, R$ 20 mil ou R$ 30 mil?</strong><br />Use o filtro de <em>Faixa Salarial</em> no topo desta página para listar na hora todos os concursos abertos, autorizados ou previstos com remuneração até R$ 10 mil, de R$ 10 mil a R$ 15 mil, de R$ 15 mil a R$ 20 mil, acima de R$ 20 mil e acima de R$ 30 mil.</p>
@@ -883,6 +914,18 @@ def build_promocoes_page(cfg: dict, promo_data: dict) -> str:
     </form>
     <div class="form-status" id="promoNlStatus" style="margin-top:12px"></div>
     <p style="margin-top:14px;font-size:.76rem;color:var(--ink-3)">Aviso: prazos, bônus de transferência, tarifas aéreas e cupons podem ser encerrados a qualquer momento pelo emissor. Sempre confirme as regras diretamente na fonte original.</p>
+  </section>
+
+  <section class="card" style="margin-top:26px">
+    <h2 style="margin-top:0">🧳 Essenciais mais vendidos para viajantes &amp; milheiros</h2>
+    <p style="font-size:.9rem;margin-bottom:14px">Aproveitou passagem barata ou emissão com milhas? Confira os itens de viagem mais comprados hoje:</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px">
+      <a class="p-card" style="padding:16px" href="https://www.amazon.com.br/s?k=mala+de+bordo+10kg+anac&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>🧳 Malas de Bordo 10kg (Padrão ANAC)</strong><span class="p-sub">Viaje sem pagar despacho de bagagem</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver na Amazon ↗</span></a>
+      <a class="p-card" style="padding:16px" href="https://www.amazon.com.br/s?k=carregador+portatil+powerbank+20000mah&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>🔋 Powerbanks de Alta Capacidade</strong><span class="p-sub">Bateria garantida em conexões e voos longos</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver na Amazon ↗</span></a>
+      <a class="p-card" style="padding:16px" href="https://www.amazon.com.br/s?k=adaptador+tomada+universal+viagem&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>🔌 Adaptador Universal de Tomadas</strong><span class="p-sub">Compatível com mais de 150 países</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver na Amazon ↗</span></a>
+      <a class="p-card" style="padding:16px" href="https://meli.la/2DXdMsD" target="_blank" rel="noopener sponsored"><strong>✈️ Oferta em Alta no Mercado Livre</strong><span class="p-sub">Item mais procurado da semana</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver no Mercado Livre ↗</span></a>
+    </div>
+    <p style="font-size:.74rem;color:var(--ink-3);margin:12px 0 0">Links de afiliado Amazon e Mercado Livre — você não paga nada a mais e ajuda a manter o Jornal De Boas gratuito.</p>
   </section>
 
   <section class="card" style="margin-top:28px">
@@ -1124,6 +1167,167 @@ def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[
     return generated
 
 
+def build_concursos_seo_hubs(cfg: dict, conc_data: dict, out_dir: Path) -> list[dict]:
+    """Gera páginas SEO programáticas de alto CPC em /concursos/*.html (por estado, salário e carreira)."""
+    base = cfg["siteUrl"]
+    today = date.today().isoformat()
+    year = date.today().year
+    items = conc_data.get("items") or []
+    hub_dir = out_dir / "concursos"
+    hub_dir.mkdir(parents=True, exist_ok=True)
+
+    hubs = [
+        ("edital-publicado", f"Concursos com Edital Publicado e Inscrições Abertas ({year})",
+         "Lista atualizada a cada hora de concursos públicos com edital publicado no Brasil, com link direto para a fonte e banca.",
+         "edital publicado, concursos abertos, inscrições abertas concursos, gran cursos, estratégia concursos",
+         lambda i: i.get("status") == "Edital Publicado"),
+        ("autorizados", f"Próximos Concursos Autorizados e com Banca Definida ({year})",
+         "Acompanhe os próximos concursos públicos autorizados e com banca definida (Cebraspe, FGV, FCC, Vunesp e mais).",
+         "concursos autorizados, próximos concursos, concursos banca definida, concursos previstos",
+         lambda i: i.get("status") == "Concurso Autorizado" or bool(i.get("banca_definida"))),
+        ("acima-20-mil", f"Concursos Públicos com Salário Acima de R$ 20 mil ({year})",
+         "Seleção atualizada a cada hora dos concursos de elite no Brasil com remuneração acima de R$ 20.000 e R$ 30.000.",
+         "concursos salario acima de 20 mil, concursos acima de 30 mil, maiores salarios concursos publicos",
+         lambda i: (i.get("salary_max") or 0) >= 20000),
+        ("acima-10-mil", f"Concursos Públicos com Salário Acima de R$ 10 mil ({year})",
+         "Concursos abertos e autorizados com salários acima de R$ 10.000 no Brasil inteiro, atualizados de hora em hora.",
+         "concursos salario acima de 10 mil, concursos 10 mil a 15 mil, concursos 15 mil a 20 mil",
+         lambda i: (i.get("salary_max") or 0) >= 10000),
+        ("carreira-fiscal", f"Concursos Carreira Fiscal e Controle ({year}) — Sefaz, Receita, TCE e TCU",
+         "Acompanhe editais abertos e autorizados da Carreira Fiscal e Controle: auditor fiscal, Sefaz, ISS, TCE, TCU e CGU.",
+         "concursos carreira fiscal, concurso auditor fiscal, sefaz, receita federal, tce, tcu",
+         lambda i: i.get("career_area") == "Fiscal & Controle"),
+        ("carreira-policial", f"Concursos Carreira Policial ({year}) — PF, PRF, Polícia Civil e PM",
+         "Editais publicados e autorizados para concursos policiais: Polícia Federal, PRF, Polícia Civil, Penal e Militar.",
+         "concursos carreira policial, concurso policia federal, prf, policia civil, concurso pm",
+         lambda i: i.get("career_area") == "Policial"),
+        ("carreira-juridica", f"Concursos Carreiras Jurídicas ({year}) — Magistratura, MP, Defensoria e PGE",
+         "Concursos jurídicos abertos e previstos para juiz, promotor, defensor público, procurador e delegado.",
+         "concursos carreiras juridicas, concurso magistratura, ministerio publico, defensoria, pge, agu",
+         lambda i: i.get("career_area") == "Jurídicas"),
+        ("comercio-exterior", f"Concursos de Comércio Exterior, Diplomacia e Pesquisa ({year}) — CACD, MDIC e IPEA",
+         "Acompanhe oportunidades em Diplomacia (Itamaraty/CACD), Comércio Exterior (MDIC/ACE), IPEA e órgãos de pesquisa.",
+         "concurso diplomata cacd, concurso mdic comercio exterior, concurso ipea, carreira comercio exterior",
+         lambda i: i.get("career_area") == "Diplomacia, Comércio Ext. & Pesquisa"),
+        ("nacional", f"Concursos Nacionais Abertos e Autorizados ({year})",
+         "Concursos públicos de abrangência nacional com vagas em todo o Brasil, atualizados a cada hora.",
+         "concursos nacionais abertos, concursos federais, concursos brasil inteiro",
+         lambda i: i.get("state") == "Nacional"),
+    ]
+
+    uf_names = {
+        "SP": "São Paulo (SP)", "RJ": "Rio de Janeiro (RJ)", "DF": "Distrito Federal (DF)",
+        "MG": "Minas Gerais (MG)", "PR": "Paraná (PR)", "RS": "Rio Grande do Sul (RS)",
+        "BA": "Bahia (BA)", "SC": "Santa Catarina (SC)", "PE": "Pernambuco (PE)",
+        "CE": "Ceará (CE)", "GO": "Goiás (GO)", "PA": "Pará (PA)", "ES": "Espírito Santo (ES)",
+    }
+    present_ufs = {i.get("state") for i in items if i.get("state") in uf_names}
+    for uf in sorted(present_ufs | {"SP", "RJ", "DF", "MG"}):
+        label = uf_names[uf]
+        hubs.append((
+            uf.lower(),
+            f"Concursos Abertos em {label} ({year})",
+            f"Veja concursos públicos abertos, autorizados e previstos em {label} e federais com provas no estado, atualizados a cada hora.",
+            f"concursos abertos {uf.lower()}, concursos {label.lower()}, concursos publicos {uf.lower()} {year}",
+            lambda i, _uf=uf: i.get("state") in (_uf, "Nacional"),
+        ))
+
+    generated: list[dict] = []
+    for slug, title, desc, kw, pred in hubs:
+        matched = [i for i in items if pred(i)]
+        if not matched:
+            matched = items[:12]
+        rel_path = f"/concursos/{slug}.html"
+        full_url = f"{base}{rel_path}"
+
+        schema = [
+            {
+                "@context": "https://schema.org",
+                "@type": "CollectionPage",
+                "name": title,
+                "url": full_url,
+                "description": desc,
+                "inLanguage": "pt-BR",
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Jornal De Boas", "item": f"{base}/"},
+                    {"@type": "ListItem", "position": 2, "name": "Concursos", "item": f"{base}/concursos.html"},
+                    {"@type": "ListItem", "position": 3, "name": title, "item": full_url},
+                ],
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": f"Com que frequência a lista de {title} é atualizada?",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "O Balcão de Concursos do Jornal De Boas atualiza automaticamente a cada hora, reunindo editais publicados, concursos autorizados e bancas definidas de fontes públicas confiáveis.",
+                        },
+                    }
+                ],
+            },
+        ]
+
+        cards_html = []
+        for c in matched[:36]:
+            sal = f'<span style="font-weight:800;color:var(--accent);font-size:.9rem">💰 Até R$ {int(c["salary_max"]):,}</span>'.replace(",", ".") if c.get("salary_max") else ""
+            banca = f' · Banca: {esc(c["banca_nome"])}' if c.get("banca_nome") else ""
+            cards_html.append(
+                f'<a class="rel-card" style="padding:18px;gap:8px" href="{esc(c["source_url"])}" target="_blank" rel="noopener noreferrer">'
+                f'<div style="padding:0"><span>{esc(c.get("status", ""))} · {esc(c.get("state", "Nacional"))}{banca}</span>'
+                f'<strong>{esc(c["title"])}</strong>'
+                f'<p style="font-size:.86rem;color:var(--ink-2);margin:8px 0">{esc(c.get("subtitle", ""))}</p>'
+                f'<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0 0;border-top:1px solid var(--border);font-size:.76rem;color:var(--ink-3)">{sal}<b>{esc(c.get("source_name", ""))} ↗</b></div>'
+                f'</div></a>'
+            )
+
+        extra_head = f"""
+  <meta name="keywords" content="{esc(kw)}" />
+  <link rel="canonical" href="{esc(full_url)}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{esc(title)} — Jornal De Boas" />
+  <meta property="og:description" content="{esc(desc)}" />
+  <meta property="og:url" content="{esc(full_url)}" />
+  <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>"""
+
+        body = f"""<div class="card" style="margin-bottom:24px">
+    <div class="kicker"><a href="/concursos.html" style="color:var(--accent);text-decoration:none">← Balcão Completo de Concursos</a> · Atualizado a cada hora</div>
+    <h1>{esc(title)}</h1>
+    <p class="lead" style="margin-bottom:14px">{esc(desc)}</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <a class="tool-btn" href="/concursos.html">🔎 Abrir filtros completos (salário, banca, escolaridade)</a>
+      <a class="tool-btn" href="/concursos/edital-publicado.html">Edital Publicado</a>
+      <a class="tool-btn" href="/concursos/acima-20-mil.html">Acima de R$ 20 mil</a>
+      <a class="tool-btn" href="/concursos/carreira-fiscal.html">Fiscal</a>
+      <a class="tool-btn" href="/concursos/carreira-policial.html">Policial</a>
+      <a class="tool-btn" href="/concursos/carreira-juridica.html">Jurídica</a>
+    </div>
+  </div>
+  <div class="ad-slot" data-slot="top" aria-hidden="true"></div>
+  <section class="rel-grid">{''.join(cards_html)}</section>
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
+  <section class="card" style="margin-top:26px">
+    <h2 style="margin-top:0">📚 Materiais mais procurados para preparação</h2>
+    <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <a class="tool-btn" href="https://www.amazon.com.br/s?k=kindle+leitor+digital&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored">📖 Kindle p/ PDFs e Lei Seca (Amazon ↗)</a>
+      <a class="tool-btn" href="https://www.amazon.com.br/s?k=livros+concursos+publicos+2026&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored">⚖️ Livros &amp; Vade Mecum (Amazon ↗)</a>
+      <a class="tool-btn" href="https://meli.la/2osJUGW" target="_blank" rel="noopener sponsored">💻 Ofertas de Estudo (Mercado Livre ↗)</a>
+    </div>
+  </section>"""
+
+        html_out = page(title, desc, body, extra_head=extra_head)
+        (hub_dir / f"{slug}.html").write_text(html_out, encoding="utf-8")
+        generated.append({"path": rel_path, "lastmod": today})
+
+    return generated
+
+
 # ----------------------------------------------------------------------------- brand assets (Mascote Patinho De Boas 4K)
 FAVICON_SVG = """<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
   <defs>
@@ -1241,7 +1445,7 @@ def build_brand_assets(out: Path) -> None:
 
 
 # ----------------------------------------------------------------------------- seo files
-def build_seo_files(out: Path, cfg: dict, article_entries: list[dict]) -> None:
+def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hubs: list[dict] | None = None) -> None:
     base = cfg["siteUrl"]
     today = date.today().isoformat()
 
@@ -1260,7 +1464,8 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict]) -> None:
         ("/privacidade.html", today, "yearly", "0.3"),
         ("/termos.html", today, "yearly", "0.3"),
     ]
-    all_urls = static_urls + [(a["path"], a["lastmod"], "daily", "0.85") for a in article_entries]
+    hub_urls = [(h["path"], h["lastmod"], "hourly", "0.90") for h in (extra_hubs or [])]
+    all_urls = static_urls + hub_urls + [(a["path"], a["lastmod"], "daily", "0.85") for a in article_entries]
     body = "\n".join(
         f"  <url>\n    <loc>{base}{p}</loc>\n    <lastmod>{lm}</lastmod>\n    <changefreq>{f}</changefreq>\n    <priority>{pr}</priority>\n  </url>"
         for p, lm, f, pr in all_urls
@@ -1357,6 +1562,9 @@ def main() -> None:
         (ROOT / name).write_text(content, encoding="utf-8")
         (PACK / name).write_text(content, encoding="utf-8")
 
+    # 2b. Páginas SEO programáticas de Concursos (/concursos/*.html)
+    conc_hubs = build_concursos_seo_hubs(cfg, conc_data, PACK)
+
     for extra_json in ("entertainment.json", "concursos.json", "promocoes.json"):
         src_j = ROOT / "data" / extra_json
         if src_j.exists():
@@ -1367,7 +1575,7 @@ def main() -> None:
     (ROOT / "index.html").write_text(index_html, encoding="utf-8")
     (PACK / "index.html").write_text(index_html, encoding="utf-8")
 
-    for name in ("config.js", "site.js", "jdb2026organicgrowthindexnowkey88.txt"):
+    for name in ("config.js", "site.js", "service-worker.js", "jdb2026organicgrowthindexnowkey88.txt"):
         if (ROOT / name).exists():
             shutil.copy2(ROOT / name, PACK / name)
 
@@ -1383,7 +1591,7 @@ def main() -> None:
 
     # 4. Marca 4K (DB) e SEO completo
     build_brand_assets(PACK)
-    build_seo_files(PACK, cfg, article_entries)
+    build_seo_files(PACK, cfg, article_entries, extra_hubs=conc_hubs)
     for name in ("robots.txt", "sitemap.xml", "feed.xml", "manifest.webmanifest", "ads.txt", "favicon.svg"):
         if (PACK / name).exists():
             shutil.copy2(PACK / name, ROOT / name)

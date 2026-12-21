@@ -732,6 +732,75 @@
       font-weight: 500;
     }
 
+    .cafe-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-left: 6px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(154, 103, 21, 0.35);
+      background: rgba(154, 103, 21, 0.10);
+      color: var(--ink);
+      font-family: var(--font-sans);
+      font-size: 0.74rem;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+    .cafe-btn:hover {
+      background: var(--ink);
+      color: var(--bg);
+      border-color: var(--ink);
+    }
+
+    .cafe-sheet {
+      width: min(760px, 100%);
+      max-height: 90vh;
+      overflow-y: auto;
+      border-radius: var(--radius-xl);
+      background: var(--bg);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-lg);
+      padding: clamp(22px, 3vw, 36px);
+      position: relative;
+    }
+    .cafe-head {
+      border-top: 3px solid var(--ink-rule);
+      border-bottom: 3px double var(--ink-rule);
+      padding: 12px 0;
+      margin-bottom: 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    .cafe-title {
+      font-family: var(--font-masthead);
+      font-size: clamp(1.35rem, 2.2vw, 1.85rem);
+      font-weight: 900;
+      color: var(--ink);
+    }
+    .cafe-block { margin-bottom: 18px; }
+    .cafe-block h3 {
+      font-family: var(--font-masthead);
+      font-size: 1.05rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+      margin-bottom: 10px;
+      color: var(--accent);
+    }
+    .cafe-item {
+      padding: 8px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.92rem;
+      line-height: 1.45;
+    }
+    .cafe-item a { color: var(--ink); font-weight: 700; text-decoration: none; }
+    .cafe-item a:hover { color: var(--accent); text-decoration: underline; }
+    .cafe-item small { display: block; color: var(--ink-3); font-size: 0.78rem; margin-top: 2px; }
+
     .category-strip {
       display: flex;
       align-items: center;
@@ -1555,6 +1624,7 @@
           <span class="pulse-dot" aria-hidden="true"></span>
           <span id="liveStatusText"></span>
           <span class="live-pulse-meta" id="liveUpdatedTime"></span>
+          <button type="button" class="cafe-btn" id="openCafeBtn">☕ Edição do Café (2 min)</button>
         </div>
       </div>
       <div class="category-strip" id="categoryStrip" aria-label="Filtrar por assunto"></div>
@@ -1642,6 +1712,7 @@
             <button class="r-btn" id="rSpeak" type="button">🔊 Ouvir</button>
           </div>
           <div class="reader-tool-group">
+            <button class="r-btn" id="rCardImg" type="button" title="Gerar imagem pronta para WhatsApp Status ou Instagram Stories">🖼️ Card Stories</button>
             <a class="r-btn wa" id="rShareWa" href="#" target="_blank" rel="noopener">WhatsApp</a>
             <a class="r-btn" id="rShareX" href="#" target="_blank" rel="noopener">X</a>
             <button class="r-btn" id="rCopy" type="button">Copiar link</button>
@@ -1657,6 +1728,23 @@
         </div>
       </div>
     </article>
+  </div>
+
+  <!-- Modal Edição do Café em 2 Minutos -->
+  <div class="reader-backdrop" id="cafeModal" role="dialog" aria-modal="true" aria-labelledby="cafeTitle">
+    <div class="cafe-sheet">
+      <div class="cafe-head">
+        <div>
+          <div style="font-size:.7rem;text-transform:uppercase;letter-spacing:.12em;color:var(--ink-3);font-weight:700">Resumo Executivo Diário · Jornal De Boas</div>
+          <h2 class="cafe-title" id="cafeTitle">☕ Edição do Café em 2 Minutos</h2>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center">
+          <button type="button" class="r-btn" id="cafeSpeakBtn">🔊 Ouvir resumo</button>
+          <button type="button" class="r-btn" id="cafeCloseBtn" aria-label="Fechar">&times; Fechar</button>
+        </div>
+      </div>
+      <div id="cafeBody">Carregando sua edição do café...</div>
+    </div>
   </div>
 
   <!-- Dados sincronizados silenciosamente pelo pipeline -->
@@ -3048,6 +3136,190 @@
           setTimeout(() => { btn.textContent = prev; }, 2000);
         });
       }
+    });
+
+    /* Gerador de Cartão De Boas (1080x1920) para WhatsApp Status / Instagram Stories */
+    document.getElementById("rCardImg").addEventListener("click", async (e) => {
+      const btn = e.currentTarget;
+      const prevTxt = btn.textContent;
+      btn.textContent = "⏳ Gerando...";
+      try {
+        const cv = document.createElement("canvas");
+        cv.width = 1080;
+        cv.height = 1920;
+        const g = cv.getContext("2d");
+
+        // Papel jornal clássico
+        g.fillStyle = "#f5efe2";
+        g.fillRect(0, 0, 1080, 1920);
+        g.fillStyle = "rgba(26, 23, 20, 0.04)";
+        for (let y = 24; y < 1920; y += 28) {
+          for (let x = 24; x < 1080; x += 28) g.fillRect(x, y, 2, 2);
+        }
+
+        // Moldura e filete duplo de jornal
+        g.fillStyle = "#1a1714";
+        g.fillRect(72, 110, 936, 8);
+        g.fillRect(72, 240, 936, 4);
+        g.fillRect(72, 252, 936, 2);
+
+        g.fillStyle = "#1a1714";
+        g.font = "900 72px Georgia, serif";
+        g.textAlign = "center";
+        g.fillText("JORNAL DE BOAS", 540, 204);
+
+        g.fillStyle = "#0d6e52";
+        g.font = "700 28px sans-serif";
+        g.fillText("NOTÍCIAS QUE FAZEM BEM · EDIÇÃO DIGITAL", 540, 305);
+
+        // Kicker
+        const kicker = (document.getElementById("readerKicker").textContent || "").toUpperCase();
+        g.fillStyle = "#9a6715";
+        g.font = "800 30px sans-serif";
+        g.textAlign = "left";
+        g.fillText(kicker.slice(0, 56), 86, 420);
+
+        // Helper para quebra de linhas
+        function wrapLines(text, maxW, font, maxLines) {
+          g.font = font;
+          const words = (text || "").split(/\s+/);
+          const lines = [];
+          let line = "";
+          for (const w of words) {
+            const test = line ? line + " " + w : w;
+            if (g.measureText(test).width > maxW && line) {
+              lines.push(line);
+              line = w;
+              if (lines.length >= maxLines) break;
+            } else line = test;
+          }
+          if (line && lines.length < maxLines) lines.push(line);
+          return lines;
+        }
+
+        const title = document.getElementById("readerTitle").textContent || "";
+        const sub = document.getElementById("readerSubtitle").textContent || "";
+        const src = document.getElementById("readerSource").textContent || "";
+
+        const tLines = wrapLines(title, 908, "700 66px Georgia, serif", 6);
+        g.fillStyle = "#1a1714";
+        g.font = "700 66px Georgia, serif";
+        let yPos = 515;
+        tLines.forEach((ln) => { g.fillText(ln, 86, yPos); yPos += 84; });
+
+        // Filete separador
+        g.fillStyle = "#0d6e52";
+        g.fillRect(86, yPos + 14, 180, 6);
+        yPos += 84;
+
+        const sLines = wrapLines(sub, 908, "400 38px Georgia, serif", 7);
+        g.fillStyle = "#3c352d";
+        g.font = "400 38px Georgia, serif";
+        sLines.forEach((ln) => { g.fillText(ln, 86, yPos); yPos += 54; });
+
+        // Rodapé do cartão
+        g.fillStyle = "#1a1714";
+        g.fillRect(72, 1660, 936, 4);
+        g.fillRect(72, 1670, 936, 2);
+        g.fillStyle = "#5c5347";
+        g.font = "600 28px sans-serif";
+        g.fillText(src.slice(0, 60), 86, 1732);
+
+        g.fillStyle = "#0d6e52";
+        g.font = "800 40px sans-serif";
+        g.fillText("jornaldeboas.com.br", 86, 1802);
+
+        g.fillStyle = "#9a6715";
+        g.font = "700 26px sans-serif";
+        g.textAlign = "right";
+        g.fillText("🦆 Leia completo no site", 994, 1800);
+
+        const blob = await new Promise((res) => cv.toBlob(res, "image/png"));
+        const file = new File([blob], "cartao-jornal-de-boas.png", { type: "image/png" });
+        if (navigator.canShare && navigator.canShare({ files: [file] })) {
+          await navigator.share({ files: [file], title, text: `${title} — https://jornaldeboas.com.br` });
+        } else {
+          const a = document.createElement("a");
+          a.href = URL.createObjectURL(blob);
+          a.download = "cartao-jornal-de-boas.png";
+          a.click();
+          setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+        }
+        btn.textContent = "✓ Card pronto!";
+      } catch {
+        btn.textContent = prevTxt;
+      } finally {
+        setTimeout(() => { btn.textContent = prevTxt; }, 2200);
+      }
+    });
+
+    /* Edição do Café em 2 Minutos (Top 5 Notícias + Top 3 Concursos + Top 2 Promoções) */
+    const cafeModal = document.getElementById("cafeModal");
+    let cafeSpeechText = "";
+    async function openCafeModal() {
+      cafeModal.classList.add("open");
+      document.body.style.overflow = "hidden";
+      const bodyEl = document.getElementById("cafeBody");
+      const topNews = state.articles.slice(0, 5);
+      let topConc = [];
+      let topPromo = [];
+      try {
+        const [rc, rp] = await Promise.all([
+          fetch("./data/concursos.json?v=" + Date.now()).then((r) => r.ok ? r.json() : { items: [] }),
+          fetch("./data/promocoes.json?v=" + Date.now()).then((r) => r.ok ? r.json() : { items: [] })
+        ]);
+        topConc = (rc.items || []).slice(0, 3);
+        topPromo = (rp.items || []).slice(0, 2);
+      } catch {}
+
+      const newsHtml = topNews.map((a, i) => {
+        const loc = localizedArticle(a);
+        const href = a.slug ? `./noticia/${a.slug}.html` : a.source_url;
+        return `<div class="cafe-item">${i + 1}. <a href="${href}">${loc.title}</a><small>${categoryLabel(a.category)} · ${a.source_name}</small></div>`;
+      }).join("");
+
+      const concHtml = topConc.length
+        ? topConc.map((c) => `<div class="cafe-item">• <a href="${c.source_url}" target="_blank" rel="noopener">${c.title}</a><small>${c.state} · ${c.status}${c.salary_max ? " · até R$ " + Number(c.salary_max).toLocaleString("pt-BR") : ""}</small></div>`).join("")
+        : `<div class="cafe-item"><a href="./concursos.html">Ver todos os concursos abertos e autorizados →</a></div>`;
+
+      const promoHtml = topPromo.length
+        ? topPromo.map((p) => `<div class="cafe-item">• <a href="${p.source_url}" target="_blank" rel="noopener">${p.title}</a><small>${p.category} · ${p.source_name}</small></div>`).join("")
+        : `<div class="cafe-item"><a href="./promocoes.html">Ver caçador de promoções e milhas →</a></div>`;
+
+      bodyEl.innerHTML = `
+        <div class="cafe-block"><h3>📰 5 Notícias que Fazem Bem Hoje</h3>${newsHtml}</div>
+        <div class="cafe-block"><h3>🏛️ 3 Concursos em Destaque (<a href="./concursos.html" style="color:var(--accent)">ver todos</a>)</h3>${concHtml}</div>
+        <div class="cafe-block"><h3>🏷️ 2 Promoções &amp; Milhas (<a href="./promocoes.html" style="color:var(--accent)">ver todas</a>)</h3>${promoHtml}</div>
+      `;
+
+      cafeSpeechText = "Bom dia! Esta é a Edição do Café em 2 minutos do Jornal De Boas. " +
+        "Principais notícias que fazem bem hoje: " +
+        topNews.map((a, i) => `Notícia ${i + 1}: ${localizedArticle(a).title}.`).join(" ") +
+        (topConc.length ? " Destaques em concursos públicos: " + topConc.map((c) => c.title + ".").join(" ") : "") +
+        (topPromo.length ? " E nas promoções de hoje: " + topPromo.map((p) => p.title + ".").join(" ") : "");
+    }
+
+    function closeCafeModal() {
+      if ("speechSynthesis" in window) window.speechSynthesis.cancel();
+      cafeModal.classList.remove("open");
+      document.body.style.overflow = "";
+    }
+    document.getElementById("openCafeBtn").addEventListener("click", openCafeModal);
+    document.getElementById("cafeCloseBtn").addEventListener("click", closeCafeModal);
+    cafeModal.addEventListener("click", (e) => { if (e.target === cafeModal) closeCafeModal(); });
+    document.getElementById("cafeSpeakBtn").addEventListener("click", (e) => {
+      if (!("speechSynthesis" in window)) return;
+      const btn = e.currentTarget;
+      if (window.speechSynthesis.speaking) {
+        window.speechSynthesis.cancel();
+        btn.textContent = "🔊 Ouvir resumo";
+        return;
+      }
+      const u = new SpeechSynthesisUtterance(cafeSpeechText);
+      u.lang = t().locale;
+      u.onend = () => { btn.textContent = "🔊 Ouvir resumo"; };
+      btn.textContent = "⏹ Parar áudio";
+      window.speechSynthesis.speak(u);
     });
 
     function closeReader() {

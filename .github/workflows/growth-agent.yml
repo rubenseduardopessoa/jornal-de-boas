@@ -20,7 +20,10 @@ jobs:
         with:
           python-version: "3.12"
 
-      - name: Executar Agente Orgânico (IndexNow + Kit WhatsApp/Instagram + Auditoria SEO)
+      - name: Executar Agente Orgânico (IndexNow + Kit WhatsApp/Instagram + Telegram + Auditoria SEO)
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python pipeline/growth_agent.py
 
       - name: Salvar relatório e kit diário no repositório

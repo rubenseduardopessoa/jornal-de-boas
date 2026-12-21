@@ -192,13 +192,55 @@ def run_seo_audit(site_url: str) -> tuple[str, list[str]]:
     return report, urls
 
 
+def send_telegram_digest(site_url: str) -> str:
+    """Envia resumo diário automaticamente para o Canal do Telegram se TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID estiverem nos Secrets."""
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not token or not chat_id:
+        return "Inativo (opcional: configure TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID nos Secrets do GitHub)"
+
+    news = load_json("news.json").get("articles", [])
+    concursos = load_json("concursos.json").get("items", [])
+    promos = load_json("promocoes.json").get("items", [])
+    top_news = news[0] if news else {}
+    n_pt = (top_news.get("translations") or {}).get("pt") or {}
+    n_title = n_pt.get("title") or top_news.get("title") or "Boas notícias de hoje"
+    n_url = f"{site_url}/noticia/{top_news['slug']}.html" if top_news.get("slug") else f"{site_url}/"
+    c_title = (concursos[0] if concursos else {}).get("title") or "Novos concursos abertos"
+    p_title = (promos[0] if promos else {}).get("title") or "Promoções de milhas e passagens"
+    today_str = datetime.now().strftime("%d/%m/%Y")
+
+    msg = (
+        f"🦆 *Jornal De Boas — Edição do Café ({today_str})*\n\n"
+        f"📰 *Notícia que faz bem:* {n_title}\n👉 {n_url}\n\n"
+        f"🏛️ *Concurso em destaque:* {c_title}\n👉 {site_url}/concursos.html\n\n"
+        f"🏷️ *Promoção do dia:* {p_title}\n👉 {site_url}/promocoes.html\n\n"
+        f"☕ Leia completo em {site_url}"
+    )
+    payload = json.dumps({"chat_id": chat_id, "text": msg, "parse_mode": "Markdown", "disable_web_page_preview": False}).encode("utf-8")
+    req = urllib.request.Request(
+        f"https://api.telegram.org/bot{token}/sendMessage",
+        data=payload,
+        headers={"Content-Type": "application/json; charset=utf-8"},
+        method="POST",
+    )
+    try:
+        ctx = ssl.create_default_context()
+        with urllib.request.urlopen(req, timeout=12, context=ctx) as resp:
+            return f"Enviado (HTTP {resp.status})"
+    except Exception as exc:
+        return f"Aviso ({type(exc).__name__}: {exc})"
+
+
 def main() -> None:
     GROWTH_DIR.mkdir(parents=True, exist_ok=True)
     site_url = read_site_url()
 
     audit_md, urls = run_seo_audit(site_url)
     indexnow_status = ping_indexnow(site_url, urls)
+    tg_status = send_telegram_digest(site_url)
     audit_md += f"\n- **IndexNow (Bing / DuckDuckGo / Yahoo / Copilot):** {indexnow_status}\n"
+    audit_md += f"- **Canal do Telegram Automático:** {tg_status}\n"
 
     digest_md = build_daily_digest(site_url)
 
