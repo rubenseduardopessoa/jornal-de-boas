@@ -345,6 +345,83 @@
     .r-btn.wa { background: #16a34a; color: #ffffff; border-color: transparent; }
     .r-btn.wa:hover { opacity: 0.92; color: #ffffff; }
 
+    /* Seção discreta de Mais Vendidos (Afiliados Amazon & ML) */
+    .picks-section {
+      margin-top: 52px;
+      padding: 26px 28px;
+      border-radius: var(--radius-xl);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .picks-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 18px;
+    }
+
+    .picks-title {
+      font-family: var(--font-serif);
+      font-size: 1.45rem;
+      font-weight: 600;
+      letter-spacing: -0.015em;
+    }
+
+    .picks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 14px;
+    }
+
+    .pick-card {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 18px 20px;
+      border-radius: var(--radius-md);
+      background: var(--surface-solid);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--ink);
+      transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+    }
+
+    .pick-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--border-hover);
+      box-shadow: var(--shadow-sm);
+    }
+
+    .pick-badge {
+      font-size: 0.7rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+
+    .pick-name {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 600;
+      line-height: 1.25;
+    }
+
+    .pick-desc {
+      font-size: 0.82rem;
+      color: var(--ink-2);
+    }
+
+    .picks-disclosure {
+      margin-top: 14px;
+      font-size: 0.74rem;
+      color: var(--ink-3);
+    }
+
     .brand-orb::after {
       content: "";
       position: absolute;
@@ -1270,6 +1347,16 @@
     <div id="continentsContainer"></div>
 
     <div class="ad-slot" data-slot="bottom" aria-hidden="true"></div>
+
+    <!-- Mais Vendidos em tempo real (Amazon Associados & Mercado Livre) -->
+    <section class="picks-section" id="picksSection" style="display:none;" aria-label="Mais vendidos">
+      <div class="picks-head">
+        <h2 class="picks-title" id="picksTitle">Mais Vendidos Agora</h2>
+        <span class="section-sub" id="picksSub">Rankings oficiais atualizados em tempo real</span>
+      </div>
+      <div class="picks-grid" id="picksGrid"></div>
+      <p class="picks-disclosure" id="picksDisclosure"></p>
+    </section>
   </main>
 
   <footer>
@@ -3291,6 +3378,45 @@
       renderNav();
       renderCategories();
       renderContent();
+      renderAffiliatePicks();
+    }
+
+    function renderAffiliatePicks() {
+      const cfg = window.SITE_CONFIG || {};
+      const sec = document.getElementById("picksSection");
+      const grid = document.getElementById("picksGrid");
+      if (!sec || !grid || (!cfg.amazonTag && !cfg.mlBestSellersUrl)) return;
+
+      const cards = [];
+      if (cfg.amazonTag) {
+        const tag = encodeURIComponent(cfg.amazonTag);
+        cards.push(
+          { badge: "Amazon · Tempo real", name: "Mais Vendidos da Hora", desc: "Os produtos em alta agora em toda a Amazon Brasil.", url: `https://www.amazon.com.br/gp/bestsellers/?tag=${tag}` },
+          { badge: "Amazon · Leitura", name: "Livros Mais Vendidos", desc: "Ciência, biografias, bem-estar e literatura em destaque.", url: `https://www.amazon.com.br/gp/bestsellers/books/?tag=${tag}` },
+          { badge: "Amazon · Inovação", name: "Tecnologia & Eletrônicos", desc: "Gadgets úteis, casa inteligente e acessórios mais buscados.", url: `https://www.amazon.com.br/gp/bestsellers/electronics/?tag=${tag}` },
+          { badge: "Amazon · Bem-Estar", name: "Saúde & Qualidade de Vida", desc: "Itens de cuidado pessoal e rotina saudável em alta.", url: `https://www.amazon.com.br/gp/bestsellers/hpc/?tag=${tag}` }
+        );
+      }
+      if (cfg.mlBestSellersUrl) {
+        cards.push({
+          badge: "Mercado Livre · Tempo real",
+          name: "Mais Vendidos no Mercado Livre",
+          desc: "Tendências e ofertas reais atualizadas a cada hora.",
+          url: cfg.mlBestSellersUrl
+        });
+      }
+
+      grid.innerHTML = cards.map((c) => `
+        <a class="pick-card" href="${c.url}" target="_blank" rel="sponsored noopener noreferrer">
+          <span class="pick-badge">${c.badge}</span>
+          <strong class="pick-name">${c.name} ↗</strong>
+          <span class="pick-desc">${c.desc}</span>
+        </a>
+      `).join("");
+
+      document.getElementById("picksDisclosure").textContent =
+        "Transparência: como Associado da Amazon e parceiro de afiliados, o Jornal De Boas recebe uma pequena comissão por compras qualificadas feitas através destes links, sem nenhum custo extra para você.";
+      sec.style.display = "block";
     }
 
     function renderNav() {

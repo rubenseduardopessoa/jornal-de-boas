@@ -39,5 +39,9 @@ window.SITE_CONFIG = {
 
   /* Canal do WhatsApp ou Newsletter (opcional).
      Quando criar seu canal no WhatsApp, cole o link aqui para aparecer na capa. */
-  whatsappChannelUrl: ""
+  whatsappChannelUrl: "",
+
+  /* ---------------- AFILIADOS (AMAZON & MERCADO LIVRE) ---------------- */
+  amazonTag: "jornaldeboas-20",
+  mlBestSellersUrl: ""
 };
