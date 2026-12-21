@@ -1130,8 +1130,14 @@ def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[
   <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
 
   <section class="related">
-    <h2>Outras notícias que fazem bem</h2>
+    <h2>Você também pode gostar no Jornal De Boas</h2>
     <div class="rel-grid">{''.join(rel_cards)}</div>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px">
+      <a class="tool-btn" href="/concursos.html">🏛️ Ver Concursos Abertos</a>
+      <a class="tool-btn" href="/promocoes.html">🏷️ Caçador de Promoções &amp; Milhas</a>
+      <a class="tool-btn" href="/entretenimento.html">🎭 Entretenimento &amp; Cultura</a>
+      <a class="tool-btn" href="/">📰 Página Principal</a>
+    </div>
   </section>
 
   <script>

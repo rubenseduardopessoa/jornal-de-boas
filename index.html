@@ -1360,6 +1360,76 @@
       flex-wrap: wrap;
     }
 
+    .reader-recs {
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 2px double var(--border);
+    }
+    .reader-recs-title {
+      font-family: var(--font-masthead);
+      font-size: 1.06rem;
+      font-weight: 800;
+      color: var(--ink);
+      margin-bottom: 12px;
+    }
+    .reader-recs-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+      gap: 12px;
+    }
+    .rec-card {
+      text-align: left;
+      padding: 13px 14px;
+      border-radius: 14px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--ink);
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      transition: border-color 0.2s ease, transform 0.2s ease;
+      font-family: var(--font-sans);
+    }
+    .rec-card:hover {
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .rec-card-cat {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--accent);
+    }
+    .rec-card-title {
+      font-family: var(--font-serif);
+      font-size: 0.96rem;
+      font-weight: 600;
+      line-height: 1.28;
+      color: var(--ink);
+    }
+    .reader-recs-mods {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+    .reader-recs-mods a {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(5, 150, 105, 0.25);
+      background: rgba(5, 150, 105, 0.06);
+    }
+    .reader-recs-mods a:hover {
+      background: var(--accent);
+      color: #ffffff;
+    }
+
     .reader-source {
       font-size: 0.86rem;
       color: var(--ink-2);
@@ -1745,6 +1815,7 @@
             Ler na fonte original ↗
           </a>
         </div>
+        <div class="reader-recs" id="readerRecs" aria-label="Outras notícias que você pode gostar"></div>
       </div>
     </article>
   </div>
@@ -3573,6 +3644,61 @@
 
       document.getElementById("readerSource").innerHTML = `${t().sourceLabel} <strong>${art.source_name}</strong>`;
       document.getElementById("readerLink").href = art.source_url;
+
+      // Motor gratuito de recomendações personalizadas (100% local, aumenta leitura e cliques)
+      try {
+        const mem = JSON.parse(localStorage.getItem("jdb-interests-v1") || '{"cats":{},"seen":[]}');
+        mem.cats = mem.cats || {};
+        mem.seen = Array.isArray(mem.seen) ? mem.seen : [];
+        mem.cats[art.category] = (mem.cats[art.category] || 0) + 1;
+        if (!mem.seen.includes(art.id)) mem.seen.push(art.id);
+        if (mem.seen.length > 40) mem.seen = mem.seen.slice(-40);
+        localStorage.setItem("jdb-interests-v1", JSON.stringify(mem));
+
+        const scored = state.articles
+          .filter((a) => a.id !== art.id)
+          .map((a) => {
+            let score = 0;
+            if (a.category === art.category) score += 4;
+            if (a.region === art.region) score += 3;
+            score += Math.min(3, mem.cats[a.category] || 0);
+            if (!mem.seen.includes(a.id)) score += 2;
+            if (a.impact_level === "high") score += 1;
+            return { a, score };
+          })
+          .sort((x, y) => y.score - x.score)
+          .slice(0, 3);
+
+        const recsEl = document.getElementById("readerRecs");
+        if (recsEl && scored.length) {
+          const recTitle = state.lang === "en" ? "You may also enjoy on Jornal De Boas" : state.lang === "es" ? "También te puede interesar en Jornal De Boas" : "Você também pode gostar no Jornal De Boas";
+          recsEl.innerHTML = `
+            <div class="reader-recs-title">${recTitle}</div>
+            <div class="reader-recs-grid">
+              ${scored.map(({ a }) => {
+                const l = localizedArticle(a);
+                return `<button type="button" class="rec-card" data-rec-id="${a.id}">
+                  <span class="rec-card-cat">${categoryLabel(a.category)} · ${regionLabel(a.region)}</span>
+                  <span class="rec-card-title">${l.title}</span>
+                </button>`;
+              }).join("")}
+            </div>
+            <div class="reader-recs-mods">
+              <a href="./concursos.html">🏛️ Concursos Abertos</a>
+              <a href="./promocoes.html">🏷️ Promoções &amp; Milhas</a>
+              <a href="./entretenimento.html">🎭 Entretenimento</a>
+            </div>
+          `;
+          recsEl.querySelectorAll("[data-rec-id]").forEach((btn) => {
+            btn.addEventListener("click", () => {
+              openReader(btn.dataset.recId);
+              const sheet = modal.querySelector(".reader-sheet");
+              if (sheet) sheet.scrollTo({ top: 0, behavior: "smooth" });
+            });
+          });
+        }
+      } catch {}
+
       modal.classList.add("open");
       document.body.style.overflow = "hidden";
     }
