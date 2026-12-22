@@ -1623,7 +1623,7 @@
   <header class="masthead">
     <div class="edition-strip">
       <div class="container edition-strip-inner">
-        <span id="editionDateStrip">Edição Digital · Ano I</span>
+        <span id="editionDateStrip">Edição Digital</span>
         <div class="masthead-actions">
           <div class="search-wrap">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -5103,8 +5103,7 @@
           month: "long",
           year: "numeric"
         });
-        const anoLabel = state.lang === "en" ? "Year I" : state.lang === "es" ? "Año I" : "Ano I";
-        edStripEl.textContent = `${fullDate} · ${anoLabel}`;
+        edStripEl.textContent = fullDate;
       }
       document.getElementById("searchInput").placeholder = dict.searchPlaceholder;
       document.getElementById("ribbonCopy").innerHTML = dict.ribbonHTML;
