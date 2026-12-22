@@ -5,7 +5,7 @@
     <link>https://jornaldeboas.com.br/</link>
     <description>Notícias que fazem bem: ciência, curas, inovação tecnológica, paz e natureza.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Mon, 21 Dec 2026 22:43:08 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 01:57:36 +0000</lastBuildDate>
     <item>
       <title>NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível</title>
       <link>https://jornaldeboas.com.br/noticia/nasa-aprendeu-a-pilotar-naves-espaciais-por-decadas-com-um-unico-tan-1164b9.html</link>
@@ -49,13 +49,6 @@
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/nav-ed-pt-retrospectiva-2026-vacina-d98f4c.html</guid>
     </item>
     <item>
-      <title>Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo</title>
-      <link>https://jornaldeboas.com.br/noticia/dados-do-hubble-da-nasa-ajudam-a-quebrar-o-interior-do-planeta-anao-3a050a.html</link>
-      <description>5 minutos de leitura dos dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea…</description>
-      <category>Ciência &amp; Tecnologia</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/dados-do-hubble-da-nasa-ajudam-a-quebrar-o-interior-do-planeta-anao-3a050a.html</guid>
-    </item>
-    <item>
       <title>Imagens finais de Marte da NASA Odyssey mostram paisagem de crateras</title>
       <link>https://jornaldeboas.com.br/noticia/imagens-finais-de-marte-da-nasa-odyssey-mostram-paisagem-de-crateras-38a581.html</link>
       <description>2 min de leitura Preparativos para as próximas simulações de Moonwalk em andamento (e subaquáticas) Essas três imagens foram algumas das últimas visualizações da superfície marciana capturadas pela NASA…</description>
@@ -82,6 +75,13 @@
       <description>A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…</description>
       <category>Curas &amp; Medicina</category>
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1.html</guid>
+    </item>
+    <item>
+      <title>Dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo</title>
+      <link>https://jornaldeboas.com.br/noticia/dados-do-hubble-da-nasa-ajudam-a-quebrar-o-interior-do-planeta-anao-3a050a.html</link>
+      <description>5 minutos de leitura dos dados do Hubble da NASA ajudam a quebrar o interior do planeta anão em forma de ovo Uma equipe de astrônomos confirmou que o interior do planeta anão em forma de ovo Haumea…</description>
+      <category>Ciência &amp; Tecnologia</category>
+      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/dados-do-hubble-da-nasa-ajudam-a-quebrar-o-interior-do-planeta-anao-3a050a.html</guid>
     </item>
     <item>
       <title>Agência Nacional de Proteção de Dados abre primeiro processo seletivo</title>
@@ -112,18 +112,18 @@
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/wi-fi-brasil-leva-internet-a-2-845-municipios-e-amplia-acesso-a-saud-925c1e.html</guid>
     </item>
     <item>
-      <title>APOD: 2026, 19 de dezembro – Pinhole Panorama Solargraph</title>
-      <link>https://jornaldeboas.com.br/noticia/apod-2026-19-de-dezembro-pinhole-panorama-solargraph-7bf73c.html</link>
-      <description>APOD Science APOD APOD: 2026 19 de dezembro -… Índice de envios do arquivo APOD de hoje Calendário de pesquisa RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra…</description>
-      <category>Política &amp; Cidadania</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/apod-2026-19-de-dezembro-pinhole-panorama-solargraph-7bf73c.html</guid>
-    </item>
-    <item>
       <title>Como proteger seus dados pessoais ao comprar uma viagem de férias pela internet</title>
       <link>https://jornaldeboas.com.br/noticia/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pe-6987b7.html</link>
       <description>Como proteger contas com gerenciadores de senha e chaves de acesso De supermercados e bancos até agências governamentais, a recente onda de ciberataques trouxe questões…</description>
       <category>Ciência &amp; Tecnologia</category>
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pe-6987b7.html</guid>
+    </item>
+    <item>
+      <title>APOD: 2026, 19 de dezembro – Pinhole Panorama Solargraph</title>
+      <link>https://jornaldeboas.com.br/noticia/apod-2026-19-de-dezembro-pinhole-panorama-solargraph-7bf73c.html</link>
+      <description>APOD Science APOD APOD: 2026 19 de dezembro -… Índice de envios do arquivo APOD de hoje Calendário de pesquisa RSS Educação Sobre Discutir APOD Astronomia Imagem do dia Descubra…</description>
+      <category>Política &amp; Cidadania</category>
+      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/apod-2026-19-de-dezembro-pinhole-panorama-solargraph-7bf73c.html</guid>
     </item>
     <item>
       <title>Carros elétricos superam modelos a gasolina em 12 países da UE</title>
@@ -138,13 +138,6 @@
       <description>Fiocruz e Censipam Regional Manaus discutem parceria no fornecimento de dados sobre clima e ambiente A Fiocruz e o Centro Gestor e Operacional do Sistema de Proteção da…</description>
       <category>Clima &amp; Natureza</category>
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/fiocruz-e-censipam-regional-manaus-discutem-parceria-no-fornecimento-b5f946.html</guid>
-    </item>
-    <item>
-      <title>Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde</title>
-      <link>https://jornaldeboas.com.br/noticia/fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044.html</link>
-      <description>Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde renata.moehlecke Sex, 18/12/2026 -</description>
-      <category>Curas &amp; Medicina</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044.html</guid>
     </item>
     <item>
       <title>Saúde distribuirá 25 mil doses da vacina contra mpox a partir de sexta</title>
