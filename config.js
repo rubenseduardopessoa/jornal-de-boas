@@ -30,8 +30,8 @@ window.SITE_CONFIG = {
   },
 
   /* ---------------- GOOGLE ANALYTICS 4 ----------------
-     Cole o ID "G-XXXXXXXXXX" quando criar a propriedade. Vazio = desligado. */
-  ga4Id: "",
+     ID ativo do Jornal De Boas (LGPD + Google Consent Mode v2). */
+  ga4Id: "G-DJV1LMSXPS",
 
   /* Verificação do Google Search Console (opcional, método "tag HTML").
      Cole só o código do content="...". */

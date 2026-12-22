@@ -218,6 +218,7 @@
     try { saved = JSON.parse(localStorage.getItem(CONSENT_KEY) || "null"); } catch (e) {}
     if (saved && saved.choice) applyConsent(saved.choice);
     else showBanner();
+    loadAnalytics(); /* Consent Mode v2 já protege LGPD com padrão denied até consentimento */
     setupAds();
     document.querySelectorAll("[data-cookie-prefs]").forEach(function (b) {
       b.textContent = tx().prefs;
