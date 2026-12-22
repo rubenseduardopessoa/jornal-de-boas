@@ -1779,49 +1779,70 @@ def _font(size: int, bold: bool = True):
     return ImageFont.load_default()
 
 
-def _render_monogram_icon(size: int):
-    """Renderiza o emblema jornalístico robusto DB em super-sampling 4x para nitidez 4K."""
+def _render_duck_icon(size: int):
+    """Renderiza o mascote Patinho De Boas (de boa na praia/lagoa com guarda-sol e óculos) em super-sampling 4x 4K."""
     from PIL import Image, ImageDraw
 
     hi = max(size * 4, 512)
-    img = Image.new("RGB", (hi, hi), (11, 34, 29))
+    s = hi / 128.0
+    img = Image.new("RGB", (hi, hi), (56, 189, 248))
     d = ImageDraw.Draw(img)
 
-    # Gradiente sutil de fundo editorial escuro
+    # Gradiente de céu tropical azul claro -> areia suave
     for y in range(hi):
         k = y / max(hi - 1, 1)
-        c = (int(11 + 8 * k), int(34 + 27 * k), int(29 + 23 * k))
-        d.line([(0, y), (hi, y)], fill=c)
-
-    # Moldura editorial fina em verde-esmeralda luminoso
-    pad = int(hi * 0.055)
-    bw = max(4, int(hi * 0.032))
-    d.rounded_rectangle([pad, pad, hi - pad, hi - pad], radius=int(hi * 0.18), outline=(52, 211, 153), width=bw)
-
-    # Filete jornalístico superior (tricolor esmeralda -> ciano -> ouro)
-    bar_x1, bar_x2 = int(hi * 0.18), int(hi * 0.82)
-    bar_y1, bar_y2 = int(hi * 0.19), int(hi * 0.235)
-    span = max(bar_x2 - bar_x1, 1)
-    for x in range(bar_x1, bar_x2):
-        t = (x - bar_x1) / span
-        if t < 0.55:
-            k = t / 0.55
-            col = (int(52 + (56 - 52) * k), int(211 + (189 - 211) * k), int(153 + (248 - 153) * k))
+        if k < 0.68:
+            t = k / 0.68
+            col = (
+                int(56 + (186 - 56) * t),
+                int(189 + (230 - 189) * t),
+                int(248 + (253 - 248) * t),
+            )
         else:
-            k = (t - 0.55) / 0.45
-            col = (int(56 + (251 - 56) * k), int(189 + (191 - 189) * k), int(248 + (36 - 248) * k))
-        d.line([(x, bar_y1), (x, bar_y2)], fill=col)
+            t = (k - 0.68) / 0.32
+            col = (
+                int(186 + (254 - 186) * t),
+                int(230 + (243 - 230) * t),
+                int(253 + (199 - 253) * t),
+            )
+        d.line([(0, y), (hi, y)], fill=col)
 
-    # Monograma editorial "DB" em serifa clássica de jornal
-    font = _font(int(hi * 0.46), bold=True)
-    bbox = d.textbbox((0, 0), "DB", font=font)
-    tw, th = bbox[2] - bbox[0], bbox[3] - bbox[1]
-    tx = (hi - tw) // 2 - bbox[0]
-    ty = int(hi * 0.55) - th // 2 - bbox[1]
-    d.text((tx, ty), "DB", font=font, fill=(255, 255, 255))
+    # Sol radiante no canto superior direito
+    d.ellipse([91 * s, 13 * s, 113 * s, 35 * s], fill=(253, 224, 71))
 
-    # Filete inferior discreto
-    d.rectangle([bar_x1, int(hi * 0.80), bar_x2, int(hi * 0.82)], fill=(120, 175, 160))
+    # Lagoa/mar azul cristalino + faixa de areia dourada
+    d.rectangle([0, int(82 * s), hi, int(102 * s)], fill=(56, 189, 248))
+    d.ellipse([-20 * s, 77 * s, 90 * s, 96 * s], fill=(14, 165, 233))
+    d.ellipse([50 * s, 79 * s, 150 * s, 98 * s], fill=(56, 189, 248))
+    d.rectangle([0, int(94 * s), hi, hi], fill=(252, 211, 77))
+    d.ellipse([-15 * s, 89 * s, 143 * s, 108 * s], fill=(252, 211, 77))
+
+    # Haste do guarda-sol
+    d.line([(28 * s, 98 * s), (40 * s, 32 * s)], fill=(146, 64, 14), width=max(2, int(4.2 * s)))
+
+    # Copa do guarda-sol tropical (verde esmeralda + listras brancas)
+    d.pieslice([8 * s, 16 * s, 74 * s, 68 * s], start=180, end=360, fill=(5, 150, 105))
+    d.pieslice([21 * s, 17 * s, 61 * s, 66 * s], start=180, end=360, fill=(255, 255, 255))
+    d.pieslice([33 * s, 18 * s, 50 * s, 65 * s], start=180, end=360, fill=(5, 150, 105))
+
+    # Corpo relaxado do patinho
+    d.ellipse([42 * s, 88 * s, 98 * s, 118 * s], fill=(250, 204, 21))
+    d.arc([50 * s, 93 * s, 86 * s, 112 * s], start=200, end=340, fill=(217, 119, 6), width=max(2, int(2.6 * s)))
+
+    # Cabeça do patinho + topetinho
+    d.ellipse([48 * s, 56 * s, 88 * s, 96 * s], fill=(253, 224, 71))
+    d.arc([62 * s, 49 * s, 75 * s, 62 * s], start=190, end=350, fill=(245, 158, 11), width=max(2, int(3.2 * s)))
+
+    # Bico laranja sorrindo
+    d.ellipse([60 * s, 79 * s, 80 * s, 89 * s], fill=(249, 115, 22))
+    d.arc([63 * s, 81 * s, 77 * s, 87 * s], start=10, end=170, fill=(154, 52, 18), width=max(1, int(1.8 * s)))
+
+    # Óculos escuros estilosos + reflexo azul
+    d.rounded_rectangle([51 * s, 67 * s, 67 * s, 78 * s], radius=int(4 * s), fill=(15, 23, 42), outline=(51, 65, 85), width=max(1, int(1.2 * s)))
+    d.rounded_rectangle([70 * s, 67 * s, 86 * s, 78 * s], radius=int(4 * s), fill=(15, 23, 42), outline=(51, 65, 85), width=max(1, int(1.2 * s)))
+    d.line([(66 * s, 72 * s), (71 * s, 72 * s)], fill=(15, 23, 42), width=max(2, int(2.6 * s)))
+    d.line([(54 * s, 70.5 * s), (60 * s, 70.5 * s)], fill=(56, 189, 248), width=max(1, int(1.6 * s)))
+    d.line([(73 * s, 70.5 * s), (79 * s, 70.5 * s)], fill=(56, 189, 248), width=max(1, int(1.6 * s)))
 
     return img.resize((size, size), Image.Resampling.LANCZOS)
 
@@ -1831,16 +1852,16 @@ def build_brand_assets(out: Path) -> None:
 
     (out / "favicon.svg").write_text(FAVICON_SVG, encoding="utf-8")
     for name, size in (("favicon-32.png", 32), ("apple-touch-icon.png", 180), ("icon-192.png", 192), ("icon-512.png", 512)):
-        _render_monogram_icon(size).save(out / name)
+        _render_duck_icon(size).save(out / name)
 
-    # Imagem de compartilhamento 1200x630 (estilo capa editorial 4K)
+    # Imagem de compartilhamento 1200x630 (estilo capa editorial 4K com Patinho De Boas)
     og = Image.new("RGB", (1200, 630), (10, 28, 24))
     d = ImageDraw.Draw(og)
     for y in range(630):
         k = y / 629
         d.line([(0, y), (1200, y)], fill=(int(9 + 10 * k), int(28 + 24 * k), int(24 + 22 * k)))
 
-    badge = _render_monogram_icon(144)
+    badge = _render_duck_icon(144)
     og.paste(badge, (90, 108))
     d.text((90, 290), "Jornal De Boas", font=_font(96, bold=True), fill=(255, 255, 255))
     d.text((92, 412), "Notícias que fazem bem · Brasil e mundo", font=_font(38, bold=False), fill=(209, 250, 229))

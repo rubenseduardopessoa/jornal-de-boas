@@ -1,5 +1,5 @@
-/* Jornal De Boas — Service Worker v6 (PWA App nativo sempre atualizado ao abrir) */
-const CACHE_NAME = "jdb-pwa-v6";
+/* Jornal De Boas — Service Worker v7 (ícone Patinho De Boas + App nativo sempre atualizado) */
+const CACHE_NAME = "jdb-pwa-v7";
 const PRECACHE = ["/favicon.svg", "/icon-192.png", "/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
