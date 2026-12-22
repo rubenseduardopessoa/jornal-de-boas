@@ -1164,20 +1164,12 @@ def build_article_pages(
     {hero_media_html}
 
     <div class="article-body" id="articleBody">
-      <p>{esc(summary)}</p>
-    </div>
-
-    <div class="box" style="margin-bottom:20px">
-      <strong style="display:block;margin-bottom:6px;color:var(--ink)">✨ Por que essa notícia faz bem?</strong>
-      <p style="margin-bottom:10px">{esc(why_good)}</p>
-      <div style="font-size:.82rem;color:var(--ink-3)">
-        <strong>Editoria:</strong> {esc(art['category'])} · <strong>Abrangência:</strong> {esc(place_line)} · <strong>Publicação:</strong> {esc(art['published_at'])} · <strong>Fonte oficial:</strong> {esc(art['source_name'])}
-      </div>
+      {''.join(f'<p>{esc(p.strip())}</p>' for p in str(summary).split(chr(10)) if p.strip())}
     </div>
 
     <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--border)">
-      <span style="font-size:.88rem;color:var(--ink-2)">Curadoria independente · Fonte verificada: <strong>{esc(art['source_name'])}</strong></span>
-      <a class="btn" href="{esc(art['source_url'])}" target="_blank" rel="noopener noreferrer">Ler reportagem completa na fonte original ↗</a>
+      <span style="font-size:.86rem;color:var(--ink-3)"><strong>{esc(art['category'])}</strong> · {esc(place_line)} · Fonte: <strong>{esc(art['source_name'])}</strong></span>
+      <a class="tool-btn" href="{esc(art['source_url'])}" target="_blank" rel="noopener noreferrer">Referência na fonte original ↗</a>
     </div>
   </article>
 

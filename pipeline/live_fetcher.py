@@ -658,9 +658,22 @@ def fetch_live_articles(
             clean_desc = _strip_html(raw_desc)
             if not clean_desc:
                 clean_desc = title
-            # Trava de direito autoral: síntese editorial informativa (citação segura)
             subtitle = clean_desc[:210].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 210 else "")
-            summary = clean_desc[:540].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 540 else "")
+            if feed.get("open_license"):
+                # Fontes oficiais/licença aberta (Agência Brasil, Fiocruz, Senado, Câmara, ONU, NASA, MIT):
+                # reprodução integral/ampla autorizada com crédito à fonte — mantém o leitor no Jornal De Boas!
+                paras = [
+                    _strip_html(p)
+                    for p in re.findall(r"<p[^>]*>(.*?)</p>", raw_desc, flags=re.IGNORECASE | re.DOTALL)
+                ]
+                paras = [p for p in paras if len(p) > 40]
+                if paras:
+                    summary = "\n".join(paras[:6])[:2400]
+                else:
+                    summary = clean_desc[:2000].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 2000 else "")
+            else:
+                # Portais privados (G1, BBC, CicloVivo, Phys.org): citação factual curta e segura (LDA art. 46)
+                summary = clean_desc[:460].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 460 else "")
 
             # Avaliação pelo algoritmo editorial inteligente
             verdict = evaluator(title, subtitle, summary, feed["always_positive_source"])
