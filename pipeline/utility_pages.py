@@ -248,7 +248,10 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
       <div class="field"><label for="sOutros">Outros descontos (R$)</label><input id="sOutros" type="number" value="0" min="0" step="50" /></div>
     </div>
     <div class="calc-out" id="outSal"></div>
-    <div style="margin-top:14px"><a class="tool-btn" href="/concursos.html">🏛️ Ver Concursos Abertos nessa faixa salarial ↗</a></div>
+    <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px">
+      <a class="tool-btn" href="/concursos.html">🏛️ Ver Concursos Abertos nessa faixa salarial ↗</a>
+      <a class="tool-btn" href="https://afiliado.grancursosonline.com.br/?utm_source=mais&amp;utm_medium=jornaldeboas&amp;m_token=e2a7b22bc35dd665b7c370cab77acf4f" target="_blank" rel="noopener sponsored">🎓 Preparatório Gran Cursos Online ↗</a>
+    </div>
   </section>
 
   <!-- 2. MILHAS X DINHEIRO -->

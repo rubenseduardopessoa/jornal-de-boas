@@ -41,8 +41,9 @@ window.SITE_CONFIG = {
      Quando criar seu canal no WhatsApp, cole o link aqui para aparecer na capa. */
   whatsappChannelUrl: "",
 
-  /* ---------------- AFILIADOS (AMAZON & MERCADO LIVRE) ---------------- */
+  /* ---------------- AFILIADOS (AMAZON, MERCADO LIVRE & GRAN CURSOS) ---------------- */
   amazonTag: "jornaldeboas-20",
+  granAffiliateUrl: "https://afiliado.grancursosonline.com.br/?utm_source=mais&utm_medium=jornaldeboas&m_token=e2a7b22bc35dd665b7c370cab77acf4f",
   mlTrendingLinks: [
     { name: "Destaque em Alta #1 · Mercado Livre", desc: "Produto de alto valor entre os mais desejados do Brasil agora.", url: "https://meli.la/2osJUGW" },
     { name: "Destaque em Alta #2 · Mercado Livre", desc: "Campeão de buscas em tecnologia e inovação com entrega rápida.", url: "https://meli.la/2DXdMsD" },

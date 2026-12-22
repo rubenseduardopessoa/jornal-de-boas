@@ -42,6 +42,10 @@ def read_config() -> dict:
         "contactEmail": grab("contactEmail", "contato@jornaldeboas.com.br"),
         "adsenseClient": grab("adsenseClient"),
         "whatsappChannelUrl": grab("whatsappChannelUrl"),
+        "granAffiliateUrl": grab(
+            "granAffiliateUrl",
+            "https://afiliado.grancursosonline.com.br/?utm_source=mais&utm_medium=jornaldeboas&m_token=e2a7b22bc35dd665b7c370cab77acf4f",
+        ),
     }
 
 
@@ -582,11 +586,16 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
     .nl-row input{{flex:1 1 240px;padding:12px 16px;border-radius:999px;border:1px solid var(--border);background:#fff;font:500 .92rem var(--font-sans)}}
   </style>"""
 
+    gran_url = cfg["granAffiliateUrl"]
     body = f"""
   <section class="card mod-hero">
     <div class="kicker">● Balcão de Concursos Atualizado a Cada Hora</div>
     <h1>Concursos Abertos, Autorizados e Próximos Concursos</h1>
     <p class="lead">Filtre oportunidades em todo o Brasil por <strong>faixa salarial</strong> (até R$ 10 mil até acima de R$ 30 mil), <strong>estado ou nacional</strong>, <strong>situação do edital</strong> e <strong>banca definida</strong>.</p>
+    <div style="margin-top:16px;padding:14px 18px;border-radius:14px;background:linear-gradient(125deg,rgba(220,38,38,.08),rgba(5,150,105,.08));border:1px solid rgba(220,38,38,.22);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap">
+      <div style="font-size:.9rem;color:var(--ink)"><strong>🎓 Preparação completa para estes editais (PDF + Videoaulas):</strong> confira os cursos atualizados na loja parceira <strong>Gran Cursos Online</strong>.</div>
+      <a class="btn" href="{esc(gran_url)}" target="_blank" rel="noopener sponsored">Ver Cursos no Gran ↗</a>
+    </div>
   </section>
 
   <section class="conc-filters" aria-label="Filtros de concursos públicos">
@@ -649,12 +658,13 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
     <h2 style="margin-top:0">📚 Essenciais mais vendidos para concurseiros</h2>
     <p style="font-size:.9rem;margin-bottom:14px">Equipamentos e livros mais procurados por quem estuda para concursos públicos (links oficiais Amazon e Mercado Livre):</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px">
+      <a class="c-card" style="border-color:rgba(220,38,38,.35)" href="{esc(gran_url)}" target="_blank" rel="noopener sponsored"><strong>🎓 Gran Cursos Online (PDF + Videoaulas)</strong><span class="c-sub">Cursos completos e Assinatura Ilimitada para os principais editais do Brasil</span><span style="font-size:.76rem;color:#dc2626;font-weight:800">Acessar loja parceira Gran ↗</span></a>
       <a class="c-card" href="https://www.amazon.com.br/s?k=kindle+leitor+digital&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>📖 Kindle &amp; Leitura</strong><span class="c-sub">Leia PDFs, leis secas e apostilas sem cansar a vista</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver ofertas na Amazon ↗</span></a>
       <a class="c-card" href="https://www.amazon.com.br/s?k=fone+cancelamento+de+ruido+estudo&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>🎧 Fones com Cancelamento de Ruído</strong><span class="c-sub">Foco total em videoaulas e simulados</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver ofertas na Amazon ↗</span></a>
       <a class="c-card" href="https://www.amazon.com.br/s?k=livros+concursos+publicos+vade+mecum&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>⚖️ Vade Mecum &amp; Livros p/ Concursos</strong><span class="c-sub">Edições atualizadas 2026 com maior procura</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver ofertas na Amazon ↗</span></a>
       <a class="c-card" href="https://meli.la/2osJUGW" target="_blank" rel="noopener sponsored"><strong>💻 Destaque Mercado Livre</strong><span class="c-sub">Oferta em alta para sua rotina de estudos</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver no Mercado Livre ↗</span></a>
     </div>
-    <p style="font-size:.74rem;color:var(--ink-3);margin:12px 0 0">Como associado Amazon e afiliado Mercado Livre, o Jornal De Boas pode receber comissão por compras qualificadas, sem custo extra para você.</p>
+    <p style="font-size:.74rem;color:var(--ink-3);margin:12px 0 0">Como parceiro Gran Cursos, associado Amazon e afiliado Mercado Livre, o Jornal De Boas pode receber comissão por compras qualificadas, sem custo extra para você.</p>
   </section>
 
   <section class="card" style="margin-top:26px">
@@ -1135,6 +1145,7 @@ def build_article_pages(
       <div><strong>🏷️ Promoções &amp; Milhas (<a href="/promocoes.html">ver todas</a>)</strong><ul>{top_promo_html}</ul></div>
     </div>
     <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+      <a class="tool-btn" href="{esc(cfg['granAffiliateUrl'])}" target="_blank" rel="noopener sponsored">🎓 Preparatório Gran Cursos ↗</a>
       <a class="tool-btn" href="/cotacoes.html">💵 Dólar &amp; Euro Hoje</a>
       <a class="tool-btn" href="/ferramentas.html">🧮 Salário Líquido &amp; Calculadoras</a>
       <a class="tool-btn" href="/tempo.html">☀️ Previsão do Tempo</a>
@@ -1361,8 +1372,9 @@ def build_concursos_seo_hubs(cfg: dict, conc_data: dict, out_dir: Path) -> list[
   <section class="rel-grid">{''.join(cards_html)}</section>
   <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
   <section class="card" style="margin-top:26px">
-    <h2 style="margin-top:0">📚 Materiais mais procurados para preparação</h2>
+    <h2 style="margin-top:0">📚 Materiais &amp; Cursos mais procurados para preparação</h2>
     <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <a class="btn" href="{esc(cfg['granAffiliateUrl'])}" target="_blank" rel="noopener sponsored">🎓 Cursos &amp; Assinatura Gran Cursos Online ↗</a>
       <a class="tool-btn" href="https://www.amazon.com.br/s?k=kindle+leitor+digital&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored">📖 Kindle p/ PDFs e Lei Seca (Amazon ↗)</a>
       <a class="tool-btn" href="https://www.amazon.com.br/s?k=livros+concursos+publicos+2026&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored">⚖️ Livros &amp; Vade Mecum (Amazon ↗)</a>
       <a class="tool-btn" href="https://meli.la/2osJUGW" target="_blank" rel="noopener sponsored">💻 Ofertas de Estudo (Mercado Livre ↗)</a>
