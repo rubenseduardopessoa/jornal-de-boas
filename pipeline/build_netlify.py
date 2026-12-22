@@ -534,7 +534,7 @@ def build_entertainment_page(cfg: dict, ent_data: dict) -> str:
 
 
 def build_concursos_page(cfg: dict, conc_data: dict) -> str:
-    """Página /concursos.html — Balcão de Concursos Abertos, Autorizados e Previstos com filtros avançados + SEO."""
+    """Página /concursos.html — Radar de Concursos Abertos, Autorizados e Previstos com filtros avançados + SEO."""
     base = cfg["siteUrl"]
     email = cfg["contactEmail"]
     seed_json = json.dumps(conc_data, ensure_ascii=False)
@@ -544,7 +544,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
             "@type": "CollectionPage",
             "name": "Concursos Abertos, Autorizados e Próximos Concursos — Jornal De Boas",
             "url": f"{base}/concursos.html",
-            "description": "Balcão de concursos públicos atualizado a cada hora: filtre por salário (até 10 mil, 10 a 15 mil, 15 a 20 mil, acima de 20 mil e acima de 30 mil), estado ou nacional, edital publicado, autorizado e banca definida.",
+            "description": "Radar de concursos públicos atualizado a cada hora: filtre por salário (até 10 mil, 10 a 15 mil, 15 a 20 mil, acima de 20 mil e acima de 30 mil), estado ou nacional, edital publicado, autorizado e banca definida.",
         },
         {
             "@context": "https://schema.org",
@@ -555,7 +555,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
                     "name": "Onde ver concursos abertos e autorizados com filtro por salário?",
                     "acceptedAnswer": {
                         "@type": "Answer",
-                        "text": "No Balcão de Concursos do Jornal De Boas você filtra concursos abertos, autorizados e previstos por faixa salarial (até R$ 10 mil, R$ 10 a 15 mil, R$ 15 a 20 mil, acima de R$ 20 mil e acima de R$ 30 mil), estado ou abrangência nacional e banca definida."
+                        "text": "No Radar de Concursos do Jornal De Boas você filtra concursos abertos, autorizados e previstos por faixa salarial (até R$ 10 mil, R$ 10 a 15 mil, R$ 15 a 20 mil, acima de R$ 20 mil e acima de R$ 30 mil), estado ou abrangência nacional e banca definida."
                     },
                 },
                 {
@@ -570,7 +570,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
         },
     ]
     extra_head = f"""
-  <meta name="keywords" content="concursos abertos, concursos abertos 2026, concursos previstos 2027, quero concursos, balcão de concursos, concursos autorizados, próximos concursos, editais abertos, concursos federais, concursos estaduais, banca Cebraspe FGV FCC Vunesp, notícias de concursos Gran Cursos Estratégia Concursos, concursos salário acima de 10 mil, concursos salário acima de 20 mil, concursos salário acima de 30 mil, carreiras jurídicas fiscal policial diplomacia, Jornal De Boas" />
+  <meta name="keywords" content="concursos abertos, concursos abertos 2026, concursos previstos 2027, radar de concursos, painel de concursos, concursos autorizados, próximos concursos, editais abertos, concursos federais, concursos estaduais, banca Cebraspe FGV FCC Vunesp, notícias de concursos Gran Cursos Estratégia Concursos, concursos salário acima de 10 mil, concursos salário acima de 20 mil, concursos salário acima de 30 mil, carreiras jurídicas fiscal policial diplomacia, Jornal De Boas" />
   <meta property="og:title" content="Concursos Abertos, Autorizados e Próximos Concursos — Jornal De Boas" />
   <meta property="og:description" content="Filtre concursos públicos por salário (até 10k, 10–15k, 15–20k, +20k, +30k), estado/nacional, edital publicado, autorizado e banca definida." />
   <meta property="og:image" content="{base}/og-image.jpg" />
@@ -648,7 +648,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
   <section class="card mod-hero">
     <div class="hero-top">
       <div style="max-width:680px">
-        <div class="kicker">● Balcão de Concursos Atualizado a Cada Hora</div>
+        <div class="kicker">● Radar de Concursos Atualizado a Cada Hora</div>
         <h1>Concursos Abertos, Autorizados e Previstos</h1>
         <p class="lead" style="margin-bottom:0">Use os filtros organizados ao lado para combinar <strong>salário</strong>, <strong>situação</strong>, <strong>carreira</strong>, <strong>escolaridade</strong>, <strong>estado</strong> e <strong>banca</strong>.</p>
       </div>
@@ -800,7 +800,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
   </section>
 
   <section class="card" style="margin-top:28px">
-    <h2 style="margin-top:0">Perguntas frequentes sobre o Balcão de Concursos</h2>
+    <h2 style="margin-top:0">Perguntas frequentes sobre o Radar de Concursos</h2>
     <p><strong>Quais concursos abertos têm salário acima de R$ 10 mil, R$ 20 mil ou R$ 30 mil?</strong><br />Use as caixas de <em>Faixa Salarial</em> no painel de filtros ao lado para combinar uma ou mais faixas e listar na hora todos os concursos com remuneração até R$ 10 mil, de R$ 10 mil a R$ 15 mil, de R$ 15 mil a R$ 20 mil, acima de R$ 20 mil e acima de R$ 30 mil.</p>
     <p><strong>Como ver só concursos autorizados ou com banca definida?</strong><br />Marque <em>Concurso Autorizado</em> ou <em>Edital Publicado</em> em Situação do Edital e marque a opção <em>Só com banca definida</em> (ou escolha diretamente Cebraspe, FGV, FCC, Vunesp e outras bancas).</p>
     <p><strong>Posso filtrar por carreiras jurídicas, fiscal, policial, diplomacia e escolaridade?</strong><br />Sim! Basta marcar ou desmarcar as caixas de <em>Carreiras</em> e <em>Escolaridade</em> no painel lateral e ordenar pelos mais recentes ou maiores salários.</p>
@@ -1043,7 +1043,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
 
     return page(
         "Concursos Abertos, Autorizados e Próximos Concursos",
-        "Balcão de concursos públicos atualizado a cada hora: filtre por salário (até 10 mil, 10–15 mil, 15–20 mil, +20 mil, +30 mil), estado ou nacional, edital publicado, autorizado e banca definida.",
+        "Radar de concursos públicos atualizado a cada hora: filtre por salário (até 10 mil, 10–15 mil, 15–20 mil, +20 mil, +30 mil), estado ou nacional, edital publicado, autorizado e banca definida.",
         body,
         extra_head=extra_head,
     )
@@ -1623,7 +1623,7 @@ def build_concursos_seo_hubs(cfg: dict, conc_data: dict, out_dir: Path) -> list[
                         "name": f"Com que frequência a lista de {title} é atualizada?",
                         "acceptedAnswer": {
                             "@type": "Answer",
-                            "text": "O Balcão de Concursos do Jornal De Boas atualiza automaticamente a cada hora, reunindo editais publicados, concursos autorizados e bancas definidas de fontes públicas confiáveis.",
+                            "text": "O Radar de Concursos do Jornal De Boas atualiza automaticamente a cada hora, reunindo editais publicados, concursos autorizados e bancas definidas de fontes públicas confiáveis.",
                         },
                     }
                 ],
@@ -1653,7 +1653,7 @@ def build_concursos_seo_hubs(cfg: dict, conc_data: dict, out_dir: Path) -> list[
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>"""
 
         body = f"""<div class="card" style="margin-bottom:24px">
-    <div class="kicker"><a href="/concursos.html" style="color:var(--accent);text-decoration:none">← Balcão Completo de Concursos</a> · Atualizado a cada hora</div>
+    <div class="kicker"><a href="/concursos.html" style="color:var(--accent);text-decoration:none">← Radar Completo de Concursos</a> · Atualizado a cada hora</div>
     <h1>{esc(title)}</h1>
     <p class="lead" style="margin-bottom:14px">{esc(desc)}</p>
     <div style="display:flex;flex-wrap:wrap;gap:8px">
@@ -1889,7 +1889,7 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hub
 
 ## Seções Principais
 - [Página Principal — Notícias que fazem bem]({base}/): Curas, ciência, inovação tecnológica, meio ambiente, energia limpa, economia positiva e acordos de paz no Brasil (por estado) e no mundo (PT, EN, ES).
-- [Balcão de Concursos Públicos]({base}/concursos.html): Concursos abertos, autorizados e previstos filtráveis por faixa salarial (até R$ 10 mil até acima de R$ 30 mil), estado ou nacional, banca e carreira.
+- [Radar de Concursos Públicos]({base}/concursos.html): Concursos abertos, autorizados e previstos filtráveis por faixa salarial (até R$ 10 mil até acima de R$ 30 mil), estado ou nacional, banca e carreira.
 - [Caçador de Promoções & Milhas]({base}/promocoes.html): Transferências bonificadas de milhas (Livelo, Esfera, Smiles, Latam Pass, Azul), passagens aéreas, pacotes de viagem e cashback.
 - [Entretenimento & Cultura]({base}/entretenimento.html): Shows, orquestras, teatro e exposições filtráveis por estado do Brasil.
 - [Dólar Hoje & Conversor de Moedas]({base}/cotacoes.html): Cotação ao vivo de Dólar, Euro, Libra e Bitcoin.

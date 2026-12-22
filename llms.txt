@@ -4,7 +4,7 @@
 
 ## Seções Principais
 - [Página Principal — Notícias que fazem bem](https://jornaldeboas.com.br/): Curas, ciência, inovação tecnológica, meio ambiente, energia limpa, economia positiva e acordos de paz no Brasil (por estado) e no mundo (PT, EN, ES).
-- [Balcão de Concursos Públicos](https://jornaldeboas.com.br/concursos.html): Concursos abertos, autorizados e previstos filtráveis por faixa salarial (até R$ 10 mil até acima de R$ 30 mil), estado ou nacional, banca e carreira.
+- [Radar de Concursos Públicos](https://jornaldeboas.com.br/concursos.html): Concursos abertos, autorizados e previstos filtráveis por faixa salarial (até R$ 10 mil até acima de R$ 30 mil), estado ou nacional, banca e carreira.
 - [Caçador de Promoções & Milhas](https://jornaldeboas.com.br/promocoes.html): Transferências bonificadas de milhas (Livelo, Esfera, Smiles, Latam Pass, Azul), passagens aéreas, pacotes de viagem e cashback.
 - [Entretenimento & Cultura](https://jornaldeboas.com.br/entretenimento.html): Shows, orquestras, teatro e exposições filtráveis por estado do Brasil.
 - [Dólar Hoje & Conversor de Moedas](https://jornaldeboas.com.br/cotacoes.html): Cotação ao vivo de Dólar, Euro, Libra e Bitcoin.

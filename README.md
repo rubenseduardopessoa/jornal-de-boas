@@ -6,7 +6,7 @@ Portal jornalístico brasileiro independente dedicado exclusivamente a **notíci
 
 ## O que você encontra no Jornal De Boas
 - **📰 Notícias que fazem bem** (Brasil por estados e Mundo em PT, EN e ES): curas, medicina, ciência, inovação tecnológica, economia positiva, energia limpa, meio ambiente e paz.
-- **🏛️ Balcão de Concursos Públicos:** https://jornaldeboas.com.br/concursos.html (filtros por faixa salarial até +R$ 30 mil, estado/nacional, edital publicado/autorizado, banca e carreiras).
+- **🏛️ Radar de Concursos Públicos:** https://jornaldeboas.com.br/concursos.html (filtros por faixa salarial até +R$ 30 mil, estado/nacional, edital publicado/autorizado, banca e carreiras).
 - **🏷️ Caçador de Promoções & Milhas:** https://jornaldeboas.com.br/promocoes.html (Livelo, Esfera, Smiles, Latam Pass, Azul, passagens aéreas e cashback).
 - **🎭 Entretenimento & Agenda Cultural:** https://jornaldeboas.com.br/entretenimento.html
 - **💵 Dólar & Euro Hoje ao Vivo:** https://jornaldeboas.com.br/cotacoes.html
