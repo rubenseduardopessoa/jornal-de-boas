@@ -151,7 +151,7 @@ def page(title: str, description: str, body: str, robots: str = "index, follow, 
   <script src="/site.js" defer></script>
 </head>
 <body>
-  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a></div></div></header>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a></div></div></header>
   <main>
 {body}
   </main>
@@ -1464,6 +1464,10 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hub
         ("/", today, "hourly", "1.0"),
         ("/concursos.html", today, "hourly", "0.95"),
         ("/promocoes.html", today, "hourly", "0.95"),
+        ("/cotacoes.html", today, "hourly", "0.95"),
+        ("/ferramentas.html", today, "weekly", "0.95"),
+        ("/feriados.html", today, "weekly", "0.90"),
+        ("/tempo.html", today, "hourly", "0.95"),
         ("/entretenimento.html", today, "hourly", "0.9"),
         ("/sobre.html", today, "monthly", "0.6"),
         ("/contato.html", today, "monthly", "0.5"),
@@ -1564,6 +1568,19 @@ def main() -> None:
     pages["entretenimento.html"] = build_entertainment_page(cfg, ent_data)
     pages["concursos.html"] = build_concursos_page(cfg, conc_data)
     pages["promocoes.html"] = build_promocoes_page(cfg, promo_data)
+
+    # 2a. Páginas evergreen de altíssima busca no Google (Dólar, Calculadoras, Feriados e Tempo)
+    from utility_pages import (
+        build_cotacoes_page,
+        build_feriados_page,
+        build_ferramentas_page,
+        build_tempo_page,
+    )
+    pages["cotacoes.html"] = build_cotacoes_page(cfg, page)
+    pages["ferramentas.html"] = build_ferramentas_page(cfg, page)
+    pages["feriados.html"] = build_feriados_page(cfg, page)
+    pages["tempo.html"] = build_tempo_page(cfg, page)
+
     for name, content in pages.items():
         (ROOT / name).write_text(content, encoding="utf-8")
         (PACK / name).write_text(content, encoding="utf-8")

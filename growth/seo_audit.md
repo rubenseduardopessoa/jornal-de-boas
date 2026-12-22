@@ -1,8 +1,8 @@
 # 📈 Auditoria de Crescimento & SEO — Jornal De Boas
 
-- **Data:** 21/12/2026 14:20
-- **URLs públicas indexáveis:** 36 páginas
-- **Base ativa agora:** 15 notícias · 56 concursos (36 editais abertos, 18 acima de R$ 20 mil) · 35 promoções · 22 eventos culturais
+- **Data:** 22/12/2026 08:15
+- **URLs públicas indexáveis:** 51 páginas
+- **Base ativa agora:** 26 notícias · 104 concursos (54 editais abertos, 30 acima de R$ 20 mil) · 55 promoções · 45 eventos culturais
 - **Problemas técnicos encontrados:** 0
 
 ### Saúde técnica
@@ -13,5 +13,5 @@
 2. **Promoções de milhas com prazo curto:** geram cliques imediatos e alto retorno recorrente — divulgue `https://jornaldeboas.com.br/promocoes.html` em comunidades de viagem.
 3. **Google Discover:** continue priorizando matérias com fotos reais grandes (`>= 976px`) e títulos claros em português (já garantido pelo nosso filtro).
 
-- **IndexNow (Bing / DuckDuckGo / Yahoo / Copilot):** OK (HTTP 202, 36 URLs enviadas)
+- **IndexNow (Bing / DuckDuckGo / Yahoo / Copilot):** Aviso (HTTPError: HTTP Error 403: Forbidden)
 - **Canal do Telegram Automático:** Inativo (opcional: configure TELEGRAM_BOT_TOKEN e TELEGRAM_CHAT_ID nos Secrets do GitHub)

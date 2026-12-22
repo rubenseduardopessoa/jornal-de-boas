@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadoras Gratuitas: Salário Líquido, Milhas, Juros Compostos e Férias — Jornal De Boas</title>
+  <meta name="description" content="Calcule grátis seu salário líquido (INSS e IRRF), milhas vs dinheiro, juros compostos (Poupança vs CDB/Selic) e férias + 13º no Jornal De Boas." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#0d2822" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <meta name="keywords" content="calculadora salario liquido 2026, calculadora salário líquido, calcular salario liquido, calculadora inss irrf, calculadora de milhas, quanto vale 1000 milhas, calculadora juros compostos, simulador cdb poupanca, calculadora ferias, calcular ferias, calculadora decimo terceiro, Jornal De Boas" />
+  <link rel="canonical" href="https://jornaldeboas.com.br/ferramentas.html" />
+  <meta property="og:title" content="Calculadoras Gratuitas: Salário Líquido, Milhas, CDB e Férias — Jornal De Boas" />
+  <meta property="og:description" content="Calcule grátis seu salário líquido (INSS e IRRF), se compensa usar milhas ou dinheiro, rendimento de juros compostos/CDB e valor de férias + 13º." />
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadoras Gratuitas: Salário Líquido, Milhas, Juros Compostos e Férias — Jornal De Boas", "url": "https://jornaldeboas.com.br/ferramentas.html", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como calcular o salário líquido com descontos de INSS e IRRF?", "acceptedAnswer": {"@type": "Answer", "text": "Basta informar seu salário bruto e número de dependentes na Calculadora de Salário Líquido do Jornal De Boas para ver instantaneamente o desconto progressivo de INSS, Imposto de Renda e o valor líquido que cai na conta."}}, {"@type": "Question", "name": "Como saber se vale mais a pena comprar passagem em milhas ou em dinheiro?", "acceptedAnswer": {"@type": "Answer", "text": "Na Calculadora de Milhas do Jornal De Boas você informa a quantidade de milhas pedida, as taxas e o preço em dinheiro — ela calcula o valor real do milheiro e mostra na hora qual opção economiza mais."}}]}]</script>
+  <style>
+    .calc-tabs{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}
+    .calc-tab{padding:10px 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:700 .86rem var(--font-sans);cursor:pointer}
+    .calc-tab.active{background:var(--ink);color:#fff;border-color:transparent}
+    .calc-pane{display:none}
+    .calc-pane.active{display:block}
+    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:14px 0}
+    .calc-out{margin-top:16px;padding:18px 20px;border-radius:16px;background:rgba(5,150,105,.08);border:1px solid rgba(5,150,105,.25);display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+    .calc-kpi small{display:block;font-size:.74rem;color:var(--ink-3);font-weight:700;text-transform:uppercase}
+    .calc-kpi strong{font-family:var(--font-serif);font-size:1.5rem;color:var(--ink)}
+  </style>
+  <style>
+:root{--bg:#f7faf9;--surface:#ffffff;--border:rgba(15,23,42,.09);--ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--accent:#059669;--accent-2:#0284c7;
+--font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
+header{background:rgba(255,255,255,.92);backdrop-filter:blur(18px);border-top:2px solid rgba(15,23,42,.72);border-bottom:3px double rgba(15,23,42,.22);position:sticky;top:0;z-index:20}
+.nav{max-width:960px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--font-serif);font-size:1.45rem;font-weight:700;color:var(--ink);text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:8px;display:block}
+.back{font-size:.88rem;font-weight:600;color:var(--accent);text-decoration:none}
+.back:hover{text-decoration:underline}
+main{max-width:960px;margin:36px auto 56px;padding:0 24px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:clamp(24px,4vw,48px);box-shadow:0 12px 36px -18px rgba(14,31,27,.12)}
+h1{font-family:var(--font-serif);font-size:clamp(1.85rem,3.1vw,2.65rem);line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
+.updated{color:var(--ink-3);font-size:.85rem;margin-bottom:24px}
+.lead{color:var(--ink-2);font-size:1.08rem;margin-bottom:24px;line-height:1.6}
+h2{font-family:var(--font-serif);font-size:1.4rem;margin:28px 0 10px}
+p,li{color:var(--ink-2);font-size:.98rem}
+p{margin-bottom:14px}
+ul{margin:6px 0 18px 22px}
+li{margin-bottom:6px}
+a{color:var(--accent)}
+.box{margin-top:22px;padding:18px 22px;border-radius:14px;background:rgba(5,150,105,.07);border:1px solid rgba(5,150,105,.22)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:linear-gradient(135deg,#059669,#0284c7);color:#fff;font-weight:700;font-size:.9rem;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{opacity:.94}
+.kicker{font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.article-hero{margin:20px 0 8px;border-radius:16px;overflow:hidden;background:#0d1c1d;max-height:520px;display:flex;justify-content:center}
+.article-hero img{width:100%;height:auto;max-height:520px;object-fit:cover;display:block}
+.photo-credit{font-size:.76rem;color:var(--ink-3);text-align:right;margin-bottom:22px}
+.tools-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;margin:18px 0 24px;border-radius:14px;background:var(--bg);border:1px solid var(--border)}
+.tool-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tool-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:600 .8rem var(--font-sans);cursor:pointer;text-decoration:none}
+.tool-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tool-btn.wa{background:#16a34a;color:#fff;border-color:transparent}
+.tool-btn.wa:hover{opacity:.92;color:#fff}
+.article-body{font-size:var(--art-size,1.06rem);color:var(--ink);line-height:1.82;margin-bottom:26px}
+.related{margin-top:42px}
+.related h2{margin:0 0 18px}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.rel-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);transition:transform .2s ease}
+.rel-card:hover{transform:translateY(-3px)}
+.rel-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.rel-card div{padding:14px 16px}
+.rel-card span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.rel-card strong{font-family:var(--font-serif);font-size:1.05rem;line-height:1.25;display:block}
+.contact-form{display:grid;gap:16px;margin-top:22px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:.86rem;font-weight:700;color:var(--ink)}
+.field input,.field select,.field textarea{width:100%;padding:12px 15px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:500 .95rem var(--font-sans);outline:none;transition:border-color .2s ease}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent);background:#fff}
+.field textarea{min-height:130px;resize:vertical}
+.form-status{display:none;padding:14px 18px;border-radius:12px;font-size:.92rem;font-weight:600}
+.form-status.ok{display:block;background:rgba(5,150,105,.12);color:#065f46;border:1px solid rgba(5,150,105,.3)}
+.form-status.err{display:block;background:rgba(220,38,38,.1);color:#991b1b;border:1px solid rgba(220,38,38,.25)}
+footer{max-width:960px;margin:0 auto;padding:0 24px 40px;color:var(--ink-3);font-size:.82rem;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center}
+footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;cursor:pointer;text-decoration:underline}
+@media(max-width:680px){
+  html,body{overflow-x:clip;max-width:100%}
+  .nav{padding:12px 14px;flex-wrap:wrap;gap:10px}
+  .brand{font-size:1.25rem}
+  main{margin:20px auto 40px;padding:0 14px}
+  .card{padding:20px 18px;border-radius:16px}
+  .tools-bar{padding:10px 12px}
+  .conc-filters,.mod-filters{grid-template-columns:1fr!important;padding:14px}
+  .conc-grid,.mod-grid,.promo-grid,.rel-grid{grid-template-columns:1fr!important}
+  .nl-box{padding:20px 16px;border-radius:16px}
+}
+</style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8710315114355854" crossorigin="anonymous"></script>
+  <script src="/config.js"></script>
+  <script src="/site.js" defer></script>
+</head>
+<body>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a></div></div></header>
+  <main>
+
+  <section class="card" style="margin-bottom:22px">
+    <div class="kicker">● Ferramentas Gratuitas de Finanças, Carreira &amp; Viagens</div>
+    <h1>Calculadoras Inteligentes do Jornal De Boas</h1>
+    <p class="lead">Simule em segundos seu <strong>Salário Líquido (INSS + IRRF)</strong>, <strong>Milhas × Dinheiro</strong>, <strong>Juros Compostos (Poupança × CDB)</strong> e <strong>Férias + 13º Salário</strong>.</p>
+  </section>
+
+  <div class="calc-tabs" role="tablist">
+    <button type="button" class="calc-tab active" data-pane="paneSal">💼 Salário Líquido</button>
+    <button type="button" class="calc-tab" data-pane="paneMilhas">✈️ Milhas × Dinheiro</button>
+    <button type="button" class="calc-tab" data-pane="paneJuros">📈 Juros Compostos / CDB</button>
+    <button type="button" class="calc-tab" data-pane="paneFerias">🏖️ Férias &amp; 13º</button>
+  </div>
+
+  <!-- 1. SALÁRIO LÍQUIDO -->
+  <section class="card calc-pane active" id="paneSal">
+    <h2 style="margin-top:0">💼 Calculadora de Salário Líquido (INSS + IRRF)</h2>
+    <p>Ideal para conferir quanto cai líquido no salário de um cargo ou <strong>concurso público</strong>:</p>
+    <div class="calc-grid">
+      <div class="field"><label for="sBruto">Salário Bruto (R$)</label><input id="sBruto" type="number" value="8500" step="100" /></div>
+      <div class="field"><label for="sDep">Dependentes</label><input id="sDep" type="number" value="0" min="0" max="15" /></div>
+      <div class="field"><label for="sOutros">Outros descontos (R$)</label><input id="sOutros" type="number" value="0" min="0" step="50" /></div>
+    </div>
+    <div class="calc-out" id="outSal"></div>
+    <div style="margin-top:14px"><a class="tool-btn" href="/concursos.html">🏛️ Ver Concursos Abertos nessa faixa salarial ↗</a></div>
+  </section>
+
+  <!-- 2. MILHAS X DINHEIRO -->
+  <section class="card calc-pane" id="paneMilhas">
+    <h2 style="margin-top:0">✈️ Calculadora de Milhas × Dinheiro</h2>
+    <p>Descubra na hora se compensa emitir sua passagem com milhas (Smiles, Latam Pass, Azul) ou pagar em reais:</p>
+    <div class="calc-grid">
+      <div class="field"><label for="mQtd">Quantidade de milhas</label><input id="mQtd" type="number" value="25000" step="1000" /></div>
+      <div class="field"><label for="mCusto">Valor do milheiro (R$ / 1.000 milhas)</label><input id="mCusto" type="number" value="24" step="1" /></div>
+      <div class="field"><label for="mTaxas">Taxas de embarque (R$)</label><input id="mTaxas" type="number" value="95" step="10" /></div>
+      <div class="field"><label for="mDinheiro">Preço da passagem em dinheiro (R$)</label><input id="mDinheiro" type="number" value="980" step="20" /></div>
+    </div>
+    <div class="calc-out" id="outMilhas"></div>
+    <div style="margin-top:14px"><a class="tool-btn" href="/promocoes.html">🏷️ Ver Promoções de Milhas &amp; Passagens Hoje ↗</a></div>
+  </section>
+
+  <!-- 3. JUROS COMPOSTOS / CDB -->
+  <section class="card calc-pane" id="paneJuros">
+    <h2 style="margin-top:0">📈 Simulador de Juros Compostos (Poupança × CDB / Tesouro Selic)</h2>
+    <div class="calc-grid">
+      <div class="field"><label for="jIni">Valor inicial (R$)</label><input id="jIni" type="number" value="5000" step="500" /></div>
+      <div class="field"><label for="jMes">Aporte mensal (R$)</label><input id="jMes" type="number" value="500" step="100" /></div>
+      <div class="field"><label for="jTaxa">Taxa anual CDB/Selic (%)</label><input id="jTaxa" type="number" value="13.5" step="0.25" /></div>
+      <div class="field"><label for="jAnos">Prazo (anos)</label><input id="jAnos" type="number" value="5" min="1" max="40" /></div>
+    </div>
+    <div class="calc-out" id="outJuros"></div>
+  </section>
+
+  <!-- 4. FÉRIAS E 13º -->
+  <section class="card calc-pane" id="paneFerias">
+    <h2 style="margin-top:0">🏖️ Calculadora de Férias (+ 1/3 Constitucional) &amp; 13º Salário</h2>
+    <div class="calc-grid">
+      <div class="field"><label for="fSal">Salário Bruto (R$)</label><input id="fSal" type="number" value="4500" step="100" /></div>
+      <div class="field"><label for="fDias">Dias de férias</label><input id="fDias" type="number" value="30" min="5" max="30" /></div>
+      <div class="field"><label for="fAbono">Vender 10 dias (Abono Pecuniário)?</label>
+        <select id="fAbono"><option value="0">Não</option><option value="1">Sim (vender 10 dias)</option></select>
+      </div>
+      <div class="field"><label for="fMeses">Meses trabalhados no ano (p/ 13º)</label><input id="fMeses" type="number" value="12" min="1" max="12" /></div>
+    </div>
+    <div class="calc-out" id="outFerias"></div>
+  </section>
+
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
+
+  <section class="card" style="margin-top:24px">
+    <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <a class="tool-btn" href="/cotacoes.html">💵 Dólar &amp; Euro Hoje</a>
+      <a class="tool-btn" href="/feriados.html">📅 Próximos Feriados</a>
+      <a class="tool-btn" href="/tempo.html">☀️ Previsão do Tempo</a>
+      <a class="tool-btn" href="/concursos.html">🏛️ Concursos Abertos</a>
+      <a class="tool-btn" href="/promocoes.html">🏷️ Promoções &amp; Milhas</a>
+    </div>
+  </section>
+
+  <script>
+    (function(){
+      function brl(v){ return Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" }); }
+
+      document.querySelectorAll(".calc-tab").forEach(function(btn){
+        btn.addEventListener("click", function(){
+          document.querySelectorAll(".calc-tab").forEach(function(b){ b.classList.remove("active"); });
+          document.querySelectorAll(".calc-pane").forEach(function(p){ p.classList.remove("active"); });
+          btn.classList.add("active");
+          document.getElementById(btn.dataset.pane).classList.add("active");
+        });
+      });
+
+      // 1. Salário Líquido (INSS progressivo + IRRF)
+      function calcSal(){
+        var bruto = Math.max(0, parseFloat(document.getElementById("sBruto").value) || 0);
+        var dep = Math.max(0, parseInt(document.getElementById("sDep").value, 10) || 0);
+        var outros = Math.max(0, parseFloat(document.getElementById("sOutros").value) || 0);
+        var faixas = [[1518, 0.075], [2793.88, 0.09], [4190.83, 0.12], [8157.41, 0.14]];
+        var inss = 0, prev = 0;
+        for (var i = 0; i < faixas.length; i++) {
+          if (bruto > prev) {
+            var base = Math.min(bruto, faixas[i][0]) - prev;
+            inss += base * faixas[i][1];
+            prev = faixas[i][0];
+          }
+        }
+        var baseIR = Math.max(0, bruto - inss - dep * 189.59);
+        var ir = 0;
+        if (baseIR > 4664.68) ir = baseIR * 0.275 - 896.00;
+        else if (baseIR > 3751.05) ir = baseIR * 0.225 - 662.77;
+        else if (baseIR > 2826.65) ir = baseIR * 0.15 - 381.44;
+        else if (baseIR > 2259.20) ir = baseIR * 0.075 - 169.44;
+        ir = Math.max(0, ir);
+        var liq = Math.max(0, bruto - inss - ir - outros);
+        document.getElementById("outSal").innerHTML =
+          '<div class="calc-kpi"><small>Salário Líquido Estimado</small><strong style="color:var(--accent)">' + brl(liq) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Desconto INSS</small><strong>' + brl(inss) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Desconto IRRF</small><strong>' + brl(ir) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Total Descontos</small><strong>' + brl(inss + ir + outros) + '</strong></div>';
+      }
+      ["sBruto","sDep","sOutros"].forEach(function(id){ document.getElementById(id).addEventListener("input", calcSal); });
+      calcSal();
+
+      // 2. Milhas x Dinheiro
+      function calcMilhas(){
+        var qtd = Math.max(0, parseFloat(document.getElementById("mQtd").value) || 0);
+        var custo = Math.max(0, parseFloat(document.getElementById("mCusto").value) || 0);
+        var taxas = Math.max(0, parseFloat(document.getElementById("mTaxas").value) || 0);
+        var din = Math.max(0, parseFloat(document.getElementById("mDinheiro").value) || 0);
+        var totalMilhas = (qtd / 1000) * custo + taxas;
+        var diff = din - totalMilhas;
+        var veredito = diff > 0 ? "✅ Vale MILHAS (economia de " + brl(diff) + ")" : "💳 Vale DINHEIRO (economia de " + brl(-diff) + ")";
+        document.getElementById("outMilhas").innerHTML =
+          '<div class="calc-kpi"><small>Custo Total em Milhas</small><strong>' + brl(totalMilhas) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Preço em Dinheiro</small><strong>' + brl(din) + '</strong></div>' +
+          '<div class="calc-kpi" style="grid-column:1/-1"><small>Veredito</small><strong style="color:var(--accent);font-size:1.25rem">' + veredito + '</strong></div>';
+      }
+      ["mQtd","mCusto","mTaxas","mDinheiro"].forEach(function(id){ document.getElementById(id).addEventListener("input", calcMilhas); });
+      calcMilhas();
+
+      // 3. Juros Compostos
+      function calcJuros(){
+        var ini = Math.max(0, parseFloat(document.getElementById("jIni").value) || 0);
+        var mes = Math.max(0, parseFloat(document.getElementById("jMes").value) || 0);
+        var taxaA = Math.max(0, parseFloat(document.getElementById("jTaxa").value) || 0) / 100;
+        var anos = Math.max(1, parseInt(document.getElementById("jAnos").value, 10) || 1);
+        var n = anos * 12;
+        var rCdb = Math.pow(1 + taxaA, 1/12) - 1;
+        var rPoup = Math.pow(1 + 0.0617, 1/12) - 1;
+        function fv(r){ return ini * Math.pow(1 + r, n) + mes * ((Math.pow(1 + r, n) - 1) / (r || 1)); }
+        var totalInv = ini + mes * n;
+        var brutoCdb = fv(rCdb);
+        var liqCdb = totalInv + (brutoCdb - totalInv) * 0.85; // IR 15% acima de 2 anos
+        var poup = fv(rPoup);
+        document.getElementById("outJuros").innerHTML =
+          '<div class="calc-kpi"><small>Total Investido</small><strong>' + brl(totalInv) + '</strong></div>' +
+          '<div class="calc-kpi"><small>CDB/Selic Líquido</small><strong style="color:var(--accent)">' + brl(liqCdb) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Na Poupança</small><strong>' + brl(poup) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Ganho Extra no CDB</small><strong>+' + brl(Math.max(0, liqCdb - poup)) + '</strong></div>';
+      }
+      ["jIni","jMes","jTaxa","jAnos"].forEach(function(id){ document.getElementById(id).addEventListener("input", calcJuros); });
+      calcJuros();
+
+      // 4. Férias & 13º
+      function calcFerias(){
+        var sal = Math.max(0, parseFloat(document.getElementById("fSal").value) || 0);
+        var dias = Math.min(30, Math.max(5, parseInt(document.getElementById("fDias").value, 10) || 30));
+        var abono = document.getElementById("fAbono").value === "1";
+        var meses = Math.min(12, Math.max(1, parseInt(document.getElementById("fMeses").value, 10) || 12));
+        var baseFerias = (sal / 30) * dias;
+        var terco = baseFerias / 3;
+        var valAbono = abono ? ((sal / 30) * 10) * 1.3333 : 0;
+        var totalFeriasBruto = baseFerias + terco + valAbono;
+        var decimoBruto = (sal / 12) * meses;
+        document.getElementById("outFerias").innerHTML =
+          '<div class="calc-kpi"><small>Férias + 1/3 (Bruto)</small><strong style="color:var(--accent)">' + brl(totalFeriasBruto) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Apenas 1/3 Constitucional</small><strong>' + brl(terco) + '</strong></div>' +
+          '<div class="calc-kpi"><small>13º Salário Proporcional (Bruto)</small><strong>' + brl(decimoBruto) + '</strong></div>';
+      }
+      ["fSal","fDias","fAbono","fMeses"].forEach(function(id){ document.getElementById(id).addEventListener("input", calcFerias); });
+      calcFerias();
+    })();
+  </script>
+  </main>
+  <footer>
+    <span>© 2026 Jornal De Boas</span>
+    <a href="/">Notícias que fazem bem</a>
+    <a href="/concursos.html">Concursos Abertos</a>
+    <a href="/promocoes.html">Promoções &amp; Milhas</a>
+    <a href="/entretenimento.html">Entretenimento</a>
+    <a href="/sobre.html">Sobre</a>
+    <a href="/privacidade.html">Privacidade</a>
+    <a href="/termos.html">Termos de Uso</a>
+    <a href="/contato.html">Contato</a>
+    <button type="button" data-cookie-prefs>Preferências de cookies</button>
+  </footer>
+</body>
+</html>
