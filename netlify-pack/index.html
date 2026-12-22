@@ -1615,7 +1615,7 @@
   <header class="masthead">
     <div class="edition-strip">
       <div class="container edition-strip-inner">
-        <span>Edição Digital · Ano I · Brasil &amp; Mundo</span>
+        <span id="editionDateStrip">Edição Digital · Ano I</span>
         <span>“Notícias que fazem bem — atualizadas a cada hora”</span>
       </div>
     </div>
@@ -3127,6 +3127,17 @@
         day: "numeric",
         month: "long"
       });
+      const edStripEl = document.getElementById("editionDateStrip");
+      if (edStripEl) {
+        const fullDate = now.toLocaleDateString(dict.locale, {
+          weekday: "long",
+          day: "numeric",
+          month: "long",
+          year: "numeric"
+        });
+        const anoLabel = state.lang === "en" ? "Year I" : state.lang === "es" ? "Año I" : "Ano I";
+        edStripEl.textContent = `${fullDate} · ${anoLabel}`;
+      }
       document.getElementById("searchInput").placeholder = dict.searchPlaceholder;
       document.getElementById("ribbonCopy").innerHTML = dict.ribbonHTML;
       document.getElementById("liveStatusText").textContent = dict.liveStatus;
