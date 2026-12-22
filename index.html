@@ -5942,54 +5942,58 @@
     let _duckAudioCtx = null;
     let _duckQuackedOnce = false;
 
-    function _synthSingleQuack(ctx, startTime, baseFreq, peakFormant) {
+    function _synthSingleQuack(ctx, startTime, baseFreq, peakF1) {
+      // Síntese acústica suave de "quá" real: pulso glótico grave + formantes nasais F1/F2 + ataque de sopro
       const osc = ctx.createOscillator();
-      const osc2 = ctx.createOscillator();
-      const bp = ctx.createBiquadFilter();
-      const lp = ctx.createBiquadFilter();
-      const wetGain = ctx.createGain();
-      const dryGain = ctx.createGain();
-      const master = ctx.createGain();
+      const f1 = ctx.createBiquadFilter();
+      const f2 = ctx.createBiquadFilter();
+      const env = ctx.createGain();
 
       osc.type = "sawtooth";
-      osc2.type = "square";
-      osc.frequency.setValueAtTime(baseFreq, startTime);
-      osc.frequency.exponentialRampToValueAtTime(baseFreq * 1.28, startTime + 0.05);
-      osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.72, startTime + 0.17);
+      osc.frequency.setValueAtTime(baseFreq * 0.92, startTime);
+      osc.frequency.exponentialRampToValueAtTime(baseFreq * 1.18, startTime + 0.045);
+      osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.78, startTime + 0.16);
 
-      osc2.frequency.setValueAtTime(baseFreq * 2.0, startTime);
-      osc2.frequency.exponentialRampToValueAtTime(baseFreq * 1.15, startTime + 0.17);
+      f1.type = "bandpass";
+      f1.Q.setValueAtTime(4.2, startTime);
+      f1.frequency.setValueAtTime(720, startTime);
+      f1.frequency.exponentialRampToValueAtTime(peakF1, startTime + 0.04);
+      f1.frequency.exponentialRampToValueAtTime(640, startTime + 0.16);
 
-      bp.type = "bandpass";
-      bp.Q.setValueAtTime(2.0, startTime);
-      bp.frequency.setValueAtTime(900, startTime);
-      bp.frequency.exponentialRampToValueAtTime(peakFormant, startTime + 0.05);
-      bp.frequency.exponentialRampToValueAtTime(720, startTime + 0.17);
+      f2.type = "bandpass";
+      f2.Q.setValueAtTime(5.0, startTime);
+      f2.frequency.setValueAtTime(1650, startTime);
+      f2.frequency.exponentialRampToValueAtTime(peakF1 * 1.95, startTime + 0.04);
+      f2.frequency.exponentialRampToValueAtTime(1350, startTime + 0.16);
 
-      lp.type = "lowpass";
-      lp.frequency.setValueAtTime(3200, startTime);
+      // Pequeno sopro acústico no ataque ("k-wá")
+      const nLen = Math.floor(ctx.sampleRate * 0.05);
+      const nBuf = ctx.createBuffer(1, nLen, ctx.sampleRate);
+      const nData = nBuf.getChannelData(0);
+      for (let i = 0; i < nLen; i++) nData[i] = (Math.random() * 2 - 1) * (1 - i / nLen);
+      const noise = ctx.createBufferSource();
+      noise.buffer = nBuf;
+      const nGain = ctx.createGain();
+      nGain.gain.setValueAtTime(0.18, startTime);
+      nGain.gain.exponentialRampToValueAtTime(0.001, startTime + 0.05);
 
-      wetGain.gain.setValueAtTime(0.85, startTime);
-      dryGain.gain.setValueAtTime(0.28, startTime);
+      env.gain.setValueAtTime(0.0001, startTime);
+      env.gain.linearRampToValueAtTime(0.28, startTime + 0.016);
+      env.gain.exponentialRampToValueAtTime(0.18, startTime + 0.09);
+      env.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.175);
 
-      master.gain.setValueAtTime(0.0001, startTime);
-      master.gain.linearRampToValueAtTime(0.72, startTime + 0.015);
-      master.gain.setValueAtTime(0.65, startTime + 0.09);
-      master.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.185);
-
-      osc.connect(bp);
-      osc2.connect(bp);
-      bp.connect(wetGain);
-      wetGain.connect(lp);
-      osc.connect(dryGain);
-      dryGain.connect(lp);
-      lp.connect(master);
-      master.connect(ctx.destination);
+      osc.connect(f1);
+      osc.connect(f2);
+      noise.connect(nGain);
+      nGain.connect(f1);
+      f1.connect(env);
+      f2.connect(env);
+      env.connect(ctx.destination);
 
       osc.start(startTime);
-      osc2.start(startTime);
-      osc.stop(startTime + 0.195);
-      osc2.stop(startTime + 0.195);
+      noise.start(startTime);
+      osc.stop(startTime + 0.185);
+      noise.stop(startTime + 0.055);
     }
 
     function triggerDuckPeekVisual() {
@@ -6011,8 +6015,8 @@
           if (isAuto && _duckQuackedOnce) return;
           if (isAuto) _duckQuackedOnce = true;
           const now = _duckAudioCtx.currentTime + 0.01;
-          _synthSingleQuack(_duckAudioCtx, now, 390, 1680);
-          _synthSingleQuack(_duckAudioCtx, now + 0.21, 425, 1820);
+          _synthSingleQuack(_duckAudioCtx, now, 205, 1280);
+          _synthSingleQuack(_duckAudioCtx, now + 0.21, 220, 1380);
           triggerDuckPeekVisual();
         };
         if (_duckAudioCtx.state === "running") {
