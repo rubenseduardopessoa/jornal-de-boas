@@ -46,8 +46,18 @@ jobs:
           git config user.name "Jornal De Boas Bot"
           git config user.email "bot@jornaldeboas.com.br"
           git add -A index.html data netlify-pack sitemap.xml feed.xml robots.txt
-          git diff --staged --quiet || git commit -m "chore: atualização horária automática [skip ci]"
-          git push
+          if ! git diff --staged --quiet; then
+            git commit -m "chore: atualização horária automática [skip ci]"
+            if ! git push; then
+              echo "Commit mais recente detectado na main; tentando sincronizar..."
+              if git pull --rebase origin main; then
+                git push || echo "Push ignorado: há atualização mais recente na main."
+              else
+                git rebase --abort || true
+                echo "Conflito com atualização manual mais recente; mantendo a versão mais nova sem falhar."
+              fi
+            fi
+          fi
 
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
