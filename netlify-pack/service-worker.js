@@ -1,6 +1,6 @@
-/* Jornal De Boas — Service Worker (PWA instalável, sempre prioriza notícias frescas) */
-const CACHE_NAME = "jdb-pwa-v4";
-const PRECACHE = ["/", "/favicon.svg", "/icon-192.png", "/manifest.webmanifest", "/config.js", "/site.js"];
+/* Jornal De Boas — Service Worker v5 (PWA sempre atualizado ao abrir, zero cache velho em HTML/JSON) */
+const CACHE_NAME = "jdb-pwa-v5";
+const PRECACHE = ["/favicon.svg", "/icon-192.png", "/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
   self.skipWaiting();
@@ -23,7 +23,29 @@ self.addEventListener("fetch", (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return;
 
-  // Network-first para garantir notícias atualizadas a cada hora, com fallback offline
+  const isDocOrData =
+    req.mode === "navigate" ||
+    url.pathname === "/" ||
+    url.pathname.endsWith(".html") ||
+    url.pathname.endsWith(".json") ||
+    url.pathname.endsWith(".js");
+
+  // HTML, JSON e JS sempre buscam direto na rede (cache: no-store) para o App PWA nunca mostrar edição antiga
+  if (isDocOrData) {
+    event.respondWith(
+      fetch(new Request(req, { cache: "no-store" }))
+        .then((res) => {
+          if (res && res.status === 200 && res.type === "basic") {
+            const clone = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(req, clone)).catch(() => {});
+          }
+          return res;
+        })
+        .catch(() => caches.match(req).then((cached) => cached || caches.match("/")))
+    );
+    return;
+  }
+
   event.respondWith(
     fetch(req)
       .then((res) => {
@@ -33,6 +55,6 @@ self.addEventListener("fetch", (event) => {
         }
         return res;
       })
-      .catch(() => caches.match(req).then((cached) => cached || caches.match("/")))
+      .catch(() => caches.match(req))
   );
 });

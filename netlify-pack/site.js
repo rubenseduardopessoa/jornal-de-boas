@@ -180,10 +180,23 @@
     });
   }
 
-  /* ---------------- PWA: Service Worker + Botão Instalar App ---------------- */
+  /* ---------------- PWA: Service Worker + Auto-Update + Botão Instalar App ---------------- */
   function setupPWA() {
     if ("serviceWorker" in navigator && location.protocol === "https:") {
-      navigator.serviceWorker.register("/service-worker.js").catch(function () {});
+      var reloaded = false;
+      navigator.serviceWorker.addEventListener("controllerchange", function () {
+        if (reloaded) return;
+        reloaded = true;
+        window.location.reload();
+      });
+      navigator.serviceWorker.register("/service-worker.js", { updateViaCache: "none" })
+        .then(function (reg) {
+          reg.update().catch(function () {});
+          document.addEventListener("visibilitychange", function () {
+            if (document.visibilityState === "visible") reg.update().catch(function () {});
+          });
+        })
+        .catch(function () {});
     }
     var deferredPrompt = null;
     window.addEventListener("beforeinstallprompt", function (e) {
