@@ -6060,8 +6060,8 @@ São 531.046 matrículas de estudantes pretos, pardos e indígenas , de um total
       const w = img.naturalWidth || 0;
       const h = img.naturalHeight || 0;
       const card = img.closest(".story-card");
-      // Se a imagem for um logo/banner muito estreito ou minúsculo, remove o box de mídia
-      if (w > 0 && h > 0 && (h < 140 || w / h > 2.6 || h / w > 2.6)) {
+      // Se a imagem for um pixel de rastreamento, logo ou banner muito estreito/minúsculo, remove o box de mídia
+      if (w > 0 && h > 0 && (w < 180 || h < 120 || w / h > 2.6 || h / w > 2.6)) {
         const media = img.closest(".card-media");
         if (media) media.remove();
         const rh = img.closest(".reader-hero");
@@ -6083,7 +6083,8 @@ São 531.046 matrículas de estudantes pretos, pardos e indígenas , de um total
 
     function storyCardHTML(article) {
       const loc = localizedArticle(article);
-      const hasPhoto = Boolean(article.image_url && article.image_url.startsWith("http"));
+      const imgUrl = article.image_url || "";
+      const hasPhoto = Boolean(imgUrl.startsWith("http") && !/ebc\.png|o=rss|1x1|pixel|\.svg/i.test(imgUrl));
       return `
         <article class="story-card" data-id="${article.id}" tabindex="0" role="button" aria-label="${loc.title}">
           ${hasPhoto ? `

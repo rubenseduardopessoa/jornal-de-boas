@@ -551,7 +551,7 @@ def _is_valid_photo_url(url: str | None) -> bool:
     bad_parts = (
         "logo", "marca", "brand", "default-share", "placeholder", "avatar",
         "icon", "pixel", "tracker", "1x1", "gravatar", "emoji", "assets-ebc",
-        "favicon", "banner-padrao",
+        "favicon", "banner-padrao", "ebc.png", "o=rss", "spacer", "blank.",
     )
     if any(b in url.lower() for b in bad_parts):
         return False

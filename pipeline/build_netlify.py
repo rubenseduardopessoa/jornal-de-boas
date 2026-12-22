@@ -1117,7 +1117,10 @@ def build_article_pages(
                 f'<div><span>{esc(r["category"])}</span><strong>{esc(rtitle)}</strong></div></a>'
             )
 
-        og_img = art["image_url"] if art.get("image_url") else f"{base}/og-image.jpg"
+        art_img = art.get("image_url") or ""
+        if any(b in art_img.lower() for b in ("ebc.png", "o=rss", "1x1", "pixel", "logo", ".svg")):
+            art_img = ""
+        og_img = art_img if art_img else f"{base}/og-image.jpg"
         schema = {
             "@context": "https://schema.org",
             "@type": "NewsArticle",
@@ -1149,9 +1152,9 @@ def build_article_pages(
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>"""
 
         hero_media_html = (
-            f'<div class="article-hero"><img src="{esc(art["image_url"])}" alt="{esc(title)}" referrerpolicy="no-referrer" /></div>'
-            f'<div class="photo-credit">Foto / Imagem: {esc(art["source_name"])}</div>'
-            if art.get("image_url")
+            f'<div class="article-hero" id="artHeroBox"><img src="{esc(art_img)}" alt="{esc(title)}" referrerpolicy="no-referrer" onload="if(this.naturalWidth<180||this.naturalHeight<120){{var b=document.getElementById(\'artHeroBox\'),c=document.getElementById(\'artPhotoCred\');if(b)b.remove();if(c)c.remove();}}" onerror="var b=document.getElementById(\'artHeroBox\'),c=document.getElementById(\'artPhotoCred\');if(b)b.remove();if(c)c.remove();" /></div>'
+            f'<div class="photo-credit" id="artPhotoCred">Foto / Imagem: {esc(art["source_name"])}</div>'
+            if art_img
             else ""
         )
 
