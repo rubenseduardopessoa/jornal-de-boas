@@ -25,7 +25,14 @@ from typing import Any
 
 import duckdb
 
-from live_fetcher import _is_valid_photo_url, fetch_live_articles, infer_category, infer_region
+from live_fetcher import (
+    _clean_sentence_trim,
+    _fetch_open_license_paragraphs,
+    _is_valid_photo_url,
+    fetch_live_articles,
+    infer_category,
+    infer_region,
+)
 from translator import is_valid_bundle, translate_article_bundle, translate_articles_batch
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -377,6 +384,46 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
                 "UPDATE articles SET region = ?, continent = ?, country = ?, category = ? WHERE id = ?",
                 (region, continent, country, category, row_id),
             )
+
+        # Enriquece matérias de fontes oficiais/licença aberta que ainda estejam com resumo curto (< 500 chars)
+        OPEN_SOURCES = {
+            "Agência Brasil", "Agência Brasil Saúde", "Agência Brasil Educação",
+            "Agência Brasil Economia", "Agência Brasil Internacional",
+            "Agência Fiocruz", "Agência Câmara", "Agência Senado",
+            "ONU News", "ONU News Paz e Segurança", "NASA", "MIT News",
+        }
+        enriched_open = 0
+        for row_id, r_src, r_url, r_title, r_sub, r_sum, r_tjson in conn.execute(
+            "SELECT id, source_name, source_url, title, subtitle, summary, translations_json FROM articles"
+        ).fetchall():
+            if r_src in OPEN_SOURCES and len(r_sum or "") < 500 and enriched_open < 28:
+                full_p = _fetch_open_license_paragraphs(r_url, max_paras=7)
+                if full_p and len(full_p) > len(r_sum or "") + 120:
+                    enriched_open += 1
+                    try:
+                        tr = json.loads(r_tjson or "{}")
+                    except Exception:
+                        tr = {}
+                    # Se a fonte já é em PT (Agência Brasil, Fiocruz, ONU News, Senado, Câmara), salva direto; senão traduz
+                    if r_src in {"NASA", "MIT News"}:
+                        fixed = translate_article_bundle(r_title, r_sub, full_p)
+                        if is_valid_bundle(fixed):
+                            pt_v = fixed["pt"]
+                            conn.execute(
+                                "UPDATE articles SET summary = ?, translations_json = ? WHERE id = ?",
+                                (pt_v["summary"], json.dumps(fixed, ensure_ascii=False), row_id),
+                            )
+                    else:
+                        if "pt" in tr and isinstance(tr["pt"], dict):
+                            tr["pt"]["summary"] = full_p
+                        conn.execute(
+                            "UPDATE articles SET summary = ?, translations_json = ? WHERE id = ?",
+                            (full_p, json.dumps(tr, ensure_ascii=False), row_id),
+                        )
+            elif r_sum and r_sum.endswith("…"):
+                # Remove cortes picados no meio da frase em qualquer matéria
+                clean_s = _clean_sentence_trim(r_sum.rstrip("…"), len(r_sum))
+                conn.execute("UPDATE articles SET summary = ? WHERE id = ?", (clean_s, row_id))
 
         # Deduplicação por título normalizado (nunca repete a mesma matéria com URLs diferentes)
         seen_titles: set[str] = set()

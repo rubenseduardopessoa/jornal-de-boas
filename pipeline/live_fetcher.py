@@ -402,6 +402,60 @@ HIGH_IMPACT_KEYWORDS = {
 }
 
 
+def _clean_sentence_trim(text: str, max_chars: int) -> str:
+    """Corta sempre no final de uma frase completa — nunca pica frase no meio."""
+    t = re.sub(r"\s+", " ", (text or "")).strip()
+    if len(t) <= max_chars:
+        return t
+    window = t[:max_chars]
+    last_end = max(window.rfind(". "), window.rfind("! "), window.rfind("? "))
+    if last_end >= int(max_chars * 0.45):
+        return window[: last_end + 1].strip()
+    return window.rsplit(" ", 1)[0].rstrip(" ,;:-") + "."
+
+
+_BOILERPLATE_P = (
+    "cookie", "compartilhe", "leia também", "leia mais", "assine", "newsletter",
+    "copyright", "todos os direitos", "clique aqui", "siga-nos", "whatsapp",
+    "subscribe", "sign up", "all rights reserved", "photo credit", "follow us",
+    "baixe o aplicativo", "política de privacidade", "saiba mais em",
+)
+
+
+def _fetch_open_license_paragraphs(url: str, max_paras: int = 7) -> str | None:
+    """Extrai parágrafos completos de fontes públicas/licença aberta (Agência Brasil, ONU, Fiocruz, Senado, NASA, MIT)."""
+    raw = _http_get(url, timeout=8)
+    if not raw:
+        return None
+    html_text = raw.decode("utf-8", errors="ignore")
+    # Remove scripts, styles, nav, header, footer, aside
+    html_text = re.sub(r"<(script|style|nav|header|footer|aside|form|figure|figcaption)[^>]*>.*?</\1>", " ", html_text, flags=re.I | re.S)
+    # Prioriza bloco <article> ou <main> se existir
+    m_art = re.search(r"<article[^>]*>(.*?)</article>", html_text, flags=re.I | re.S)
+    scope = m_art.group(1) if m_art else html_text
+
+    paras: list[str] = []
+    seen: set[str] = set()
+    for p_raw in re.findall(r"<p[^>]*>(.*?)</p>", scope, flags=re.I | re.S):
+        p = _strip_html(p_raw)
+        if len(p) < 65 or len(p) > 900:
+            continue
+        low = p.lower()
+        if any(b in low for b in _BOILERPLATE_P):
+            continue
+        norm = re.sub(r"\W+", "", low)[:45]
+        if norm in seen:
+            continue
+        seen.add(norm)
+        paras.append(p)
+        if len(paras) >= max_paras:
+            break
+
+    if len(paras) >= 2:
+        return "\n".join(paras)[:3200]
+    return None
+
+
 def _strip_html(raw: str) -> str:
     if not raw:
         return ""
@@ -658,22 +712,22 @@ def fetch_live_articles(
             clean_desc = _strip_html(raw_desc)
             if not clean_desc:
                 clean_desc = title
-            subtitle = clean_desc[:210].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 210 else "")
+            subtitle = _clean_sentence_trim(clean_desc, 220)
             if feed.get("open_license"):
-                # Fontes oficiais/licença aberta (Agência Brasil, Fiocruz, Senado, Câmara, ONU, NASA, MIT):
-                # reprodução integral/ampla autorizada com crédito à fonte — mantém o leitor no Jornal De Boas!
-                paras = [
-                    _strip_html(p)
-                    for p in re.findall(r"<p[^>]*>(.*?)</p>", raw_desc, flags=re.IGNORECASE | re.DOTALL)
-                ]
-                paras = [p for p in paras if len(p) > 40]
-                if paras:
-                    summary = "\n".join(paras[:6])[:2400]
+                # Fontes oficiais/licença aberta: busca matéria completa em parágrafos (100% legal com crédito)
+                full_body = _fetch_open_license_paragraphs(link, max_paras=7)
+                if full_body:
+                    summary = full_body
                 else:
-                    summary = clean_desc[:2000].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 2000 else "")
+                    paras = [
+                        _strip_html(p)
+                        for p in re.findall(r"<p[^>]*>(.*?)</p>", raw_desc, flags=re.IGNORECASE | re.DOTALL)
+                    ]
+                    paras = [p for p in paras if len(p) > 45]
+                    summary = "\n".join(paras[:6])[:2400] if paras else _clean_sentence_trim(clean_desc, 1600)
             else:
-                # Portais privados (G1, BBC, CicloVivo, Phys.org): citação factual curta e segura (LDA art. 46)
-                summary = clean_desc[:460].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 460 else "")
+                # Portais privados (G1, BBC, CicloVivo, Phys.org): resumo factual em frases completas (sem corte no meio)
+                summary = _clean_sentence_trim(clean_desc, 520)
 
             # Avaliação pelo algoritmo editorial inteligente
             verdict = evaluator(title, subtitle, summary, feed["always_positive_source"])
