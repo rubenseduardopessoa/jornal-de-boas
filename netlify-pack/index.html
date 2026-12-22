@@ -287,30 +287,33 @@
       flex-shrink: 0;
     }
 
-    /* Animação do patinho levantando os óculos ao abrir o site ou passar o mouse */
+    /* Animação bem visível do patinho levantando os óculos ao abrir, passar o mouse ou clicar */
     .duck-shades {
-      transform-origin: 64px 76px;
-      animation: duckPeek 4.6s cubic-bezier(0.22, 1, 0.36, 1) 0.5s 1 forwards;
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: duckPeek 3.4s cubic-bezier(0.22, 1, 0.36, 1) 0.3s 1 forwards;
     }
 
-    .brand:hover .duck-shades {
-      animation: duckPeekHover 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    .brand:hover .duck-shades,
+    .brand-orb.is-peeking .duck-shades {
+      animation: duckPeekHover 1.7s cubic-bezier(0.22, 1, 0.36, 1) 1 forwards;
     }
 
     .duck-head {
-      transform-origin: 64px 96px;
-      animation: duckRelax 4.6s ease-in-out 0.5s 1 forwards;
+      transform-box: fill-box;
+      transform-origin: bottom center;
+      animation: duckRelax 3.4s ease-in-out 0.3s 1 forwards;
     }
 
     @keyframes duckPeek {
-      0%, 12% { transform: translateY(0px) rotate(0deg); }
-      28%, 62% { transform: translateY(-13px) rotate(-6deg); }
-      82%, 100% { transform: translateY(0px) rotate(0deg); }
+      0%, 8% { transform: translateY(0px) rotate(0deg); }
+      26%, 68% { transform: translateY(-22px) rotate(-9deg); }
+      88%, 100% { transform: translateY(0px) rotate(0deg); }
     }
 
     @keyframes duckPeekHover {
       0% { transform: translateY(0px) rotate(0deg); }
-      35%, 70% { transform: translateY(-13px) rotate(-6deg); }
+      25%, 72% { transform: translateY(-22px) rotate(-9deg); }
       100% { transform: translateY(0px) rotate(0deg); }
     }
 
@@ -3977,17 +3980,17 @@
       osc2.frequency.exponentialRampToValueAtTime(baseFreq * 1.15, startTime + 0.13);
 
       bp.type = "bandpass";
-      bp.Q.setValueAtTime(5.2, startTime);
-      bp.frequency.setValueAtTime(760, startTime);
+      bp.Q.setValueAtTime(2.6, startTime);
+      bp.frequency.setValueAtTime(780, startTime);
       bp.frequency.exponentialRampToValueAtTime(peakFormant, startTime + 0.045);
-      bp.frequency.exponentialRampToValueAtTime(680, startTime + 0.135);
+      bp.frequency.exponentialRampToValueAtTime(660, startTime + 0.145);
 
       lp.type = "lowpass";
-      lp.frequency.setValueAtTime(2400, startTime);
+      lp.frequency.setValueAtTime(2800, startTime);
 
       gain.gain.setValueAtTime(0.0001, startTime);
-      gain.gain.linearRampToValueAtTime(0.16, startTime + 0.018);
-      gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.14);
+      gain.gain.linearRampToValueAtTime(0.68, startTime + 0.018);
+      gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.16);
 
       osc.connect(bp);
       osc2.connect(bp);
@@ -3997,8 +4000,18 @@
 
       osc.start(startTime);
       osc2.start(startTime);
-      osc.stop(startTime + 0.15);
-      osc2.stop(startTime + 0.15);
+      osc.stop(startTime + 0.17);
+      osc2.stop(startTime + 0.17);
+    }
+
+    function triggerDuckPeekVisual() {
+      const orb = document.querySelector(".brand-orb");
+      if (!orb) return;
+      orb.classList.remove("is-peeking", "is-quacking");
+      void orb.offsetWidth;
+      orb.classList.add("is-peeking", "is-quacking");
+      setTimeout(() => orb.classList.remove("is-quacking"), 560);
+      setTimeout(() => orb.classList.remove("is-peeking"), 1750);
     }
 
     function playDuckQuack(isAuto) {
@@ -4010,15 +4023,9 @@
           if (isAuto && _duckQuackedOnce) return;
           if (isAuto) _duckQuackedOnce = true;
           const now = _duckAudioCtx.currentTime + 0.01;
-          _synthSingleQuack(_duckAudioCtx, now, 385, 1620);
-          _synthSingleQuack(_duckAudioCtx, now + 0.19, 415, 1740);
-          const orb = document.querySelector(".brand-orb");
-          if (orb) {
-            orb.classList.remove("is-quacking");
-            void orb.offsetWidth;
-            orb.classList.add("is-quacking");
-            setTimeout(() => orb.classList.remove("is-quacking"), 540);
-          }
+          _synthSingleQuack(_duckAudioCtx, now, 390, 1680);
+          _synthSingleQuack(_duckAudioCtx, now + 0.21, 425, 1820);
+          triggerDuckPeekVisual();
         };
         if (_duckAudioCtx.state === "running") {
           trigger();
@@ -4033,11 +4040,11 @@
       }
     }
 
-    // Toca o "qwé-qwé" exatamente quando o patinho levanta os óculos ao abrir/atualizar (~1.15s)
+    // Toca o "qwé-qwé" logo que o patinho levanta os óculos ao abrir/atualizar (~0.55s)
     setTimeout(() => {
       const played = playDuckQuack(true);
       if (!played) {
-        // Se o navegador bloqueou autoplay antes da 1ª interação, toca no 1º clique/toque
+        // Se o navegador bloqueou autoplay antes da 1ª interação, levanta o óculos e toca no 1º clique/toque
         const unlock = () => {
           playDuckQuack(true);
           window.removeEventListener("pointerdown", unlock, true);
@@ -4046,7 +4053,7 @@
         window.addEventListener("pointerdown", unlock, { capture: true, once: true });
         window.addEventListener("keydown", unlock, { capture: true, once: true });
       }
-    }, 1150);
+    }, 550);
 
     // Sempre que passar o mouse ou clicar no patinho (levantando os óculos), toca o "qwé-qwé"
     let _lastHoverQuack = 0;
