@@ -5,7 +5,7 @@
     <link>https://jornaldeboas.com.br/</link>
     <description>Notícias que fazem bem: ciência, curas, inovação tecnológica, paz e natureza.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Tue, 22 Dec 2026 18:54:16 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 18:55:00 +0000</lastBuildDate>
     <item>
       <title>Com 3.379 casos de Mpox, Brasil reforça importância da vacinação</title>
       <link>https://jornaldeboas.com.br/noticia/com-3-379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao-62edf3.html</link>
@@ -126,20 +126,6 @@
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/brasil-atinge-80-gw-de-capacidade-instalada-em-projetos-de-energia-s-c646a3.html</guid>
     </item>
     <item>
-      <title>Peru avança na cooperação internacional contra o crime organizado transnacional</title>
-      <link>https://jornaldeboas.com.br/noticia/peru-avanca-na-cooperacao-internacional-contra-o-crime-organizado-tr-0b53bd.html</link>
-      <description>Peru avança na cooperação internacional contra o crime organizado transnacional Diálogo Américas…</description>
-      <category>Diplomacia &amp; Comércio Exterior</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/peru-avanca-na-cooperacao-internacional-contra-o-crime-organizado-tr-0b53bd.html</guid>
-    </item>
-    <item>
-      <title>Após atuação do MPMG e cooperação internacional entre polícias, foragido que estava nos EUA é preso em Confins</title>
-      <link>https://jornaldeboas.com.br/noticia/apos-atuacao-do-mpmg-e-cooperacao-internacional-entre-policias-forag-445705.html</link>
-      <description>Após atuação do MPMG e cooperação internacional entre polícias, foragido que estava nos EUA é preso em Confins MPMG…</description>
-      <category>Diplomacia &amp; Comércio Exterior</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/apos-atuacao-do-mpmg-e-cooperacao-internacional-entre-policias-forag-445705.html</guid>
-    </item>
-    <item>
       <title>Tarcísio de Freitas anuncia mudanças na Prodesp e no Detran-SP e mantém dirigentes do Metrô, CDHU, Butantan e FDE</title>
       <link>https://jornaldeboas.com.br/noticia/tarcisio-de-freitas-anuncia-mudancas-na-prodesp-e-no-detran-sp-e-man-92cb79.html</link>
       <description>Tarcísio de Freitas anuncia mudanças na Prodesp e no Detran-SP e mantém dirigentes do Metrô, CDHU, Butantan e FDE Tá No Site…</description>
@@ -215,6 +201,20 @@
       <description>A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…</description>
       <category>Ciência &amp; Tecnologia</category>
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1.html</guid>
+    </item>
+    <item>
+      <title>Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas</title>
+      <link>https://jornaldeboas.com.br/noticia/estudo-descobre-que-o-cerebro-sabe-quando-suas-percepcoes-sensoriais-7f8906.html</link>
+      <description>Descobrir a origem de um som – digamos, um detector de fumaça apitando porque a bateria está fraca – nem sempre é fácil. Apitar detectores de fumaça é particularmente difícil…</description>
+      <category>Curas &amp; Medicina</category>
+      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/estudo-descobre-que-o-cerebro-sabe-quando-suas-percepcoes-sensoriais-7f8906.html</guid>
+    </item>
+    <item>
+      <title>Sensor vestível mostra o que os músculos estão fazendo, não apenas com que força eles puxam</title>
+      <link>https://jornaldeboas.com.br/noticia/sensor-vestivel-mostra-o-que-os-musculos-estao-fazendo-nao-apenas-co-d8da8f.html</link>
+      <description>Sensores de movimento podem dizer a um robô vestível onde está a perna do usuário e com que velocidade ela está se movendo. O que eles não conseguem dizer é o que os músculos subjacentes estão fazendo para fazer isso...</description>
+      <category>Ciência &amp; Tecnologia</category>
+      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/sensor-vestivel-mostra-o-que-os-musculos-estao-fazendo-nao-apenas-co-d8da8f.html</guid>
     </item>
   </channel>
 </rss>
