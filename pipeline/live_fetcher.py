@@ -61,6 +61,42 @@ LIVE_FEEDS: list[dict[str, Any]] = [
         "open_license": True,
     },
     {
+        "name": "Agência Brasil Internacional",
+        "url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
+        "default_region": "Mundo",
+        "default_country": "Global",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": True,
+    },
+    {
+        "name": "ONU News Paz e Segurança",
+        "url": "https://news.un.org/feed/subscribe/pt/news/topic/peace-and-security/feed/rss.xml",
+        "default_region": "Mundo",
+        "default_country": "Global",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": True,
+    },
+    {
+        "name": "DW Brasil",
+        "url": "https://rss.dw.com/rdf/rss-br-all",
+        "default_region": "Europa",
+        "default_country": "União Europeia",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": False,
+    },
+    {
+        "name": "RFI Brasil",
+        "url": "https://www.rfi.fr/br/rss",
+        "default_region": "Europa",
+        "default_country": "França",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": False,
+    },
+    {
         "name": "Agência Câmara",
         "url": "https://www.camara.leg.br/noticias/rss/dinamico/ULTIMAS-NOTICIAS",
         "default_region": "Brasil",
@@ -316,36 +352,46 @@ COUNTRY_RULES: list[tuple[str, str, set[str]]] = [
 CATEGORY_KEYWORDS: list[tuple[str, set[str]]] = [
     ("Paz & Diplomacia", {
         "paz", "peace", "cessar-fogo", "ceasefire", "tratado", "treaty", "diplomacia",
-        "diplomacy", "onu", "un ", "negociação", "negotiation", "acordo internacional",
-        "humanitário", "humanitarian", "salvou", "resgatou", "rescued", "saved",
+        "diplomacy", "diplomático", "diplomática", "relações exteriores", "itamaraty",
+        "onu", "nações unidas", "united nations", "acordo internacional", "acordo comercial",
+        "mercosul", "união europeia", "cúpula", "embaixada", "chanceler", "bilateral",
+        "multilateral", "cooperação internacional", "humanitário", "humanitarian", "unesco", "oms",
     }),
     ("Política & Cidadania", {
-        "lei", "law", "política pública", "public policy", "acordo", "agreement",
-        "integração", "cooperação", "cooperation", "direitos", "rights", "educação",
-        "education", "cidadania", "mercosul", "congresso", "parlamento", "governo",
+        "projeto de lei", "lei aprovada", "medida provisória", "política pública", "public policy",
+        "direitos", "rights", "educação", "education", "cidadania", "congresso", "senado",
+        "câmara dos deputados", "parlamento", "prefeitura", "isenção", "salário mínimo",
+        "pix", "balança comercial", "superávit", "exportações", "empregos", "turismo",
     }),
     ("Curas & Medicina", {
-        "cura", "cure", "vacina", "vaccine", "câncer", "cancer", "saúde", "health",
-        "medicina", "medicine", "tratamento", "treatment", "terapia", "therapy",
+        "cura", "cure", "vacina", "vacinas", "vaccine", "câncer", "cancer", "saúde", "health",
+        "medicina", "medicine", "tratamento", "treatment", "terapia", "therapy", "transplante",
         "hospital", "sus", "alzheimer", "diabetes", "hiv", "tuberculose", "cérebro", "brain",
-        "coração", "heart", "clínico", "clinical", "paciente", "patient", "doença", "disease",
+        "coração", "heart", "clínico", "clinical", "paciente", "patient", "doença", "disease", "mpox",
     }),
     ("Energia Limpa", {
-        "solar", "eólica", "wind", "renovável", "renewable", "energia limpa", "clean energy",
-        "bateria", "battery", "hidrogênio", "hydrogen", "carvão", "coal", "elétrico", "electric",
+        "solar", "eólica", "wind", "renovável", "renováveis", "renewable", "energia limpa",
+        "clean energy", "bateria", "battery", "hidrogênio", "hydrogen", "carro elétrico",
+        "carros elétricos", "mobilidade sustentável", "electric vehicle",
     }),
     ("Ciência & Tecnologia", {
-        "robô", "robot", "inteligência artificial", "artificial intelligence", "ai ", "quantum",
-        "quântico", "chip", "semiconductor", "satélite", "satellite", "nasa", "telescópio",
+        "robô", "robôs", "robot", "inteligência artificial", "artificial intelligence", "ia",
+        "quantum", "quântico", "chip", "chips", "semiconductor", "satélite", "nasa", "telescópio",
         "telescope", "3d-print", "impressão 3d", "sensor", "algoritmo", "algorithm",
         "computação", "computing", "inovação", "innovation", "engenharia", "engineering",
-        "laser", "nanotech", "material", "materials", "bionic", "biônico", "prótese", "prosthetic",
+        "laser", "nanotech", "bionic", "biônico", "prótese", "prosthetic", "matemática", "física",
     }),
     ("Clima & Natureza", {
         "floresta", "forest", "amazônia", "amazon", "oceano", "ocean", "coral", "clima",
         "climate", "biodiversidade", "biodiversity", "espécie", "species", "reciclagem",
-        "recycling", "natureza", "nature", "animais", "wildlife", "árvore", "tree", "água", "water",
+        "recycling", "natureza", "nature", "animais", "wildlife", "árvore", "árvores", "tree",
+        "reflorestamento", "pantanal", "cerrado", "meio ambiente", "lixo eletrônico",
     }),
+]
+
+_CATEGORY_PATTERNS: list[tuple[str, re.Pattern[str]]] = [
+    (cat, re.compile(r"(?<!\w)(?:" + "|".join(re.escape(kw) for kw in sorted(kws, key=len, reverse=True)) + r")(?!\w)", re.IGNORECASE))
+    for cat, kws in CATEGORY_KEYWORDS
 ]
 
 HIGH_IMPACT_KEYWORDS = {
@@ -537,8 +583,8 @@ def infer_region(text: str, source_name: str = "") -> tuple[str, str, str]:
 
 def infer_category(text: str) -> str:
     low = text.lower()
-    for cat, kws in CATEGORY_KEYWORDS:
-        if any(kw in low for kw in kws):
+    for cat, pat in _CATEGORY_PATTERNS:
+        if pat.search(low):
             return cat
     return "Ciência & Tecnologia"
 

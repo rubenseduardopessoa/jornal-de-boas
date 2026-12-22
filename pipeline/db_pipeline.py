@@ -25,7 +25,7 @@ from typing import Any
 
 import duckdb
 
-from live_fetcher import _is_valid_photo_url, fetch_live_articles, infer_region
+from live_fetcher import _is_valid_photo_url, fetch_live_articles, infer_category, infer_region
 from translator import is_valid_bundle, translate_article_bundle, translate_articles_batch
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -366,9 +366,10 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
             en = tr.get("en") or {}
             geo_text = f"{en.get('title', '')} {en.get('subtitle', '')} {t_title} {t_sub}"
             region, continent, country = infer_region(geo_text, src)
+            category = infer_category(geo_text)
             conn.execute(
-                "UPDATE articles SET region = ?, continent = ?, country = ? WHERE id = ?",
-                (region, continent, country, row_id),
+                "UPDATE articles SET region = ?, continent = ?, country = ?, category = ? WHERE id = ?",
+                (region, continent, country, category, row_id),
             )
 
         conn.commit()
