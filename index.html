@@ -302,14 +302,14 @@
     }
 
     .brand-orb {
-      width: 52px;
-      height: 52px;
-      border-radius: 15px;
+      width: 68px;
+      height: 68px;
+      border-radius: 18px;
       background: linear-gradient(160deg, #bae6fd 0%, #7dd3fc 52%, #fde68a 100%);
       border: 1.5px solid rgba(5, 150, 105, 0.35);
       display: grid;
       place-items: center;
-      box-shadow: 0 10px 24px -8px rgba(14, 116, 144, 0.35);
+      box-shadow: 0 12px 28px -8px rgba(14, 116, 144, 0.38);
       position: relative;
       overflow: hidden;
       flex-shrink: 0;
@@ -1558,8 +1558,8 @@
       .container { padding: 0 14px; }
       .masthead-brand-bar { padding: 12px 0 10px; }
       .brand { gap: 9px; min-width: 0; }
-      .brand-orb { width: 42px; height: 42px; border-radius: 12px; }
-      .brand-orb svg { width: 40px; height: 40px; }
+      .brand-orb { width: 50px; height: 50px; border-radius: 14px; }
+      .brand-orb svg { width: 48px; height: 48px; }
       .brand-name { font-size: 1.5rem; white-space: nowrap; }
       .brand-date { font-size: 0.68rem; }
       .masthead-actions { gap: 5px; flex-shrink: 0; }
@@ -1648,7 +1648,7 @@
       <div class="container masthead-brand-inner">
         <a class="brand" href="#topo" id="brandHome">
           <div class="brand-orb" aria-hidden="true">
-            <svg width="50" height="50" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <svg width="66" height="66" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
               <defs>
                 <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="1">
                   <stop offset="0%" stop-color="#38bdf8"/>
@@ -5947,40 +5947,49 @@
       const osc2 = ctx.createOscillator();
       const bp = ctx.createBiquadFilter();
       const lp = ctx.createBiquadFilter();
-      const gain = ctx.createGain();
+      const wetGain = ctx.createGain();
+      const dryGain = ctx.createGain();
+      const master = ctx.createGain();
 
       osc.type = "sawtooth";
-      osc2.type = "triangle";
+      osc2.type = "square";
       osc.frequency.setValueAtTime(baseFreq, startTime);
-      osc.frequency.exponentialRampToValueAtTime(baseFreq * 1.22, startTime + 0.045);
-      osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.78, startTime + 0.13);
+      osc.frequency.exponentialRampToValueAtTime(baseFreq * 1.28, startTime + 0.05);
+      osc.frequency.exponentialRampToValueAtTime(baseFreq * 0.72, startTime + 0.17);
 
-      osc2.frequency.setValueAtTime(baseFreq * 1.5, startTime);
-      osc2.frequency.exponentialRampToValueAtTime(baseFreq * 1.15, startTime + 0.13);
+      osc2.frequency.setValueAtTime(baseFreq * 2.0, startTime);
+      osc2.frequency.exponentialRampToValueAtTime(baseFreq * 1.15, startTime + 0.17);
 
       bp.type = "bandpass";
-      bp.Q.setValueAtTime(2.6, startTime);
-      bp.frequency.setValueAtTime(780, startTime);
-      bp.frequency.exponentialRampToValueAtTime(peakFormant, startTime + 0.045);
-      bp.frequency.exponentialRampToValueAtTime(660, startTime + 0.145);
+      bp.Q.setValueAtTime(2.0, startTime);
+      bp.frequency.setValueAtTime(900, startTime);
+      bp.frequency.exponentialRampToValueAtTime(peakFormant, startTime + 0.05);
+      bp.frequency.exponentialRampToValueAtTime(720, startTime + 0.17);
 
       lp.type = "lowpass";
-      lp.frequency.setValueAtTime(2800, startTime);
+      lp.frequency.setValueAtTime(3200, startTime);
 
-      gain.gain.setValueAtTime(0.0001, startTime);
-      gain.gain.linearRampToValueAtTime(0.68, startTime + 0.018);
-      gain.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.16);
+      wetGain.gain.setValueAtTime(0.85, startTime);
+      dryGain.gain.setValueAtTime(0.28, startTime);
+
+      master.gain.setValueAtTime(0.0001, startTime);
+      master.gain.linearRampToValueAtTime(0.72, startTime + 0.015);
+      master.gain.setValueAtTime(0.65, startTime + 0.09);
+      master.gain.exponentialRampToValueAtTime(0.0001, startTime + 0.185);
 
       osc.connect(bp);
       osc2.connect(bp);
-      bp.connect(lp);
-      lp.connect(gain);
-      gain.connect(ctx.destination);
+      bp.connect(wetGain);
+      wetGain.connect(lp);
+      osc.connect(dryGain);
+      dryGain.connect(lp);
+      lp.connect(master);
+      master.connect(ctx.destination);
 
       osc.start(startTime);
       osc2.start(startTime);
-      osc.stop(startTime + 0.17);
-      osc2.stop(startTime + 0.17);
+      osc.stop(startTime + 0.195);
+      osc2.stop(startTime + 0.195);
     }
 
     function triggerDuckPeekVisual() {
@@ -6034,7 +6043,7 @@
       }
     }, 550);
 
-    // Sempre que passar o mouse ou clicar no patinho (levantando os óculos), toca o "qwé-qwé"
+    // Sempre que passar o mouse ou clicar no patinho, ele levanta os óculos e solta o "qwé-qwé" de novo (nunca repete sozinho!)
     let _lastHoverQuack = 0;
     const brandHomeEl = document.getElementById("brandHome");
     if (brandHomeEl) {
@@ -6042,7 +6051,8 @@
         const now = Date.now();
         if (now - _lastHoverQuack > 1800) {
           _lastHoverQuack = now;
-          setTimeout(() => playDuckQuack(false), 260);
+          triggerDuckPeekVisual();
+          setTimeout(() => playDuckQuack(false), 180);
         }
       });
     }
