@@ -1129,6 +1129,59 @@
       .magazine-grid.cols-4 { grid-template-columns: repeat(4, 1fr); }
     }
 
+    /* Quando uma seção/grupo tem apenas 1 notícia, exibe em formato horizontal elegante (sem espaço vazio ao lado) */
+    .magazine-grid.is-solo {
+      grid-template-columns: 1fr;
+    }
+    @media (min-width: 780px) {
+      .magazine-grid.is-solo .story-card {
+        flex-direction: row;
+        align-items: stretch;
+      }
+      .magazine-grid.is-solo .card-media {
+        flex: 0 0 42%;
+        max-width: 440px;
+        aspect-ratio: auto;
+        max-height: 290px;
+      }
+      .magazine-grid.is-solo .card-body {
+        justify-content: center;
+        padding: 26px 32px;
+      }
+      .magazine-grid.is-solo .card-title {
+        font-size: 1.55rem;
+      }
+    }
+
+    .section-jump-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      margin-top: 22px;
+      padding: 10px 14px;
+      border-radius: 14px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 0.78rem;
+      color: var(--ink-3);
+      font-weight: 600;
+    }
+    .section-jump-bar a {
+      color: var(--ink);
+      text-decoration: none;
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      font-weight: 700;
+      transition: all 0.2s ease;
+    }
+    .section-jump-bar a:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
     .story-card {
       display: flex;
       flex-direction: column;
@@ -6084,52 +6137,82 @@
         ? `<div style="margin:18px 0 4px;padding:12px 16px;border-radius:12px;background:rgba(5,150,105,0.07);border:1px solid rgba(5,150,105,0.22);font-size:0.84rem;color:var(--ink-2)"><strong>Nota de independência:</strong> O Jornal De Boas é 100% independente, apartidário e sem cunho político. Esta seção destaca apenas projetos de lei aprovados, políticas públicas e avanços de consenso com impacto positivo real para a população, a partir de fontes oficiais (Agência Câmara, Agência Senado e Agência Brasil).</div>`
         : "";
 
-      continentsContainer.innerHTML = politicsNotice + regionList.map((rKey) => {
-        const allItems = list.filter((a) => a.region === rKey);
-        if (allItems.length === 0) return "";
-        const rName = regionLabel(rKey);
-        const sub = rKey === "Brasil" ? t().brazilSub : `${t().regionSubPrefix}${rName}`;
-        const groups = groupByCountry(allItems);
-        const activeCountry = state.countryFilter[rKey] || "ALL";
-        const visibleGroups = activeCountry === "ALL" ? groups : groups.filter(([c]) => c === activeCountry);
+      const isFilteredFeed = state.category !== "Tudo" || Boolean(state.query);
+      if (isFilteredFeed) {
+        const heading = state.query
+          ? `Busca: "${state.query}"`
+          : categoryLabel(state.category);
+        const regionsFound = [...new Set(list.map((a) => regionLabel(a.region)))].join(" · ");
+        const countLabel = `${list.length} ${list.length === 1 ? "notícia" : "notícias"} · ${regionsFound}`;
+        continentsContainer.innerHTML = politicsNotice + `
+          <section class="editorial-section" style="margin-top:22px">
+            <div class="section-head">
+              <h2 class="section-heading">${heading}</h2>
+              <span class="section-sub">${countLabel}</span>
+            </div>
+            <div class="magazine-grid ${list.length === 1 ? "is-solo" : list.length >= 4 ? "cols-4" : ""}">
+              ${list.map(storyCardHTML).join("")}
+            </div>
+          </section>
+        `;
+      } else {
+        const activeRegions = regionList
+          .map((rKey) => ({ rKey, allItems: list.filter((a) => a.region === rKey) }))
+          .filter((x) => x.allItems.length > 0);
 
-        const chips = groups.length > 1 ? `
-          <div class="country-chips" role="group" aria-label="${rKey === "Brasil" ? t().byState : t().byCountry}">
-            <button class="country-chip ${activeCountry === "ALL" ? "active" : ""}" data-region-key="${rKey}" data-country="ALL" type="button">
-              ${t().allLabel} <span class="chip-count">${allItems.length}</span>
-            </button>
-            ${groups.map(([c, arr]) => `
-              <button class="country-chip ${activeCountry === c ? "active" : ""}" data-region-key="${rKey}" data-country="${c}" type="button">
-                ${countryLabel(c)} <span class="chip-count">${arr.length}</span>
-              </button>
-            `).join("")}
+        const jumpBar = activeRegions.length > 1 ? `
+          <div class="section-jump-bar" aria-label="Navegação rápida entre seções">
+            <span>Seções nesta página:</span>
+            ${activeRegions.map(({ rKey, allItems }) => `<a href="#sec-${rKey.toLowerCase().replace(/[^a-z0-9]+/g, "-")}">${regionLabel(rKey)} (${allItems.length})</a>`).join("")}
           </div>
         ` : "";
 
-        const blocks = visibleGroups.map(([c, arr]) => `
-          <div class="country-block">
-            ${groups.length > 1 ? `
-              <h3 class="country-heading">
-                <span class="country-dot"></span>${countryLabel(c)}
-                <span class="country-count">${arr.length}</span>
-              </h3>` : ""}
-            <div class="magazine-grid ${arr.length >= 4 ? "cols-4" : ""}">
-              ${arr.map(storyCardHTML).join("")}
-            </div>
-          </div>
-        `).join("");
+        continentsContainer.innerHTML = politicsNotice + jumpBar + activeRegions.map(({ rKey, allItems }) => {
+          const rName = regionLabel(rKey);
+          const secId = "sec-" + rKey.toLowerCase().replace(/[^a-z0-9]+/g, "-");
+          const sub = rKey === "Brasil" ? t().brazilSub : `${t().regionSubPrefix}${rName}`;
+          const groups = groupByCountry(allItems);
+          const activeCountry = state.countryFilter[rKey] || "ALL";
+          const visibleGroups = activeCountry === "ALL" ? groups : groups.filter(([c]) => c === activeCountry);
 
-        return `
-          <section class="editorial-section">
-            <div class="section-head">
-              <h2 class="section-heading">${rName}</h2>
-              <span class="section-sub">${sub}</span>
+          const chips = groups.length > 1 ? `
+            <div class="country-chips" role="group" aria-label="${rKey === "Brasil" ? t().byState : t().byCountry}">
+              <button class="country-chip ${activeCountry === "ALL" ? "active" : ""}" data-region-key="${rKey}" data-country="ALL" type="button">
+                ${t().allLabel} <span class="chip-count">${allItems.length}</span>
+              </button>
+              ${groups.map(([c, arr]) => `
+                <button class="country-chip ${activeCountry === c ? "active" : ""}" data-region-key="${rKey}" data-country="${c}" type="button">
+                  ${countryLabel(c)} <span class="chip-count">${arr.length}</span>
+                </button>
+              `).join("")}
             </div>
-            ${chips}
-            ${blocks}
-          </section>
-        `;
-      }).join("");
+          ` : "";
+
+          const blocks = visibleGroups.map(([c, arr]) => `
+            <div class="country-block">
+              ${groups.length > 1 ? `
+                <h3 class="country-heading">
+                  <span class="country-dot"></span>${countryLabel(c)}
+                  <span class="country-count">${arr.length}</span>
+                </h3>` : ""}
+              <div class="magazine-grid ${arr.length === 1 ? "is-solo" : arr.length >= 4 ? "cols-4" : ""}">
+                ${arr.map(storyCardHTML).join("")}
+              </div>
+            </div>
+          `).join("");
+
+          return `
+            <section class="editorial-section" id="${secId}">
+              <div class="section-head">
+                <h2 class="section-heading">${rName}</h2>
+                <span class="section-sub">${sub}</span>
+              </div>
+              ${chips}
+              ${blocks}
+            </section>
+          `;
+        }).join("");
+      }
 
       continentsContainer.querySelectorAll(".country-chip").forEach((btn) => {
         btn.addEventListener("click", () => {
