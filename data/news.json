@@ -1,12 +1,168 @@
 {
   "meta": {
-    "generated_at": "2026-12-22T08:19:19",
-    "active_documents": 76,
-    "high_impact_count": 47,
-    "standard_count": 29,
+    "generated_at": "2026-12-22T16:19:56",
+    "active_documents": 84,
+    "high_impact_count": 53,
+    "standard_count": 31,
     "update_mode": "full_refresh"
   },
   "articles": [
+    {
+      "id": "live-82a79f400281",
+      "title": "Fiocruz conquista efetivação de benefício para servidores",
+      "subtitle": "Fiocruz conquista efetivação de benefício para servidores A Fiocruz conquistou a efetividade da implementação do Reconhecimento de Resultado de Aprendizagem (RRA). Fruto…",
+      "summary": "Fiocruz conquista efetivação de benefício para servidores A Fiocruz conquistou a efetividade da implementação do Reconhecimento de Resultado de Aprendizagem (RRA). Fruto de um amplo processo de articulação junto aos poderes Executivo e Legislativo, o benefício foi formalizado na…",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Rio de Janeiro",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "Agência Fiocruz",
+      "source_url": "https://agencia.fiocruz.br/fiocruz-conquista-efetivacao-de-beneficio-para-servidores",
+      "published_at": "2026-12-22",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "",
+      "image_fallback": "",
+      "image_alt": "Fiocruz conquista efetivação de benefício para servidores",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Fiocruz conquista efetivação de benefício para servidores",
+          "subtitle": "Fiocruz conquista efetivação de benefício para servidores A Fiocruz conquistou a efetividade da implementação do Reconhecimento de Resultado de Aprendizagem (RRA). Fruto…",
+          "summary": "Fiocruz conquista efetivação de benefício para servidores A Fiocruz conquistou a efetividade da implementação do Reconhecimento de Resultado de Aprendizagem (RRA). Fruto de um amplo processo de articulação junto aos poderes Executivo e Legislativo, o benefício foi formalizado na…"
+        },
+        "en": {
+          "title": "Fiocruz wins benefit for employees",
+          "subtitle": "Fiocruz achieves effectiveness of benefit for employees Fiocruz achieved the effectiveness of the implementation of the Learning Result Recognition (RRA). Fruit…",
+          "summary": "Fiocruz achieves effectiveness of benefit for employees Fiocruz achieved the effectiveness of the implementation of the Learning Result Recognition (RRA). The result of a broad coordination process with the Executive and Legislative powers, the benefit was formalized in…"
+        },
+        "es": {
+          "title": "Fiocruz gana beneficio para empleados",
+          "subtitle": "Fiocruz logra efectividad de beneficio para los colaboradores Fiocruz logró la efectividad de la implementación del Reconocimiento de Resultados de Aprendizaje (RRA). Fruta…",
+          "summary": "Fiocruz logra efectividad de beneficio para los colaboradores Fiocruz logró la efectividad de la implementación del Reconocimiento de Resultados de Aprendizaje (RRA). Resultado de un amplio proceso de coordinación con los poderes Ejecutivo y Legislativo, el beneficio se formalizó en…"
+        }
+      },
+      "slug": "fiocruz-conquista-efetivacao-de-beneficio-para-servidores-400281"
+    },
+    {
+      "id": "live-7872180bb35b",
+      "title": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+      "subtitle": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 -",
+      "summary": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 -",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Rio de Janeiro",
+      "category": "Curas & Medicina",
+      "impact_level": "high",
+      "source_name": "Agência Fiocruz",
+      "source_url": "https://agencia.fiocruz.br/novas-vacinas-contra-tuberculose-podem-evitar-15-milhao-de-casos-ate-2050",
+      "published_at": "2026-12-22",
+      "read_time_min": 2,
+      "verified": 1,
+      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/fiocruzbahia_d.jpg",
+      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/fiocruzbahia_d.jpg",
+      "image_alt": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+          "subtitle": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 -",
+          "summary": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 -"
+        },
+        "en": {
+          "title": "New tuberculosis vaccines could prevent 1.5 million cases by 2050",
+          "subtitle": "New tuberculosis vaccines could prevent 1.5 million cases by 2050 renata.moehlecke Ter, 12/22/2026 -",
+          "summary": "New tuberculosis vaccines could prevent 1.5 million cases by 2050 renata.moehlecke Ter, 12/22/2026 -"
+        },
+        "es": {
+          "title": "Nuevas vacunas contra la tuberculosis podrían prevenir 1,5 millones de casos en 2050",
+          "subtitle": "Las nuevas vacunas contra la tuberculosis podrían prevenir 1,5 millones de casos para 2050 renata.moehlecke Ter, 22/12/2026 -",
+          "summary": "Las nuevas vacunas contra la tuberculosis podrían prevenir 1,5 millones de casos para 2050 renata.moehlecke Ter, 22/12/2026 -"
+        }
+      },
+      "slug": "novas-vacinas-contra-tuberculose-podem-evitar-1-5-milhao-de-casos-at-0bb35b"
+    },
+    {
+      "id": "live-e37d45408575",
+      "title": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
+      "subtitle": "O então missionário Daniel Everett se tornou ateu e criou teoria linguística que desafia a tese predominante Arquivo pessoal O linguista e acadêmico americano Daniel…",
+      "summary": "O então missionário Daniel Everett se tornou ateu e criou teoria linguística que desafia a tese predominante Arquivo pessoal O linguista e acadêmico americano Daniel Everett teve sua vida completamente transformada por conviver, ainda nos anos 1970, com os indígenas brasileiros…",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Política & Cidadania",
+      "impact_level": "high",
+      "source_name": "G1 Educação",
+      "source_url": "https://g1.globo.com/educacao/noticia/2026/12/22/o-missionario-que-virou-ateu-ao-viver-com-indigenas-brasileiros-e-fez-surpreendente-descoberta-sobre-historia-da-linguagem.ghtml",
+      "published_at": "2026-12-22",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://s2-g1.glbimg.com/2G4F6nNGAqU1h_6_agSSmgdR9TY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/C/MpAxgkShAcA1QstAHuiQ/7f1413e0-fd96-11f1-857b-116d6e26972c.jpg.webp",
+      "image_fallback": "https://s2-g1.glbimg.com/2G4F6nNGAqU1h_6_agSSmgdR9TY=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/W/C/MpAxgkShAcA1QstAHuiQ/7f1413e0-fd96-11f1-857b-116d6e26972c.jpg.webp",
+      "image_alt": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
+          "subtitle": "O então missionário Daniel Everett se tornou ateu e criou teoria linguística que desafia a tese predominante Arquivo pessoal O linguista e acadêmico americano Daniel…",
+          "summary": "O então missionário Daniel Everett se tornou ateu e criou teoria linguística que desafia a tese predominante Arquivo pessoal O linguista e acadêmico americano Daniel Everett teve sua vida completamente transformada por conviver, ainda nos anos 1970, com os indígenas brasileiros…"
+        },
+        "en": {
+          "title": "The missionary who became an atheist when living with indigenous Brazilians and made a surprising 'discovery' about the history of language",
+          "subtitle": "Then-missionary Daniel Everett became an atheist and created linguistic theory that challenges the prevailing thesis Personal archive American linguist and academic Daniel…",
+          "summary": "The then missionary Daniel Everett became an atheist and created linguistic theory that challenges the predominant thesis Personal archive The American linguist and academic Daniel Everett had his life completely transformed by living, in the 1970s, with the Brazilian indigenous people…"
+        },
+        "es": {
+          "title": "El misionero que se hizo ateo al convivir con indígenas brasileños e hizo un 'descubrimiento' sorprendente sobre la historia de la lengua",
+          "subtitle": "El entonces misionero Daniel Everett se volvió ateo y creó una teoría lingüística que desafía la tesis prevaleciente Archivo personal El lingüista y académico estadounidense Daniel...",
+          "summary": "El entonces misionero Daniel Everett se volvió ateo y creó una teoría lingüística que desafía la tesis predominante. Archivo personal El lingüista y académico estadounidense Daniel Everett vio su vida completamente transformada al convivir, en los años 1970, con los indígenas brasileños..."
+        }
+      },
+      "slug": "o-missionario-que-virou-ateu-ao-viver-com-indigenas-brasileiros-e-fe-408575"
+    },
+    {
+      "id": "live-044a3e0cfaab",
+      "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+      "subtitle": "Da descoberta de partículas minúsculas à identificação de novas espécies de animais e plantas, relembre sete dos principais avanços científicos de",
+      "summary": "Da descoberta de partículas minúsculas à identificação de novas espécies de animais e plantas, relembre sete dos principais avanços científicos de",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Clima & Natureza",
+      "impact_level": "high",
+      "source_name": "BBC News Brasil",
+      "source_url": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22",
+      "read_time_min": 2,
+      "verified": 1,
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+      "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+      "image_alt": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+          "subtitle": "Da descoberta de partículas minúsculas à identificação de novas espécies de animais e plantas, relembre sete dos principais avanços científicos de",
+          "summary": "Da descoberta de partículas minúsculas à identificação de novas espécies de animais e plantas, relembre sete dos principais avanços científicos de"
+        },
+        "en": {
+          "title": "7 of the biggest scientific discoveries of 2026 — and an exclusive revelation",
+          "subtitle": "From discovering tiny particles to identifying new species of animals and plants, take a look back at seven of the world's most important scientific advances.",
+          "summary": "From discovering tiny particles to identifying new species of animals and plants, take a look back at seven of the world's most important scientific advances."
+        },
+        "es": {
+          "title": "7 de los mayores descubrimientos científicos de 2026 y una revelación exclusiva",
+          "subtitle": "Desde el descubrimiento de partículas diminutas hasta la identificación de nuevas especies de animales y plantas, eche un vistazo a siete de los avances científicos más importantes del mundo.",
+          "summary": "Desde el descubrimiento de partículas diminutas hasta la identificación de nuevas especies de animales y plantas, eche un vistazo a siete de los avances científicos más importantes del mundo."
+        }
+      },
+      "slug": "7-das-maiores-descobertas-cientificas-de-2026-e-uma-revelacao-exclus-0cfaab"
+    },
     {
       "id": "live-d00a4ea308e6",
       "title": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
@@ -22,8 +178,8 @@
       "published_at": "2026-12-22",
       "read_time_min": 2,
       "verified": 1,
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/6096/live/7f1413e0-fd96-11f1-857b-116d6e26972c.jpg",
-      "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/6096/live/7f1413e0-fd96-11f1-857b-116d6e26972c.jpg",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/157b/live/12f39080-fe10-11f1-946f-6352b676968a.jpg",
+      "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/157b/live/12f39080-fe10-11f1-946f-6352b676968a.jpg",
       "image_alt": "O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem",
       "retention_days": 30,
       "age_days": 0,
@@ -45,6 +201,45 @@
         }
       },
       "slug": "o-missionario-que-virou-ateu-ao-viver-com-indigenas-brasileiros-e-fe-a308e6"
+    },
+    {
+      "id": "live-becebc46f771",
+      "title": "Áudio: Flávio Arns destaca política industrial e inovação entre avanços da CCT",
+      "subtitle": "A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) realizou 85 reuniões e apreciou 847 matérias nos últimos dois anos, período em que foi presidida pelo…",
+      "summary": "A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) realizou 85 reuniões e apreciou 847 matérias nos últimos dois anos, período em que foi presidida pelo senador Flávio Arns (PSB-PR). Entre os destaques do biênio estão a aprovação de projeto que estabelece diretrizes…",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "Agência Senado",
+      "source_url": "https://www12.senado.leg.br/noticias/audios/2026/12/flavio-arns-destaca-politica-industrial-e-inovacao-entre-avancos-da-cct",
+      "published_at": "2026-12-22",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "",
+      "image_fallback": "",
+      "image_alt": "Áudio: Flávio Arns destaca política industrial e inovação entre avanços da CCT",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Áudio: Flávio Arns destaca política industrial e inovação entre avanços da CCT",
+          "subtitle": "A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) realizou 85 reuniões e apreciou 847 matérias nos últimos dois anos, período em que foi presidida pelo…",
+          "summary": "A Comissão de Ciência, Tecnologia, Inovação e Informática (CCT) realizou 85 reuniões e apreciou 847 matérias nos últimos dois anos, período em que foi presidida pelo senador Flávio Arns (PSB-PR). Entre os destaques do biênio estão a aprovação de projeto que estabelece diretrizes…"
+        },
+        "en": {
+          "title": "Audio: Flávio Arns highlights industrial policy and innovation among CCT advances",
+          "subtitle": "The Science, Technology, Innovation and IT Commission (CCT) held 85 meetings and considered 847 matters in the last two years, a period in which it was chaired by…",
+          "summary": "The Science, Technology, Innovation and IT Commission (CCT) held 85 meetings and considered 847 matters in the last two years, a period in which it was chaired by senator Flávio Arns (PSB-PR). Among the highlights of the biennium are the approval of a project that establishes guidelines…"
+        },
+        "es": {
+          "title": "Audio: Flávio Arns destaca la política industrial y la innovación entre los avances de las TMC",
+          "subtitle": "La Comisión de Ciencia, Tecnología, Innovación y TI (CCT) celebró 85 reuniones y consideró 847 asuntos en los últimos dos años, período en el que estuvo presidida por…",
+          "summary": "La Comisión de Ciencia, Tecnología, Innovación y TI (CCT) realizó 85 reuniones y consideró 847 asuntos en los últimos dos años, período en el que fue presidida por el senador Flávio Arns (PSB-PR). Entre los aspectos más destacados del bienio se encuentran la aprobación de un proyecto que establece lineamientos…"
+        }
+      },
+      "slug": "audio-flavio-arns-destaca-politica-industrial-e-inovacao-entre-avanc-46f771"
     },
     {
       "id": "live-14817ae500cb",
@@ -86,6 +281,45 @@
       "slug": "sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox-e500cb"
     },
     {
+      "id": "live-6cab24d9ddf2",
+      "title": "A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica",
+      "subtitle": "Os movimentos do robô ao longo do tempo são governados pela sua dinâmica, que muitas vezes é derivada das leis da física. Por isso, é extremamente importante garantir que qualquer…",
+      "summary": "Os movimentos do robô ao longo do tempo são governados pela sua dinâmica, que muitas vezes é derivada das leis da física. Como resultado, é extremamente importante garantir que quaisquer movimentos planejados para um robô sejam dinamicamente viáveis ​​para permitir uma operação segura e precisa. No entanto, planejando tal ...",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Política & Cidadania",
+      "impact_level": "high",
+      "source_name": "Phys.org Tech",
+      "source_url": "https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html",
+      "published_at": "2026-12-22",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/digital-robot-arm.jpg",
+      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/digital-robot-arm.jpg",
+      "image_alt": "A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica",
+      "retention_days": 30,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica",
+          "subtitle": "Os movimentos do robô ao longo do tempo são governados pela sua dinâmica, que muitas vezes é derivada das leis da física. Por isso, é extremamente importante garantir que qualquer…",
+          "summary": "Os movimentos do robô ao longo do tempo são governados pela sua dinâmica, que muitas vezes é derivada das leis da física. Como resultado, é extremamente importante garantir que quaisquer movimentos planejados para um robô sejam dinamicamente viáveis ​​para permitir uma operação segura e precisa. No entanto, planejando tal ..."
+        },
+        "en": {
+          "title": "Research on ultrafast kinodynamic planning offers exciting opportunities for robotics",
+          "subtitle": "Robot motions over time are governed by their dynamics, which are often derived from the laws of physics. As a result, it is extremely important to ensure that any…",
+          "summary": "Robot motions over time are governed by their dynamics, which are often derived from the laws of physics. As a result, it is extremely important to ensure that any motions planned for a robot are dynamically feasible to enable safe and accurate operation. Yet planning such…"
+        },
+        "es": {
+          "title": "La investigación sobre la planificación cinedinámica ultrarrápida ofrece interesantes oportunidades para la robótica",
+          "subtitle": "Los movimientos de los robots a lo largo del tiempo se rigen por su dinámica, que a menudo se deriva de las leyes de la física. Como resultado, es extremadamente importante asegurarse de que cualquier...",
+          "summary": "Los movimientos de los robots a lo largo del tiempo se rigen por su dinámica, que a menudo se deriva de las leyes de la física. Como resultado, es extremadamente importante garantizar que cualquier movimiento planificado para un robot sea dinámicamente factible para permitir una operación segura y precisa. Sin embargo, planificar tal..."
+        }
+      },
+      "slug": "a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2"
+    },
+    {
       "id": "live-61d6f0226ef7",
       "title": "Saúde de atingidos pela lama da tragédia de Mariana em MG e no ES será pesquisada pela 1ª vez no Brasil",
       "subtitle": "Pescador às magens do Rio Doce com lama amarelada do desastre de Mariana Viviane Machado/G1/Arquivo Mais de 11 anos após o rompimento da barragem de Fundão, em Mariana…",
@@ -125,43 +359,82 @@
       "slug": "saude-de-atingidos-pela-lama-da-tragedia-de-mariana-em-mg-e-no-es-se-226ef7"
     },
     {
-      "id": "live-36d1f8e26e8b",
-      "title": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
-      "subtitle": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo…",
-      "summary": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será encerrada às 18h do dia 31 ou antes, caso os…",
+      "id": "live-40cb428c6e6c",
+      "title": "Fiocruz celebra autorização para nomeações no concurso público",
+      "subtitle": "Fiocruz celebra autorização para nomeações no concurso público A Fiocruz recebeu autorização do Governo Federal para a nomeação de mais 137 profissionais pelo concurso…",
+      "summary": "Fiocruz celebra autorização para nomeações no concurso público A Fiocruz recebeu autorização do Governo Federal para a nomeação de mais 137 profissionais pelo concurso público 2023/2024. O Decreto Presidencial 13.176 , publicado em edição extra do Diário Oficial da União em 27…",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Rio de Janeiro",
+      "category": "Política & Cidadania",
+      "impact_level": "standard",
+      "source_name": "Agência Fiocruz",
+      "source_url": "https://agencia.fiocruz.br/fiocruz-celebra-autorizacao-para-nomeacoes-no-concurso-publico",
+      "published_at": "2026-12-22",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "",
+      "image_fallback": "",
+      "image_alt": "Fiocruz celebra autorização para nomeações no concurso público",
+      "retention_days": 5,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Fiocruz celebra autorização para nomeações no concurso público",
+          "subtitle": "Fiocruz celebra autorização para nomeações no concurso público A Fiocruz recebeu autorização do Governo Federal para a nomeação de mais 137 profissionais pelo concurso…",
+          "summary": "Fiocruz celebra autorização para nomeações no concurso público A Fiocruz recebeu autorização do Governo Federal para a nomeação de mais 137 profissionais pelo concurso público 2023/2024. O Decreto Presidencial 13.176 , publicado em edição extra do Diário Oficial da União em 27…"
+        },
+        "en": {
+          "title": "Fiocruz celebrates authorization for appointments in the public competition",
+          "subtitle": "Fiocruz celebrates authorization for appointments in the public competition Fiocruz received authorization from the Federal Government to appoint another 137 professionals through the competition…",
+          "summary": "Fiocruz celebrates authorization for appointments in the public competition Fiocruz received authorization from the Federal Government to appoint another 137 professionals for the 2023/2024 public competition. Presidential Decree 13,176, published in an extra edition of the Official Gazette of the Union on 27…"
+        },
+        "es": {
+          "title": "Fiocruz celebra autorización para nombramientos en concurso público",
+          "subtitle": "Fiocruz celebra autorización para nombramientos en concurso público Fiocruz recibió autorización del Gobierno Federal para nombrar otros 137 profesionales a través del concurso…",
+          "summary": "Fiocruz celebra autorización para nombramientos en concurso público Fiocruz recibió autorización del Gobierno Federal para designar otros 137 profesionales para el concurso público 2023/2024. Decreto Presidencial 13.176, publicado en edición extra del Diario Oficial de la Unión el 27…"
+        }
+      },
+      "slug": "fiocruz-celebra-autorizacao-para-nomeacoes-no-concurso-publico-8c6e6c"
+    },
+    {
+      "id": "live-43d9d070e118",
+      "title": "Editora Fiocruz celebra produção editorial de 2026",
+      "subtitle": "Editora Fiocruz celebra produção editorial de 2026 renata.moehlecke Ter, 22/12/2026 -",
+      "summary": "Editora Fiocruz celebra produção editorial de 2026 renata.moehlecke Ter, 22/12/2026 -",
       "region": "Brasil",
       "continent": "América do Sul",
       "country": "Rio de Janeiro",
       "category": "Ciência & Tecnologia",
       "impact_level": "standard",
-      "source_name": "Agência Brasil",
-      "source_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
+      "source_name": "Agência Fiocruz",
+      "source_url": "https://agencia.fiocruz.br/editora-fiocruz-celebra-producao-editorial-de-2026",
       "published_at": "2026-12-22",
-      "read_time_min": 6,
+      "read_time_min": 2,
       "verified": 1,
-      "image_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713103&o=rss",
-      "image_fallback": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713103&o=rss",
-      "image_alt": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
+      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/editora_d.jpg",
+      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/editora_d.jpg",
+      "image_alt": "Editora Fiocruz celebra produção editorial de 2026",
       "retention_days": 5,
       "age_days": 0,
       "translations": {
         "pt": {
-          "title": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
-          "subtitle": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo…",
-          "summary": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será encerrada às 18h do dia 31 ou antes, caso os…"
+          "title": "Editora Fiocruz celebra produção editorial de 2026",
+          "subtitle": "Editora Fiocruz celebra produção editorial de 2026 renata.moehlecke Ter, 22/12/2026 -",
+          "summary": "Editora Fiocruz celebra produção editorial de 2026 renata.moehlecke Ter, 22/12/2026 -"
         },
         "en": {
-          "title": "New Year's Eve in Rio: metro passport is sold exclusively online",
-          "subtitle": "From this Monday (21st), the sale of the boarding passport on MetrôRio for the return trip to New Year's Eve 2027, on Copacabana beach, will be exclusively through…",
-          "summary": "From this Monday (21st), the sale of the MetrôRio boarding passport for the round trip to New Year's Eve 2027, at Copacabana beach, will be exclusively through the concessionaire's official app or website. The digital sale will close at 6pm on the 31st or before, if…"
+          "title": "Editora Fiocruz celebrates editorial production in 2026",
+          "subtitle": "Editora Fiocruz celebrates editorial production in 2026 renata.moehlecke Tue, 22/12/2026 -",
+          "summary": "Editora Fiocruz celebrates editorial production in 2026 renata.moehlecke Tue, 22/12/2026 -"
         },
         "es": {
-          "title": "Nochevieja en Río: el pasaporte del metro se vende exclusivamente online",
-          "subtitle": "A partir de este lunes (21), la venta del pasaporte de embarque en MetrôRio para el viaje de regreso a Nochevieja de 2027, en la playa de Copacabana, será exclusivamente a través…",
-          "summary": "A partir de este lunes (21), la venta del pasaporte de embarque MetrôRio para el viaje de ida y vuelta a Nochevieja de 2027, en la playa de Copacabana, será exclusivamente a través de la aplicación o sitio web oficial de la concesionaria. La venta digital se cerrará a las 6 p.m. del día 31 o antes, si…"
+          "title": "Editora Fiocruz celebra producción editorial en 2026",
+          "subtitle": "Editora Fiocruz celebra producción editorial en 2026 renata.moehlecke mar, 22/12/2026 -",
+          "summary": "Editora Fiocruz celebra producción editorial en 2026 renata.moehlecke mar, 22/12/2026 -"
         }
       },
-      "slug": "reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online-e26e8b"
+      "slug": "editora-fiocruz-celebra-producao-editorial-de-2026-70e118"
     },
     {
       "id": "live-7cfe6e909ad6",
@@ -203,43 +476,82 @@
       "slug": "vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-ro-909ad6"
     },
     {
-      "id": "live-3139b81164b9",
-      "title": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
-      "subtitle": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando o…",
-      "summary": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando a Lua até cerca de 2040. Graças à engenharia inovadora que transformou um desafio em uma oportunidade, o LRO tem…",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
+      "id": "live-36d1f8e26e8b",
+      "title": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
+      "subtitle": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo…",
+      "summary": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será encerrada às 18h do dia 31 ou antes, caso os…",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Rio de Janeiro",
       "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
-      "published_at": "2026-12-21",
+      "impact_level": "standard",
+      "source_name": "Agência Brasil",
+      "source_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online",
+      "published_at": "2026-12-22",
       "read_time_min": 6,
       "verified": 1,
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
-      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
-      "image_alt": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
+      "image_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713103&o=rss",
+      "image_fallback": "https://agenciabrasil.ebc.com.br/ebc.png?id=1713103&o=rss",
+      "image_alt": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
+      "retention_days": 5,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Réveillon no Rio: passaporte do metrô é vendido exclusivamente online",
+          "subtitle": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo…",
+          "summary": "A partir desta segunda-feira (21), a venda do passaporte de embarque no MetrôRio para ida e volta do réveillon 2027, na praia de Copacabana, será exclusivamente pelo aplicativo ou site oficial da concessionária. A venda digital será encerrada às 18h do dia 31 ou antes, caso os…"
+        },
+        "en": {
+          "title": "New Year's Eve in Rio: metro passport is sold exclusively online",
+          "subtitle": "From this Monday (21st), the sale of the boarding passport on MetrôRio for the return trip to New Year's Eve 2027, on Copacabana beach, will be exclusively through…",
+          "summary": "From this Monday (21st), the sale of the MetrôRio boarding passport for the round trip to New Year's Eve 2027, at Copacabana beach, will be exclusively through the concessionaire's official app or website. The digital sale will close at 6pm on the 31st or before, if…"
+        },
+        "es": {
+          "title": "Nochevieja en Río: el pasaporte del metro se vende exclusivamente online",
+          "subtitle": "A partir de este lunes (21), la venta del pasaporte de embarque en MetrôRio para el viaje de regreso a Nochevieja de 2027, en la playa de Copacabana, será exclusivamente a través…",
+          "summary": "A partir de este lunes (21), la venta del pasaporte de embarque MetrôRio para el viaje de ida y vuelta a Nochevieja de 2027, en la playa de Copacabana, será exclusivamente a través de la aplicación o sitio web oficial de la concesionaria. La venta digital se cerrará a las 6 p.m. del día 31 o antes, si…"
+        }
+      },
+      "slug": "reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online-e26e8b"
+    },
+    {
+      "id": "live-91a491d98f4c",
+      "title": "Nav. ed. pt Retrospectiva 2026 Vacina",
+      "subtitle": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe…",
+      "summary": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Rio de Janeiro",
+      "category": "Política & Cidadania",
+      "impact_level": "high",
+      "source_name": "Agência Fiocruz",
+      "source_url": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-vacina",
+      "published_at": "2026-12-21",
+      "read_time_min": 2,
+      "verified": 1,
+      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemNavegacaoEditorial/vacina_BernardoPortella_m_0.jpg",
+      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemNavegacaoEditorial/vacina_BernardoPortella_m_0.jpg",
+      "image_alt": "Nav. ed. pt Retrospectiva 2026 Vacina",
       "retention_days": 30,
       "age_days": 1,
       "translations": {
         "pt": {
-          "title": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
-          "subtitle": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando o…",
-          "summary": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando a Lua até cerca de 2040. Graças à engenharia inovadora que transformou um desafio em uma oportunidade, o LRO tem…"
+          "title": "Nav. ed. pt Retrospectiva 2026 Vacina",
+          "subtitle": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe…",
+          "summary": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm"
         },
         "en": {
-          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
-          "subtitle": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the…",
-          "summary": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has…"
+          "title": "Nav. ed. en Retrospective 2026 Vaccine",
+          "subtitle": "Nav. ed. pt Retrospective 2026 Vaccine renata.moehlecke Mon, 21/12/2026 - 16:31 Box type Double horizontal Title Brazilian mRNA vaccine Image Call Fiocruz receives…",
+          "summary": "Nav. ed. pt Retrospective 2026 Renata.moehlecke vaccine Mon, 12/21/2026 - 16:31 Box type Double horizontal Title Brazilian mRNA vaccine Image Call Fiocruz receives authorization from Anvisa for clinical trials of the first mRNA vaccine"
         },
         "es": {
-          "title": "La NASA aprendió a volar naves espaciales durante décadas con un solo tanque de combustible",
-          "subtitle": "Casi dos décadas después de una misión planeada para durar solo tres años, al LRO (Lunar Reconnaissance Orbiter) de la NASA le queda suficiente combustible en el tanque para continuar explorando…",
-          "summary": "Casi dos décadas después de una misión planeada para durar solo tres años, al LRO (Lunar Reconnaissance Orbiter) de la NASA le queda suficiente combustible en el tanque para continuar explorando la Luna hasta aproximadamente 2040. Gracias a una ingeniería innovadora que convirtió un desafío en una oportunidad, LRO ha..."
+          "title": "Navegación. ed. es Vacuna retrospectiva 2026",
+          "subtitle": "Navegación. ed. pt Retrospectiva 2026 Vacuna renata.moehlecke Lun, 21/12/2026 - 16:31 Tipo de caja Doble horizontal Título Vacuna brasileña de ARNm Imagen Llamada Fiocruz recibe…",
+          "summary": "Navegación. ed. pt Retrospectiva 2026 Vacuna Renata.moehlecke Lun, 21/12/2026 - 16:31 Tipo de cuadro Doble horizontal Título Vacuna brasileña de ARNm Image Call Fiocruz recibe autorización de Anvisa para ensayos clínicos de la primera vacuna de ARNm"
         }
       },
-      "slug": "nasa-aprendeu-a-pilotar-naves-espaciais-por-decadas-com-um-unico-tan-1164b9"
+      "slug": "nav-ed-pt-retrospectiva-2026-vacina-d98f4c"
     },
     {
       "id": "live-2af335e4a152",
@@ -398,43 +710,43 @@
       "slug": "estudo-descobre-que-o-cerebro-sabe-quando-suas-percepcoes-sensoriais-7f8906"
     },
     {
-      "id": "live-d43227595473",
-      "title": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
-      "subtitle": "À medida que a IA generativa se torna cada vez mais capaz de redigir textos e realizar tarefas, as universidades precisam repensar a forma como avaliam seus",
-      "summary": "À medida que a IA generativa se torna cada vez mais capaz de redigir textos e realizar tarefas, as universidades precisam repensar a forma como avaliam seus",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Paz & Diplomacia",
+      "id": "live-3139b81164b9",
+      "title": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
+      "subtitle": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando o…",
+      "summary": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando a Lua até cerca de 2040. Graças à engenharia inovadora que transformou um desafio em uma oportunidade, o LRO tem…",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Ciência & Tecnologia",
       "impact_level": "high",
-      "source_name": "BBC News Brasil",
-      "source_url": "https://www.bbc.com/portuguese/articles/cwe880p7xkyro?at_medium=RSS&at_campaign=rss",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/lro/how-to-fly-moon-spacecraft-for-decades-on-single-tank-of-fuel/",
       "published_at": "2026-12-21",
-      "read_time_min": 2,
+      "read_time_min": 6,
       "verified": 1,
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/e92b/live/69432750-f94e-11f1-a177-cdd300155b36.png",
-      "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/e92b/live/69432750-f94e-11f1-a177-cdd300155b36.png",
-      "image_alt": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
+      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/lro/Fuel%20Graph%202040.png?w=1228&h=861&fit=clip",
+      "image_alt": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
       "retention_days": 30,
       "age_days": 1,
       "translations": {
         "pt": {
-          "title": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
-          "subtitle": "À medida que a IA generativa se torna cada vez mais capaz de redigir textos e realizar tarefas, as universidades precisam repensar a forma como avaliam seus",
-          "summary": "À medida que a IA generativa se torna cada vez mais capaz de redigir textos e realizar tarefas, as universidades precisam repensar a forma como avaliam seus"
+          "title": "NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível",
+          "subtitle": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando o…",
+          "summary": "Quase duas décadas após o início de uma missão planejada para durar apenas três anos, o LRO (Lunar Reconnaissance Orbiter) da NASA ainda tem combustível suficiente no tanque para continuar explorando a Lua até cerca de 2040. Graças à engenharia inovadora que transformou um desafio em uma oportunidade, o LRO tem…"
         },
         "en": {
-          "title": "Is it possible to prevent students from 'cheating' in the age of artificial intelligence?",
-          "subtitle": "As generative AI becomes increasingly capable of writing texts and performing tasks, universities need to rethink how they evaluate their",
-          "summary": "As generative AI becomes increasingly capable of writing texts and performing tasks, universities need to rethink how they evaluate their"
+          "title": "NASA Learned How to Fly Spacecraft for Decades on Single Tank of Fuel",
+          "subtitle": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the…",
+          "summary": "Nearly two decades into a mission planned to last only three years, NASA’s LRO (Lunar Reconnaissance Orbiter) has enough fuel left in the tank to continue exploring the Moon until about 2040. Thanks to innovative engineering that turned a challenge into an opportunity, LRO has…"
         },
         "es": {
-          "title": "¿Es posible evitar que los estudiantes hagan 'trampa' en la era de la inteligencia artificial?",
-          "subtitle": "A medida que la IA generativa se vuelve cada vez más capaz de escribir textos y realizar tareas, las universidades deben repensar cómo evalúan sus",
-          "summary": "A medida que la IA generativa se vuelve cada vez más capaz de escribir textos y realizar tareas, las universidades deben repensar cómo evalúan sus"
+          "title": "La NASA aprendió a volar naves espaciales durante décadas con un solo tanque de combustible",
+          "subtitle": "Casi dos décadas después de una misión planeada para durar solo tres años, al LRO (Lunar Reconnaissance Orbiter) de la NASA le queda suficiente combustible en el tanque para continuar explorando…",
+          "summary": "Casi dos décadas después de una misión planeada para durar solo tres años, al LRO (Lunar Reconnaissance Orbiter) de la NASA le queda suficiente combustible en el tanque para continuar explorando la Luna hasta aproximadamente 2040. Gracias a una ingeniería innovadora que convirtió un desafío en una oportunidad, LRO ha..."
         }
       },
-      "slug": "e-possivel-impedir-que-alunos-colem-na-era-da-inteligencia-artificia-595473"
+      "slug": "nasa-aprendeu-a-pilotar-naves-espaciais-por-decadas-com-um-unico-tan-1164b9"
     },
     {
       "id": "live-732022b9779b",
@@ -474,6 +786,45 @@
         }
       },
       "slug": "pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia-b9779b"
+    },
+    {
+      "id": "live-d43227595473",
+      "title": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
+      "subtitle": "À medida que a IA generativa se torna cada vez mais capaz de redigir textos e realizar tarefas, as universidades precisam repensar a forma como avaliam seus",
+      "summary": "À medida que a IA generativa se torna cada vez mais capaz de redigir textos e realizar tarefas, as universidades precisam repensar a forma como avaliam seus",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Paz & Diplomacia",
+      "impact_level": "high",
+      "source_name": "BBC News Brasil",
+      "source_url": "https://www.bbc.com/portuguese/articles/cwe880p7xkyro?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-21",
+      "read_time_min": 2,
+      "verified": 1,
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/e92b/live/69432750-f94e-11f1-a177-cdd300155b36.png",
+      "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/e92b/live/69432750-f94e-11f1-a177-cdd300155b36.png",
+      "image_alt": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
+      "retention_days": 30,
+      "age_days": 1,
+      "translations": {
+        "pt": {
+          "title": "É possível impedir que alunos 'colem' na era da inteligência artificial?",
+          "subtitle": "À medida que a IA generativa se torna cada vez mais capaz de redigir textos e realizar tarefas, as universidades precisam repensar a forma como avaliam seus",
+          "summary": "À medida que a IA generativa se torna cada vez mais capaz de redigir textos e realizar tarefas, as universidades precisam repensar a forma como avaliam seus"
+        },
+        "en": {
+          "title": "Is it possible to prevent students from 'cheating' in the age of artificial intelligence?",
+          "subtitle": "As generative AI becomes increasingly capable of writing texts and performing tasks, universities need to rethink how they evaluate their",
+          "summary": "As generative AI becomes increasingly capable of writing texts and performing tasks, universities need to rethink how they evaluate their"
+        },
+        "es": {
+          "title": "¿Es posible evitar que los estudiantes hagan 'trampa' en la era de la inteligencia artificial?",
+          "subtitle": "A medida que la IA generativa se vuelve cada vez más capaz de escribir textos y realizar tareas, las universidades deben repensar cómo evalúan sus",
+          "summary": "A medida que la IA generativa se vuelve cada vez más capaz de escribir textos y realizar tareas, las universidades deben repensar cómo evalúan sus"
+        }
+      },
+      "slug": "e-possivel-impedir-que-alunos-colem-na-era-da-inteligencia-artificia-595473"
     },
     {
       "id": "live-c2511438a581",
@@ -632,45 +983,6 @@
       "slug": "dados-do-hubble-da-nasa-ajudam-a-quebrar-o-interior-do-planeta-anao-3a050a"
     },
     {
-      "id": "live-d7fff05b51f1",
-      "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
-      "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
-      "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Curas & Medicina",
-      "impact_level": "standard",
-      "source_name": "MIT News",
-      "source_url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-      "published_at": "2026-12-21",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
-      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
-      "image_alt": "Estudo abre caminho para uma produção de amônia mais sustentável",
-      "retention_days": 5,
-      "age_days": 1,
-      "translations": {
-        "pt": {
-          "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
-          "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
-          "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…"
-        },
-        "en": {
-          "title": "Study opens a route toward more sustainable ammonia production",
-          "subtitle": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas…",
-          "summary": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas emission every year. This energy is used primarily to make hydrogen from natural gas, which then reacts with…"
-        },
-        "es": {
-          "title": "Un estudio abre una ruta hacia una producción de amoníaco más sostenible",
-          "subtitle": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de los gases de efecto invernadero globales...",
-          "summary": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de las emisiones globales de gases de efecto invernadero cada año. Esta energía se utiliza principalmente para producir hidrógeno a partir de gas natural, que luego reacciona con..."
-        }
-      },
-      "slug": "estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1"
-    },
-    {
       "id": "live-53096fa636a8",
       "title": "Congresso dos EUA aprova restrições à exportação de chips em meio a temor sobre espionagem da China",
       "subtitle": "Empresas da China driblam restrições dos EUA para acessar chips de IA O Congresso dos Estados Unidos aprovou, nesta segunda-feira (21), uma série de medidas para…",
@@ -710,6 +1022,45 @@
       "slug": "congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-em-meio-a-a636a8"
     },
     {
+      "id": "live-d7fff05b51f1",
+      "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
+      "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
+      "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "MIT News",
+      "source_url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
+      "published_at": "2026-12-21",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
+      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/MIT-AmmoniaReduct-01-press.jpg?itok=1zorMgfd",
+      "image_alt": "Estudo abre caminho para uma produção de amônia mais sustentável",
+      "retention_days": 5,
+      "age_days": 1,
+      "translations": {
+        "pt": {
+          "title": "Estudo abre caminho para uma produção de amônia mais sustentável",
+          "subtitle": "A produção de amônia é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% dos gases de efeito estufa globais…",
+          "summary": "A produção de amoníaco é um processo intensivo em energia e carbono que consome cerca de 1,4% da energia mundial e emite cerca de 2% das emissões globais de gases com efeito de estufa todos os anos. Essa energia é usada principalmente para produzir hidrogênio a partir do gás natural, que então reage com…"
+        },
+        "en": {
+          "title": "Study opens a route toward more sustainable ammonia production",
+          "subtitle": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas…",
+          "summary": "Producing ammonia is an energy- and carbon-intensive process that consumes about 1.4 percent of the world’s energy and emits about 2 percent of global greenhouse gas emission every year. This energy is used primarily to make hydrogen from natural gas, which then reacts with…"
+        },
+        "es": {
+          "title": "Un estudio abre una ruta hacia una producción de amoníaco más sostenible",
+          "subtitle": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de los gases de efecto invernadero globales...",
+          "summary": "La producción de amoníaco es un proceso intensivo en energía y carbono que consume alrededor del 1,4 por ciento de la energía mundial y emite alrededor del 2 por ciento de las emisiones globales de gases de efecto invernadero cada año. Esta energía se utiliza principalmente para producir hidrógeno a partir de gas natural, que luego reacciona con..."
+        }
+      },
+      "slug": "estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1"
+    },
+    {
       "id": "live-254c471ae60a",
       "title": "Aprovada criação de 48 cargos de desembargador federal",
       "subtitle": "O Plenário do Senado aprovou, nesta segunda-feira (21), um projeto de lei que cria 48 cargos de desembargador federal nos Tribunais Regionais Federais (TRF) da 1ª à 5ª…",
@@ -747,45 +1098,6 @@
         }
       },
       "slug": "aprovada-criacao-de-48-cargos-de-desembargador-federal-1ae60a"
-    },
-    {
-      "id": "live-91a491d98f4c",
-      "title": "Nav. ed. pt Retrospectiva 2026 Vacina",
-      "subtitle": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe…",
-      "summary": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Rio de Janeiro",
-      "category": "Política & Cidadania",
-      "impact_level": "high",
-      "source_name": "Agência Fiocruz",
-      "source_url": "https://agencia.fiocruz.br/nav-ed-pt-retrospectiva-2026-vacina",
-      "published_at": "2026-12-21",
-      "read_time_min": 2,
-      "verified": 1,
-      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemNavegacaoEditorial/vacina_BernardoPortella_m_0.jpg",
-      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemNavegacaoEditorial/vacina_BernardoPortella_m_0.jpg",
-      "image_alt": "Nav. ed. pt Retrospectiva 2026 Vacina",
-      "retention_days": 30,
-      "age_days": 1,
-      "translations": {
-        "pt": {
-          "title": "Nav. ed. pt Retrospectiva 2026 Vacina",
-          "subtitle": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe…",
-          "summary": "Nav. ed. pt Retrospectiva 2026 Vacina renata.moehlecke Seg, 21/12/2026 - 16:31 Tipo de caixa Duplo horizontal Título Vacina RNAm brasileira Imagem Chamada Fiocruz recebe autorização da Anvisa para testes clínicos da primeira vacina RNAm"
-        },
-        "en": {
-          "title": "Nav. ed. en Retrospective 2026 Vaccine",
-          "subtitle": "Nav. ed. pt Retrospective 2026 Vaccine renata.moehlecke Mon, 21/12/2026 - 16:31 Box type Double horizontal Title Brazilian mRNA vaccine Image Call Fiocruz receives…",
-          "summary": "Nav. ed. pt Retrospective 2026 Renata.moehlecke vaccine Mon, 12/21/2026 - 16:31 Box type Double horizontal Title Brazilian mRNA vaccine Image Call Fiocruz receives authorization from Anvisa for clinical trials of the first mRNA vaccine"
-        },
-        "es": {
-          "title": "Navegación. ed. es Vacuna retrospectiva 2026",
-          "subtitle": "Navegación. ed. pt Retrospectiva 2026 Vacuna renata.moehlecke Lun, 21/12/2026 - 16:31 Tipo de caja Doble horizontal Título Vacuna brasileña de ARNm Imagen Llamada Fiocruz recibe…",
-          "summary": "Navegación. ed. pt Retrospectiva 2026 Vacuna Renata.moehlecke Lun, 21/12/2026 - 16:31 Tipo de cuadro Doble horizontal Título Vacuna brasileña de ARNm Image Call Fiocruz recibe autorización de Anvisa para ensayos clínicos de la primera vacuna de ARNm"
-        }
-      },
-      "slug": "nav-ed-pt-retrospectiva-2026-vacina-d98f4c"
     },
     {
       "id": "live-677df116b24c",
@@ -1100,45 +1412,6 @@
       "slug": "apod-2026-19-de-dezembro-pinhole-panorama-solargraph-7bf73c"
     },
     {
-      "id": "live-25838de40ce1",
-      "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-      "subtitle": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados…",
-      "summary": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a pasta. As doses…",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "São Paulo",
-      "category": "Curas & Medicina",
-      "impact_level": "high",
-      "source_name": "Agência Brasil Saúde",
-      "source_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
-      "published_at": "2026-12-18",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712939&o=rss",
-      "image_fallback": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712939&o=rss",
-      "image_alt": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-      "retention_days": 30,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
-          "subtitle": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados…",
-          "summary": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a pasta. As doses…"
-        },
-        "en": {
-          "title": "Ministry of Health delivers 3 thousand vials of mpox vaccine to SP",
-          "subtitle": "The Ministry of Health delivered this Friday (18) three thousand vials of the mpox vaccine to the state of São Paulo, which has the highest number of confirmed cases…",
-          "summary": "This Friday (18), the Ministry of Health delivered three thousand vials of the mpox vaccine to the state of São Paulo, which has the highest number of confirmed cases in the country. With intradermal application, each bottle allows up to five applications, depending on the paste. The doses…"
-        },
-        "es": {
-          "title": "Ministerio de Salud entrega 3 mil viales de vacuna mpox a SP",
-          "subtitle": "El Ministerio de Salud entregó este viernes (18) tres mil viales de la vacuna mpox al estado de São Paulo, que tiene el mayor número de casos confirmados…",
-          "summary": "Este viernes (18), el Ministerio de Salud entregó tres mil viales de la vacuna mpox al estado de São Paulo, que tiene el mayor número de casos confirmados del país. Con aplicación intradérmica, cada frasco permite hasta cinco aplicaciones, dependiendo de la pasta. Las dosis…"
-        }
-      },
-      "slug": "ministerio-da-saude-entrega-a-sp-3-mil-frascos-de-vacina-contra-mpox-e40ce1"
-    },
-    {
       "id": "live-d8807327cea5",
       "title": "Sensor magnético quântico permite navegação em ambientes sem GPS",
       "subtitle": "Desde a década de 1990, o Sistema de Posicionamento Global (GPS) tem sido o padrão ouro para as necessidades de posição, navegação e cronometragem (PNT) dos Estados Unidos – pense em mapas do Google, controle de tráfego aéreo ou até mesmo online…",
@@ -1215,6 +1488,45 @@
         }
       },
       "slug": "carros-eletricos-superam-modelos-a-gasolina-em-12-paises-da-ue-0ae82e"
+    },
+    {
+      "id": "live-25838de40ce1",
+      "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+      "subtitle": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados…",
+      "summary": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a pasta. As doses…",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "São Paulo",
+      "category": "Curas & Medicina",
+      "impact_level": "high",
+      "source_name": "Agência Brasil Saúde",
+      "source_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/ministerio-da-saude-entrega-sp-3-mil-frascos-de-vacina-contra-mpox",
+      "published_at": "2026-12-18",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712939&o=rss",
+      "image_fallback": "https://agenciabrasil.ebc.com.br/ebc.png?id=1712939&o=rss",
+      "image_alt": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+      "retention_days": 30,
+      "age_days": 4,
+      "translations": {
+        "pt": {
+          "title": "Ministério da Saúde entrega a SP 3 mil frascos de vacina contra mpox",
+          "subtitle": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados…",
+          "summary": "O Ministério da Saúde entregou nesta sexta-feira (18) três mil frascos da vacina contra a mpox ao estado de São Paulo, que concentra o maior número de casos confirmados no país. Com a aplicação intradérmica, cada frasco permite até cinco aplicações, segundo a pasta. As doses…"
+        },
+        "en": {
+          "title": "Ministry of Health delivers 3 thousand vials of mpox vaccine to SP",
+          "subtitle": "The Ministry of Health delivered this Friday (18) three thousand vials of the mpox vaccine to the state of São Paulo, which has the highest number of confirmed cases…",
+          "summary": "This Friday (18), the Ministry of Health delivered three thousand vials of the mpox vaccine to the state of São Paulo, which has the highest number of confirmed cases in the country. With intradermal application, each bottle allows up to five applications, depending on the paste. The doses…"
+        },
+        "es": {
+          "title": "Ministerio de Salud entrega 3 mil viales de vacuna mpox a SP",
+          "subtitle": "El Ministerio de Salud entregó este viernes (18) tres mil viales de la vacuna mpox al estado de São Paulo, que tiene el mayor número de casos confirmados…",
+          "summary": "Este viernes (18), el Ministerio de Salud entregó tres mil viales de la vacuna mpox al estado de São Paulo, que tiene el mayor número de casos confirmados del país. Con aplicación intradérmica, cada frasco permite hasta cinco aplicaciones, dependiendo de la pasta. Las dosis…"
+        }
+      },
+      "slug": "ministerio-da-saude-entrega-a-sp-3-mil-frascos-de-vacina-contra-mpox-e40ce1"
     },
     {
       "id": "live-51ed0d5ecf9a",
@@ -1373,6 +1685,45 @@
       "slug": "fiocruz-e-censipam-regional-manaus-discutem-parceria-no-fornecimento-b5f946"
     },
     {
+      "id": "live-8c4d7c0cb044",
+      "title": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde",
+      "subtitle": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde renata.moehlecke Sex, 18/12/2026 -",
+      "summary": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde renata.moehlecke Sex, 18/12/2026 -",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Rio de Janeiro",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "Agência Fiocruz",
+      "source_url": "https://agencia.fiocruz.br/fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-saude",
+      "published_at": "2026-12-18",
+      "read_time_min": 2,
+      "verified": 1,
+      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/WhatsApp%20Image%202026-12-08%20at%2011.00.22%20_1_.jpeg",
+      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/WhatsApp%20Image%202026-12-08%20at%2011.00.22%20_1_.jpeg",
+      "image_alt": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde",
+      "retention_days": 5,
+      "age_days": 4,
+      "translations": {
+        "pt": {
+          "title": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde",
+          "subtitle": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde renata.moehlecke Sex, 18/12/2026 -",
+          "summary": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde renata.moehlecke Sex, 18/12/2026 -"
+        },
+        "en": {
+          "title": "Fiocruz discusses partnerships with Cuba in biotechnology and health training",
+          "subtitle": "Fiocruz discusses partnerships with Cuba in biotechnology and health training renata.moehlecke Fri, 18/12/2026 -",
+          "summary": "Fiocruz discusses partnerships with Cuba in biotechnology and health training renata.moehlecke Fri, 18/12/2026 -"
+        },
+        "es": {
+          "title": "Fiocruz analiza alianzas con Cuba en biotecnología y formación sanitaria",
+          "subtitle": "Fiocruz analiza alianzas con Cuba en biotecnología y capacitación en salud renata.moehlecke vie, 18/12/2026 -",
+          "summary": "Fiocruz analiza alianzas con Cuba en biotecnología y capacitación en salud renata.moehlecke vie, 18/12/2026 -"
+        }
+      },
+      "slug": "fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044"
+    },
+    {
       "id": "live-ed5c71733373",
       "title": "Dragonfly da NASA se prepara para sondar Titã, elemento por elemento",
       "subtitle": "Os instrumentos científicos para o Dragonfly da NASA continuam a chegar ao Laboratório de Física Aplicada da Johns Hopkins (APL), onde o helicóptero está a ser montado para a sua viagem à lua coberta de neblina de Saturno, Titã. O…",
@@ -1449,45 +1800,6 @@
         }
       },
       "slug": "procurando-caes-pastores-para-aprender-como-controlar-enxames-de-rob-7e9aec"
-    },
-    {
-      "id": "live-8c4d7c0cb044",
-      "title": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde",
-      "subtitle": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde renata.moehlecke Sex, 18/12/2026 -",
-      "summary": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde renata.moehlecke Sex, 18/12/2026 -",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Rio de Janeiro",
-      "category": "Curas & Medicina",
-      "impact_level": "standard",
-      "source_name": "Agência Fiocruz",
-      "source_url": "https://agencia.fiocruz.br/fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-saude",
-      "published_at": "2026-12-18",
-      "read_time_min": 2,
-      "verified": 1,
-      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/WhatsApp%20Image%202026-12-08%20at%2011.00.22%20_1_.jpeg",
-      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/WhatsApp%20Image%202026-12-08%20at%2011.00.22%20_1_.jpeg",
-      "image_alt": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde",
-          "subtitle": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde renata.moehlecke Sex, 18/12/2026 -",
-          "summary": "Fiocruz discute com Cuba parcerias em biotecnologia e formação em saúde renata.moehlecke Sex, 18/12/2026 -"
-        },
-        "en": {
-          "title": "Fiocruz discusses partnerships with Cuba in biotechnology and health training",
-          "subtitle": "Fiocruz discusses partnerships with Cuba in biotechnology and health training renata.moehlecke Fri, 18/12/2026 -",
-          "summary": "Fiocruz discusses partnerships with Cuba in biotechnology and health training renata.moehlecke Fri, 18/12/2026 -"
-        },
-        "es": {
-          "title": "Fiocruz analiza alianzas con Cuba en biotecnología y formación sanitaria",
-          "subtitle": "Fiocruz analiza alianzas con Cuba en biotecnología y capacitación en salud renata.moehlecke vie, 18/12/2026 -",
-          "summary": "Fiocruz analiza alianzas con Cuba en biotecnología y capacitación en salud renata.moehlecke vie, 18/12/2026 -"
-        }
-      },
-      "slug": "fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044"
     },
     {
       "id": "live-a2882a89d3af",
@@ -2348,45 +2660,6 @@
       "slug": "as-vacinas-covid-19-geraram-um-valor-impressionante-de-us-809-para-c-6aa2f1"
     },
     {
-      "id": "live-103c5c2936c5",
-      "title": "União Europeia quer proibir demissões decididas por inteligência artificial",
-      "subtitle": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A…",
-      "summary": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A medida faz parte de um conjunto de novas regras para ampliar a proteção dos funcionários, que também prevê o…",
-      "region": "Europa",
-      "continent": "Europa",
-      "country": "União Europeia",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "G1 Tecnologia",
-      "source_url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-artificial.ghtml",
-      "published_at": "2026-12-15",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://s2-g1.glbimg.com/J_sldLVRisaRehk4afxxC_QaycM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/s/h/EfzThiRJyyeuHRSgOBDg/trabalhador-de-vista-lateral-digitando-no-laptop.jpg",
-      "image_fallback": "https://s2-g1.glbimg.com/J_sldLVRisaRehk4afxxC_QaycM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/s/h/EfzThiRJyyeuHRSgOBDg/trabalhador-de-vista-lateral-digitando-no-laptop.jpg",
-      "image_alt": "União Europeia quer proibir demissões decididas por inteligência artificial",
-      "retention_days": 30,
-      "age_days": 7,
-      "translations": {
-        "pt": {
-          "title": "União Europeia quer proibir demissões decididas por inteligência artificial",
-          "subtitle": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A…",
-          "summary": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A medida faz parte de um conjunto de novas regras para ampliar a proteção dos funcionários, que também prevê o…"
-        },
-        "en": {
-          "title": "European Union wants to ban layoffs decided by artificial intelligence",
-          "subtitle": "Freepik worker The European Union (EU) proposed this Tuesday (15) to prohibit artificial intelligence systems from deciding on the dismissal of workers. THE…",
-          "summary": "Freepik worker The European Union (EU) proposed this Tuesday (15) to prohibit artificial intelligence systems from deciding on the dismissal of workers. The measure is part of a set of new rules to expand employee protection, which also provides for…"
-        },
-        "es": {
-          "title": "La Unión Europea quiere prohibir los despidos decididos por inteligencia artificial",
-          "subtitle": "Trabajador de Freepik La Unión Europea (UE) propuso este martes (15) prohibir que los sistemas de inteligencia artificial decidan sobre el despido de trabajadores. EL…",
-          "summary": "Trabajador de Freepik La Unión Europea (UE) propuso este martes (15) prohibir que los sistemas de inteligencia artificial decidan sobre el despido de trabajadores. La medida forma parte de un conjunto de nuevas normas para ampliar la protección de los empleados, que también prevé…"
-        }
-      },
-      "slug": "uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-art-2936c5"
-    },
-    {
       "id": "live-fe9202c26d29",
       "title": "As primeiras imagens de nova espécie de macaco descoberta em Mato Grosso",
       "subtitle": "O bugio-vermelho-do-Mato-Grosso é uma nova espécie de macaco recém-descrita na Amazônia Instituto Reconecta/Smithsonian Institution A foto acima mostra um registro do…",
@@ -2424,6 +2697,45 @@
         }
       },
       "slug": "as-primeiras-imagens-de-nova-especie-de-macaco-descoberta-em-mato-gr-c26d29"
+    },
+    {
+      "id": "live-103c5c2936c5",
+      "title": "União Europeia quer proibir demissões decididas por inteligência artificial",
+      "subtitle": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A…",
+      "summary": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A medida faz parte de um conjunto de novas regras para ampliar a proteção dos funcionários, que também prevê o…",
+      "region": "Europa",
+      "continent": "Europa",
+      "country": "União Europeia",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "G1 Tecnologia",
+      "source_url": "https://g1.globo.com/trabalho-e-carreira/noticia/2026/12/15/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-artificial.ghtml",
+      "published_at": "2026-12-15",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://s2-g1.glbimg.com/J_sldLVRisaRehk4afxxC_QaycM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/s/h/EfzThiRJyyeuHRSgOBDg/trabalhador-de-vista-lateral-digitando-no-laptop.jpg",
+      "image_fallback": "https://s2-g1.glbimg.com/J_sldLVRisaRehk4afxxC_QaycM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2025/s/h/EfzThiRJyyeuHRSgOBDg/trabalhador-de-vista-lateral-digitando-no-laptop.jpg",
+      "image_alt": "União Europeia quer proibir demissões decididas por inteligência artificial",
+      "retention_days": 30,
+      "age_days": 7,
+      "translations": {
+        "pt": {
+          "title": "União Europeia quer proibir demissões decididas por inteligência artificial",
+          "subtitle": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A…",
+          "summary": "Trabalhador Freepik A União Europeia (UE) propôs nesta terça-feira (15) proibir que sistemas de inteligência artificial decidam sobre a demissão de trabalhadores. A medida faz parte de um conjunto de novas regras para ampliar a proteção dos funcionários, que também prevê o…"
+        },
+        "en": {
+          "title": "European Union wants to ban layoffs decided by artificial intelligence",
+          "subtitle": "Freepik worker The European Union (EU) proposed this Tuesday (15) to prohibit artificial intelligence systems from deciding on the dismissal of workers. THE…",
+          "summary": "Freepik worker The European Union (EU) proposed this Tuesday (15) to prohibit artificial intelligence systems from deciding on the dismissal of workers. The measure is part of a set of new rules to expand employee protection, which also provides for…"
+        },
+        "es": {
+          "title": "La Unión Europea quiere prohibir los despidos decididos por inteligencia artificial",
+          "subtitle": "Trabajador de Freepik La Unión Europea (UE) propuso este martes (15) prohibir que los sistemas de inteligencia artificial decidan sobre el despido de trabajadores. EL…",
+          "summary": "Trabajador de Freepik La Unión Europea (UE) propuso este martes (15) prohibir que los sistemas de inteligencia artificial decidan sobre el despido de trabajadores. La medida forma parte de un conjunto de nuevas normas para ampliar la protección de los empleados, que también prevé…"
+        }
+      },
+      "slug": "uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-art-2936c5"
     },
     {
       "id": "live-872014f56779",
