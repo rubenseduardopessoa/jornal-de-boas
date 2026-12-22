@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Playfair+Display:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   
   <meta property="og:type" content="article" />
   <meta property="og:site_name" content="Jornal De Boas" />
@@ -26,21 +26,27 @@
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "NewsArticle", "headline": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha", "description": "Uma bebê espanhola recebeu um transplante duplo de pulmão que salvou sua vida, proveniente de um doador considerado um dos doadores mais jovens do", "image": ["https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/133c/live/f9a10240-f94e-11f1-a11e-7d1d67700488.jpg"], "datePublished": "2026-12-18", "dateModified": "2026-12-18", "inLanguage": "pt-BR", "mainEntityOfPage": "https://jornaldeboas.com.br/noticia/como-transplante-de-pulmao-de-8-cm-de-doador-de-apenas-3-dias-salvou-e64b96.html", "publisher": {"@type": "NewsMediaOrganization", "name": "Jornal De Boas", "logo": {"@type": "ImageObject", "url": "https://jornaldeboas.com.br/icon-512.png"}}}</script>
   <style>
 :root{--bg:#f7faf9;--surface:#ffffff;--border:rgba(15,23,42,.09);--ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--accent:#059669;--accent-2:#0284c7;
---font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+--font-masthead:"Playfair Display",Georgia,serif;--font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+[data-theme="dark"]{--bg:#0c1211;--surface:#131d1b;--border:rgba(232,224,206,.12);--ink:#f3efe4;--ink-2:#c2bcb0;--ink-3:#8c867b;--accent:#34d399;--accent-2:#38bdf8}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
-header{background:rgba(255,255,255,.92);backdrop-filter:blur(18px);border-top:2px solid rgba(15,23,42,.72);border-bottom:3px double rgba(15,23,42,.22);position:sticky;top:0;z-index:20}
-.nav{max-width:960px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--font-serif);font-size:1.45rem;font-weight:700;color:var(--ink);text-decoration:none}
-.brand img{width:34px;height:34px;border-radius:8px;display:block}
-.back{font-size:.88rem;font-weight:600;color:var(--accent);text-decoration:none}
+body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;transition:background .3s ease,color .3s ease}
+.read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .08s linear}
+header{background:var(--surface);backdrop-filter:blur(18px);border-top:2px solid var(--ink);border-bottom:3px double var(--border);position:sticky;top:0;z-index:20}
+.nav{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--font-masthead);font-size:1.55rem;font-weight:900;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px;display:block}
+.back{font-size:.86rem;font-weight:600;color:var(--accent);text-decoration:none}
 .back:hover{text-decoration:underline}
+.theme-btn{width:34px;height:34px;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:.9rem}
+.lang-pill{display:inline-flex;gap:2px;padding:3px;border-radius:999px;border:1px solid var(--border);background:var(--bg)}
+.lang-btn{border:0;background:transparent;color:var(--ink-3);font:700 .72rem var(--font-sans);padding:4px 9px;border-radius:999px;cursor:pointer}
+.lang-btn.active{background:var(--ink);color:var(--bg)}
 main{max-width:960px;margin:36px auto 56px;padding:0 24px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:clamp(24px,4vw,48px);box-shadow:0 12px 36px -18px rgba(14,31,27,.12)}
-h1{font-family:var(--font-serif);font-size:clamp(1.85rem,3.1vw,2.65rem);line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
+h1{font-family:var(--font-masthead);font-size:clamp(1.85rem,3.1vw,2.65rem);font-weight:800;line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
 .updated{color:var(--ink-3);font-size:.85rem;margin-bottom:24px}
 .lead{color:var(--ink-2);font-size:1.08rem;margin-bottom:24px;line-height:1.6}
-h2{font-family:var(--font-serif);font-size:1.4rem;margin:28px 0 10px}
+h2{font-family:var(--font-masthead);font-size:1.45rem;font-weight:800;margin:28px 0 10px}
 p,li{color:var(--ink-2);font-size:.98rem}
 p{margin-bottom:14px}
 ul{margin:6px 0 18px 22px}
@@ -59,7 +65,8 @@ a{color:var(--accent)}
 .tool-btn:hover{border-color:var(--accent);color:var(--accent)}
 .tool-btn.wa{background:#16a34a;color:#fff;border-color:transparent}
 .tool-btn.wa:hover{opacity:.92;color:#fff}
-.article-body{font-size:var(--art-size,1.06rem);color:var(--ink);line-height:1.82;margin-bottom:26px}
+.article-body{font-family:var(--font-serif);font-size:var(--art-size,1.12rem);color:var(--ink);line-height:1.85;margin-bottom:26px}
+.article-body p:first-of-type::first-letter{font-family:var(--font-masthead);font-size:3.2rem;font-weight:900;float:left;line-height:.85;padding-right:10px;padding-top:4px;color:var(--accent)}
 .related{margin-top:42px}
 .related h2{margin:0 0 18px}
 .rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
@@ -97,13 +104,21 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
   <script src="/site.js" defer></script>
 </head>
 <body>
-  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a></div></div></header>
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a><button type="button" class="theme-btn" id="pageThemeBtn" aria-label="Alternar modo claro e noturno" title="Alternar tema">🌙</button></div></div></header>
   <main>
 <div class="ad-slot" data-slot="top" aria-hidden="true"></div>
   <article class="card">
-    <div class="kicker">Espanha, Europa · Curas &amp; Medicina · 2026-12-18</div>
-    <h1>Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha</h1>
-    <p class="lead">Uma bebê espanhola recebeu um transplante duplo de pulmão que salvou sua vida, proveniente de um doador considerado um dos doadores mais jovens do</p>
+    <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:8px">
+      <div class="kicker" style="margin:0">Espanha, Europa · Curas &amp; Medicina · 2026-12-18</div>
+      <div class="lang-pill" id="artLangBar" role="group" aria-label="Idioma da matéria">
+        <button type="button" class="lang-btn active" data-lang="pt">PT</button>
+        <button type="button" class="lang-btn" data-lang="en">EN</button>
+        <button type="button" class="lang-btn" data-lang="es">ES</button>
+      </div>
+    </div>
+    <h1 id="artTitle">Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha</h1>
+    <p class="lead" id="artLead">Uma bebê espanhola recebeu um transplante duplo de pulmão que salvou sua vida, proveniente de um doador considerado um dos doadores mais jovens do</p>
 
     <div class="tools-bar">
       <div class="tool-group">
@@ -112,6 +127,7 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
         <button type="button" class="tool-btn" id="btnSpeak">🔊 Ouvir notícia</button>
       </div>
       <div class="tool-group">
+        <button type="button" class="tool-btn" id="btnCardImg">🖼️ Card Stories</button>
         <a class="tool-btn wa" href="https://wa.me/?text=Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha — Leia no Jornal De Boas: https://jornaldeboas.com.br/noticia/como-transplante-de-pulmao-de-8-cm-de-doador-de-apenas-3-dias-salvou-e64b96.html" target="_blank" rel="noopener">WhatsApp</a>
         <a class="tool-btn" href="https://twitter.com/intent/tweet?text=Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha&url=https://jornaldeboas.com.br/noticia/como-transplante-de-pulmao-de-8-cm-de-doador-de-apenas-3-dias-salvou-e64b96.html" target="_blank" rel="noopener">X</a>
         <button type="button" class="tool-btn" id="btnCopy">Copiar link</button>
@@ -153,18 +169,31 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
   </section>
   <div class="ad-slot" data-slot="bottom" aria-hidden="true"></div>
 
+  <script id="art-i18n" type="application/json">{"pt": {"title": "Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha", "subtitle": "Uma bebê espanhola recebeu um transplante duplo de pulmão que salvou sua vida, proveniente de um doador considerado um dos doadores mais jovens do", "summary": "Uma bebê espanhola recebeu um transplante duplo de pulmão que salvou sua vida, proveniente de um doador considerado um dos doadores mais jovens…"}, "en": {"title": "How 8cm lung transplant from donor just 3 days old saved a baby in Spain", "subtitle": "A Spanish baby received a life-saving double lung transplant from a donor considered one of the youngest donors in the world.", "summary": "A Spanish baby received a life-saving double lung transplant from a donor considered one of the youngest donors in the world."}, "es": {"title": "Cómo un trasplante de pulmón de 8 cm de un donante de tan solo 3 días salvó a un bebé en España", "subtitle": "Un bebé español recibió un trasplante doble de pulmón que le salvó la vida de un donante considerado uno de los más jóvenes del mundo.", "summary": "Un bebé español recibió un trasplante doble de pulmón que le salvó la vida de un donante considerado uno de los más jóvenes del mundo."}}</script>
   <script>
     (function(){
-      var size = 1.06;
+      var size = 1.12;
       var body = document.getElementById("articleBody");
-      document.getElementById("btnSmaller").onclick = function(){ size = Math.max(0.9, size - 0.1); body.style.setProperty("--art-size", size + "rem"); };
-      document.getElementById("btnLarger").onclick = function(){ size = Math.min(1.5, size + 0.1); body.style.setProperty("--art-size", size + "rem"); };
+      var i18n = JSON.parse(document.getElementById("art-i18n").textContent);
+      var curLang = "pt";
+      document.querySelectorAll("#artLangBar .lang-btn").forEach(function(btn){
+        btn.onclick = function(){
+          curLang = btn.dataset.lang;
+          var tr = i18n[curLang] || i18n.pt;
+          document.getElementById("artTitle").textContent = tr.title || i18n.pt.title;
+          document.getElementById("artLead").textContent = tr.subtitle || i18n.pt.subtitle;
+          body.innerHTML = String(tr.summary || i18n.pt.summary).split("\n").filter(Boolean).map(function(p){ return "<p>" + p.replace(/</g,"&lt;") + "</p>"; }).join("");
+          document.querySelectorAll("#artLangBar .lang-btn").forEach(function(b){ b.classList.toggle("active", b === btn); });
+        };
+      });
+      document.getElementById("btnSmaller").onclick = function(){ size = Math.max(0.92, size - 0.1); body.style.setProperty("--art-size", size + "rem"); };
+      document.getElementById("btnLarger").onclick = function(){ size = Math.min(1.52, size + 0.1); body.style.setProperty("--art-size", size + "rem"); };
       var speakBtn = document.getElementById("btnSpeak");
       speakBtn.onclick = function(){
         if (!("speechSynthesis" in window)) return;
         if (window.speechSynthesis.speaking) { window.speechSynthesis.cancel(); speakBtn.textContent = "🔊 Ouvir notícia"; return; }
-        var u = new SpeechSynthesisUtterance(document.querySelector("h1").textContent + ". " + document.querySelector(".lead").textContent + " " + body.textContent);
-        u.lang = "pt-BR";
+        var u = new SpeechSynthesisUtterance(document.getElementById("artTitle").textContent + ". " + document.getElementById("artLead").textContent + " " + body.textContent);
+        u.lang = curLang === "en" ? "en-US" : curLang === "es" ? "es-ES" : "pt-BR";
         u.onend = function(){ speakBtn.textContent = "🔊 Ouvir notícia"; };
         speakBtn.textContent = "⏹ Parar áudio";
         window.speechSynthesis.speak(u);
@@ -176,9 +205,53 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
           setTimeout(function(){ copyBtn.textContent = "Copiar link"; }, 2200);
         });
       };
+      var cardBtn = document.getElementById("btnCardImg");
+      if (cardBtn) cardBtn.onclick = function(){
+        var prev = cardBtn.textContent; cardBtn.textContent = "⏳ Gerando...";
+        try {
+          var cv = document.createElement("canvas"); cv.width = 1080; cv.height = 1920;
+          var g = cv.getContext("2d");
+          g.fillStyle = "#f7faf9"; g.fillRect(0, 0, 1080, 1920);
+          g.fillStyle = "#0f172a"; g.fillRect(72, 110, 936, 8); g.fillRect(72, 240, 936, 4); g.fillRect(72, 252, 936, 2);
+          g.font = "900 72px Georgia, serif"; g.textAlign = "center"; g.fillText("JORNAL DE BOAS", 540, 204);
+          g.fillStyle = "#059669"; g.font = "700 28px sans-serif"; g.fillText("NOTÍCIAS QUE FAZEM BEM", 540, 305);
+          g.textAlign = "left";
+          function wrap(txt, maxW, font, maxL){
+            g.font = font; var ws = (txt||"").split(/\s+/), ls = [], ln = "";
+            ws.forEach(function(w){ var t = ln ? ln + " " + w : w; if(g.measureText(t).width > maxW && ln){ if(ls.length < maxL) ls.push(ln); ln = w; } else ln = t; });
+            if(ln && ls.length < maxL) ls.push(ln); return ls;
+          }
+          var tLines = wrap(document.getElementById("artTitle").textContent, 908, "700 66px Georgia, serif", 6);
+          g.fillStyle = "#0f172a"; g.font = "700 66px Georgia, serif"; var y = 460;
+          tLines.forEach(function(l){ g.fillText(l, 86, y); y += 84; });
+          g.fillStyle = "#059669"; g.fillRect(86, y + 12, 180, 6); y += 84;
+          var sLines = wrap(document.getElementById("artLead").textContent, 908, "400 38px Georgia, serif", 7);
+          g.fillStyle = "#334155"; g.font = "400 38px Georgia, serif";
+          sLines.forEach(function(l){ g.fillText(l, 86, y); y += 54; });
+          g.fillStyle = "#0f172a"; g.fillRect(72, 1660, 936, 4); g.fillRect(72, 1670, 936, 2);
+          g.fillStyle = "#059669"; g.font = "800 40px sans-serif"; g.fillText("jornaldeboas.com.br", 86, 1785);
+          cv.toBlob(function(blob){
+            var a = document.createElement("a"); a.href = URL.createObjectURL(blob); a.download = "cartao-jornal-de-boas.png"; a.click();
+            cardBtn.textContent = "✓ Card pronto!"; setTimeout(function(){ cardBtn.textContent = prev; }, 2200);
+          }, "image/png");
+        } catch(e) { cardBtn.textContent = prev; }
+      };
     })();
   </script>
   </main>
+  <script>
+    (function(){
+      var tb = document.getElementById("pageThemeBtn");
+      function applyT(t){ document.documentElement.setAttribute("data-theme", t); localStorage.setItem("de-boas-theme-v2", t); if(tb) tb.textContent = t === "dark" ? "☀️" : "🌙"; }
+      applyT(localStorage.getItem("de-boas-theme-v2") || "light");
+      if(tb) tb.onclick = function(){ applyT(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark"); };
+      var bar = document.getElementById("readProgress");
+      if(bar) window.addEventListener("scroll", function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? Math.min(100, (window.scrollY / h) * 100) : 0) + "%";
+      }, { passive: true });
+    })();
+  </script>
   <footer>
     <span>© 2026 Jornal De Boas</span>
     <a href="/">Notícias que fazem bem</a>

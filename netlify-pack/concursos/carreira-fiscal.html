@@ -11,7 +11,7 @@
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Playfair+Display:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   
   <meta name="keywords" content="concursos carreira fiscal, concurso auditor fiscal, sefaz, receita federal, tce, tcu" />
   <link rel="canonical" href="https://jornaldeboas.com.br/concursos/carreira-fiscal.html" />
@@ -22,21 +22,27 @@
   <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "CollectionPage", "name": "Concursos Carreira Fiscal e Controle (2026) — Sefaz, Receita, TCE e TCU", "url": "https://jornaldeboas.com.br/concursos/carreira-fiscal.html", "description": "Acompanhe editais abertos e autorizados da Carreira Fiscal e Controle: auditor fiscal, Sefaz, ISS, TCE, TCU e CGU.", "inLanguage": "pt-BR"}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Jornal De Boas", "item": "https://jornaldeboas.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Concursos", "item": "https://jornaldeboas.com.br/concursos.html"}, {"@type": "ListItem", "position": 3, "name": "Concursos Carreira Fiscal e Controle (2026) — Sefaz, Receita, TCE e TCU", "item": "https://jornaldeboas.com.br/concursos/carreira-fiscal.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Com que frequência a lista de Concursos Carreira Fiscal e Controle (2026) — Sefaz, Receita, TCE e TCU é atualizada?", "acceptedAnswer": {"@type": "Answer", "text": "O Balcão de Concursos do Jornal De Boas atualiza automaticamente a cada hora, reunindo editais publicados, concursos autorizados e bancas definidas de fontes públicas confiáveis."}}]}]</script>
   <style>
 :root{--bg:#f7faf9;--surface:#ffffff;--border:rgba(15,23,42,.09);--ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--accent:#059669;--accent-2:#0284c7;
---font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+--font-masthead:"Playfair Display",Georgia,serif;--font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+[data-theme="dark"]{--bg:#0c1211;--surface:#131d1b;--border:rgba(232,224,206,.12);--ink:#f3efe4;--ink-2:#c2bcb0;--ink-3:#8c867b;--accent:#34d399;--accent-2:#38bdf8}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased}
-header{background:rgba(255,255,255,.92);backdrop-filter:blur(18px);border-top:2px solid rgba(15,23,42,.72);border-bottom:3px double rgba(15,23,42,.22);position:sticky;top:0;z-index:20}
-.nav{max-width:960px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
-.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--font-serif);font-size:1.45rem;font-weight:700;color:var(--ink);text-decoration:none}
-.brand img{width:34px;height:34px;border-radius:8px;display:block}
-.back{font-size:.88rem;font-weight:600;color:var(--accent);text-decoration:none}
+body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;transition:background .3s ease,color .3s ease}
+.read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .08s linear}
+header{background:var(--surface);backdrop-filter:blur(18px);border-top:2px solid var(--ink);border-bottom:3px double var(--border);position:sticky;top:0;z-index:20}
+.nav{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--font-masthead);font-size:1.55rem;font-weight:900;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px;display:block}
+.back{font-size:.86rem;font-weight:600;color:var(--accent);text-decoration:none}
 .back:hover{text-decoration:underline}
+.theme-btn{width:34px;height:34px;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:.9rem}
+.lang-pill{display:inline-flex;gap:2px;padding:3px;border-radius:999px;border:1px solid var(--border);background:var(--bg)}
+.lang-btn{border:0;background:transparent;color:var(--ink-3);font:700 .72rem var(--font-sans);padding:4px 9px;border-radius:999px;cursor:pointer}
+.lang-btn.active{background:var(--ink);color:var(--bg)}
 main{max-width:960px;margin:36px auto 56px;padding:0 24px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:clamp(24px,4vw,48px);box-shadow:0 12px 36px -18px rgba(14,31,27,.12)}
-h1{font-family:var(--font-serif);font-size:clamp(1.85rem,3.1vw,2.65rem);line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
+h1{font-family:var(--font-masthead);font-size:clamp(1.85rem,3.1vw,2.65rem);font-weight:800;line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
 .updated{color:var(--ink-3);font-size:.85rem;margin-bottom:24px}
 .lead{color:var(--ink-2);font-size:1.08rem;margin-bottom:24px;line-height:1.6}
-h2{font-family:var(--font-serif);font-size:1.4rem;margin:28px 0 10px}
+h2{font-family:var(--font-masthead);font-size:1.45rem;font-weight:800;margin:28px 0 10px}
 p,li{color:var(--ink-2);font-size:.98rem}
 p{margin-bottom:14px}
 ul{margin:6px 0 18px 22px}
@@ -55,7 +61,8 @@ a{color:var(--accent)}
 .tool-btn:hover{border-color:var(--accent);color:var(--accent)}
 .tool-btn.wa{background:#16a34a;color:#fff;border-color:transparent}
 .tool-btn.wa:hover{opacity:.92;color:#fff}
-.article-body{font-size:var(--art-size,1.06rem);color:var(--ink);line-height:1.82;margin-bottom:26px}
+.article-body{font-family:var(--font-serif);font-size:var(--art-size,1.12rem);color:var(--ink);line-height:1.85;margin-bottom:26px}
+.article-body p:first-of-type::first-letter{font-family:var(--font-masthead);font-size:3.2rem;font-weight:900;float:left;line-height:.85;padding-right:10px;padding-top:4px;color:var(--accent)}
 .related{margin-top:42px}
 .related h2{margin:0 0 18px}
 .rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
@@ -93,7 +100,8 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
   <script src="/site.js" defer></script>
 </head>
 <body>
-  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a></div></div></header>
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a><button type="button" class="theme-btn" id="pageThemeBtn" aria-label="Alternar modo claro e noturno" title="Alternar tema">🌙</button></div></div></header>
   <main>
 <div class="card" style="margin-bottom:24px">
     <div class="kicker"><a href="/concursos.html" style="color:var(--accent);text-decoration:none">← Balcão Completo de Concursos</a> · Atualizado a cada hora</div>
@@ -121,6 +129,19 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
     </div>
   </section>
   </main>
+  <script>
+    (function(){
+      var tb = document.getElementById("pageThemeBtn");
+      function applyT(t){ document.documentElement.setAttribute("data-theme", t); localStorage.setItem("de-boas-theme-v2", t); if(tb) tb.textContent = t === "dark" ? "☀️" : "🌙"; }
+      applyT(localStorage.getItem("de-boas-theme-v2") || "light");
+      if(tb) tb.onclick = function(){ applyT(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark"); };
+      var bar = document.getElementById("readProgress");
+      if(bar) window.addEventListener("scroll", function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? Math.min(100, (window.scrollY / h) * 100) : 0) + "%";
+      }, { passive: true });
+    })();
+  </script>
   <footer>
     <span>© 2026 Jornal De Boas</span>
     <a href="/">Notícias que fazem bem</a>

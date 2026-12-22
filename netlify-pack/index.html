@@ -12,6 +12,10 @@
   <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
   <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="alternate" hreflang="pt-BR" href="https://jornaldeboas.com.br/" />
+  <link rel="alternate" hreflang="en" href="https://jornaldeboas.com.br/?lang=en" />
+  <link rel="alternate" hreflang="es" href="https://jornaldeboas.com.br/?lang=es" />
+  <link rel="alternate" hreflang="x-default" href="https://jornaldeboas.com.br/" />
   <meta property="og:image" content="https://jornaldeboas.com.br/og-image.jpg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
@@ -5650,15 +5654,23 @@ Os esclarecimentos são do médico infectologista Hugo Boechat Andrade, vice-dir
       "Ciência & Tecnologia"
     ];
 
+    const _urlParams = new URLSearchParams(window.location.search);
+    const _paramLang = (_urlParams.get("lang") || "").toLowerCase();
+    const _paramQ = (_urlParams.get("q") || "").trim();
+
     const state = {
       articles: [],
       generatedAt: null,
-      lang: localStorage.getItem("de-boas-lang") || "pt",
+      lang: (_paramLang && I18N[_paramLang]) ? _paramLang : (localStorage.getItem("de-boas-lang") || "pt"),
       region: "ALL",
       category: "Tudo",
-      query: "",
+      query: _paramQ.toLowerCase(),
       countryFilter: {}
     };
+    if (_paramQ) {
+      const sInp = document.getElementById("searchInput");
+      if (sInp) sInp.value = _paramQ;
+    }
 
     if (!I18N[state.lang]) state.lang = "pt";
 
