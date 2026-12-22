@@ -385,27 +385,36 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
                 (region, continent, country, category, row_id),
             )
 
-        # Enriquece matérias de fontes oficiais/licença aberta que ainda estejam com resumo curto (< 500 chars)
+        # Enriquece matérias que ainda estejam curtas (< 450 chars):
+        # - Fontes abertas: até 7 parágrafos completos (~3200 chars)
+        # - Fontes privadas (G1, BBC, CicloVivo, Phys.org): até 3 parágrafos factuais (~950 chars, sem cópia integral)
         OPEN_SOURCES = {
             "Agência Brasil", "Agência Brasil Saúde", "Agência Brasil Educação",
             "Agência Brasil Economia", "Agência Brasil Internacional",
             "Agência Fiocruz", "Agência Câmara", "Agência Senado",
             "ONU News", "ONU News Paz e Segurança", "NASA", "MIT News",
         }
-        enriched_open = 0
+        EN_SOURCES = {"NASA", "MIT News", "Phys.org Tech", "Positive News", "Good News Network", "ScienceDaily", "ScienceDaily Tech"}
+        enriched_count = 0
         for row_id, r_src, r_url, r_title, r_sub, r_sum, r_tjson in conn.execute(
             "SELECT id, source_name, source_url, title, subtitle, summary, translations_json FROM articles"
         ).fetchall():
-            if r_src in OPEN_SOURCES and len(r_sum or "") < 500 and enriched_open < 28:
-                full_p = _fetch_open_license_paragraphs(r_url, max_paras=7)
-                if full_p and len(full_p) > len(r_sum or "") + 120:
-                    enriched_open += 1
+            is_open = r_src in OPEN_SOURCES
+            if len(r_sum or "") < 450 and enriched_count < 45:
+                max_p = 7 if is_open else 3
+                max_c = 3200 if is_open else 950
+                full_p = _fetch_open_license_paragraphs(r_url, max_paras=max_p)
+                if full_p:
+                    full_p = full_p[:max_c]
+                    if full_p and full_p[-1] not in ".!?":
+                        full_p = _clean_sentence_trim(full_p, max_c)
+                if full_p and len(full_p) > len(r_sum or "") + 80:
+                    enriched_count += 1
                     try:
                         tr = json.loads(r_tjson or "{}")
                     except Exception:
                         tr = {}
-                    # Se a fonte já é em PT (Agência Brasil, Fiocruz, ONU News, Senado, Câmara), salva direto; senão traduz
-                    if r_src in {"NASA", "MIT News"}:
+                    if r_src in EN_SOURCES:
                         fixed = translate_article_bundle(r_title, r_sub, full_p)
                         if is_valid_bundle(fixed):
                             pt_v = fixed["pt"]
@@ -421,7 +430,6 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
                             (full_p, json.dumps(tr, ensure_ascii=False), row_id),
                         )
             elif r_sum and r_sum.endswith("…"):
-                # Remove cortes picados no meio da frase em qualquer matéria
                 clean_s = _clean_sentence_trim(r_sum.rstrip("…"), len(r_sum))
                 conn.execute("UPDATE articles SET summary = ? WHERE id = ?", (clean_s, row_id))
 

@@ -736,7 +736,7 @@ def fetch_live_articles(
                 clean_desc = title
             subtitle = _clean_sentence_trim(clean_desc, 220)
             if feed.get("open_license"):
-                # Fontes oficiais/licença aberta: busca matéria completa em parágrafos (100% legal com crédito)
+                # Fontes oficiais/licença aberta: matéria completa em até 7 parágrafos (100% legal com crédito)
                 full_body = _fetch_open_license_paragraphs(link, max_paras=7)
                 if full_body:
                     summary = full_body
@@ -748,8 +748,15 @@ def fetch_live_articles(
                     paras = [p for p in paras if len(p) > 45]
                     summary = "\n".join(paras[:6])[:2400] if paras else _clean_sentence_trim(clean_desc, 1600)
             else:
-                # Portais privados (G1, BBC, CicloVivo, Phys.org): resumo factual em frases completas (sem corte no meio)
-                summary = _clean_sentence_trim(clean_desc, 520)
+                # Portais privados (G1, BBC, CicloVivo, Phys.org): 3 parágrafos factuais completos (~900 chars)
+                # que entregam a informação de verdade sem copiar a reportagem inteira (citação jornalística segura)
+                brief_body = _fetch_open_license_paragraphs(link, max_paras=3)
+                if brief_body and len(brief_body) > len(clean_desc) + 80:
+                    summary = brief_body[:950]
+                    if summary[-1] not in ".!?":
+                        summary = _clean_sentence_trim(summary, 950)
+                else:
+                    summary = _clean_sentence_trim(clean_desc, 520)
 
             # Avaliação pelo algoritmo editorial inteligente
             verdict = evaluator(title, subtitle, summary, feed["always_positive_source"])
