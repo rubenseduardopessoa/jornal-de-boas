@@ -1052,7 +1052,20 @@ def build_article_pages(
         pt = (art.get("translations") or {}).get("pt") or {}
         title = pt.get("title") or art["title"]
         subtitle = pt.get("subtitle") or art["subtitle"]
-        summary = pt.get("summary") or art["summary"]
+        raw_sum = art.get("summary") or ""
+        pt_sum = pt.get("summary") or ""
+        # Usa sempre o texto mais completo (multi-parágrafo quando existir) e remove qualquer corte solto
+        summary = raw_sum if len(raw_sum) >= len(pt_sum) else pt_sum
+        summary = "\n".join(
+            re.sub(
+                r"\s+(?:de|do|da|dos|das|em|no|na|para|com|por|que|a|o|e|um|uma)$",
+                "…",
+                p.strip(),
+                flags=re.IGNORECASE,
+            )
+            for p in str(summary).split("\n")
+            if p.strip()
+        )
         slug = art.get("slug") or slugify(title, art["id"])
         art["slug"] = slug
         rel_path = f"/noticia/{slug}.html"

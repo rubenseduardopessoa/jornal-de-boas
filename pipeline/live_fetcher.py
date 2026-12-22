@@ -402,16 +402,38 @@ HIGH_IMPACT_KEYWORDS = {
 }
 
 
+_DANGLING_WORDS = {
+    "a", "o", "as", "os", "e", "ou", "de", "do", "da", "dos", "das", "em", "no", "na",
+    "nos", "nas", "por", "para", "com", "sem", "sob", "sobre", "que", "um", "uma",
+    "uns", "umas", "ao", "aos", "à", "às", "pelo", "pela", "pelos", "pelas", "entre",
+    "the", "a", "an", "of", "in", "on", "to", "for", "with", "and", "or", "by", "from", "that",
+}
+
+
 def _clean_sentence_trim(text: str, max_chars: int) -> str:
-    """Corta sempre no final de uma frase completa — nunca pica frase no meio."""
+    """Corta sempre em frase completa e nunca deixa preposição solta no final (ex.: 'do', 'de', 'em')."""
     t = re.sub(r"\s+", " ", (text or "")).strip()
-    if len(t) <= max_chars:
+    t = re.sub(r"(\.\.\.|…)+$", "", t).strip()
+    if not t:
+        return ""
+    if len(t) > max_chars:
+        window = t[:max_chars]
+        last_end = max(window.rfind(". "), window.rfind("! "), window.rfind("? "))
+        if last_end >= int(max_chars * 0.4):
+            return window[: last_end + 1].strip()
+        t = window.rsplit(" ", 1)[0].strip()
+    # Se já termina em pontuação final completa, devolve limpo
+    if t[-1] in ".!?":
         return t
-    window = t[:max_chars]
-    last_end = max(window.rfind(". "), window.rfind("! "), window.rfind("? "))
-    if last_end >= int(max_chars * 0.45):
-        return window[: last_end + 1].strip()
-    return window.rsplit(" ", 1)[0].rstrip(" ,;:-") + "."
+    # Se tem frase completa anterior razoável, corta nela
+    last_end = max(t.rfind(". "), t.rfind("! "), t.rfind("? "))
+    if last_end >= 80:
+        return t[: last_end + 1].strip()
+    # Senão remove preposições/artigos soltos no fim e fecha com reticências elegantes
+    words = t.split()
+    while len(words) > 4 and words[-1].rstrip(",;:-").lower() in _DANGLING_WORDS:
+        words.pop()
+    return " ".join(words).rstrip(" ,;:-") + "…"
 
 
 _BOILERPLATE_P = (
