@@ -570,7 +570,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
         },
     ]
     extra_head = f"""
-  <meta name="keywords" content="concursos abertos, concursos abertos 2026, concursos previstos 2027, radar de concursos, painel de concursos, concursos autorizados, próximos concursos, editais abertos, concursos federais, concursos estaduais, banca Cebraspe FGV FCC Vunesp, notícias de concursos Gran Cursos Estratégia Concursos, concursos salário acima de 10 mil, concursos salário acima de 20 mil, concursos salário acima de 30 mil, carreiras jurídicas fiscal policial diplomacia, Jornal De Boas" />
+  <meta name="keywords" content="radar de concursos, concursos abertos, concursos abertos hoje, concursos abertos 2026, concursos previstos 2027, concursos 2027, concursos autorizados, próximos concursos, proximos concursos, editais abertos, edital publicado, concursos federais, concursos estaduais, concursos nivel medio, concursos nível médio, concursos nivel superior, concursos nível superior, banca Cebraspe, banca FGV, banca FCC, banca Vunesp, concursos Gran Cursos, concursos Estratégia Concursos, concursos salario acima de 10 mil, concursos salario acima de 20 mil, concursos salario acima de 30 mil, carreiras juridicas, carreira fiscal, carreira policial, diplomacia comercio exterior CACD MDIC IPEA, Jornal De Boas" />
   <meta property="og:title" content="Concursos Abertos, Autorizados e Próximos Concursos — Jornal De Boas" />
   <meta property="og:description" content="Filtre concursos públicos por salário (até 10k, 10–15k, 15–20k, +20k, +30k), estado/nacional, edital publicado, autorizado e banca definida." />
   <meta property="og:image" content="{base}/og-image.jpg" />
@@ -781,12 +781,20 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
   </section>
 
   <section class="card" style="margin-top:26px">
-    <h2 style="margin-top:0">🔎 Atalhos Rápidos de Concursos (SEO por Salário, Carreira e Estado)</h2>
+    <h2 style="margin-top:0">🔎 Atalhos Rápidos do Radar de Concursos (por Salário, Banca, Nível, Carreira e Estado)</h2>
     <div style="display:flex;flex-wrap:wrap;gap:8px">
       <a class="tool-btn" href="/concursos/edital-publicado.html">Edital Publicado</a>
       <a class="tool-btn" href="/concursos/autorizados.html">Concursos Autorizados</a>
+      <a class="tool-btn" href="/concursos/previstos-2027.html">Concursos Previstos 2027</a>
+      <a class="tool-btn" href="/concursos/acima-30-mil.html">Salário acima de R$ 30 mil</a>
       <a class="tool-btn" href="/concursos/acima-20-mil.html">Salário acima de R$ 20 mil</a>
       <a class="tool-btn" href="/concursos/acima-10-mil.html">Salário acima de R$ 10 mil</a>
+      <a class="tool-btn" href="/concursos/nivel-medio.html">Nível Médio</a>
+      <a class="tool-btn" href="/concursos/nivel-superior.html">Nível Superior</a>
+      <a class="tool-btn" href="/concursos/banca-cebraspe.html">Banca Cebraspe</a>
+      <a class="tool-btn" href="/concursos/banca-fgv.html">Banca FGV</a>
+      <a class="tool-btn" href="/concursos/banca-fcc.html">Banca FCC</a>
+      <a class="tool-btn" href="/concursos/banca-vunesp.html">Banca Vunesp</a>
       <a class="tool-btn" href="/concursos/carreira-fiscal.html">Carreira Fiscal</a>
       <a class="tool-btn" href="/concursos/carreira-policial.html">Carreira Policial</a>
       <a class="tool-btn" href="/concursos/carreira-juridica.html">Carreira Jurídica</a>
@@ -796,6 +804,9 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
       <a class="tool-btn" href="/concursos/rj.html">Concursos RJ</a>
       <a class="tool-btn" href="/concursos/df.html">Concursos DF</a>
       <a class="tool-btn" href="/concursos/mg.html">Concursos MG</a>
+      <a class="tool-btn" href="/concursos/pr.html">Concursos PR</a>
+      <a class="tool-btn" href="/concursos/rs.html">Concursos RS</a>
+      <a class="tool-btn" href="/concursos/ba.html">Concursos BA</a>
     </div>
   </section>
 
@@ -1535,57 +1546,93 @@ def build_concursos_seo_hubs(cfg: dict, conc_data: dict, out_dir: Path) -> list[
     hubs = [
         ("edital-publicado", f"Concursos com Edital Publicado e Inscrições Abertas ({year})",
          "Lista atualizada a cada hora de concursos públicos com edital publicado no Brasil, com link direto para a fonte e banca.",
-         "edital publicado, concursos abertos, inscrições abertas concursos, gran cursos, estratégia concursos",
+         "edital publicado, concursos abertos, concursos abertos hoje, inscricoes abertas concursos, radar de concursos, gran cursos, estrategia concursos",
          lambda i: i.get("status") == "Edital Publicado"),
         ("autorizados", f"Próximos Concursos Autorizados e com Banca Definida ({year})",
          "Acompanhe os próximos concursos públicos autorizados e com banca definida (Cebraspe, FGV, FCC, Vunesp e mais).",
-         "concursos autorizados, próximos concursos, concursos banca definida, concursos previstos",
-         lambda i: i.get("status") == "Concurso Autorizado" or bool(i.get("banca_definida"))),
+         "concursos autorizados, proximos concursos, próximos concursos, concursos banca definida, radar de concursos",
+         lambda i: i.get("status") in ("Autorizado", "Concurso Autorizado") or bool(i.get("banca_definida"))),
+        ("previstos-2027", f"Concursos Previstos {year + 1}: Editais, Vagas e Salários",
+         f"Veja os principais concursos previstos para {year + 1} no Brasil (federais, estaduais e tribunais), atualizados a cada hora no Radar de Concursos.",
+         f"concursos {year + 1}, concursos previstos {year + 1}, proximos concursos {year + 1}, editais {year + 1}, radar de concursos",
+         lambda i: str(year + 1) in (i.get("title", "") + " " + i.get("subtitle", "")) or i.get("status") == "Previsto"),
+        ("acima-30-mil", f"Concursos Públicos com Salário Acima de R$ 30 mil ({year}/{year + 1})",
+         "Os concursos públicos mais bem pagos do Brasil com remuneração acima de R$ 30.000, atualizados a cada hora.",
+         "concursos salario acima de 30 mil, concursos acima de 30 mil, maiores salarios concursos publicos, auditor fiscal, magistratura, delegado",
+         lambda i: (i.get("salary_max") or 0) >= 30000),
         ("acima-20-mil", f"Concursos Públicos com Salário Acima de R$ 20 mil ({year})",
          "Seleção atualizada a cada hora dos concursos de elite no Brasil com remuneração acima de R$ 20.000 e R$ 30.000.",
-         "concursos salario acima de 20 mil, concursos acima de 30 mil, maiores salarios concursos publicos",
+         "concursos salario acima de 20 mil, concursos acima de 20 mil, maiores salarios concursos publicos, radar de concursos",
          lambda i: (i.get("salary_max") or 0) >= 20000),
         ("acima-10-mil", f"Concursos Públicos com Salário Acima de R$ 10 mil ({year})",
          "Concursos abertos e autorizados com salários acima de R$ 10.000 no Brasil inteiro, atualizados de hora em hora.",
-         "concursos salario acima de 10 mil, concursos 10 mil a 15 mil, concursos 15 mil a 20 mil",
+         "concursos salario acima de 10 mil, concursos 10 mil a 15 mil, concursos 15 mil a 20 mil, radar de concursos",
          lambda i: (i.get("salary_max") or 0) >= 10000),
+        ("nivel-medio", f"Concursos de Nível Médio Abertos e Previstos ({year}/{year + 1})",
+         "Concursos públicos abertos, autorizados e previstos para quem tem ensino médio completo em todo o Brasil.",
+         "concursos nivel medio, concursos nível médio, concursos ensino medio abertos, vagas nivel medio concurso",
+         lambda i: "Médio" in str(i.get("education_level") or "")),
+        ("nivel-superior", f"Concursos de Nível Superior Abertos e Previstos ({year}/{year + 1})",
+         "Editais abertos e autorizados para nível superior em todas as áreas e carreiras de estado no Brasil.",
+         "concursos nivel superior, concursos nível superior, concursos graduacao, vagas nivel superior",
+         lambda i: "Superior" in str(i.get("education_level") or "")),
+        ("banca-cebraspe", f"Concursos Banca Cebraspe (CESPE) Abertos e Previstos ({year})",
+         "Acompanhe todos os editais e concursos públicos organizados pela banca Cebraspe (antigo CESPE) no Brasil.",
+         "concursos cebraspe, banca cebraspe, concursos cespe abertos, editais cebraspe",
+         lambda i: "cebraspe" in str(i.get("banca_nome") or "").lower()),
+        ("banca-fgv", f"Concursos Banca FGV Abertos e Previstos ({year})",
+         "Lista atualizada de concursos públicos organizados pela Fundação Getulio Vargas (FGV) em todo o país.",
+         "concursos fgv, banca fgv, editais fgv abertos, concursos fundacao getulio vargas",
+         lambda i: "fgv" in str(i.get("banca_nome") or "").lower()),
+        ("banca-fcc", f"Concursos Banca FCC Abertos e Previstos ({year})",
+         "Editais e concursos públicos organizados pela Fundação Carlos Chagas (FCC) para tribunais e órgãos públicos.",
+         "concursos fcc, banca fcc, editais fcc abertos, fundacao carlos chagas concursos",
+         lambda i: "fcc" in str(i.get("banca_nome") or "").lower()),
+        ("banca-vunesp", f"Concursos Banca Vunesp Abertos e Previstos ({year})",
+         "Concursos públicos abertos e previstos organizados pela Fundação Vunesp em São Paulo e no Brasil.",
+         "concursos vunesp, banca vunesp, editais vunesp abertos, concursos sp vunesp",
+         lambda i: "vunesp" in str(i.get("banca_nome") or "").lower()),
         ("carreira-fiscal", f"Concursos Carreira Fiscal e Controle ({year}) — Sefaz, Receita, TCE e TCU",
          "Acompanhe editais abertos e autorizados da Carreira Fiscal e Controle: auditor fiscal, Sefaz, ISS, TCE, TCU e CGU.",
-         "concursos carreira fiscal, concurso auditor fiscal, sefaz, receita federal, tce, tcu",
-         lambda i: i.get("career_area") == "Fiscal & Controle"),
+         "concursos carreira fiscal, concurso auditor fiscal, sefaz, receita federal, tce, tcu, cgu",
+         lambda i: "Fiscal" in str(i.get("career_area") or "")),
         ("carreira-policial", f"Concursos Carreira Policial ({year}) — PF, PRF, Polícia Civil e PM",
          "Editais publicados e autorizados para concursos policiais: Polícia Federal, PRF, Polícia Civil, Penal e Militar.",
-         "concursos carreira policial, concurso policia federal, prf, policia civil, concurso pm",
-         lambda i: i.get("career_area") == "Policial"),
+         "concursos carreira policial, concurso policia federal, prf, policia civil, concurso pm, delegado",
+         lambda i: "Policial" in str(i.get("career_area") or "")),
         ("carreira-juridica", f"Concursos Carreiras Jurídicas ({year}) — Magistratura, MP, Defensoria e PGE",
          "Concursos jurídicos abertos e previstos para juiz, promotor, defensor público, procurador e delegado.",
          "concursos carreiras juridicas, concurso magistratura, ministerio publico, defensoria, pge, agu",
-         lambda i: i.get("career_area") == "Jurídicas"),
+         lambda i: "Jurídica" in str(i.get("career_area") or "")),
         ("comercio-exterior", f"Concursos de Comércio Exterior, Diplomacia e Pesquisa ({year}) — CACD, MDIC e IPEA",
          "Acompanhe oportunidades em Diplomacia (Itamaraty/CACD), Comércio Exterior (MDIC/ACE), IPEA e órgãos de pesquisa.",
-         "concurso diplomata cacd, concurso mdic comercio exterior, concurso ipea, carreira comercio exterior",
-         lambda i: i.get("career_area") == "Diplomacia, Comércio Ext. & Pesquisa"),
+         "concurso diplomata cacd, concurso mdic comercio exterior, concurso ipea, carreira comercio exterior, itamaraty",
+         lambda i: "Diplomacia" in str(i.get("career_area") or "") or "Comércio" in str(i.get("career_area") or "")),
         ("nacional", f"Concursos Nacionais Abertos e Autorizados ({year})",
          "Concursos públicos de abrangência nacional com vagas em todo o Brasil, atualizados a cada hora.",
-         "concursos nacionais abertos, concursos federais, concursos brasil inteiro",
+         "concursos nacionais abertos, concursos federais, concursos brasil inteiro, radar de concursos",
          lambda i: i.get("state") == "Nacional"),
     ]
 
     uf_names = {
-        "SP": "São Paulo (SP)", "RJ": "Rio de Janeiro (RJ)", "DF": "Distrito Federal (DF)",
-        "MG": "Minas Gerais (MG)", "PR": "Paraná (PR)", "RS": "Rio Grande do Sul (RS)",
-        "BA": "Bahia (BA)", "SC": "Santa Catarina (SC)", "PE": "Pernambuco (PE)",
-        "CE": "Ceará (CE)", "GO": "Goiás (GO)", "PA": "Pará (PA)", "ES": "Espírito Santo (ES)",
+        "SP": ("São Paulo", "São Paulo (SP)"), "RJ": ("Rio de Janeiro", "Rio de Janeiro (RJ)"),
+        "DF": ("Distrito Federal", "Distrito Federal (DF)"), "MG": ("Minas Gerais", "Minas Gerais (MG)"),
+        "PR": ("Paraná", "Paraná (PR)"), "RS": ("Rio Grande do Sul", "Rio Grande do Sul (RS)"),
+        "BA": ("Bahia", "Bahia (BA)"), "SC": ("Santa Catarina", "Santa Catarina (SC)"),
+        "PE": ("Pernambuco", "Pernambuco (PE)"), "CE": ("Ceará", "Ceará (CE)"),
+        "GO": ("Goiás", "Goiás (GO)"), "PA": ("Pará", "Pará (PA)"), "ES": ("Espírito Santo", "Espírito Santo (ES)"),
     }
-    present_ufs = {i.get("state") for i in items if i.get("state") in uf_names}
-    for uf in sorted(present_ufs | {"SP", "RJ", "DF", "MG"}):
-        label = uf_names[uf]
+    state_to_uf = {full_name: uf for uf, (full_name, _) in uf_names.items()}
+    present_ufs = {state_to_uf.get(i.get("state"), i.get("state")) for i in items}
+    present_ufs = {u for u in present_ufs if u in uf_names}
+    for uf in sorted(present_ufs | {"SP", "RJ", "DF", "MG", "PR", "RS", "BA"}):
+        full_name, label = uf_names[uf]
         hubs.append((
             uf.lower(),
             f"Concursos Abertos em {label} ({year})",
             f"Veja concursos públicos abertos, autorizados e previstos em {label} e federais com provas no estado, atualizados a cada hora.",
-            f"concursos abertos {uf.lower()}, concursos {label.lower()}, concursos publicos {uf.lower()} {year}",
-            lambda i, _uf=uf: i.get("state") in (_uf, "Nacional"),
+            f"concursos abertos {uf.lower()}, concursos {full_name.lower()}, concursos publicos {uf.lower()} {year}, radar de concursos {uf.lower()}",
+            lambda i, _uf=uf, _fn=full_name: i.get("state") in (_uf, _fn, "Nacional"),
         ))
 
     generated: list[dict] = []

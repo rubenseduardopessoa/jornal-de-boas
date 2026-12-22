@@ -85,6 +85,18 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/concursos/previstos-2027.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/acima-30-mil.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/concursos/acima-20-mil.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>hourly</changefreq>
@@ -92,6 +104,42 @@
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/acima-10-mil.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/nivel-medio.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/nivel-superior.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/banca-cebraspe.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/banca-fgv.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/banca-fcc.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/banca-vunesp.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
@@ -127,7 +175,25 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/concursos/ba.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/concursos/df.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/es.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/go.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
@@ -139,7 +205,25 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/concursos/pr.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/concursos/rj.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/rs.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/concursos/sc.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
