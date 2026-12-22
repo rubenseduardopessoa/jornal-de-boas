@@ -1,5 +1,5 @@
 /* Jornal De Boas — Service Worker (PWA instalável, sempre prioriza notícias frescas) */
-const CACHE_NAME = "jdb-pwa-v3";
+const CACHE_NAME = "jdb-pwa-v4";
 const PRECACHE = ["/", "/favicon.svg", "/icon-192.png", "/manifest.webmanifest", "/config.js", "/site.js"];
 
 self.addEventListener("install", (event) => {

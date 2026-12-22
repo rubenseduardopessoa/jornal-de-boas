@@ -225,43 +225,71 @@
     }
 
     /* =========================================================================
-       MASTHEAD EDITORIAL LIMPO
+       MASTHEAD EDITORIAL PREMIADO (ARQUITETURA 3 CAMADAS ESTILO NYT × 4K)
        ========================================================================= */
     .masthead {
-      position: sticky;
-      top: 0;
+      position: relative;
       z-index: 50;
+      background: var(--surface);
       backdrop-filter: blur(22px) saturate(150%);
       -webkit-backdrop-filter: blur(22px) saturate(150%);
-      background: var(--surface);
       border-top: 3px solid var(--ink-rule);
-      border-bottom: 3px double var(--ink-rule);
     }
 
     .edition-strip {
       border-bottom: 1px solid var(--border);
       font-family: var(--font-serif);
       font-size: 0.72rem;
-      letter-spacing: 0.11em;
+      letter-spacing: 0.10em;
       text-transform: uppercase;
       color: var(--ink-3);
-      padding: 5px 0;
+      padding: 6px 0;
     }
 
     .edition-strip-inner {
       display: flex;
       align-items: center;
       justify-content: space-between;
-      gap: 12px;
+      gap: 14px;
       flex-wrap: wrap;
     }
 
-    .masthead-inner {
+    .masthead-brand-bar {
+      padding: 16px 0 14px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .masthead-brand-inner {
       display: flex;
       align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      height: 74px;
+      justify-content: center;
+      gap: 14px;
+    }
+
+    .masthead-nav-bar {
+      position: sticky;
+      top: 0;
+      z-index: 49;
+      background: var(--surface);
+      backdrop-filter: blur(22px) saturate(150%);
+      -webkit-backdrop-filter: blur(22px) saturate(150%);
+      border-bottom: 3px double var(--ink-rule);
+    }
+
+    .masthead-nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 14px;
+      padding: 9px 0;
+      flex-wrap: wrap;
+    }
+
+    .nav-divider {
+      width: 1px;
+      height: 20px;
+      background: var(--border);
+      flex-shrink: 0;
     }
 
     .brand {
@@ -534,17 +562,18 @@
 
     .brand-name {
       font-family: var(--font-masthead);
-      font-size: 1.85rem;
+      font-size: clamp(1.85rem, 3.1vw, 2.75rem);
       font-weight: 900;
-      letter-spacing: -0.02em;
+      letter-spacing: -0.025em;
       line-height: 1;
     }
 
     .brand-date {
-      font-size: 0.74rem;
+      font-size: 0.76rem;
       color: var(--ink-3);
       font-weight: 500;
-      margin-top: 2px;
+      margin-top: 4px;
+      letter-spacing: 0.04em;
       text-transform: capitalize;
     }
 
@@ -552,22 +581,22 @@
       display: flex;
       align-items: center;
       gap: 4px;
-      overflow-x: auto;
-      scrollbar-width: none;
+      flex-wrap: wrap;
+      justify-content: center;
     }
-    .nav-regions::-webkit-scrollbar { display: none; }
 
     .nav-btn {
-      padding: 8px 14px;
+      padding: 7px 13px;
       border-radius: 999px;
       border: none;
       background: transparent;
       color: var(--ink-2);
       font-family: var(--font-sans);
-      font-size: 0.86rem;
+      font-size: 0.84rem;
       font-weight: 600;
       cursor: pointer;
       white-space: nowrap;
+      flex-shrink: 0;
       transition: background 0.2s ease, color 0.2s ease;
     }
 
@@ -1514,29 +1543,8 @@
     }
 
     @media (max-width: 1120px) {
-      .masthead-inner {
-        height: auto;
-        flex-wrap: wrap;
-        padding: 10px 0 12px;
-        gap: 10px;
-      }
-      .brand { order: 1; }
-      .masthead-actions { order: 2; margin-left: auto; }
-      .nav-module-group {
-        order: 3;
-        width: 100%;
-        overflow-x: auto;
-        scrollbar-width: none;
-        padding-bottom: 2px;
-      }
-      .nav-module-group::-webkit-scrollbar { display: none; }
-      .nav-regions {
-        order: 4;
-        display: flex;
-        width: 100%;
-        padding-top: 6px;
-        border-top: 1px solid var(--border);
-      }
+      .nav-divider { display: none; }
+      .masthead-nav-inner { gap: 8px; padding: 8px 0; }
       .hero-grid { grid-template-columns: 1fr; }
       .photo-feature { min-height: 360px; max-height: 440px; }
       .hero-side-stack { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
@@ -1544,33 +1552,33 @@
 
     @media (max-width: 680px) {
       html, body { overflow-x: clip; max-width: 100%; }
-      .masthead { position: relative; }
-      .edition-strip { font-size: 0.62rem; letter-spacing: 0.08em; padding: 4px 0; }
-      .edition-strip-inner { justify-content: center; }
-      .edition-strip-inner span:last-child { display: none; }
+      .masthead-nav-bar { position: relative; }
+      .edition-strip { font-size: 0.62rem; letter-spacing: 0.06em; padding: 5px 0; }
+      .edition-strip-inner { justify-content: space-between; gap: 6px; }
       .container { padding: 0 14px; }
-      .masthead-inner {
-        padding: 12px 0 12px;
-        gap: 10px 8px;
-        align-items: center;
-      }
-      .brand {
-        gap: 9px;
-        min-width: 0;
-        flex: 1 1 auto;
-      }
-      .brand-orb { width: 38px; height: 38px; border-radius: 11px; }
-      .brand-orb svg { width: 36px; height: 36px; }
-      .brand-name { font-size: 1.12rem; white-space: nowrap; }
-      .brand-date { font-size: 0.66rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      .masthead-brand-bar { padding: 12px 0 10px; }
+      .brand { gap: 9px; min-width: 0; }
+      .brand-orb { width: 42px; height: 42px; border-radius: 12px; }
+      .brand-orb svg { width: 40px; height: 40px; }
+      .brand-name { font-size: 1.5rem; white-space: nowrap; }
+      .brand-date { font-size: 0.68rem; }
       .masthead-actions { gap: 5px; flex-shrink: 0; }
       .lang-switcher { padding: 2px; gap: 1px; }
-      .lang-btn { padding: 4px 6px; font-size: 0.68rem; }
-      .icon-btn { width: 32px; height: 32px; font-size: 0.85rem; }
+      .lang-btn { padding: 3px 6px; font-size: 0.66rem; }
+      .icon-btn { width: 28px; height: 28px; font-size: 0.82rem; }
       .search-wrap { display: none; }
+      .masthead-nav-inner { flex-direction: column; align-items: stretch; gap: 6px; padding: 8px 0; }
+      .nav-regions, .nav-module-group {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        overflow-x: auto;
+        scrollbar-width: none;
+        width: 100%;
+        padding-bottom: 2px;
+      }
+      .nav-regions::-webkit-scrollbar, .nav-module-group::-webkit-scrollbar { display: none; }
       .nav-module-group { gap: 6px; }
       .nav-module-link { padding: 6px 12px; font-size: 0.78rem; }
-      .nav-regions { padding-top: 8px; gap: 4px; }
       .nav-btn { padding: 6px 11px; font-size: 0.8rem; }
       .editorial-ribbon {
         margin-top: 14px;
@@ -1611,102 +1619,107 @@
     <div class="ambient-glow c"></div>
   </div>
 
-  <!-- Cabeçalho Editorial Clássico × 4K Moderno -->
+  <!-- Cabeçalho Editorial Premiado (Arquitetura 3 Camadas estilo NYT × 4K) -->
   <header class="masthead">
     <div class="edition-strip">
       <div class="container edition-strip-inner">
         <span id="editionDateStrip">Edição Digital · Ano I</span>
-        <span>“Notícias que fazem bem — atualizadas a cada hora”</span>
+        <div class="masthead-actions">
+          <div class="search-wrap">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <path d="m21 21-4.3-4.3"></path>
+            </svg>
+            <input id="searchInput" type="search" placeholder="Buscar notícia..." aria-label="Buscar notícia" />
+          </div>
+          <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Idioma">
+            <button class="lang-btn active" data-lang="pt" type="button" title="Português">PT</button>
+            <button class="lang-btn" data-lang="en" type="button" title="English">EN</button>
+            <button class="lang-btn" data-lang="es" type="button" title="Español">ES</button>
+          </div>
+          <button class="icon-btn" id="themeToggle" type="button" aria-label="Alternar modo claro e noturno" title="Alternar tema">
+            <span id="themeIcon">🌙</span>
+          </button>
+        </div>
       </div>
     </div>
-    <div class="container masthead-inner">
-      <a class="brand" href="#topo" id="brandHome">
-        <div class="brand-orb" aria-hidden="true">
-          <svg width="50" height="50" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="1">
-                <stop offset="0%" stop-color="#38bdf8"/>
-                <stop offset="68%" stop-color="#bae6fd"/>
-                <stop offset="100%" stop-color="#fef3c7"/>
-              </linearGradient>
-              <linearGradient id="duckGold" x1="0" y1="0" x2="1" y2="1">
-                <stop offset="0%" stop-color="#fde047"/>
-                <stop offset="100%" stop-color="#f59e0b"/>
-              </linearGradient>
-            </defs>
-            <!-- Céu, mar e areia -->
-            <rect width="128" height="128" rx="26" fill="url(#skyBg)"/>
-            <circle cx="102" cy="24" r="11" fill="#fde047" opacity="0.92"/>
-            <path d="M0 84 Q32 78 64 84 T128 82 L128 100 L0 100 Z" fill="#0ea5e9" opacity="0.45"/>
-            <path d="M0 94 Q64 86 128 96 L128 128 L0 128 Z" fill="#fcd34d"/>
-            <!-- Guarda-sol tropical listrado -->
-            <line x1="28" y1="98" x2="40" y2="32" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
-            <path d="M8 42 C18 14, 62 12, 74 38 Z" fill="#059669"/>
-            <path d="M22 39 C29 18, 52 16, 58 38 Z" fill="#ffffff"/>
-            <path d="M36 38 C40 22, 49 20, 52 38 Z" fill="#059669"/>
-            <!-- Corpo relaxado do patinho na praia -->
-            <ellipse cx="70" cy="103" rx="28" ry="15" fill="url(#duckGold)"/>
-            <path d="M52 103 Q68 95 84 103" stroke="#d97706" stroke-width="2.6" stroke-linecap="round" fill="none"/>
-            <!-- Cabeça do patinho -->
-            <g class="duck-head">
-              <circle cx="68" cy="76" r="20" fill="url(#duckGold)"/>
-              <!-- Topetinho simpático -->
-              <path d="M64 56 Q68 48 73 55 Q77 49 78 57" stroke="#f59e0b" stroke-width="3.2" stroke-linecap="round" fill="none"/>
-              <!-- Olhinhos sorridentes (aparecem quando ele levanta os óculos!) -->
-              <circle cx="62" cy="74" r="2.7" fill="#0f172a"/>
-              <circle cx="75" cy="74" r="2.7" fill="#0f172a"/>
-              <circle cx="63" cy="73" r="0.9" fill="#ffffff"/>
-              <circle cx="76" cy="73" r="0.9" fill="#ffffff"/>
-              <!-- Bico laranja sorrindo (abre no qwé-qwé!) -->
-              <g class="duck-beak">
-                <ellipse cx="70" cy="84" rx="10" ry="5.2" fill="#f97316"/>
-                <path d="M63 84 Q70 88 77 84" stroke="#9a3412" stroke-width="1.6" stroke-linecap="round" fill="none"/>
-              </g>
-              <!-- Óculos escuros que sobem e descem suavemente -->
-              <g class="duck-shades">
-                <rect x="52" y="68" width="15" height="10" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
-                <rect x="70" y="68" width="15" height="10" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
-                <line x1="67" y1="72" x2="70" y2="72" stroke="#0f172a" stroke-width="2.5"/>
-                <line x1="55" y1="71" x2="60" y2="71" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round"/>
-                <line x1="73" y1="71" x2="78" y2="71" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round"/>
-              </g>
-            </g>
-          </svg>
-        </div>
-        <div>
-          <div class="brand-name">Jornal De Boas</div>
-          <div class="brand-date" id="todayLabel"></div>
-        </div>
-      </a>
 
+    <div class="masthead-brand-bar">
+      <div class="container masthead-brand-inner">
+        <a class="brand" href="#topo" id="brandHome">
+          <div class="brand-orb" aria-hidden="true">
+            <svg width="50" height="50" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="skyBg" x1="0" y1="0" x2="0" y2="1">
+                  <stop offset="0%" stop-color="#38bdf8"/>
+                  <stop offset="68%" stop-color="#bae6fd"/>
+                  <stop offset="100%" stop-color="#fef3c7"/>
+                </linearGradient>
+                <linearGradient id="duckGold" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#fde047"/>
+                  <stop offset="100%" stop-color="#f59e0b"/>
+                </linearGradient>
+              </defs>
+              <!-- Céu, mar e areia -->
+              <rect width="128" height="128" rx="26" fill="url(#skyBg)"/>
+              <circle cx="102" cy="24" r="11" fill="#fde047" opacity="0.92"/>
+              <path d="M0 84 Q32 78 64 84 T128 82 L128 100 L0 100 Z" fill="#0ea5e9" opacity="0.45"/>
+              <path d="M0 94 Q64 86 128 96 L128 128 L0 128 Z" fill="#fcd34d"/>
+              <!-- Guarda-sol tropical listrado -->
+              <line x1="28" y1="98" x2="40" y2="32" stroke="#92400e" stroke-width="4" stroke-linecap="round"/>
+              <path d="M8 42 C18 14, 62 12, 74 38 Z" fill="#059669"/>
+              <path d="M22 39 C29 18, 52 16, 58 38 Z" fill="#ffffff"/>
+              <path d="M36 38 C40 22, 49 20, 52 38 Z" fill="#059669"/>
+              <!-- Corpo relaxado do patinho na praia -->
+              <ellipse cx="70" cy="103" rx="28" ry="15" fill="url(#duckGold)"/>
+              <path d="M52 103 Q68 95 84 103" stroke="#d97706" stroke-width="2.6" stroke-linecap="round" fill="none"/>
+              <!-- Cabeça do patinho -->
+              <g class="duck-head">
+                <circle cx="68" cy="76" r="20" fill="url(#duckGold)"/>
+                <!-- Topetinho simpático -->
+                <path d="M64 56 Q68 48 73 55 Q77 49 78 57" stroke="#f59e0b" stroke-width="3.2" stroke-linecap="round" fill="none"/>
+                <!-- Olhinhos sorridentes (aparecem quando ele levanta os óculos!) -->
+                <circle cx="62" cy="74" r="2.7" fill="#0f172a"/>
+                <circle cx="75" cy="74" r="2.7" fill="#0f172a"/>
+                <circle cx="63" cy="73" r="0.9" fill="#ffffff"/>
+                <circle cx="76" cy="73" r="0.9" fill="#ffffff"/>
+                <!-- Bico laranja sorrindo (abre no qwé-qwé!) -->
+                <g class="duck-beak">
+                  <ellipse cx="70" cy="84" rx="10" ry="5.2" fill="#f97316"/>
+                  <path d="M63 84 Q70 88 77 84" stroke="#9a3412" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+                </g>
+                <!-- Óculos escuros que sobem e descem suavemente -->
+                <g class="duck-shades">
+                  <rect x="52" y="68" width="15" height="10" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+                  <rect x="70" y="68" width="15" height="10" rx="4" fill="#0f172a" stroke="#334155" stroke-width="1.5"/>
+                  <line x1="67" y1="72" x2="70" y2="72" stroke="#0f172a" stroke-width="2.5"/>
+                  <line x1="55" y1="71" x2="60" y2="71" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round"/>
+                  <line x1="73" y1="71" x2="78" y2="71" stroke="#38bdf8" stroke-width="1.4" stroke-linecap="round"/>
+                </g>
+              </g>
+            </svg>
+          </div>
+          <div>
+            <div class="brand-name">Jornal De Boas</div>
+            <div class="brand-date" id="todayLabel"></div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <div class="masthead-nav-bar">
+    <div class="container masthead-nav-inner">
       <nav class="nav-regions" id="regionNav" aria-label="Seções por região"></nav>
-
+      <span class="nav-divider" aria-hidden="true"></span>
       <div class="nav-module-group">
         <a class="nav-module-link" href="./concursos.html">Concursos</a>
         <a class="nav-module-link" href="./entretenimento.html">Entretenimento</a>
         <a class="nav-module-link" href="./promocoes.html">Promoções</a>
         <a class="nav-module-link" href="./ferramentas.html">Utilidades</a>
       </div>
-
-      <div class="masthead-actions">
-        <div class="search-wrap">
-          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="11" cy="11" r="8"></circle>
-            <path d="m21 21-4.3-4.3"></path>
-          </svg>
-          <input id="searchInput" type="search" placeholder="Buscar notícia..." aria-label="Buscar notícia" />
-        </div>
-        <div class="lang-switcher" id="langSwitcher" role="group" aria-label="Idioma">
-          <button class="lang-btn active" data-lang="pt" type="button" title="Português">PT</button>
-          <button class="lang-btn" data-lang="en" type="button" title="English">EN</button>
-          <button class="lang-btn" data-lang="es" type="button" title="Español">ES</button>
-        </div>
-        <button class="icon-btn" id="themeToggle" type="button" aria-label="Alternar modo claro e noturno" title="Alternar tema">
-          <span id="themeIcon">🌙</span>
-        </button>
-      </div>
     </div>
-  </header>
+  </div>
 
   <main class="container" id="topo">
     <!-- Faixa editorial discreta com o propósito do jornal -->
