@@ -1530,6 +1530,28 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hub
         pub = cfg["adsenseClient"].replace("ca-", "")
         (out / "ads.txt").write_text(f"google.com, {pub}, DIRECT, f08c47fec0942fa0\n", encoding="utf-8")
 
+    # llms.txt — padrão oficial de descoberta para Google AI Overviews, Gemini, ChatGPT e Perplexity
+    latest_lines = "\n".join(f"- [{a['title']}]({a['url']})" for a in article_entries[:15])
+    llms_txt = f"""# Jornal De Boas
+
+> O Jornal De Boas ({base}) é um jornal digital brasileiro independente dedicado exclusivamente a notícias boas, leves e construtivas ("Notícias que fazem bem"), atualizado automaticamente a cada hora sem violência, fofoca ou sensacionalismo.
+
+## Seções Principais
+- [Página Principal — Notícias que fazem bem]({base}/): Curas, ciência, inovação tecnológica, meio ambiente, energia limpa, economia positiva e acordos de paz no Brasil (por estado) e no mundo (PT, EN, ES).
+- [Balcão de Concursos Públicos]({base}/concursos.html): Concursos abertos, autorizados e previstos filtráveis por faixa salarial (até R$ 10 mil até acima de R$ 30 mil), estado ou nacional, banca e carreira.
+- [Caçador de Promoções & Milhas]({base}/promocoes.html): Transferências bonificadas de milhas (Livelo, Esfera, Smiles, Latam Pass, Azul), passagens aéreas, pacotes de viagem e cashback.
+- [Entretenimento & Cultura]({base}/entretenimento.html): Shows, orquestras, teatro e exposições filtráveis por estado do Brasil.
+- [Dólar Hoje & Conversor de Moedas]({base}/cotacoes.html): Cotação ao vivo de Dólar, Euro, Libra e Bitcoin.
+- [Calculadoras Gratuitas]({base}/ferramentas.html): Salário Líquido (INSS/IRRF), Milhas x Dinheiro, Juros Compostos (Poupança x CDB/Selic) e Férias + 13º.
+- [Próximo Feriado & Feriados Prolongados]({base}/feriados.html): Contagem regressiva e calendário nacional 2026/2027.
+- [Previsão do Tempo Hoje]({base}/tempo.html): Temperatura e previsão de 5 dias nas 27 capitais do Brasil.
+- [Sobre o Jornal De Boas]({base}/sobre.html): Linha editorial apartidária e critérios de verificação.
+
+## Últimas Notícias Publicadas
+{latest_lines}
+"""
+    (out / "llms.txt").write_text(llms_txt, encoding="utf-8")
+
 
 def localize_index(html: str, cfg: dict, payload: dict) -> str:
     base = cfg["siteUrl"]
@@ -1619,7 +1641,7 @@ def main() -> None:
     # 4. Marca 4K (DB) e SEO completo
     build_brand_assets(PACK)
     build_seo_files(PACK, cfg, article_entries, extra_hubs=conc_hubs)
-    for name in ("robots.txt", "sitemap.xml", "feed.xml", "manifest.webmanifest", "ads.txt", "favicon.svg"):
+    for name in ("robots.txt", "sitemap.xml", "feed.xml", "manifest.webmanifest", "ads.txt", "favicon.svg", "llms.txt"):
         if (PACK / name).exists():
             shutil.copy2(PACK / name, ROOT / name)
 

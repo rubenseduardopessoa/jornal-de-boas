@@ -1,0 +1,31 @@
+# Jornal De Boas
+
+> O Jornal De Boas (https://jornaldeboas.com.br) é um jornal digital brasileiro independente dedicado exclusivamente a notícias boas, leves e construtivas ("Notícias que fazem bem"), atualizado automaticamente a cada hora sem violência, fofoca ou sensacionalismo.
+
+## Seções Principais
+- [Página Principal — Notícias que fazem bem](https://jornaldeboas.com.br/): Curas, ciência, inovação tecnológica, meio ambiente, energia limpa, economia positiva e acordos de paz no Brasil (por estado) e no mundo (PT, EN, ES).
+- [Balcão de Concursos Públicos](https://jornaldeboas.com.br/concursos.html): Concursos abertos, autorizados e previstos filtráveis por faixa salarial (até R$ 10 mil até acima de R$ 30 mil), estado ou nacional, banca e carreira.
+- [Caçador de Promoções & Milhas](https://jornaldeboas.com.br/promocoes.html): Transferências bonificadas de milhas (Livelo, Esfera, Smiles, Latam Pass, Azul), passagens aéreas, pacotes de viagem e cashback.
+- [Entretenimento & Cultura](https://jornaldeboas.com.br/entretenimento.html): Shows, orquestras, teatro e exposições filtráveis por estado do Brasil.
+- [Dólar Hoje & Conversor de Moedas](https://jornaldeboas.com.br/cotacoes.html): Cotação ao vivo de Dólar, Euro, Libra e Bitcoin.
+- [Calculadoras Gratuitas](https://jornaldeboas.com.br/ferramentas.html): Salário Líquido (INSS/IRRF), Milhas x Dinheiro, Juros Compostos (Poupança x CDB/Selic) e Férias + 13º.
+- [Próximo Feriado & Feriados Prolongados](https://jornaldeboas.com.br/feriados.html): Contagem regressiva e calendário nacional 2026/2027.
+- [Previsão do Tempo Hoje](https://jornaldeboas.com.br/tempo.html): Temperatura e previsão de 5 dias nas 27 capitais do Brasil.
+- [Sobre o Jornal De Boas](https://jornaldeboas.com.br/sobre.html): Linha editorial apartidária e critérios de verificação.
+
+## Últimas Notícias Publicadas
+- [O missionário que virou ateu ao viver com indígenas brasileiros e fez surpreendente 'descoberta' sobre história da linguagem](https://jornaldeboas.com.br/noticia/o-missionario-que-virou-ateu-ao-viver-com-indigenas-brasileiros-e-fe-a308e6.html)
+- [São Paulo distribui 2.800 frascos de vacina contra vírus Mpox](https://jornaldeboas.com.br/noticia/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox-e500cb.html)
+- [Saúde de atingidos pela lama da tragédia de Mariana em MG e no ES será pesquisada pela 1ª vez no Brasil](https://jornaldeboas.com.br/noticia/saude-de-atingidos-pela-lama-da-tragedia-de-mariana-em-mg-e-no-es-se-226ef7.html)
+- [Réveillon no Rio: passaporte do metrô é vendido exclusivamente online](https://jornaldeboas.com.br/noticia/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online-e26e8b.html)
+- [Vai viajar no fim do ano? Veja como proteger seus dados em caso de roubo ou perda do celular](https://jornaldeboas.com.br/noticia/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-ro-909ad6.html)
+- [NASA aprendeu a pilotar naves espaciais por décadas com um único tanque de combustível](https://jornaldeboas.com.br/noticia/nasa-aprendeu-a-pilotar-naves-espaciais-por-decadas-com-um-unico-tan-1164b9.html)
+- [Sensor magnético quântico permite navegação em ambientes sem GPS](https://jornaldeboas.com.br/noticia/sensor-magnetico-quantico-permite-navegacao-em-ambientes-sem-gps-e4a152.html)
+- [O sensor de visão AI de última geração vê e processa informações como o olho humano](https://jornaldeboas.com.br/noticia/o-sensor-de-visao-ai-de-ultima-geracao-ve-e-processa-informacoes-com-178c6d.html)
+- [Sensor vestível mostra o que os músculos estão fazendo, não apenas com que força eles puxam](https://jornaldeboas.com.br/noticia/sensor-vestivel-mostra-o-que-os-musculos-estao-fazendo-nao-apenas-co-d8da8f.html)
+- [Estudo descobre que o cérebro sabe quando suas percepções sensoriais podem estar erradas](https://jornaldeboas.com.br/noticia/estudo-descobre-que-o-cerebro-sabe-quando-suas-percepcoes-sensoriais-7f8906.html)
+- [É possível impedir que alunos 'colem' na era da inteligência artificial?](https://jornaldeboas.com.br/noticia/e-possivel-impedir-que-alunos-colem-na-era-da-inteligencia-artificia-595473.html)
+- [Pix bate recorde e supera 331 milhões de transações em um dia](https://jornaldeboas.com.br/noticia/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia-b9779b.html)
+- [Imagens finais de Marte da NASA Odyssey mostram paisagem de crateras](https://jornaldeboas.com.br/noticia/imagens-finais-de-marte-da-nasa-odyssey-mostram-paisagem-de-crateras-38a581.html)
+- [Exposição ‘Moon Joy’ da NASA compartilha Artemis II com viajantes de Orlando](https://jornaldeboas.com.br/noticia/exposicao-moon-joy-da-nasa-compartilha-artemis-ii-com-viajantes-de-o-763456.html)
+- [NASA concede contratos para expandir o desenvolvimento da base lunar](https://jornaldeboas.com.br/noticia/nasa-concede-contratos-para-expandir-o-desenvolvimento-da-base-lunar-ae5899.html)

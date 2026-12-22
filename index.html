@@ -43,20 +43,40 @@
       "@context": "https://schema.org",
       "@type": "NewsMediaOrganization",
       "name": "Jornal De Boas",
-      "alternateName": "De Boas",
+      "alternateName": ["De Boas", "Jornal de Boas", "JornalDeBoas"],
       "url": "https://jornaldeboas.com.br/",
       "logo": "https://jornaldeboas.com.br/icon-512.png",
-      "description": "Jornal digital de notícias boas, leves e agradáveis que fazem bem: curas, descobertas científicas, inovação tecnológica, paz e meio ambiente no Brasil e no mundo.",
+      "foundingDate": "2026",
+      "areaServed": "BR",
+      "description": "Jornal De Boas (jornaldeboas.com.br) é um portal brasileiro de notícias boas, leves e agradáveis que fazem bem: curas, descobertas científicas, inovação tecnológica, economia positiva, paz e meio ambiente no Brasil e no mundo, além de balcão de concursos públicos, promoções de milhas, entretenimento, dólar hoje, calculadoras e previsão do tempo.",
       "inLanguage": ["pt-BR", "en", "es"],
-      "publishingPrinciples": "https://jornaldeboas.com.br/sobre.html"
+      "publishingPrinciples": "https://jornaldeboas.com.br/sobre.html",
+      "sameAs": [
+        "https://github.com/rubenseduardopessoa/jornal-de-boas"
+      ],
+      "knowsAbout": [
+        "Notícias boas",
+        "Jornalismo construtivo",
+        "Concursos públicos no Brasil",
+        "Promoções de milhas e passagens aéreas",
+        "Entretenimento e agenda cultural",
+        "Cotação do dólar hoje",
+        "Previsão do tempo no Brasil"
+      ]
     },
     {
       "@context": "https://schema.org",
       "@type": "WebSite",
       "name": "Jornal De Boas",
+      "alternateName": "Jornal de Boas",
       "url": "https://jornaldeboas.com.br/",
-      "description": "O que tem de bom hoje: notícias boas, leves, agradáveis e verificadas sem violência.",
-      "inLanguage": "pt-BR"
+      "description": "O que tem de bom hoje: notícias boas, leves, agradáveis e verificadas sem violência, concursos públicos, promoções de milhas e utilidades.",
+      "inLanguage": "pt-BR",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://jornaldeboas.com.br/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
     },
     {
       "@context": "https://schema.org",
