@@ -1711,65 +1711,236 @@
       .hero-side-stack { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
     }
 
-    @media (max-width: 680px) {
+    .scroll-rail { position: relative; display: flex; align-items: center; min-width: 0; }
+    .scroll-hint-btn { display: none; }
+    .app-menu-btn, .app-bottom-nav, .app-drawer-backdrop, .app-drawer { display: none; }
+
+    @media (max-width: 760px) {
       html, body { overflow-x: clip; max-width: 100%; }
-      .masthead-nav-bar { position: relative; }
-      .edition-strip { font-size: 0.62rem; letter-spacing: 0.06em; padding: 5px 0; }
-      .edition-strip-inner { justify-content: space-between; gap: 6px; }
-      .container { padding: 0 14px; }
-      .masthead-brand-bar { padding: 12px 0 10px; }
+      body { padding-bottom: calc(68px + env(safe-area-inset-bottom, 0px)); }
+      .masthead-nav-bar { position: sticky; top: 0; z-index: 49; border-bottom-width: 1px; }
+      .edition-strip { font-size: 0.62rem; letter-spacing: 0.05em; padding: 5px 0; }
+      .edition-strip-inner { justify-content: space-between; gap: 8px; flex-wrap: nowrap; }
+      #editionDateStrip { display: none; }
+      .app-menu-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 5px 11px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        color: var(--ink);
+        font: 700 0.76rem var(--font-sans);
+        cursor: pointer;
+        flex-shrink: 0;
+      }
+      .container { padding: 0 12px; }
+      .masthead-brand-bar { padding: 8px 0 7px; }
       .brand { gap: 9px; min-width: 0; }
-      .brand-orb { width: 50px; height: 50px; border-radius: 14px; }
-      .brand-orb svg { width: 48px; height: 48px; }
-      .brand-name { font-size: 1.5rem; white-space: nowrap; }
-      .brand-date { font-size: 0.68rem; }
+      .brand-orb { width: 42px; height: 42px; border-radius: 12px; }
+      .brand-orb svg { width: 40px; height: 40px; }
+      .brand-name { font-size: 1.32rem; white-space: nowrap; }
+      .brand-date { font-size: 0.66rem; }
       .masthead-actions { gap: 5px; flex-shrink: 0; }
       .lang-switcher { padding: 2px; gap: 1px; }
       .lang-btn { padding: 3px 6px; font-size: 0.66rem; }
       .icon-btn { width: 28px; height: 28px; font-size: 0.82rem; }
       .search-wrap { display: none; }
-      .masthead-nav-inner { flex-direction: column; align-items: stretch; gap: 6px; padding: 8px 0; }
-      .nav-regions, .nav-module-group {
+      .masthead-nav-inner { flex-direction: column; align-items: stretch; gap: 0; padding: 6px 0; }
+      .nav-module-group { display: none !important; }
+      .scroll-rail { width: 100%; }
+      .nav-regions, .category-strip {
         flex-wrap: nowrap;
         justify-content: flex-start;
         overflow-x: auto;
         scrollbar-width: none;
         width: 100%;
-        padding-bottom: 2px;
+        padding: 2px 34px 2px 0;
+        scroll-behavior: smooth;
+        -webkit-overflow-scrolling: touch;
       }
-      .nav-regions::-webkit-scrollbar, .nav-module-group::-webkit-scrollbar { display: none; }
-      .nav-module-group { gap: 6px; }
-      .nav-module-link { padding: 6px 12px; font-size: 0.78rem; }
-      .nav-btn { padding: 6px 11px; font-size: 0.8rem; }
-      .editorial-ribbon {
-        margin-top: 14px;
-        padding: 14px;
-        gap: 10px;
+      .nav-regions::-webkit-scrollbar, .category-strip::-webkit-scrollbar { display: none; }
+      .scroll-hint-btn {
+        display: grid;
+        place-items: center;
+        position: absolute;
+        right: 0;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 30px;
+        height: 30px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--surface-solid);
+        color: var(--ink);
+        font: 800 1.05rem/1 var(--font-sans);
+        box-shadow: -10px 0 14px 4px var(--surface-solid);
+        cursor: pointer;
+        z-index: 3;
+        transition: opacity 0.2s ease;
       }
-      .ribbon-copy { font-size: 0.84rem; line-height: 1.45; }
-      .live-pulse-bar { font-size: 0.73rem; margin-top: 6px; flex-wrap: wrap; gap: 5px; }
-      .category-strip {
+      .scroll-hint-btn.is-hidden { opacity: 0; pointer-events: none; }
+      .nav-btn { padding: 6px 11px; font-size: 0.78rem; white-space: nowrap; flex-shrink: 0; }
+      .utility-ticker { padding: 5px 0; }
+      .utility-ticker-inner {
         flex-wrap: nowrap;
+        justify-content: flex-start;
         overflow-x: auto;
-        width: 100%;
         scrollbar-width: none;
-        padding-bottom: 2px;
+        gap: 7px;
+        padding: 2px 12px;
+        -webkit-overflow-scrolling: touch;
       }
-      .category-strip::-webkit-scrollbar { display: none; }
-      .cat-chip { white-space: nowrap; flex-shrink: 0; }
-      .hero-section { margin-top: 16px; }
+      .utility-ticker-inner::-webkit-scrollbar { display: none; }
+      .utility-ticker a {
+        white-space: nowrap;
+        flex-shrink: 0;
+        padding: 4px 10px;
+        border-radius: 999px;
+        background: var(--surface-solid);
+        border: 1px solid var(--border);
+        font-size: 0.72rem;
+      }
+      .editorial-ribbon {
+        margin-top: 10px;
+        padding: 9px 12px;
+        gap: 8px;
+        border-radius: 14px;
+      }
+      .ribbon-copy { display: none; }
+      .live-pulse-bar { font-size: 0.7rem; margin-top: 0; flex-wrap: wrap; gap: 4px; }
+      .cat-chip { white-space: nowrap; flex-shrink: 0; padding: 5px 11px; font-size: 0.74rem; }
+      .hero-section { margin-top: 10px; }
       .hero-side-stack { grid-template-columns: 1fr; }
-      .photo-feature { min-height: 300px; max-height: 360px; border-radius: 18px; }
-      .hero-side-stack .photo-feature { min-height: 210px; }
-      .hero-headline { font-size: 1.38rem; }
-      .magazine-grid { grid-template-columns: 1fr; gap: 16px; }
+      .photo-feature { min-height: 270px; max-height: 330px; border-radius: 16px; }
+      .hero-side-stack .photo-feature { min-height: 200px; }
+      .hero-headline { font-size: 1.32rem; }
+      .magazine-grid { grid-template-columns: 1fr; gap: 14px; }
       .story-card.is-compact-photo { flex-direction: column; padding: 0; gap: 0; }
       .story-card.is-compact-photo .card-media { width: 100%; height: 170px; max-height: 170px; border-radius: 0; margin-top: 0; }
-      .story-card.is-compact-photo .card-body { padding: 16px; }
-      .picks-section { padding: 20px 16px; border-radius: 18px; }
+      .story-card.is-compact-photo .card-body { padding: 14px; }
+      .picks-section { padding: 18px 14px; border-radius: 16px; }
       .footer-links { justify-content: flex-start; }
       .reader-sheet { border-radius: 18px; max-height: 92vh; }
       .reader-tools { padding: 8px 10px; }
+
+      /* Barra Inferior Nativa de App (estilo G1 / Metrópoles) */
+      .app-bottom-nav {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        position: fixed;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        z-index: 95;
+        background: var(--surface-solid);
+        border-top: 1px solid var(--border);
+        padding: 6px 4px calc(6px + env(safe-area-inset-bottom, 0px));
+        box-shadow: 0 -8px 24px -10px rgba(15, 23, 42, 0.16);
+      }
+      .app-tab {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 2px;
+        text-decoration: none;
+        border: 0;
+        background: transparent;
+        color: var(--ink-3);
+        font: 700 0.64rem var(--font-sans);
+        padding: 4px 2px;
+        cursor: pointer;
+      }
+      .app-tab .t-ico { font-size: 1.1rem; line-height: 1; }
+      .app-tab.active { color: var(--accent); }
+
+      /* Menu Gaveta (Drawer) com TODAS as regiões, editorias, busca e utilidades */
+      .app-drawer-backdrop {
+        position: fixed;
+        inset: 0;
+        z-index: 120;
+        background: rgba(15, 23, 42, 0.52);
+        backdrop-filter: blur(4px);
+      }
+      .app-drawer-backdrop.open { display: block; }
+      .app-drawer {
+        position: fixed;
+        top: 0;
+        left: 0;
+        bottom: 0;
+        width: min(86vw, 330px);
+        z-index: 125;
+        background: var(--surface-solid);
+        color: var(--ink);
+        overflow-y: auto;
+        padding: 18px 16px 32px;
+        box-shadow: 12px 0 36px rgba(15, 23, 42, 0.25);
+        flex-direction: column;
+        gap: 16px;
+      }
+      .app-drawer.open { display: flex; }
+      .drawer-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding-bottom: 12px;
+        border-bottom: 1px solid var(--border);
+      }
+      .drawer-head strong { font-family: var(--font-masthead); font-size: 1.2rem; }
+      .drawer-close {
+        width: 34px;
+        height: 34px;
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        color: var(--ink);
+        font-size: 1.1rem;
+        cursor: pointer;
+      }
+      .drawer-search {
+        width: 100%;
+        padding: 10px 14px;
+        border-radius: 12px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        color: var(--ink);
+        font: 600 0.86rem var(--font-sans);
+        outline: none;
+      }
+      .drawer-sec-title {
+        font-size: 0.7rem;
+        font-weight: 800;
+        text-transform: uppercase;
+        letter-spacing: 0.08em;
+        color: var(--ink-3);
+        margin-bottom: 8px;
+      }
+      .drawer-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 7px;
+      }
+      .drawer-pill {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+        padding: 9px 10px;
+        border-radius: 11px;
+        border: 1px solid var(--border);
+        background: var(--bg);
+        color: var(--ink-2);
+        text-decoration: none;
+        font: 600 0.78rem var(--font-sans);
+        cursor: pointer;
+      }
+      .drawer-pill.active {
+        background: var(--ink);
+        color: var(--bg);
+        border-color: var(--ink);
+      }
     }
   </style>
 </head>
@@ -1784,6 +1955,7 @@
   <header class="masthead">
     <div class="edition-strip">
       <div class="container edition-strip-inner">
+        <button type="button" class="app-menu-btn" id="openAppDrawerTop" aria-label="Abrir menu de seções e editorias">☰ Menu</button>
         <span id="editionDateStrip">Edição Digital</span>
         <div class="masthead-actions">
           <div class="search-wrap">
@@ -1871,7 +2043,10 @@
 
   <div class="masthead-nav-bar">
     <div class="container masthead-nav-inner">
-      <nav class="nav-regions" id="regionNav" aria-label="Seções por região"></nav>
+      <div class="scroll-rail">
+        <nav class="nav-regions" id="regionNav" aria-label="Seções por região"></nav>
+        <button type="button" class="scroll-hint-btn" data-scroll-target="regionNav" aria-label="Ver mais regiões">›</button>
+      </div>
       <span class="nav-divider" aria-hidden="true"></span>
       <div class="nav-module-group">
         <a class="nav-module-link" href="./concursos.html">Concursos</a>
@@ -1904,7 +2079,10 @@
           <button type="button" class="cafe-btn" id="openCafeBtn">☕ Edição do Café (2 min)</button>
         </div>
       </div>
-      <div class="category-strip" id="categoryStrip" aria-label="Filtrar por assunto"></div>
+      <div class="scroll-rail">
+        <div class="category-strip" id="categoryStrip" aria-label="Filtrar por assunto"></div>
+        <button type="button" class="scroll-hint-btn" data-scroll-target="categoryStrip" aria-label="Ver mais editorias">›</button>
+      </div>
     </section>
 
     <!-- Espaço publicitário (só aparece quando o AdSense estiver configurado em config.js) -->
@@ -6725,6 +6903,26 @@ A pesquisa, publicada nesta sexta-feira (11) na revista científica “ Science 
           window.scrollTo({ top: 0, behavior: "smooth" });
         });
       });
+
+      const dReg = document.getElementById("drawerRegions");
+      if (dReg) {
+        dReg.innerHTML = visibleRegions.map((key) => `
+          <button class="drawer-pill ${state.region === key ? "active" : ""}" data-region="${key}" type="button">
+            ${regionLabel(key)}
+          </button>
+        `).join("");
+        dReg.querySelectorAll(".drawer-pill").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.region = btn.dataset.region;
+            renderNav();
+            renderCategories();
+            renderContent();
+            closeAppDrawer();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        });
+      }
+      refreshScrollHints();
     }
 
     document.getElementById("brandHome").addEventListener("click", (e) => {
@@ -6764,6 +6962,25 @@ A pesquisa, publicada nesta sexta-feira (11) na revista científica “ Science 
           renderContent();
         });
       });
+
+      const dCat = document.getElementById("drawerCategories");
+      if (dCat) {
+        dCat.innerHTML = visibleCats.map((key) => `
+          <button class="drawer-pill ${state.category === key ? "active" : ""}" data-cat="${key}" type="button">
+            ${categoryLabel(key)}
+          </button>
+        `).join("");
+        dCat.querySelectorAll(".drawer-pill").forEach((btn) => {
+          btn.addEventListener("click", () => {
+            state.category = btn.dataset.cat;
+            renderCategories();
+            renderContent();
+            closeAppDrawer();
+            window.scrollTo({ top: 0, behavior: "smooth" });
+          });
+        });
+      }
+      refreshScrollHints();
     }
 
     document.getElementById("searchInput").addEventListener("input", (e) => {
@@ -7491,7 +7708,107 @@ A pesquisa, publicada nesta sexta-feira (11) na revista científica “ Science 
       });
     }
 
-    init();
+    function refreshScrollHints() {
+      document.querySelectorAll(".scroll-hint-btn").forEach((btn) => {
+        const el = document.getElementById(btn.dataset.scrollTarget);
+        if (!el) return;
+        const hasMore = el.scrollWidth - el.clientWidth - el.scrollLeft > 12;
+        btn.classList.toggle("is-hidden", !hasMore);
+      });
+    }
+
+    function openAppDrawer() {
+      const d = document.getElementById("appDrawer");
+      const b = document.getElementById("appDrawerBackdrop");
+      if (d) d.classList.add("open");
+      if (b) b.classList.add("open");
+    }
+
+    function closeAppDrawer() {
+      const d = document.getElementById("appDrawer");
+      const b = document.getElementById("appDrawerBackdrop");
+      if (d) d.classList.remove("open");
+      if (b) b.classList.remove("open");
+    }
+
+    document.querySelectorAll(".scroll-hint-btn").forEach((btn) => {
+      const el = document.getElementById(btn.dataset.scrollTarget);
+      if (!el) return;
+      btn.addEventListener("click", () => {
+        el.scrollBy({ left: 170, behavior: "smooth" });
+        setTimeout(refreshScrollHints, 320);
+      });
+      el.addEventListener("scroll", refreshScrollHints, { passive: true });
+    });
+    window.addEventListener("resize", refreshScrollHints);
+
+    function bindAppChrome() {
+      const openTopBtn = document.getElementById("openAppDrawerTop");
+      const openBotBtn = document.getElementById("openAppDrawerBottom");
+      const closeDrBtn = document.getElementById("closeAppDrawer");
+      const backdropDr = document.getElementById("appDrawerBackdrop");
+      if (openTopBtn) openTopBtn.addEventListener("click", openAppDrawer);
+      if (openBotBtn) openBotBtn.addEventListener("click", openAppDrawer);
+      if (closeDrBtn) closeDrBtn.addEventListener("click", closeAppDrawer);
+      if (backdropDr) backdropDr.addEventListener("click", closeAppDrawer);
+
+      const drawerSearch = document.getElementById("drawerSearchInput");
+      if (drawerSearch) {
+        drawerSearch.addEventListener("input", (e) => {
+          state.query = e.target.value.trim().toLowerCase();
+          const topSearch = document.getElementById("searchInput");
+          if (topSearch) topSearch.value = e.target.value;
+          renderContent();
+        });
+      }
+      init();
+      setTimeout(refreshScrollHints, 120);
+    }
+
+    if (document.readyState === "loading") {
+      document.addEventListener("DOMContentLoaded", bindAppChrome);
+    } else {
+      bindAppChrome();
+    }
   </script>
+
+  <!-- Barra de Navegação Inferior Nativa (Mobile / App PWA) -->
+  <nav class="app-bottom-nav" aria-label="Navegação rápida do aplicativo">
+    <a class="app-tab active" href="#topo" onclick="window.scrollTo({top:0,behavior:'smooth'});return false;"><span class="t-ico">🏠</span><span>Início</span></a>
+    <a class="app-tab" href="./concursos.html"><span class="t-ico">🏛️</span><span>Concursos</span></a>
+    <a class="app-tab" href="./entretenimento.html"><span class="t-ico">🎬</span><span>Lazer</span></a>
+    <a class="app-tab" href="./promocoes.html"><span class="t-ico">🏷️</span><span>Ofertas</span></a>
+    <button type="button" class="app-tab" id="openAppDrawerBottom" aria-label="Abrir todas as seções"><span class="t-ico">☰</span><span>Menu</span></button>
+  </nav>
+
+  <!-- Menu Gaveta Nativo do App (todas as regiões, editorias e utilidades visíveis sem cortar) -->
+  <div class="app-drawer-backdrop" id="appDrawerBackdrop"></div>
+  <aside class="app-drawer" id="appDrawer" aria-label="Menu completo do Jornal De Boas">
+    <div class="drawer-head">
+      <strong>Jornal De Boas</strong>
+      <button type="button" class="drawer-close" id="closeAppDrawer" aria-label="Fechar menu">✕</button>
+    </div>
+    <input type="search" class="drawer-search" id="drawerSearchInput" placeholder="🔎 Buscar notícia no jornal..." aria-label="Buscar notícia" />
+    <div>
+      <div class="drawer-sec-title">Regiões</div>
+      <div class="drawer-grid" id="drawerRegions"></div>
+    </div>
+    <div>
+      <div class="drawer-sec-title">Editorias &amp; Assuntos</div>
+      <div class="drawer-grid" id="drawerCategories"></div>
+    </div>
+    <div>
+      <div class="drawer-sec-title">Módulos &amp; Utilidades</div>
+      <div class="drawer-grid">
+        <a class="drawer-pill" href="./concursos.html">🏛️ Concursos</a>
+        <a class="drawer-pill" href="./entretenimento.html">🎬 Entretenimento</a>
+        <a class="drawer-pill" href="./promocoes.html">🏷️ Promoções</a>
+        <a class="drawer-pill" href="./cotacoes.html">💵 Dólar Hoje</a>
+        <a class="drawer-pill" href="./tempo.html">☀️ Tempo</a>
+        <a class="drawer-pill" href="./feriados.html">📅 Feriados</a>
+        <a class="drawer-pill" href="./ferramentas.html" style="grid-column:1/-1">🧮 Calculadoras (Salário, Milhas &amp; CDB)</a>
+      </div>
+    </div>
+  </aside>
 </body>
 </html>

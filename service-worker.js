@@ -1,5 +1,5 @@
-/* Jornal De Boas — Service Worker v5 (PWA sempre atualizado ao abrir, zero cache velho em HTML/JSON) */
-const CACHE_NAME = "jdb-pwa-v5";
+/* Jornal De Boas — Service Worker v6 (PWA App nativo sempre atualizado ao abrir) */
+const CACHE_NAME = "jdb-pwa-v6";
 const PRECACHE = ["/favicon.svg", "/icon-192.png", "/manifest.webmanifest"];
 
 self.addEventListener("install", (event) => {
