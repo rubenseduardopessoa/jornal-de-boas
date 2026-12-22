@@ -49,8 +49,8 @@ def _site_url_from_config() -> str:
 SITE_URL = _site_url_from_config()
 
 HIGH_IMPACT_RETENTION_DAYS = 30
-STANDARD_RETENTION_DAYS = 3
-MAX_REPEAT_DAYS = 3
+STANDARD_RETENTION_DAYS = 5
+MAX_REPEAT_DAYS = 5
 MIN_DOCUMENTS_THRESHOLD = 4
 
 # =============================================================================
@@ -88,7 +88,7 @@ SENSITIVE_CONTEXT_TERMS = {
     "guerra", "conflito", "crise", "incêndio", "enchente", "desastre",
     "política", "governo", "congresso", "parlamento", "sanções", "morte", "mortes",
     "war", "conflict", "crisis", "fire", "flood", "disaster", "politics",
-    "government", "parliament", "sanctions", "death", "deaths", "dólar", "justiça",
+    "government", "parliament", "sanctions", "death", "deaths", "justiça",
 }
 
 NEGATIVE_MODIFIERS = {
@@ -100,16 +100,24 @@ NEGATIVE_MODIFIERS = {
 }
 
 CONSTRUCTIVE_SIGNALS = {
-    # PT — Paz, diplomacia, resgate, política pública positiva
+    # PT — Paz, diplomacia, comércio exterior, economia positiva, obras e política pública
     "acordo de paz", "cessar-fogo", "fim da guerra", "negociação de paz",
     "tratado", "entra em vigor", "diplomacia", "cooperação", "consenso",
     "integração", "salvou", "resgatou", "resgate", "sobreviventes", "libertação",
     "solidariedade", "reconstrução", "lei aprovada", "sanciona lei", "beneficia",
     "gratuito", "gratuita", "amplia acesso", "parceria", "reaproveitamento",
-    "melhoraram", "celebra", "papel vital",
-    # PT — Saúde, ciência, meio ambiente, energia limpa
+    "melhoraram", "celebra", "papel vital", "acordo comercial", "mercosul",
+    "balança comercial", "superávit", "exportações", "exportação", "apex",
+    "recorde", "bate recorde", "crescimento", "alta do pib", "gera empregos",
+    "novas vagas", "empregos", "investimento", "investimentos", "isenção",
+    "inaugura", "entrega", "modernização", "bolsa de estudo", "bolsas",
+    "novo hospital", "nova escola", "ferrovia", "metrô", "turismo cresce",
+    "reduz imposto", "zera imposto", "tarifa zero", "energia mais barata",
+    "aprovado", "aprovada", "sancionado", "sancionada",
+    # PT — Saúde, ciência, tecnologia, meio ambiente, energia limpa
     "cura", "vacina", "vacinas", "tratamento", "terapia", "regenera", "regenerar",
-    "descoberta", "avanço", "inovação", "energia limpa",
+    "descoberta", "avanço", "inovação", "energia limpa", "tecnologia",
+    "inteligência artificial", "cientistas", "pesquisa", "universidade", "satélite",
     "renovável", "renováveis", "solar", "eólica", "superam", "queda histórica",
     "proteger", "proteção", "restaurar", "restauração", "reflorestamento",
     "biodiversidade", "sustentável", "reciclagem", "recorde positivo", "prêmio",
@@ -411,8 +419,8 @@ def query_with_duckdb(sqlite_path: Path = SQLITE_PATH) -> dict[str, Any]:
               AND days_shown < {MAX_REPEAT_DAYS}
             ORDER BY
                 age_days ASC,
-                CASE WHEN impact_level = 'high' THEN 0 ELSE 1 END,
-                ingested_at DESC
+                ingested_at DESC,
+                CASE WHEN impact_level = 'high' THEN 0 ELSE 1 END
             """
         ).fetchall()
 

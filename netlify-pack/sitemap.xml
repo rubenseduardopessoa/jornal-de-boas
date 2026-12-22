@@ -19,6 +19,30 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/cotacoes.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/ferramentas.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/feriados.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/tempo.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/entretenimento.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>hourly</changefreq>
@@ -127,6 +151,30 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/o-missionario-que-virou-ateu-ao-viver-com-indigenas-brasileiros-e-fe-a308e6.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox-e500cb.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/saude-de-atingidos-pela-lama-da-tragedia-de-mariana-em-mg-e-no-es-se-226ef7.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/reveillon-no-rio-passaporte-do-metro-e-vendido-exclusivamente-online-e26e8b.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/vai-viajar-no-fim-do-ano-veja-como-proteger-seus-dados-em-caso-de-ro-909ad6.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
@@ -151,12 +199,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/nav-ed-pt-retrospectiva-2026-vacina-d98f4c.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/sensor-vestivel-mostra-o-que-os-musculos-estao-fazendo-nao-apenas-co-d8da8f.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
@@ -164,6 +206,18 @@
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/estudo-descobre-que-o-cerebro-sabe-quando-suas-percepcoes-sensoriais-7f8906.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/e-possivel-impedir-que-alunos-colem-na-era-da-inteligencia-artificia-595473.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia-b9779b.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -187,13 +241,31 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/dados-do-hubble-da-nasa-ajudam-a-quebrar-o-interior-do-planeta-anao-3a050a.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/dados-do-hubble-da-nasa-ajudam-a-quebrar-o-interior-do-planeta-anao-3a050a.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/congresso-dos-eua-aprova-restricoes-a-exportacao-de-chips-em-meio-a-a636a8.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/aprovada-criacao-de-48-cargos-de-desembargador-federal-1ae60a.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/nav-ed-pt-retrospectiva-2026-vacina-d98f4c.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -201,6 +273,12 @@
   <url>
     <loc>https://jornaldeboas.com.br/noticia/agencia-nacional-de-protecao-de-dados-abre-primeiro-processo-seletiv-16b24c.html</loc>
     <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-ro-990845.html</loc>
+    <lastmod>2026-12-20</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -217,7 +295,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/wi-fi-brasil-leva-internet-a-2-845-municipios-e-amplia-acesso-a-saud-925c1e.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/turistas-estrangeiros-gastaram-recorde-de-r-55-5-bi-no-brasil-em-202-55a6c5.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -229,8 +307,26 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/wi-fi-brasil-leva-internet-a-2-845-municipios-e-amplia-acesso-a-saud-925c1e.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/apod-2026-19-de-dezembro-pinhole-panorama-solargraph-7bf73c.html</loc>
     <lastmod>2026-12-19</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/ministerio-da-saude-entrega-a-sp-3-mil-frascos-de-vacina-contra-mpox-e40ce1.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/sensor-magnetico-quantico-permite-navegacao-em-ambientes-sem-gps-27cea5.html</loc>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -241,8 +337,116 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/nasa-leva-comunicacoes-quanticas-aos-ceus-5ecf9a.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/missao-apoiada-pela-nasa-para-testar-tecnologias-de-propulsores-crio-3bcbb2.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/onde-um-robo-deve-manter-os-olhos-uma-maneira-mais-inteligente-de-co-263afe.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/fiocruz-e-censipam-regional-manaus-discutem-parceria-no-fornecimento-b5f946.html</loc>
     <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/dragonfly-da-nasa-se-prepara-para-sondar-tita-elemento-por-elemento-733373.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/procurando-caes-pastores-para-aprender-como-controlar-enxames-de-rob-7e9aec.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/fiocruz-discute-com-cuba-parcerias-em-biotecnologia-e-formacao-em-sa-0cb044.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/nasa-anuncia-novos-premios-para-11-conceitos-aeroespaciais-inovadore-89d3af.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/como-transplante-de-pulmao-de-8-cm-de-doador-de-apenas-3-dias-salvou-e64b96.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/a-fita-navegacao-livre-de-estrutura-para-observacao-solar-polar-67240a.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/nova-plataforma-vai-facilitar-o-reaproveitamento-de-bens-publicos-cde934.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/boas-novas-na-historia-18-de-dezembro-e9f244.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/inteligencia-artificial-na-matematica-e-eleita-o-maior-avanco-cienti-f68e14.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/brasil-de-extremos-mais-de-1-1-mil-cidades-do-brasil-batem-recordes-e87a2d.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/exclusivo-brasil-dos-extremos-quase-mil-cidades-tem-chuva-recorde-em-80bd08.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/to-adapt-an-ai-model-to-a-small-device-keep-its-training-notes-conci-c642df.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/a-terapia-genetica-desenvolvida-por-neurocientistas-do-mit-mostra-se-0a7904.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/aplicativo-localiza-arvores-frutiferas-em-espacos-publicos-36b949.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/gincana-recolhe-23-8-toneladas-de-lixo-eletronico-em-escolas-949014.html</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -259,8 +463,56 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/in-an-experiment-an-ai-model-produced-52-citations-only-2-were-real-439b0c.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/pulsos-de-laser-revelam-como-os-eletrons-liberam-energia-em-celulas-759e19.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/as-meninas-no-parana-que-pararam-de-andar-por-doenca-rarissima-e-mel-602fd7.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/a-vitamina-b3-oferece-uma-esperanca-inesperada-para-criancas-com-uma-5521dc.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/capela-sistina-dos-andes-e-seus-sumptuosos-murais-reabrem-apos-anos-d54f49.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/premio-jovem-cientista-reconhece-pesquisas-que-usam-ia-em-prol-da-so-ada81c.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/alianca-pela-mobilidade-sustentavel-soma-r-650-milhoes-em-investimen-ad519b.html</loc>
     <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/as-vacinas-covid-19-geraram-um-valor-impressionante-de-us-809-para-c-6aa2f1.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-art-2936c5.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
@@ -271,14 +523,86 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/onda-de-ataques-com-ia-atinge-nasa-e-outros-orgaos-dos-eua-f56779.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/ministra-luciana-santos-anuncia-criacao-do-instituto-nacional-de-int-275219.html</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/novo-mapa-dos-hotspots-de-biodiversidade-inclui-amazonia-e-questiona-9d19ef.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/o-telescopio-espacial-romano-da-nasa-revela-as-impressionantes-conse-89fd40.html</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/descoberta-na-etiopia-revela-que-ancestrais-humanos-comiam-elefantes-573a3c.html</loc>
     <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/dia-internacional-das-montanhas-celebra-papel-vital-de-pastores-dess-1686aa.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/spacex-anuncia-projeto-de-superinteligencia-artificial-e-preve-us-16-c42ed0.html</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/emissoes-ligadas-a-grandes-produtoras-de-fosseis-batem-recorde-petro-612226.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/data-centers-de-inteligencia-artificial-no-espaco-melhor-para-o-plan-859032.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/servico-digital-do-governo-mais-utilizado-assinatura-gov-br-bate-rec-7ea9d0.html</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/cientistas-brasileiros-mapeiam-maior-floresta-marinha-tropical-do-mu-d8224c.html</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/ia-ajuda-a-provar-hipotese-matematica-de-167-anos-e-reacende-debate-b945eb.html</loc>
+    <lastmod>2026-12-04</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/pela-1a-vez-pretos-pardos-e-indigenas-sao-maioria-entre-estudantes-d-acc78c.html</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/e-se-o-excesso-de-energia-renovavel-pudesse-alimentar-novos-processo-f40241.html</loc>
+    <lastmod>2026-11-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
