@@ -99,7 +99,8 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
 <body>
   <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:14px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a></div></div></header>
   <main>
-<article class="card">
+<div class="ad-slot" data-slot="top" aria-hidden="true"></div>
+  <article class="card">
     <div class="kicker">União Europeia, Europa · Energia Limpa · 2026-12-18</div>
     <h1>Carros elétricos superam modelos a gasolina em 12 países da UE</h1>
     <p class="lead">A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a…</p>
@@ -123,9 +124,17 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
       <p>A preferência dos motoristas europeus por carros elétricos está mudando o mercado automobilístico do continente . Pela primeira vez, os veículos movidos exclusivamente a bateria superaram os modelos a gasolina nos novos registros da União Europeia (UE) ao longo de um ano. Nos 12…</p>
     </div>
 
+    <div class="box" style="margin-bottom:20px">
+      <strong style="display:block;margin-bottom:6px;color:var(--ink)">✨ Por que essa notícia faz bem?</strong>
+      <p style="margin-bottom:10px">A expansão das energias renováveis e da mobilidade sustentável reduz emissões, barateia custos no longo prazo e acelera a transição verde no Brasil e no mundo.</p>
+      <div style="font-size:.82rem;color:var(--ink-3)">
+        <strong>Editoria:</strong> Energia Limpa · <strong>Abrangência:</strong> União Europeia, Europa · <strong>Publicação:</strong> 2026-12-18 · <strong>Fonte oficial:</strong> CicloVivo
+      </div>
+    </div>
+
     <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--border)">
-      <span style="font-size:.88rem;color:var(--ink-2)">Fonte verificada: <strong>CicloVivo</strong></span>
-      <a class="btn" href="https://ciclovivo.com.br/planeta/energia/carros-eletricos-superam-modelos-a-gasolina-em-12-paises-da-ue/" target="_blank" rel="noopener noreferrer">Ler matéria completa na fonte original ↗</a>
+      <span style="font-size:.88rem;color:var(--ink-2)">Curadoria independente · Fonte verificada: <strong>CicloVivo</strong></span>
+      <a class="btn" href="https://ciclovivo.com.br/planeta/energia/carros-eletricos-superam-modelos-a-gasolina-em-12-paises-da-ue/" target="_blank" rel="noopener noreferrer">Ler reportagem completa na fonte original ↗</a>
     </div>
   </article>
 
@@ -134,13 +143,22 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
   <section class="related">
     <h2>Você também pode gostar no Jornal De Boas</h2>
     <div class="rel-grid"><a class="rel-card" href="/noticia/como-transplante-de-pulmao-de-8-cm-de-doador-de-apenas-3-dias-salvou-e64b96.html"><img src="https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/133c/live/f9a10240-f94e-11f1-a11e-7d1d67700488.jpg" alt="Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha" loading="lazy" referrerpolicy="no-referrer" /><div><span>Curas &amp; Medicina</span><strong>Como transplante de pulmão de 8 cm de doador de apenas 3 dias salvou uma bebê na Espanha</strong></div></a><a class="rel-card" href="/noticia/a-fita-navegacao-livre-de-estrutura-para-observacao-solar-polar-67240a.html"><img src="https://www.nasa.gov/wp-content/uploads/2026/12/niac-2026-phase-2-greschik.png?w=820" alt="A fita: navegação livre de estrutura para observação solar polar" loading="lazy" referrerpolicy="no-referrer" /><div><span>Energia Limpa</span><strong>A fita: navegação livre de estrutura para observação solar polar</strong></div></a><a class="rel-card" href="/noticia/boas-novas-na-historia-18-de-dezembro-e9f244.html"><img src="https://www.goodnewsnetwork.org/wp-content/uploads/2015/01/Chauvet-horses-cave-painting-pubdomain.jpg" alt="Boas novas na história, 18 de Dezembro" loading="lazy" referrerpolicy="no-referrer" /><div><span>Ciência &amp; Tecnologia</span><strong>Boas novas na história, 18 de Dezembro</strong></div></a></div>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px">
-      <a class="tool-btn" href="/concursos.html">🏛️ Ver Concursos Abertos</a>
-      <a class="tool-btn" href="/promocoes.html">🏷️ Caçador de Promoções &amp; Milhas</a>
-      <a class="tool-btn" href="/entretenimento.html">🎭 Entretenimento &amp; Cultura</a>
-      <a class="tool-btn" href="/">📰 Página Principal</a>
+  </section>
+  
+  <section class="card" style="margin-top:26px">
+    <h2 style="margin-top:0">🔥 Oportunidades em alta hoje no Jornal De Boas</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px">
+      <div><strong>🏛️ Concursos Públicos (<a href="/concursos.html">ver todos</a>)</strong><ul><li><a href="https://blog.grancursosonline.com.br/concursos-2027/" target="_blank" rel="noopener noreferrer">Concursos 2027: mais de 50 mil oportunidades previstas no Brasil!</a> <small style="color:var(--ink-3)">(Nacional · Edital Publicado)</small></li><li><a href="https://blog.grancursosonline.com.br/concurso-pc-to-remuneracao-beneficios/" target="_blank" rel="noopener noreferrer">Concurso PC TO 2027: confira salários e benefícios do edital!</a> <small style="color:var(--ink-3)">(Tocantins · Edital Publicado)</small></li><li><a href="https://blog.grancursosonline.com.br/concurso-delegado-to/" target="_blank" rel="noopener noreferrer">Concurso Delegado TO 2027: edital publicado com 69 vagas!</a> <small style="color:var(--ink-3)">(Tocantins · Edital Publicado)</small></li></ul></div>
+      <div><strong>🏷️ Promoções &amp; Milhas (<a href="/promocoes.html">ver todas</a>)</strong><ul><li><a href="https://www.melhorescartoes.com.br/prorrogado-latam-pass-nubank-ultravioleta-25-dez26.html" target="_blank" rel="noopener noreferrer">Nova chance! Ative o Modo Latam Pass do Nubank Ultravioleta e ganhe 35% de bônus</a> <small style="color:var(--ink-3)">(Milhas &amp; Pontos)</small></li><li><a href="https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html" target="_blank" rel="noopener noreferrer">Promoções de milhas, cartões, cashback e cupons válidas hoje!</a> <small style="color:var(--ink-3)">(Milhas &amp; Pontos)</small></li></ul></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+      <a class="tool-btn" href="/cotacoes.html">💵 Dólar &amp; Euro Hoje</a>
+      <a class="tool-btn" href="/ferramentas.html">🧮 Salário Líquido &amp; Calculadoras</a>
+      <a class="tool-btn" href="/tempo.html">☀️ Previsão do Tempo</a>
+      <a class="tool-btn" href="/feriados.html">📅 Próximos Feriados</a>
     </div>
   </section>
+  <div class="ad-slot" data-slot="bottom" aria-hidden="true"></div>
 
   <script>
     (function(){

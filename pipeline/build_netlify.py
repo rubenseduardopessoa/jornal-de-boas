@@ -1015,8 +1015,24 @@ def build_promocoes_page(cfg: dict, promo_data: dict) -> str:
     )
 
 
-def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[dict]:
-    """Gera /noticia/<slug>.html para cada matéria com NewsArticle JSON-LD e prévia própria no WhatsApp."""
+CATEGORY_CONTEXT = {
+    "Curas & Medicina": "Avanços médicos e descobertas científicas verificadas ajudam a ampliar a expectativa de vida, acelerar diagnósticos e levar tratamentos mais eficazes à população.",
+    "Ciência & Tecnologia": "Pesquisas e inovações tecnológicas de universidades e centros reconhecidos impulsionam soluções práticas para saúde, educação, produtividade e sustentabilidade.",
+    "Clima & Natureza": "Iniciativas de preservação, biodiversidade e recuperação ambiental protegem ecossistemas essenciais e garantem qualidade de vida para as próximas gerações.",
+    "Energia Limpa": "A expansão das energias renováveis e da mobilidade sustentável reduz emissões, barateia custos no longo prazo e acelera a transição verde no Brasil e no mundo.",
+    "Paz & Diplomacia": "Diálogo internacional, cooperação multilateral e acordos diplomáticos fortalecem a estabilidade, o comércio e a resolução pacífica de desafios globais.",
+    "Política & Cidadania": "Políticas públicas eficientes, leis de impacto social positivo e avanços econômicos verificados em fontes oficiais contribuem diretamente para o bem-estar coletivo.",
+}
+
+
+def build_article_pages(
+    articles: list[dict],
+    cfg: dict,
+    out_dir: Path,
+    conc_items: list[dict] | None = None,
+    promo_items: list[dict] | None = None,
+) -> list[dict]:
+    """Gera /noticia/<slug>.html rico para SEO, Google Discover e aprovação AdSense."""
     base = cfg["siteUrl"]
     art_dir = out_dir / "noticia"
     art_dir.mkdir(parents=True, exist_ok=True)
@@ -1097,7 +1113,37 @@ def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[
 
         wa_text = esc(f"{title} — Leia no Jornal De Boas: {full_url}")
         x_text = esc(title)
-        body = f"""<article class="card">
+        why_good = CATEGORY_CONTEXT.get(
+            art.get("category", ""),
+            "Esta notícia passou pelo filtro editorial independente do Jornal De Boas por trazer um avanço real, verificável e construtivo de fonte confiável.",
+        )
+        top_conc_html = "".join(
+            f'<li><a href="{esc(c["source_url"])}" target="_blank" rel="noopener noreferrer">{esc(c["title"])}</a> <small style="color:var(--ink-3)">({esc(c.get("state","Nacional"))} · {esc(c.get("status",""))})</small></li>'
+            for c in (conc_items or [])[:3]
+        )
+        top_promo_html = "".join(
+            f'<li><a href="{esc(p["source_url"])}" target="_blank" rel="noopener noreferrer">{esc(p["title"])}</a> <small style="color:var(--ink-3)">({esc(p.get("category",""))})</small></li>'
+            for p in (promo_items or [])[:2]
+        )
+        extras_box = ""
+        if top_conc_html or top_promo_html:
+            extras_box = f"""
+  <section class="card" style="margin-top:26px">
+    <h2 style="margin-top:0">🔥 Oportunidades em alta hoje no Jornal De Boas</h2>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px">
+      <div><strong>🏛️ Concursos Públicos (<a href="/concursos.html">ver todos</a>)</strong><ul>{top_conc_html}</ul></div>
+      <div><strong>🏷️ Promoções &amp; Milhas (<a href="/promocoes.html">ver todas</a>)</strong><ul>{top_promo_html}</ul></div>
+    </div>
+    <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:12px">
+      <a class="tool-btn" href="/cotacoes.html">💵 Dólar &amp; Euro Hoje</a>
+      <a class="tool-btn" href="/ferramentas.html">🧮 Salário Líquido &amp; Calculadoras</a>
+      <a class="tool-btn" href="/tempo.html">☀️ Previsão do Tempo</a>
+      <a class="tool-btn" href="/feriados.html">📅 Próximos Feriados</a>
+    </div>
+  </section>"""
+
+        body = f"""<div class="ad-slot" data-slot="top" aria-hidden="true"></div>
+  <article class="card">
     <div class="kicker">{esc(place_line)} · {esc(art['category'])} · {esc(art['published_at'])}</div>
     <h1>{esc(title)}</h1>
     <p class="lead">{esc(subtitle)}</p>
@@ -1121,9 +1167,17 @@ def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[
       <p>{esc(summary)}</p>
     </div>
 
+    <div class="box" style="margin-bottom:20px">
+      <strong style="display:block;margin-bottom:6px;color:var(--ink)">✨ Por que essa notícia faz bem?</strong>
+      <p style="margin-bottom:10px">{esc(why_good)}</p>
+      <div style="font-size:.82rem;color:var(--ink-3)">
+        <strong>Editoria:</strong> {esc(art['category'])} · <strong>Abrangência:</strong> {esc(place_line)} · <strong>Publicação:</strong> {esc(art['published_at'])} · <strong>Fonte oficial:</strong> {esc(art['source_name'])}
+      </div>
+    </div>
+
     <div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;padding-top:18px;border-top:1px solid var(--border)">
-      <span style="font-size:.88rem;color:var(--ink-2)">Fonte verificada: <strong>{esc(art['source_name'])}</strong></span>
-      <a class="btn" href="{esc(art['source_url'])}" target="_blank" rel="noopener noreferrer">Ler matéria completa na fonte original ↗</a>
+      <span style="font-size:.88rem;color:var(--ink-2)">Curadoria independente · Fonte verificada: <strong>{esc(art['source_name'])}</strong></span>
+      <a class="btn" href="{esc(art['source_url'])}" target="_blank" rel="noopener noreferrer">Ler reportagem completa na fonte original ↗</a>
     </div>
   </article>
 
@@ -1132,13 +1186,9 @@ def build_article_pages(articles: list[dict], cfg: dict, out_dir: Path) -> list[
   <section class="related">
     <h2>Você também pode gostar no Jornal De Boas</h2>
     <div class="rel-grid">{''.join(rel_cards)}</div>
-    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:20px">
-      <a class="tool-btn" href="/concursos.html">🏛️ Ver Concursos Abertos</a>
-      <a class="tool-btn" href="/promocoes.html">🏷️ Caçador de Promoções &amp; Milhas</a>
-      <a class="tool-btn" href="/entretenimento.html">🎭 Entretenimento &amp; Cultura</a>
-      <a class="tool-btn" href="/">📰 Página Principal</a>
-    </div>
   </section>
+  {extras_box}
+  <div class="ad-slot" data-slot="bottom" aria-hidden="true"></div>
 
   <script>
     (function(){{
@@ -1577,16 +1627,21 @@ def main() -> None:
     shutil.rmtree(PACK, ignore_errors=True)
     (PACK / "data").mkdir(parents=True, exist_ok=True)
 
-    # 1. Páginas individuais das matérias (/noticia/<slug>.html) + injeta slug no payload
-    article_entries = build_article_pages(articles, cfg, PACK)
+    ent_data = json.loads((ROOT / "data" / "entertainment.json").read_text(encoding="utf-8")) if (ROOT / "data" / "entertainment.json").exists() else {"items": []}
+    conc_data = json.loads((ROOT / "data" / "concursos.json").read_text(encoding="utf-8")) if (ROOT / "data" / "concursos.json").exists() else {"items": []}
+    promo_data = json.loads((ROOT / "data" / "promocoes.json").read_text(encoding="utf-8")) if (ROOT / "data" / "promocoes.json").exists() else {"items": []}
+
+    # 1. Páginas individuais das matérias (/noticia/<slug>.html) ricas + injeta slug no payload
+    article_entries = build_article_pages(
+        articles, cfg, PACK,
+        conc_items=conc_data.get("items", []),
+        promo_items=promo_data.get("items", []),
+    )
     (ROOT / "data" / "news.json").write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     shutil.copy2(ROOT / "data" / "news.json", PACK / "data" / "news.json")
 
     # 2. Páginas institucionais + módulos Entretenimento, Concursos Públicos e Promoções
     pages = build_pages(cfg)
-    ent_data = json.loads((ROOT / "data" / "entertainment.json").read_text(encoding="utf-8")) if (ROOT / "data" / "entertainment.json").exists() else {"items": []}
-    conc_data = json.loads((ROOT / "data" / "concursos.json").read_text(encoding="utf-8")) if (ROOT / "data" / "concursos.json").exists() else {"items": []}
-    promo_data = json.loads((ROOT / "data" / "promocoes.json").read_text(encoding="utf-8")) if (ROOT / "data" / "promocoes.json").exists() else {"items": []}
     pages["entretenimento.html"] = build_entertainment_page(cfg, ent_data)
     pages["concursos.html"] = build_concursos_page(cfg, conc_data)
     pages["promocoes.html"] = build_promocoes_page(cfg, promo_data)

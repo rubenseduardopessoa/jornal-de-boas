@@ -67,6 +67,12 @@ HARD_BLOCK_TERMS = {
     "manchas de óleo", "vazamento de óleo", "fúria", "epstein", "inquérito",
     "vaivém de decisões", "deslocados", "lança apelo", "maioridade penal",
     "ameaça paz", "corrói instituições", "surto e novas",
+    "onda de ataques", "ataques com ia", "ataque hacker", "tragédia", "tragedia",
+    "lama da tragédia", "roubo", "furto", "assalto", "golpe", "fraude",
+    "espionagem", "restrições à exportação", "seca histórica", "brasil de extremos",
+    "brasil dos extremos", "chuva recorde", "emissões ligadas", "produtoras de fósseis",
+    "nav. ed.", "áudio:", "audio:", "virou ateu", "alunos 'colem'", "colem na era",
+    "desabamento", "deslizamento", "alagamento", "hackers", "ransomware", "cyberattack",
     # PT — fofoca, celebridades, novela, shows políticos/partidários, loterias
     "ator ", "atriz ", "atores", "atrizes", "novela", "novelas", "famoso ", "famosos",
     "celebridade", "celebridades", "bbb", "big brother", "reality show", "se declara ao marido",
@@ -371,6 +377,17 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
                 "UPDATE articles SET region = ?, continent = ?, country = ?, category = ? WHERE id = ?",
                 (region, continent, country, category, row_id),
             )
+
+        # Deduplicação por título normalizado (nunca repete a mesma matéria com URLs diferentes)
+        seen_titles: set[str] = set()
+        for row_id, r_title in conn.execute(
+            "SELECT id, title FROM articles ORDER BY published_at DESC, ingested_at DESC"
+        ).fetchall():
+            norm_t = re.sub(r"\W+", "", (r_title or "").lower())[:52]
+            if norm_t and norm_t in seen_titles:
+                conn.execute("DELETE FROM articles WHERE id = ?", (row_id,))
+            else:
+                seen_titles.add(norm_t)
 
         conn.commit()
         return upserted

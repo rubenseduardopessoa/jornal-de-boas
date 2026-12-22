@@ -658,9 +658,9 @@ def fetch_live_articles(
             clean_desc = _strip_html(raw_desc)
             if not clean_desc:
                 clean_desc = title
-            # Trava de direito autoral: síntese editorial curta (citação segura)
-            subtitle = clean_desc[:170].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 170 else "")
-            summary = clean_desc[:280].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 280 else "")
+            # Trava de direito autoral: síntese editorial informativa (citação segura)
+            subtitle = clean_desc[:210].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 210 else "")
+            summary = clean_desc[:540].rsplit(" ", 1)[0] + ("…" if len(clean_desc) > 540 else "")
 
             # Avaliação pelo algoritmo editorial inteligente
             verdict = evaluator(title, subtitle, summary, feed["always_positive_source"])

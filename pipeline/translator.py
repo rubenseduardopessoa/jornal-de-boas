@@ -25,7 +25,8 @@ _UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
 
 
 def is_clearly_english(text: str) -> bool:
-    low = f" {text.lower()} "
+    cleaned = re.sub(r"[^\w\sçãõáéíóúâêôàü']", " ", text.lower())
+    low = f" {re.sub(r'\s+', ' ', cleaned)} "
     if any(ch in low for ch in ("ção", "ções", "ã", "õ", "ç", "é", "ê", "á", "ó", "ú", "í")):
         return False
     en_words = (
@@ -35,8 +36,12 @@ def is_clearly_english(text: str) -> bool:
         " scientists ", " engineers ", " researchers ", " battery ", " robot ",
         " cuts ", " favors ", " favored ", " faster ", " affects ", " design ",
         " of ", " to ", " in ", " by ", " years ", " million ", " billion ",
-        " world's ", " most ", " energy-efficient ", " inspires ", " inspire ",
-        " chips", " cameras", " evolution ", " recreates ", " brain-inspired ",
+        " world's ", " most ", " energy ", " inspires ", " inspire ",
+        " chips ", " cameras ", " evolution ", " recreates ", " brain ",
+        " an ", " its ", " only ", " were ", " keep ", " small ", " model ",
+        " experiment ", " study ", " adapt ", " concise ", " produced ",
+        " citations ", " device ", " training ", " notes ", " are ", " was ",
+        " this ", " what ", " why ", " your ", " our ", " about ", " through ",
     )
     return sum(1 for w in en_words if w in low) >= 2
 
