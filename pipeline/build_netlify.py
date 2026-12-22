@@ -1602,6 +1602,10 @@ def main() -> None:
         if (ROOT / name).exists():
             shutil.copy2(ROOT / name, PACK / name)
 
+    if (ROOT / "assets" / "duck-quack.ogg").exists():
+        (PACK / "assets").mkdir(parents=True, exist_ok=True)
+        shutil.copy2(ROOT / "assets" / "duck-quack.ogg", PACK / "assets" / "duck-quack.ogg")
+
     toml = (ROOT / "netlify.toml").read_text(encoding="utf-8")
     toml = re.sub(r'publish\s*=\s*"[^"]*"', 'publish = "."', toml)
     (PACK / "netlify.toml").write_text(toml, encoding="utf-8")
