@@ -576,97 +576,189 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
   <meta property="og:image" content="{base}/og-image.jpg" />
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
   <style>
-    main{{max-width:1360px!important}}
-    .mod-hero{{margin-bottom:24px}}
-    .conc-filters{{display:grid;grid-template-columns:repeat(auto-fit,minmax(185px,1fr));gap:12px;padding:20px;border-radius:18px;background:var(--surface);border:1px solid var(--border);margin-bottom:18px}}
-    .conc-filters select,.conc-filters input[type="search"]{{width:100%;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:600 .86rem var(--font-sans);outline:none}}
-    .banca-toggle{{display:flex;align-items:center;gap:8px;padding:10px 14px;border-radius:12px;border:1px solid var(--border);background:var(--bg);font:700 .84rem var(--font-sans);cursor:pointer;user-select:none}}
-    .banca-toggle input{{width:17px;height:17px;accent-color:var(--accent)}}
-    .check-panel{{padding:16px 20px;border-radius:18px;background:var(--surface);border:1px solid var(--border);margin-bottom:18px;display:flex;flex-direction:column;gap:12px}}
-    .check-group{{display:flex;flex-wrap:wrap;align-items:center;gap:8px}}
-    .check-label{{font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.06em;color:var(--ink-3);margin-right:6px}}
-    .chk-chip{{display:inline-flex;align-items:center;gap:6px;padding:6px 12px;border-radius:999px;border:1px solid var(--border);background:var(--bg);font:600 .8rem var(--font-sans);color:var(--ink-2);cursor:pointer;user-select:none;transition:all .18s ease}}
-    .chk-chip input{{width:15px;height:15px;accent-color:var(--accent)}}
-    .chk-chip:has(input:checked){{background:rgba(5,150,105,.12);border-color:var(--accent);color:var(--ink)}}
-    .conc-grid{{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,360px),1fr));gap:18px}}
-    .c-card{{display:flex;flex-direction:column;gap:10px;padding:20px 22px;border-radius:18px;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);box-shadow:0 8px 24px -14px rgba(14,31,27,.10);transition:transform .22s ease,border-color .22s ease}}
-    .c-card:hover{{transform:translateY(-4px);border-color:var(--accent)}}
-    .c-badges{{display:flex;flex-wrap:wrap;gap:6px}}
-    .c-pill{{font-size:.7rem;font-weight:700;padding:3px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.03em}}
-    .c-pill.pub{{background:rgba(5,150,105,.14);color:#047857}}
-    .c-pill.aut{{background:rgba(217,119,6,.14);color:#b45309}}
-    .c-pill.prev{{background:rgba(100,116,139,.14);color:#475569}}
-    .c-pill.uf{{background:rgba(2,132,199,.11);color:#0369a1}}
-    .c-pill.banca{{background:rgba(124,58,237,.12);color:#6d28d9}}
-    .c-sal{{font-size:.84rem;font-weight:800;color:#047857;background:rgba(16,185,129,.1);padding:5px 11px;border-radius:10px;align-self:flex-start}}
-    .c-title{{font-family:var(--font-serif);font-size:1.18rem;font-weight:600;line-height:1.26}}
-    .c-sub{{font-size:.87rem;color:var(--ink-2);line-height:1.5}}
-    .c-foot{{margin-top:auto;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;font-size:.76rem;color:var(--ink-3)}}
-    .nl-box{{margin-top:42px;padding:28px;border-radius:22px;background:linear-gradient(125deg,rgba(5,150,105,.09),rgba(2,132,199,.08));border:1px solid rgba(5,150,105,.25)}}
+    main{{max-width:1380px!important}}
+    .mod-hero{{margin-bottom:22px;padding:clamp(22px,3vw,32px)!important}}
+    .hero-top{{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap}}
+    .hero-stats{{display:flex;gap:10px;flex-wrap:wrap}}
+    .h-stat{{padding:10px 16px;border-radius:14px;background:var(--bg);border:1px solid var(--border);min-width:118px}}
+    .h-stat strong{{display:block;font-family:var(--font-masthead);font-size:1.35rem;line-height:1.1;color:var(--ink)}}
+    .h-stat span{{font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:.05em;color:var(--ink-3)}}
+    .gran-strip{{margin-top:18px;padding:12px 16px;border-radius:14px;background:linear-gradient(120deg,rgba(5,150,105,.07),rgba(2,132,199,.06));border:1px solid rgba(5,150,105,.22);display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}}
+    .conc-layout{{display:grid;grid-template-columns:292px minmax(0,1fr);gap:24px;align-items:start}}
+    .filter-sidebar{{position:sticky;top:76px;background:var(--surface);border:1px solid var(--border);border-radius:18px;padding:18px 18px 20px;box-shadow:0 10px 28px -18px rgba(14,31,27,.12)}}
+    .fs-head{{display:flex;align-items:center;justify-content:space-between;gap:8px;padding-bottom:12px;margin-bottom:14px;border-bottom:1px solid var(--border)}}
+    .fs-head h2{{font-family:var(--font-sans);font-size:.94rem;font-weight:800;margin:0;letter-spacing:.01em;color:var(--ink)}}
+    .fs-clear{{border:0;background:transparent;color:var(--accent);font:700 .76rem var(--font-sans);cursor:pointer;padding:4px 8px;border-radius:8px;display:none}}
+    .fs-clear.show{{display:inline-flex}}
+    .fs-clear:hover{{background:rgba(5,150,105,.1)}}
+    .fs-group{{padding:12px 0;border-bottom:1px solid var(--border)}}
+    .fs-group:first-of-type{{padding-top:0}}
+    .fs-group:last-of-type{{border-bottom:0;padding-bottom:0}}
+    .fs-title{{display:block;font-size:.71rem;font-weight:800;text-transform:uppercase;letter-spacing:.07em;color:var(--ink-3);margin-bottom:9px}}
+    .fs-input,.fs-select{{width:100%;padding:9px 12px;border-radius:10px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:600 .83rem var(--font-sans);outline:none;transition:border-color .18s ease}}
+    .fs-input:focus,.fs-select:focus{{border-color:var(--accent)}}
+    .fs-list{{display:flex;flex-direction:column;gap:5px}}
+    .fs-check{{display:flex;align-items:center;gap:9px;padding:6px 9px;border-radius:9px;border:1px solid transparent;font:500 .83rem var(--font-sans);color:var(--ink-2);cursor:pointer;user-select:none;transition:all .15s ease}}
+    .fs-check:hover{{background:var(--bg);color:var(--ink)}}
+    .fs-check input{{width:16px;height:16px;margin:0;accent-color:var(--accent);flex-shrink:0;cursor:pointer}}
+    .fs-check:has(input:checked){{background:rgba(5,150,105,.10);border-color:rgba(5,150,105,.32);color:var(--ink);font-weight:700}}
+    .fs-check span{{flex:1;line-height:1.25}}
+    .fs-mobile-toggle{{display:none;width:100%;margin-bottom:14px;padding:12px 16px;border-radius:14px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:700 .88rem var(--font-sans);align-items:center;justify-content:space-between;cursor:pointer}}
+    .conc-main{{min-width:0}}
+    .conc-toolbar{{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:12px 16px;border-radius:14px;background:var(--surface);border:1px solid var(--border);margin-bottom:14px}}
+    .conc-count{{font-size:.88rem;font-weight:700;color:var(--ink)}}
+    .conc-sort{{display:flex;align-items:center;gap:8px;font-size:.8rem;color:var(--ink-3);font-weight:600}}
+    .conc-sort select{{padding:6px 10px;border-radius:9px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:600 .8rem var(--font-sans);outline:none}}
+    .active-chips{{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:14px}}
+    .active-chips:empty{{display:none}}
+    .a-chip{{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:rgba(5,150,105,.12);border:1px solid rgba(5,150,105,.28);color:var(--ink);font:600 .76rem var(--font-sans)}}
+    .a-chip button{{border:0;background:none;color:var(--ink-2);font-weight:800;cursor:pointer;line-height:1;padding:0 2px}}
+    .conc-grid{{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}}
+    .c-card{{display:flex;flex-direction:column;gap:11px;padding:18px 20px;border-radius:16px;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);box-shadow:0 6px 20px -14px rgba(14,31,27,.10);transition:transform .2s ease,border-color .2s ease,box-shadow .2s ease}}
+    .c-card:hover{{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 14px 28px -18px rgba(5,150,105,.25)}}
+    .c-top{{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}}
+    .c-status{{display:inline-flex;align-items:center;gap:6px;font-size:.71rem;font-weight:800;padding:4px 10px;border-radius:999px;text-transform:uppercase;letter-spacing:.04em}}
+    .c-status.pub{{background:rgba(5,150,105,.13);color:#047857}}
+    .c-status.aut{{background:rgba(217,119,6,.13);color:#b45309}}
+    .c-status.prev{{background:rgba(100,116,139,.13);color:#475569}}
+    .c-sal{{font-size:.82rem;font-weight:800;color:#047857;background:rgba(16,185,129,.10);border:1px solid rgba(16,185,129,.22);padding:4px 10px;border-radius:9px}}
+    .c-title{{font-family:var(--font-serif);font-size:1.15rem;font-weight:600;line-height:1.28;color:var(--ink)}}
+    .c-sub{{font-size:.85rem;color:var(--ink-2);line-height:1.5;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}}
+    .c-meta{{display:flex;flex-wrap:wrap;gap:6px 12px;padding:9px 11px;border-radius:10px;background:var(--bg);font-size:.76rem;color:var(--ink-2);font-weight:600}}
+    .c-meta span{{display:inline-flex;align-items:center;gap:4px}}
+    .c-foot{{margin-top:auto;padding-top:10px;border-top:1px solid var(--border);display:flex;justify-content:space-between;align-items:center;font-size:.76rem;color:var(--ink-3)}}
+    .c-foot .c-cta{{color:var(--accent);font-weight:700}}
+    .load-more-wrap{{text-align:center;margin-top:20px}}
+    .nl-box{{margin-top:36px;padding:26px;border-radius:20px;background:linear-gradient(125deg,rgba(5,150,105,.09),rgba(2,132,199,.08));border:1px solid rgba(5,150,105,.25)}}
     .nl-row{{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}}
-    .nl-row input{{flex:1 1 240px;padding:12px 16px;border-radius:999px;border:1px solid var(--border);background:#fff;font:500 .92rem var(--font-sans)}}
+    .nl-row input{{flex:1 1 240px;padding:12px 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:500 .92rem var(--font-sans)}}
+    @media(max-width:980px){{
+      .conc-layout{{grid-template-columns:1fr}}
+      .fs-mobile-toggle{{display:flex}}
+      .filter-sidebar{{position:static;display:none;margin-bottom:14px}}
+      .filter-sidebar.open{{display:block}}
+    }}
+    @media(max-width:720px){{
+      .conc-grid{{grid-template-columns:1fr}}
+    }}
   </style>"""
 
     gran_url = cfg["granAffiliateUrl"]
     body = f"""
   <section class="card mod-hero">
-    <div class="kicker">● Balcão de Concursos Atualizado a Cada Hora</div>
-    <h1>Concursos Abertos, Autorizados e Próximos Concursos</h1>
-    <p class="lead">Filtre oportunidades em todo o Brasil por <strong>faixa salarial</strong> (até R$ 10 mil até acima de R$ 30 mil), <strong>estado ou nacional</strong>, <strong>situação do edital</strong> e <strong>banca definida</strong>.</p>
-    <div style="margin-top:16px;padding:14px 18px;border-radius:14px;background:linear-gradient(125deg,rgba(220,38,38,.08),rgba(5,150,105,.08));border:1px solid rgba(220,38,38,.22);display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap">
-      <div style="font-size:.9rem;color:var(--ink)"><strong>🎓 Preparação completa para estes editais (PDF + Videoaulas):</strong> confira os cursos atualizados na loja parceira <strong>Gran Cursos Online</strong>.</div>
-      <a class="btn" href="{esc(gran_url)}" target="_blank" rel="noopener sponsored">Ver Cursos no Gran ↗</a>
+    <div class="hero-top">
+      <div style="max-width:680px">
+        <div class="kicker">● Balcão de Concursos Atualizado a Cada Hora</div>
+        <h1>Concursos Abertos, Autorizados e Previstos</h1>
+        <p class="lead" style="margin-bottom:0">Use os filtros organizados ao lado para combinar <strong>salário</strong>, <strong>situação</strong>, <strong>carreira</strong>, <strong>escolaridade</strong>, <strong>estado</strong> e <strong>banca</strong>.</p>
+      </div>
+      <div class="hero-stats" aria-label="Resumo da base de concursos">
+        <div class="h-stat"><strong id="statTotal">—</strong><span>No radar</span></div>
+        <div class="h-stat"><strong id="statPub">—</strong><span>Editais abertos</span></div>
+        <div class="h-stat"><strong id="statHigh">—</strong><span>Salário +20k</span></div>
+      </div>
+    </div>
+    <div class="gran-strip">
+      <div style="font-size:.88rem;color:var(--ink)"><strong>🎓 Preparação completa (PDF + Videoaulas):</strong> cursos atualizados para os editais abaixo na loja parceira <strong>Gran Cursos Online</strong>.</div>
+      <a class="btn" style="padding:9px 18px;font-size:.84rem" href="{esc(gran_url)}" target="_blank" rel="noopener sponsored">Ver Cursos no Gran ↗</a>
     </div>
   </section>
 
-  <section class="conc-filters" aria-label="Filtros de concursos públicos">
-    <select id="cState" aria-label="Abrangência ou Estado"><option value="ALL">Nacional + Todos os estados</option></select>
-    <select id="cSalary" aria-label="Faixa salarial">
-      <option value="ALL">Todas as faixas salariais</option>
-      <option value="ate_10k">Até R$ 10 mil</option>
-      <option value="10k_15k">De R$ 10 mil a R$ 15 mil</option>
-      <option value="15k_20k">De R$ 15 mil a R$ 20 mil</option>
-      <option value="acima_20k">Acima de R$ 20 mil</option>
-      <option value="acima_30k">Acima de R$ 30 mil</option>
-    </select>
-    <select id="cStatus" aria-label="Situação do edital">
-      <option value="ALL">Todas as situações</option>
-      <option value="Edital Publicado">Edital Publicado (Abertos)</option>
-      <option value="Autorizado">Concurso Autorizado</option>
-      <option value="Previsto">Próximos / Previstos</option>
-    </select>
-    <select id="cBanca" aria-label="Filtrar por banca"><option value="ALL">Todas as bancas</option></select>
-    <label class="banca-toggle"><input type="checkbox" id="cOnlyBanca" /> Só com banca definida</label>
-    <input id="cSearch" type="search" placeholder="Buscar órgão, cargo, Receita, PF, TJ..." aria-label="Buscar concurso" />
-  </section>
+  <button type="button" class="fs-mobile-toggle" id="fsMobileToggle" aria-expanded="false">
+    <span>🎛️ Filtrar concursos (salário, carreira, banca, estado)</span>
+    <span id="fsMobileBadge" style="color:var(--accent)">Abrir ▾</span>
+  </button>
 
-  <section class="check-panel" aria-label="Filtros por carreira e formação">
-    <div class="check-group">
-      <span class="check-label">Carreiras:</span>
-      <label class="chk-chip"><input type="checkbox" name="career" value="Carreiras Jurídicas" /> Carreiras Jurídicas</label>
-      <label class="chk-chip"><input type="checkbox" name="career" value="Carreira Fiscal & Controle" /> Carreira Fiscal &amp; Controle</label>
-      <label class="chk-chip"><input type="checkbox" name="career" value="Carreira Policial" /> Carreira Policial</label>
-      <label class="chk-chip"><input type="checkbox" name="career" value="Diplomacia, Comércio Ext. & Pesquisa" /> Diplomacia, Comércio Ext. &amp; Pesquisa</label>
-      <label class="chk-chip"><input type="checkbox" name="career" value="Administrativa & Tribunais" /> Administrativa &amp; Tribunais</label>
-      <label class="chk-chip"><input type="checkbox" name="career" value="Saúde & Educação" /> Saúde &amp; Educação</label>
-      <label class="chk-chip"><input type="checkbox" name="career" value="Tecnologia & Engenharia" /> Tecnologia &amp; Engenharia</label>
-    </div>
-    <div class="check-group">
-      <span class="check-label">Formação:</span>
-      <label class="chk-chip"><input type="checkbox" name="edu" value="Nível Médio" /> Nível Médio</label>
-      <label class="chk-chip"><input type="checkbox" name="edu" value="Nível Superior" /> Nível Superior</label>
-      <label class="chk-chip"><input type="checkbox" name="edu" value="Todas as Formações" /> Todas as Formações</label>
-    </div>
-  </section>
+  <div class="conc-layout">
+    <aside class="filter-sidebar" id="filterSidebar" aria-label="Painel estruturado de filtros de concursos">
+      <div class="fs-head">
+        <h2>🎛️ Filtros</h2>
+        <button type="button" class="fs-clear" id="fsClearBtn">Limpar tudo</button>
+      </div>
 
-  <div id="concCount" style="font-size:.86rem;color:var(--ink-3);margin-bottom:16px;font-weight:600"></div>
-  <section class="conc-grid" id="concGrid"></section>
+      <div class="fs-group">
+        <label class="fs-title" for="cSearch">Buscar órgão ou cargo</label>
+        <input id="cSearch" class="fs-input" type="search" placeholder="Ex.: Receita, PF, TJ, ANPD..." aria-label="Buscar concurso" />
+      </div>
+
+      <div class="fs-group">
+        <label class="fs-title" for="cState">Estado ou Nacional</label>
+        <select id="cState" class="fs-select" aria-label="Abrangência ou Estado"><option value="ALL">Nacional + Todos os estados</option></select>
+      </div>
+
+      <div class="fs-group">
+        <span class="fs-title">Situação do edital</span>
+        <div class="fs-list">
+          <label class="fs-check"><input type="checkbox" name="status" value="Edital Publicado" /><span>Edital Publicado (Abertos)</span></label>
+          <label class="fs-check"><input type="checkbox" name="status" value="Autorizado" /><span>Concurso Autorizado</span></label>
+          <label class="fs-check"><input type="checkbox" name="status" value="Previsto" /><span>Próximos / Previstos</span></label>
+        </div>
+      </div>
+
+      <div class="fs-group">
+        <span class="fs-title">Faixa salarial</span>
+        <div class="fs-list">
+          <label class="fs-check"><input type="checkbox" name="salary" value="ate_10k" /><span>Até R$ 10 mil</span></label>
+          <label class="fs-check"><input type="checkbox" name="salary" value="10k_15k" /><span>R$ 10 mil a R$ 15 mil</span></label>
+          <label class="fs-check"><input type="checkbox" name="salary" value="15k_20k" /><span>R$ 15 mil a R$ 20 mil</span></label>
+          <label class="fs-check"><input type="checkbox" name="salary" value="acima_20k" /><span>Acima de R$ 20 mil</span></label>
+          <label class="fs-check"><input type="checkbox" name="salary" value="acima_30k" /><span>Acima de R$ 30 mil</span></label>
+        </div>
+      </div>
+
+      <div class="fs-group">
+        <span class="fs-title">Carreiras</span>
+        <div class="fs-list">
+          <label class="fs-check"><input type="checkbox" name="career" value="Carreiras Jurídicas" /><span>Carreiras Jurídicas</span></label>
+          <label class="fs-check"><input type="checkbox" name="career" value="Carreira Fiscal & Controle" /><span>Fiscal &amp; Controle</span></label>
+          <label class="fs-check"><input type="checkbox" name="career" value="Carreira Policial" /><span>Carreira Policial</span></label>
+          <label class="fs-check"><input type="checkbox" name="career" value="Diplomacia, Comércio Ext. & Pesquisa" /><span>Diplomacia, Com. Ext. &amp; Pesquisa</span></label>
+          <label class="fs-check"><input type="checkbox" name="career" value="Administrativa & Tribunais" /><span>Administrativa &amp; Tribunais</span></label>
+          <label class="fs-check"><input type="checkbox" name="career" value="Saúde & Educação" /><span>Saúde &amp; Educação</span></label>
+          <label class="fs-check"><input type="checkbox" name="career" value="Tecnologia & Engenharia" /><span>Tecnologia &amp; Engenharia</span></label>
+        </div>
+      </div>
+
+      <div class="fs-group">
+        <span class="fs-title">Escolaridade</span>
+        <div class="fs-list">
+          <label class="fs-check"><input type="checkbox" name="edu" value="Nível Médio" /><span>Nível Médio</span></label>
+          <label class="fs-check"><input type="checkbox" name="edu" value="Nível Superior" /><span>Nível Superior</span></label>
+          <label class="fs-check"><input type="checkbox" name="edu" value="Todas as Formações" /><span>Todas as Formações</span></label>
+        </div>
+      </div>
+
+      <div class="fs-group">
+        <label class="fs-title" for="cBanca">Banca organizadora</label>
+        <select id="cBanca" class="fs-select" aria-label="Filtrar por banca" style="margin-bottom:8px"><option value="ALL">Todas as bancas</option></select>
+        <label class="fs-check"><input type="checkbox" id="cOnlyBanca" /><span>Só com banca definida</span></label>
+      </div>
+    </aside>
+
+    <div class="conc-main">
+      <div class="conc-toolbar">
+        <div class="conc-count" id="concCount">Carregando concursos...</div>
+        <div class="conc-sort">
+          <label for="cSort">Ordenar:</label>
+          <select id="cSort" aria-label="Ordenar concursos">
+            <option value="recent">Mais recentes</option>
+            <option value="salary">Maior salário</option>
+          </select>
+        </div>
+      </div>
+      <div class="active-chips" id="activeChips"></div>
+      <section class="conc-grid" id="concGrid"></section>
+      <div class="load-more-wrap" id="loadMoreWrap" style="display:none">
+        <button type="button" class="btn" id="loadMoreBtn" style="background:var(--surface);color:var(--ink);border:1px solid var(--border)">Carregar mais concursos</button>
+      </div>
+    </div>
+  </div>
 
   <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
 
   <section class="nl-box" aria-label="Newsletter personalizada de concursos">
     <h2 style="margin-top:0">Receba alertas de concursos com o SEU filtro</h2>
-    <p style="margin-bottom:6px">Selecione os filtros que você quer acima (estado, salário, edital ou banca) e cadastre seu e-mail para receber os novos editais assim que saírem.</p>
+    <p style="margin-bottom:6px">Marque os filtros que você quer no painel acima (estado, salário, carreira, edital ou banca) e cadastre seu e-mail para ser avisado assim que saírem novos editais.</p>
     <div id="concFilterPreview" style="font-size:.82rem;font-weight:700;color:var(--accent)"></div>
     <form class="nl-row" id="concNlForm">
       <input type="email" name="email" required placeholder="seuemail@exemplo.com" aria-label="Seu e-mail" />
@@ -677,7 +769,7 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
 
   <section class="card" style="margin-top:26px">
     <h2 style="margin-top:0">📚 Essenciais mais vendidos para concurseiros</h2>
-    <p style="font-size:.9rem;margin-bottom:14px">Equipamentos e livros mais procurados por quem estuda para concursos públicos (links oficiais Amazon e Mercado Livre):</p>
+    <p style="font-size:.9rem;margin-bottom:14px">Equipamentos e livros mais procurados por quem estuda para concursos públicos (links oficiais Gran Cursos, Amazon e Mercado Livre):</p>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px">
       <a class="c-card" style="border-color:rgba(220,38,38,.35)" href="{esc(gran_url)}" target="_blank" rel="noopener sponsored"><strong>🎓 Gran Cursos Online (PDF + Videoaulas)</strong><span class="c-sub">Cursos completos e Assinatura Ilimitada para os principais editais do Brasil</span><span style="font-size:.76rem;color:#dc2626;font-weight:800">Acessar loja parceira Gran ↗</span></a>
       <a class="c-card" href="https://www.amazon.com.br/s?k=kindle+leitor+digital&tag=jornaldeboas-20" target="_blank" rel="noopener sponsored"><strong>📖 Kindle &amp; Leitura</strong><span class="c-sub">Leia PDFs, leis secas e apostilas sem cansar a vista</span><span style="font-size:.76rem;color:var(--accent);font-weight:700">Ver ofertas na Amazon ↗</span></a>
@@ -709,9 +801,9 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
 
   <section class="card" style="margin-top:28px">
     <h2 style="margin-top:0">Perguntas frequentes sobre o Balcão de Concursos</h2>
-    <p><strong>Quais concursos abertos têm salário acima de R$ 10 mil, R$ 20 mil ou R$ 30 mil?</strong><br />Use o filtro de <em>Faixa Salarial</em> no topo desta página para listar na hora todos os concursos abertos, autorizados ou previstos com remuneração até R$ 10 mil, de R$ 10 mil a R$ 15 mil, de R$ 15 mil a R$ 20 mil, acima de R$ 20 mil e acima de R$ 30 mil.</p>
-    <p><strong>Como ver só concursos autorizados ou com banca definida?</strong><br />Selecione <em>Concurso Autorizado</em> ou <em>Edital Publicado</em> em Situação do Edital e marque a opção <em>Só com banca definida</em> (ou escolha diretamente Cebraspe, FGV, FCC, Vunesp e outras bancas).</p>
-    <p><strong>Posso filtrar por carreiras jurídicas, fiscal, policial, diplomacia e escolaridade?</strong><br />Sim! Basta marcar ou desmarcar os filtros de <em>Carreiras</em> (Jurídicas, Fiscal &amp; Controle, Policial, Diplomacia, Comércio Exterior &amp; Pesquisa, Administrativa &amp; Tribunais, Saúde &amp; Educação, Tecnologia) e <em>Formação</em> (Nível Médio, Nível Superior ou Todas as Formações).</p>
+    <p><strong>Quais concursos abertos têm salário acima de R$ 10 mil, R$ 20 mil ou R$ 30 mil?</strong><br />Use as caixas de <em>Faixa Salarial</em> no painel de filtros ao lado para combinar uma ou mais faixas e listar na hora todos os concursos com remuneração até R$ 10 mil, de R$ 10 mil a R$ 15 mil, de R$ 15 mil a R$ 20 mil, acima de R$ 20 mil e acima de R$ 30 mil.</p>
+    <p><strong>Como ver só concursos autorizados ou com banca definida?</strong><br />Marque <em>Concurso Autorizado</em> ou <em>Edital Publicado</em> em Situação do Edital e marque a opção <em>Só com banca definida</em> (ou escolha diretamente Cebraspe, FGV, FCC, Vunesp e outras bancas).</p>
+    <p><strong>Posso filtrar por carreiras jurídicas, fiscal, policial, diplomacia e escolaridade?</strong><br />Sim! Basta marcar ou desmarcar as caixas de <em>Carreiras</em> e <em>Escolaridade</em> no painel lateral e ordenar pelos mais recentes ou maiores salários.</p>
     <p><strong>De onde vêm os editais e notícias de concursos do Jornal De Boas?</strong><br />Nossa busca automática reúne e organiza em um só lugar, a cada hora, atualizações públicas de grandes referências para concurseiros — como <em>Gran Cursos</em>, <em>Estratégia Concursos</em> e <em>Concursos no Brasil</em> — além de editais das principais bancas do país (<em>Cebraspe, FGV, FCC, Vunesp, Cesgranrio, IBFC</em> e outras), sempre com link direto para a fonte original.</p>
   </section>
 
@@ -719,23 +811,51 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
   <script>
     (function(){{
       var items = [];
+      var visibleLimit = 18;
       var stSel = document.getElementById("cState");
-      var salSel = document.getElementById("cSalary");
-      var statusSel = document.getElementById("cStatus");
       var bancaSel = document.getElementById("cBanca");
       var onlyBanca = document.getElementById("cOnlyBanca");
       var qInp = document.getElementById("cSearch");
+      var sortSel = document.getElementById("cSort");
       var grid = document.getElementById("concGrid");
       var countEl = document.getElementById("concCount");
+      var chipsEl = document.getElementById("activeChips");
+      var clearBtn = document.getElementById("fsClearBtn");
       var preview = document.getElementById("concFilterPreview");
+      var loadMoreWrap = document.getElementById("loadMoreWrap");
+      var loadMoreBtn = document.getElementById("loadMoreBtn");
+      var sidebar = document.getElementById("filterSidebar");
+      var mobileToggle = document.getElementById("fsMobileToggle");
+      var mobileBadge = document.getElementById("fsMobileBadge");
+
+      var SAL_LABELS = {{
+        ate_10k: "Até R$ 10 mil",
+        "10k_15k": "R$ 10k – 15k",
+        "15k_20k": "R$ 15k – 20k",
+        acima_20k: "Acima de R$ 20 mil",
+        acima_30k: "Acima de R$ 30 mil"
+      }};
+
+      if (mobileToggle && sidebar) {{
+        mobileToggle.addEventListener("click", function(){{
+          var isOpen = sidebar.classList.toggle("open");
+          mobileToggle.setAttribute("aria-expanded", String(isOpen));
+          mobileBadge.textContent = isOpen ? "Fechar ▴" : "Abrir ▾";
+        }});
+      }}
 
       function fmtBRL(v){{
         if (!v || v <= 0) return "";
         return "Até R$ " + Number(v).toLocaleString("pt-BR", {{ maximumFractionDigits: 0 }});
       }}
 
-      function matchesSalary(item, band){{
-        if (band === "ALL") return true;
+      function fmtDate(d){{
+        if (!d) return "";
+        var p = String(d).slice(0, 10).split("-");
+        return p.length === 3 ? (p[2] + "/" + p[1]) : d;
+      }}
+
+      function matchesSalaryBand(item, band){{
         var s = Number(item.salary_max || 0);
         if (band === "ate_10k") return s > 0 && s <= 10000;
         if (band === "10k_15k") return s > 10000 && s <= 15000;
@@ -745,13 +865,39 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
         return true;
       }}
 
+      function getChecked(name){{
+        return Array.from(document.querySelectorAll('input[name="' + name + '"]:checked')).map(function(el){{ return el.value; }});
+      }}
+
+      function clearAll(){{
+        stSel.value = "ALL";
+        bancaSel.value = "ALL";
+        onlyBanca.checked = false;
+        qInp.value = "";
+        document.querySelectorAll('#filterSidebar input[type="checkbox"]').forEach(function(cb){{ cb.checked = false; }});
+        visibleLimit = 18;
+        render();
+      }}
+      clearBtn.addEventListener("click", clearAll);
+
       function load(data){{
         items = (data && data.items) || [];
-        var states = Array.from(new Set(items.map(function(i){{ return i.state || "Nacional"; }}))).sort(function(a,b){{
+        var pubCount = items.filter(function(i){{ return i.status === "Edital Publicado"; }}).length;
+        var highCount = items.filter(function(i){{ return Number(i.salary_max || 0) > 20000; }}).length;
+        document.getElementById("statTotal").textContent = items.length;
+        document.getElementById("statPub").textContent = pubCount;
+        document.getElementById("statHigh").textContent = highCount;
+
+        var stateCounts = {{}};
+        items.forEach(function(i){{
+          var st = i.state || "Nacional";
+          stateCounts[st] = (stateCounts[st] || 0) + 1;
+        }});
+        var states = Object.keys(stateCounts).sort(function(a,b){{
           if (a === "Nacional") return -1; if (b === "Nacional") return 1; return a.localeCompare(b, "pt-BR");
         }});
         stSel.innerHTML = '<option value="ALL">Nacional + Todos os estados (' + items.length + ')</option>' +
-          states.map(function(s){{ return '<option value="' + s + '">' + s + '</option>'; }}).join("");
+          states.map(function(s){{ return '<option value="' + s + '">' + s + ' (' + stateCounts[s] + ')</option>'; }}).join("");
 
         var bancas = Array.from(new Set(items.map(function(i){{ return i.banca_nome; }}).filter(Boolean))).sort();
         bancaSel.innerHTML = '<option value="ALL">Todas as bancas</option>' +
@@ -759,16 +905,46 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
         render();
       }}
 
+      function renderChips(st, statuses, salaries, careers, edus, banca, ob, q){{
+        var chips = [];
+        if (st !== "ALL") chips.push({{ label: "📍 " + st, clear: function(){{ stSel.value = "ALL"; }} }});
+        statuses.forEach(function(v){{ chips.push({{ label: v, clear: function(){{ var el = document.querySelector('input[name="status"][value="' + v + '"]'); if(el) el.checked = false; }} }}); }});
+        salaries.forEach(function(v){{ chips.push({{ label: "💰 " + (SAL_LABELS[v] || v), clear: function(){{ var el = document.querySelector('input[name="salary"][value="' + v + '"]'); if(el) el.checked = false; }} }}); }});
+        careers.forEach(function(v){{ chips.push({{ label: v, clear: function(){{ var el = document.querySelector('input[name="career"][value="' + v + '"]'); if(el) el.checked = false; }} }}); }});
+        edus.forEach(function(v){{ chips.push({{ label: v, clear: function(){{ var el = document.querySelector('input[name="edu"][value="' + v + '"]'); if(el) el.checked = false; }} }}); }});
+        if (banca !== "ALL") chips.push({{ label: "Banca: " + banca, clear: function(){{ bancaSel.value = "ALL"; }} }});
+        if (ob) chips.push({{ label: "Só banca definida", clear: function(){{ onlyBanca.checked = false; }} }});
+        if (q) chips.push({{ label: 'Busca: "' + q + '"', clear: function(){{ qInp.value = ""; }} }});
+
+        clearBtn.classList.toggle("show", chips.length > 0);
+        chipsEl.innerHTML = "";
+        chips.forEach(function(ch){{
+          var span = document.createElement("span");
+          span.className = "a-chip";
+          span.textContent = ch.label + " ";
+          var btn = document.createElement("button");
+          btn.type = "button";
+          btn.setAttribute("aria-label", "Remover filtro " + ch.label);
+          btn.textContent = "×";
+          btn.onclick = function(){{ ch.clear(); visibleLimit = 18; render(); }};
+          span.appendChild(btn);
+          chipsEl.appendChild(span);
+        }});
+      }}
+
       function render(){{
-        var st = stSel.value, sal = salSel.value, status = statusSel.value, banca = bancaSel.value;
-        var ob = onlyBanca.checked, q = qInp.value.trim().toLowerCase();
-        var checkedCareers = Array.from(document.querySelectorAll('input[name="career"]:checked')).map(function(el){{ return el.value; }});
-        var checkedEdus = Array.from(document.querySelectorAll('input[name="edu"]:checked')).map(function(el){{ return el.value; }});
+        var st = stSel.value, banca = bancaSel.value, ob = onlyBanca.checked, q = qInp.value.trim().toLowerCase();
+        var checkedStatuses = getChecked("status");
+        var checkedSalaries = getChecked("salary");
+        var checkedCareers = getChecked("career");
+        var checkedEdus = getChecked("edu");
+
+        renderChips(st, checkedStatuses, checkedSalaries, checkedCareers, checkedEdus, banca, ob, qInp.value.trim());
 
         var list = items.filter(function(i){{
           if (st !== "ALL" && i.state !== st) return false;
-          if (!matchesSalary(i, sal)) return false;
-          if (status !== "ALL" && i.status !== status) return false;
+          if (checkedStatuses.length && checkedStatuses.indexOf(i.status) === -1) return false;
+          if (checkedSalaries.length && !checkedSalaries.some(function(b){{ return matchesSalaryBand(i, b); }})) return false;
           if (banca !== "ALL" && i.banca_nome !== banca) return false;
           if (ob && !i.banca_definida) return false;
           if (checkedCareers.length && checkedCareers.indexOf(i.career_area) === -1) return false;
@@ -780,36 +956,61 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
           return true;
         }});
 
+        if (sortSel.value === "salary") {{
+          list.sort(function(a, b){{ return (Number(b.salary_max||0) - Number(a.salary_max||0)) || String(b.published_at||"").localeCompare(String(a.published_at||"")); }});
+        }} else {{
+          list.sort(function(a, b){{ return String(b.published_at||"").localeCompare(String(a.published_at||"")) || (Number(b.salary_max||0) - Number(a.salary_max||0)); }});
+        }}
+
         countEl.textContent = list.length + (list.length === 1 ? " concurso encontrado" : " concursos encontrados");
-        var salLabel = salSel.options[salSel.selectedIndex].text;
-        preview.textContent = "Seu alerta: " + (st === "ALL" ? "Brasil todo" : st) + " · " + salLabel + " · " + (status === "ALL" ? "Qualquer edital" : status) +
+        var salDesc = checkedSalaries.length ? checkedSalaries.map(function(k){{ return SAL_LABELS[k] || k; }}).join(", ") : "Todas as faixas";
+        preview.textContent = "Seu alerta: " + (st === "ALL" ? "Brasil todo" : st) + " · " + salDesc + " · " +
+          (checkedStatuses.length ? checkedStatuses.join(", ") : "Qualquer situação") +
           (checkedCareers.length ? " · " + checkedCareers.join(", ") : "") +
           (checkedEdus.length ? " · " + checkedEdus.join(", ") : "") +
           (ob ? " · Só banca definida" : "");
 
         if (!list.length) {{
-          grid.innerHTML = '<div class="card" style="grid-column:1/-1;text-align:center">Nenhum concurso encontrado com essa combinação de filtros agora. Experimente desmarcar algum filtro ou ampliar a faixa salarial.</div>';
+          grid.innerHTML = '<div class="card" style="grid-column:1/-1;text-align:center;padding:34px 20px"><p style="margin-bottom:14px">Nenhum concurso encontrado com essa combinação de filtros agora.</p><button type="button" class="btn" id="emptyResetBtn">Limpar filtros e ver todos</button></div>';
+          var rb = document.getElementById("emptyResetBtn");
+          if (rb) rb.onclick = clearAll;
+          loadMoreWrap.style.display = "none";
           return;
         }}
 
-        grid.innerHTML = list.map(function(i){{
+        var shown = list.slice(0, visibleLimit);
+        grid.innerHTML = shown.map(function(i){{
           var stCls = i.status === "Edital Publicado" ? "pub" : (i.status === "Autorizado" ? "aut" : "prev");
-          var salHtml = i.salary_max > 0 ? '<span class="c-sal">💰 ' + fmtBRL(i.salary_max) + '</span>' : '';
-          var bancaHtml = i.banca_definida ? '<span class="c-pill banca">Banca: ' + (i.banca_nome || "Definida") + '</span>' : '';
-          var carHtml = i.career_area ? '<span class="c-pill prev">' + i.career_area + '</span>' : '';
-          var eduHtml = i.education_level ? '<span class="c-pill prev">' + String(i.education_level).replace(/,/g, " / ") + '</span>' : '';
+          var salHtml = i.salary_max > 0 ? '<span class="c-sal">' + fmtBRL(i.salary_max) + '</span>' : '';
+          var metaParts = ['<span>📍 ' + (i.state || "Nacional") + '</span>'];
+          if (i.banca_definida) metaParts.push('<span>📝 ' + (i.banca_nome || "Banca definida") + '</span>');
+          if (i.career_area) metaParts.push('<span>🏛️ ' + i.career_area + '</span>');
+          if (i.education_level) {{
+            var edShort = String(i.education_level).replace("Todas as Formações", "Várias formações").split(",").slice(0, 2).join(" / ");
+            metaParts.push('<span>🎓 ' + edShort + '</span>');
+          }}
+          var dateStr = fmtDate(i.published_at);
           return '<a class="c-card" href="' + i.source_url + '" target="_blank" rel="noopener noreferrer">' +
-            '<div class="c-badges"><span class="c-pill ' + stCls + '">' + i.status + '</span><span class="c-pill uf">' + i.state + '</span>' + bancaHtml + carHtml + eduHtml + '</div>' +
-            salHtml +
+            '<div class="c-top"><span class="c-status ' + stCls + '">● ' + i.status + '</span>' + salHtml + '</div>' +
             '<div class="c-title">' + i.title + '</div>' +
             '<div class="c-sub">' + i.subtitle + '</div>' +
-            '<div class="c-foot"><strong>' + i.source_name + '</strong><span>Ver edital / detalhes ↗</span></div></a>';
+            '<div class="c-meta">' + metaParts.join("") + '</div>' +
+            '<div class="c-foot"><span><strong>' + i.source_name + '</strong>' + (dateStr ? ' · ' + dateStr : '') + '</span><span class="c-cta">Ver edital ↗</span></div></a>';
         }}).join("");
+
+        if (list.length > visibleLimit) {{
+          loadMoreWrap.style.display = "block";
+          loadMoreBtn.textContent = "Carregar mais concursos (" + (list.length - visibleLimit) + " restantes)";
+        }} else {{
+          loadMoreWrap.style.display = "none";
+        }}
       }}
 
-      stSel.onchange = render; salSel.onchange = render; statusSel.onchange = render;
-      bancaSel.onchange = render; onlyBanca.onchange = render; qInp.oninput = render;
-      document.querySelectorAll('input[name="career"], input[name="edu"]').forEach(function(el){{ el.onchange = render; }});
+      loadMoreBtn.addEventListener("click", function(){{ visibleLimit += 18; render(); }});
+      function onFilterChange(){{ visibleLimit = 18; render(); }}
+      stSel.onchange = onFilterChange; bancaSel.onchange = onFilterChange; onlyBanca.onchange = onFilterChange;
+      sortSel.onchange = render; qInp.oninput = onFilterChange;
+      document.querySelectorAll('#filterSidebar input[type="checkbox"]').forEach(function(el){{ el.onchange = onFilterChange; }});
 
       fetch("./data/concursos.json", {{ cache: "no-store" }}).then(function(r){{ return r.ok ? r.json() : null; }}).then(function(d){{
         if (d && d.items && d.items.length) load(d);
@@ -826,12 +1027,12 @@ def build_concursos_page(cfg: dict, conc_data: dict) -> str:
         fd.append("_subject", "Alerta Personalizado de Concursos — Jornal De Boas");
         fd.append("modulo", "Concursos Públicos");
         fd.append("filtro_estado", stSel.value);
-        fd.append("filtro_salario", salSel.options[salSel.selectedIndex].text);
-        fd.append("filtro_status", statusSel.value);
+        fd.append("filtro_salario", getChecked("salary").map(function(k){{ return SAL_LABELS[k] || k; }}).join(", ") || "Todas as faixas");
+        fd.append("filtro_status", getChecked("status").join(", ") || "Todas");
         fd.append("filtro_banca", bancaSel.value);
         fd.append("so_banca_definida", onlyBanca.checked ? "Sim" : "Não");
-        fd.append("filtro_carreiras", Array.from(document.querySelectorAll('input[name="career"]:checked')).map(function(el){{ return el.value; }}).join(", ") || "Todas");
-        fd.append("filtro_formacao", Array.from(document.querySelectorAll('input[name="edu"]:checked')).map(function(el){{ return el.value; }}).join(", ") || "Todas");
+        fd.append("filtro_carreiras", getChecked("career").join(", ") || "Todas");
+        fd.append("filtro_formacao", getChecked("edu").join(", ") || "Todas");
         fetch("https://formsubmit.co/ajax/{email}", {{ method: "POST", headers: {{ "Accept": "application/json" }}, body: fd }})
           .then(function(r){{ if(!r.ok) throw new Error(); stEl.className="form-status ok"; stEl.textContent="✓ Alerta ativado! Salvamos seus filtros personalizados de concursos."; e.target.reset(); }})
           .catch(function(){{ stEl.className="form-status err"; stEl.textContent="Não foi possível ativar agora. Tente novamente em instantes."; }})
