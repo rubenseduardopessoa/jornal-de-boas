@@ -80,6 +80,7 @@ HARD_BLOCK_TERMS = {
     "brasil dos extremos", "chuva recorde", "emissões ligadas", "produtoras de fósseis",
     "nav. ed.", "áudio:", "audio:", "virou ateu", "alunos 'colem'", "colem na era",
     "desabamento", "deslizamento", "alagamento", "hackers", "ransomware", "cyberattack",
+    "foragido", "crime organizado", "narcotráfico", "preso em", "prisão de",
     # PT — fofoca, celebridades, novela, shows políticos/partidários, loterias
     "ator ", "atriz ", "atores", "atrizes", "novela", "novelas", "famoso ", "famosos",
     "celebridade", "celebridades", "bbb", "big brother", "reality show", "se declara ao marido",

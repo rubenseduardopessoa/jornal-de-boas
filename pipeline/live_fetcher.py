@@ -61,6 +61,50 @@ LIVE_FEEDS: list[dict[str, Any]] = [
         "open_license": True,
     },
     {
+        "name": "ApexBrasil & Comércio Exterior",
+        "url": "https://news.google.com/rss/search?q=(ApexBrasil+OR+%22balan%C3%A7a+comercial%22+OR+%22acordo+Mercosul%22+OR+%22exporta%C3%A7%C3%B5es+brasileiras%22)+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+        "default_region": "Brasil",
+        "default_country": "Nacional",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": False,
+        "allow_text_only": True,
+        "google_news_rss": True,
+    },
+    {
+        "name": "Itamaraty & Diplomacia",
+        "url": "https://news.google.com/rss/search?q=(Itamaraty+OR+%22acordo+de+paz%22+OR+%22coopera%C3%A7%C3%A3o+internacional%22+OR+%22rela%C3%A7%C3%B5es+exteriores%22)+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+        "default_region": "Mundo",
+        "default_country": "Global",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": False,
+        "allow_text_only": True,
+        "google_news_rss": True,
+    },
+    {
+        "name": "Energia Limpa Brasil",
+        "url": "https://news.google.com/rss/search?q=(%22energia+limpa%22+OR+%22energia+solar%22+OR+%22hidrog%C3%AAnio+verde%22+OR+%22energia+e%C3%B3lica%22)+Brasil+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+        "default_region": "Brasil",
+        "default_country": "Nacional",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": False,
+        "allow_text_only": True,
+        "google_news_rss": True,
+    },
+    {
+        "name": "Ciência & Pesquisa Brasil",
+        "url": "https://news.google.com/rss/search?q=(Embrapa+OR+Fiocruz+OR+Butantan+OR+Fapesp)+(descoberta+OR+inova%C3%A7%C3%A3o+OR+vacina+OR+recorde)+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+        "default_region": "Brasil",
+        "default_country": "Nacional",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": False,
+        "allow_text_only": True,
+        "google_news_rss": True,
+    },
+    {
         "name": "Agência Brasil Internacional",
         "url": "https://agenciabrasil.ebc.com.br/rss/internacional/feed.xml",
         "default_region": "Mundo",
@@ -350,18 +394,20 @@ COUNTRY_RULES: list[tuple[str, str, set[str]]] = [
 ]
 
 CATEGORY_KEYWORDS: list[tuple[str, set[str]]] = [
-    ("Paz & Diplomacia", {
+    ("Diplomacia & Comércio Exterior", {
         "paz", "peace", "cessar-fogo", "ceasefire", "tratado", "treaty", "diplomacia",
         "diplomacy", "diplomático", "diplomática", "relações exteriores", "itamaraty",
         "onu", "nações unidas", "united nations", "acordo internacional", "acordo comercial",
         "mercosul", "união europeia", "cúpula", "embaixada", "chanceler", "bilateral",
         "multilateral", "cooperação internacional", "humanitário", "humanitarian", "unesco", "oms",
+        "apexbrasil", "apex", "comércio exterior", "balança comercial", "superávit",
+        "exportações", "exportação", "mdic", "omc", "brics", "g20",
     }),
     ("Política & Cidadania", {
         "projeto de lei", "lei aprovada", "medida provisória", "política pública", "public policy",
         "direitos", "rights", "educação", "education", "cidadania", "congresso", "senado",
         "câmara dos deputados", "parlamento", "prefeitura", "isenção", "salário mínimo",
-        "pix", "balança comercial", "superávit", "exportações", "empregos", "turismo",
+        "pix", "empregos", "turismo",
     }),
     ("Curas & Medicina", {
         "cura", "cure", "vacina", "vacinas", "vaccine", "câncer", "cancer", "saúde", "health",
@@ -712,6 +758,21 @@ def fetch_live_articles(
             if not title or len(title) < 20:
                 continue
 
+            item_source_name = feed["name"]
+            if feed.get("google_news_rss"):
+                src_el = item.find("source")
+                if src_el is not None and src_el.text:
+                    item_source_name = src_el.text.strip()
+                if " - " in title:
+                    t_main, t_tail = title.rsplit(" - ", 1)
+                    if len(t_main) >= 20 and len(t_tail) <= 45:
+                        title = t_main.strip()
+                        if item_source_name == feed["name"]:
+                            item_source_name = t_tail.strip()
+                # Nunca puxar do concorrente Só Notícia Boa
+                if "notícia boa" in item_source_name.lower() or "noticia boa" in item_source_name.lower():
+                    continue
+
             link_el = item.find("link")
             if link_el is None:
                 link_el = item.find("{http://www.w3.org/2005/Atom}link")
@@ -747,6 +808,11 @@ def fetch_live_articles(
                     ]
                     paras = [p for p in paras if len(p) > 45]
                     summary = "\n".join(paras[:6])[:2400] if paras else _clean_sentence_trim(clean_desc, 1600)
+            elif feed.get("google_news_rss"):
+                # Google News RSS: usa texto limpo do próprio item (evita redirect JS lento)
+                summary = _clean_sentence_trim(clean_desc, 420)
+                if summary.lower().startswith(title.lower()[:35]):
+                    summary = f"{title}. Notícia publicada originalmente por {item_source_name}."
             else:
                 # Portais privados (G1, BBC, CicloVivo, Phys.org): 3 parágrafos factuais completos (~900 chars)
                 # que entregam a informação de verdade sem copiar a reportagem inteira (citação jornalística segura)
@@ -769,8 +835,8 @@ def fetch_live_articles(
                 og_lookups_used += 1
                 image_url = _fetch_og_image(link)
 
-            # Se não houver foto real (apenas logo/SVG), permite fontes oficiais sem imagem (card editorial limpo)
-            if not image_url and not feed.get("open_license"):
+            # Se não houver foto real (apenas logo/SVG), permite fontes oficiais ou Google News curado sem imagem
+            if not image_url and not feed.get("open_license") and not feed.get("allow_text_only"):
                 continue
             image_url = image_url or ""
 
@@ -798,7 +864,7 @@ def fetch_live_articles(
                     "country": country,
                     "category": category,
                     "impact_level": impact,
-                    "source_name": feed["name"],
+                    "source_name": item_source_name,
                     "source_url": link,
                     "published_at": published_at,
                     "read_time_min": max(2, min(6, len(clean_desc) // 260 + 2)),

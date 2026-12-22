@@ -1051,7 +1051,7 @@ CATEGORY_CONTEXT = {
     "Ciência & Tecnologia": "Pesquisas e inovações tecnológicas de universidades e centros reconhecidos impulsionam soluções práticas para saúde, educação, produtividade e sustentabilidade.",
     "Clima & Natureza": "Iniciativas de preservação, biodiversidade e recuperação ambiental protegem ecossistemas essenciais e garantem qualidade de vida para as próximas gerações.",
     "Energia Limpa": "A expansão das energias renováveis e da mobilidade sustentável reduz emissões, barateia custos no longo prazo e acelera a transição verde no Brasil e no mundo.",
-    "Paz & Diplomacia": "Diálogo internacional, cooperação multilateral e acordos diplomáticos fortalecem a estabilidade, o comércio e a resolução pacífica de desafios globais.",
+    "Diplomacia & Comércio Exterior": "Diálogo internacional, atuação diplomática, comércio exterior e acordos comerciais fortalecem a estabilidade, as exportações e a cooperação global.",
     "Política & Cidadania": "Políticas públicas eficientes, leis de impacto social positivo e avanços econômicos verificados em fontes oficiais contribuem diretamente para o bem-estar coletivo.",
 }
 
