@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T16:20:09",
+  "generated_at": "2026-12-23T02:11:03",
   "total": 120,
   "items": [
     {
@@ -18,7 +18,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concursos-2027/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/04171743/concursos-2027.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-c37362b1efc6",
@@ -36,7 +36,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-pc-to-remuneracao-beneficios/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/06/12182205/Concurso-PC-TO.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-3227f8233495",
@@ -54,7 +54,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-delegado-to/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/03/18123505/concurso-delegado-to-nova-arte.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-78b8872bfef1",
@@ -72,6 +72,42 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-receita-federal/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2023/12/07154107/whatsapp_13851.png",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-15220e1aa149",
+      "title": "Concursos MT 2027: editais abertos e previstos em Mato Grosso!",
+      "subtitle": "Os concursos MT para 2027 prometem ótimas oportunidades para quem busca estabilidade no serviço público ! Há editais publicados com inscrições abertas e provas marcadas para 2027, além de novas…",
+      "state": "Mato Grosso",
+      "salary_max": 44024.0,
+      "salary_band": "acima_30k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "FGV",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concursos-mato-grosso-mt/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/01/31141139/Concursos-Mato-Grosso.jpg",
+      "published_at": "2026-12-22",
+      "age_days": 1
+    },
+    {
+      "id": "conc-eaa8865edeef",
+      "title": "Concurso TRF 5 Juiz: gabarito preliminar divulgado; veja!",
+      "subtitle": "Acompanhando o concurso TRF 5 Juiz? A Fundação Getúlio Vargas (FGV) já divulgou o gabarito preliminar da prova objetiva para Juiz Federal Substituto do Tribunal Regional Federal da 5ª Região . As…",
+      "state": "Nacional",
+      "salary_max": 41845.0,
+      "salary_band": "acima_30k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "FGV",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-trf-5-juiz/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/08/16125522/Concurso-TRF-5-Juiz-do-Tribunal-Regional-da-5a-Regiao.jpg",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -90,6 +126,24 @@
       "source_url": "https://concursos.estrategia.com/portal/concursos-2027/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2020/09/18141901/Coruja_Concursos%404x-506x1024.png",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-fc8830144b33",
+      "title": "Concurso MP PB Promotor: edital anunciado para 2027!",
+      "subtitle": "O novo concurso MP PB Promotor do Ministério Público do Estado da Paraíba está previsto para 2027! A informação foi confirmada pelo procurador-geral de Justiça da Paraíba, Leonardo Quintans Coutinho,…",
+      "state": "Paraíba",
+      "salary_max": 37765.0,
+      "salary_band": "acima_30k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "FCC",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-mp-pb-anunciado-para-2027/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/04164302/concurso-mp-pb-promotor.webp",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -108,6 +162,24 @@
       "source_url": "https://blog.grancursosonline.com.br/concursos-distrito-federal-df/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/01/31142800/Concursos-Distrito-Federal.jpg",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-967a64151941",
+      "title": "Concursos GO 2027: veja vagas abertas e previstas em Goiás!",
+      "subtitle": "Novidades sobre os concursos GO! Há editais publicados em 2026 com provas em 2027, inscrições na virada do ano e novos concursos previstos. Confira a matéria atualizada! A Assembleia Legislativa de…",
+      "state": "Goiás",
+      "salary_max": 37259.0,
+      "salary_band": "acima_30k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "FGV",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concursos-goias-go/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/01/31141125/Concursos-Goias.jpg",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -126,7 +198,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-edital-publicado-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-19",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "conc-16f0804edec0",
@@ -144,7 +216,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-cgu/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/02/21161110/Concurso-CGU.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-30c1e226d1ee",
@@ -162,25 +234,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concursos-abertos/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/06/18172107/Concursos-abertos-Gran.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-ee80b0e64e66",
-      "title": "Concurso Receita Federal: cargos, vagas e salários em 2026",
-      "subtitle": "O Concurso Receita Federal 2026 está com edital publicado e oferece 146 vagas de nível superior para a Carreira Tributária e Aduaneira. São 30 oportunidades para Auditor-Fiscal e 116 para…",
-      "state": "Nacional",
-      "salary_max": 32504.0,
-      "salary_band": "acima_30k",
-      "status": "Edital Publicado",
-      "banca_definida": 1,
-      "banca_nome": "FGV",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-cargos-e-salarios-2026/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
-      "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-9c109cf903ce",
@@ -198,7 +252,25 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "conc-ee80b0e64e66",
+      "title": "Concurso Receita Federal: cargos, vagas e salários em 2026",
+      "subtitle": "O Concurso Receita Federal 2026 está com edital publicado e oferece 146 vagas de nível superior para a Carreira Tributária e Aduaneira. São 30 oportunidades para Auditor-Fiscal e 116 para…",
+      "state": "Nacional",
+      "salary_max": 32504.0,
+      "salary_band": "acima_30k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "FGV",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-cargos-e-salarios-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
+      "published_at": "2026-12-21",
+      "age_days": 2
     },
     {
       "id": "conc-f4412ec1b5ea",
@@ -216,31 +288,31 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-remuneracoes-e-beneficios-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-19",
-      "age_days": 3
+      "age_days": 4
     },
     {
-      "id": "conc-48497cad486a",
-      "title": "Concurso Santana da Boa Vista RS: SAIU! 25 vagas; até R$15 mil!",
-      "subtitle": "A Prefeitura de Santana da Boa Vista publicou o Edital nº 001/2026 do Concurso Santana da Boa Vista RS , com 25 vagas imediatas e cadastro reserva para candidatos com escolaridade alfabetizada,…",
-      "state": "Rio Grande do Sul",
+      "id": "conc-5bc17fd7ea37",
+      "title": "Concurso Silvânia GO: SAIU! 1.044 vagas para todos os níveis!",
+      "subtitle": "O edital do Concurso Silvânia GO foi publicado com oportunidades para formação de cadastro efetivo do Poder Executivo . O documento prevê 1.044 vagas , sendo 261 vagas imediatas e 783 para cadastro…",
+      "state": "Goiás",
       "salary_max": 30000.0,
       "salary_band": "acima_20k",
       "status": "Edital Publicado",
       "banca_definida": 0,
       "banca_nome": "",
       "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-santana-da-boa-vista-rs/",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-silvania-go/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
-      "published_at": "2026-12-21",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
-      "id": "conc-52b2e8edb203",
-      "title": "Concurso SME Nova Ponte MG: edital publicado com 89 vagas!",
-      "subtitle": "O edital do Concurso SME Nova Ponte MG , da Prefeitura Municipal de Nova Ponte , em Minas Gerais, acaba de ser publicado para o provimento de cargos efetivos e formação de cadastro de reserva na rede…",
-      "state": "Minas Gerais",
+      "id": "conc-8f215a7ef444",
+      "title": "Concurso Sambaíba MA: publicado! São 152 vagas; confira!",
+      "subtitle": "O edital do Concurso Sambaíba MA , promovido pela Prefeitura de Sambaíba , foi publicado com oportunidades para candidatos de níveis fundamental, médio, médio técnico e superior . Ao todo, são 152…",
+      "state": "Maranhão",
       "salary_max": 30000.0,
       "salary_band": "acima_20k",
       "status": "Edital Publicado",
@@ -249,9 +321,9 @@
       "career_area": "Carreiras Jurídicas",
       "education_level": "Nível Médio,Nível Superior",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-sme-nova-ponte-mg/",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-sambaiba-ma/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
-      "published_at": "2026-12-21",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -270,7 +342,43 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-sme-claudio-mg/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "conc-52b2e8edb203",
+      "title": "Concurso SME Nova Ponte MG: edital publicado com 89 vagas!",
+      "subtitle": "O edital do Concurso SME Nova Ponte MG , da Prefeitura Municipal de Nova Ponte , em Minas Gerais, acaba de ser publicado para o provimento de cargos efetivos e formação de cadastro de reserva na rede…",
+      "state": "Minas Gerais",
+      "salary_max": 30000.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-sme-nova-ponte-mg/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
+      "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-48497cad486a",
+      "title": "Concurso Santana da Boa Vista RS: SAIU! 25 vagas; até R$15 mil!",
+      "subtitle": "A Prefeitura de Santana da Boa Vista publicou o Edital nº 001/2026 do Concurso Santana da Boa Vista RS , com 25 vagas imediatas e cadastro reserva para candidatos com escolaridade alfabetizada,…",
+      "state": "Rio Grande do Sul",
+      "salary_max": 30000.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-santana-da-boa-vista-rs/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
+      "published_at": "2026-12-21",
+      "age_days": 2
     },
     {
       "id": "conc-1293ecda4424",
@@ -288,25 +396,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-2027-analista-ou-auditor-vantagens/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-19",
-      "age_days": 3
-    },
-    {
-      "id": "conc-0b6f33fc4f5c",
-      "title": "Concurso ANPD: edital prevê 286 aprovados no cadastro",
-      "subtitle": "O Concurso ANPD prevê 50 vagas imediatas e cadastro de reserva para até 286 aprovados no cargo de Especialista em Regulação de Proteção de Dados. O quantitativo amplia a atenção sobre a seleção…",
-      "state": "Nacional",
-      "salary_max": 29119.0,
-      "salary_band": "acima_20k",
-      "status": "Edital Publicado",
-      "banca_definida": 1,
-      "banca_nome": "Cebraspe",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-edital-preve-286-aprovados-no-cadastro/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
-      "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 4
     },
     {
       "id": "conc-580d17217262",
@@ -324,12 +414,12 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-anpd/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
-      "id": "conc-b63efb9a4110",
-      "title": "Concurso ANPD: plano de estudos pós-edital é hoje!",
-      "subtitle": "O Concurso ANPD , Agência Nacional de Proteção de Dados , terá uma aula ao vivo sobre plano de estudos pós-edital nesta segunda-feira, 21 de dezembro, às 13h . A transmissão será conduzida por Vitor…",
+      "id": "conc-0b6f33fc4f5c",
+      "title": "Concurso ANPD: edital prevê 286 aprovados no cadastro",
+      "subtitle": "O Concurso ANPD prevê 50 vagas imediatas e cadastro de reserva para até 286 aprovados no cargo de Especialista em Regulação de Proteção de Dados. O quantitativo amplia a atenção sobre a seleção…",
       "state": "Nacional",
       "salary_max": 29119.0,
       "salary_band": "acima_20k",
@@ -339,27 +429,9 @@
       "career_area": "Carreiras Jurídicas",
       "education_level": "Nível Superior",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-plano-de-estudos-pos-edital/",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-edital-preve-286-aprovados-no-cadastro/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
-      "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-cc9f5b52695c",
-      "title": "Edital ANPD SAIU! 50 vagas mais CR; inscrições em 28/12!",
-      "subtitle": "O Edital ANPD , da Agência Nacional de Proteção de Dados , oferece 50 vagas imediatas para Especialista em Regulação de Proteção de Dados, além de cadastro de reserva. Organizada pelo Cebraspe , a…",
-      "state": "Nacional",
-      "salary_max": 29119.0,
-      "salary_band": "acima_20k",
-      "status": "Edital Publicado",
-      "banca_definida": 1,
-      "banca_nome": "Cebraspe",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-edital-publicado-2026/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
-      "published_at": "2026-12-21",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -378,7 +450,43 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-salario-pode-chegar-29-mil/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "conc-b63efb9a4110",
+      "title": "Concurso ANPD: plano de estudos pós-edital é hoje!",
+      "subtitle": "O Concurso ANPD , Agência Nacional de Proteção de Dados , terá uma aula ao vivo sobre plano de estudos pós-edital nesta segunda-feira, 21 de dezembro, às 13h . A transmissão será conduzida por Vitor…",
+      "state": "Nacional",
+      "salary_max": 29119.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-plano-de-estudos-pos-edital/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
+      "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-cc9f5b52695c",
+      "title": "Edital ANPD SAIU! 50 vagas mais CR; inscrições em 28/12!",
+      "subtitle": "O Edital ANPD , da Agência Nacional de Proteção de Dados , oferece 50 vagas imediatas para Especialista em Regulação de Proteção de Dados, além de cadastro de reserva. Organizada pelo Cebraspe , a…",
+      "state": "Nacional",
+      "salary_max": 29119.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-edital-publicado-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
+      "published_at": "2026-12-21",
+      "age_days": 2
     },
     {
       "id": "conc-672cda81cd1e",
@@ -396,7 +504,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concursos-federais/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/05104529/Concursos-Federais.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-72ec00f9103b",
@@ -414,6 +522,24 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-policia-federal/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/01/10183105/concurso-pf-policia-federal.webp",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-02cfe0b2c7aa",
+      "title": "Concurso Público: 16 editais publicados nesta terça-feira (22/12)",
+      "subtitle": "Nesta terça-feira, 22 de dezembro, foram publicados 16 editais de concursos públicos, com 4.203 vagas imediatas e oportunidades para formação de cadastro de reserva. Os destaques incluem o concurso…",
+      "state": "Nacional",
+      "salary_max": 27645.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Quadrix",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-publico-22-dezembro-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/26164604/EDITAIS-PUBLICADOS.webp",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -432,7 +558,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-receita-federal-2027-inscricoes-abertas/",
       "image_url": "",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-b5351ba9b2d3",
@@ -450,7 +576,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-como-se-inscrever-para-cotas/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-c3c129093880",
@@ -468,7 +594,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-inscricoes-abertas-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-eb86c2f8253c",
@@ -486,7 +612,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-como-se-inscrever-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-e271cc35782c",
@@ -504,7 +630,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-conteudo-programatico-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-20",
-      "age_days": 2
+      "age_days": 3
     },
     {
       "id": "conc-4a13e2b976ef",
@@ -522,7 +648,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-comparando-editais/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-19",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "conc-98513d1c401c",
@@ -540,7 +666,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-delegado-to-edital-verticalizado/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/03/18123505/concurso-delegado-to-nova-arte.webp",
       "published_at": "2026-12-19",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "conc-59496ca95a3d",
@@ -558,7 +684,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-camara-de-porto-alegre-rs/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/07/09112729/Concurso-Porto-Alegre-RS.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-8c5f753e7e0c",
@@ -576,7 +702,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-tatui-sp/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-7960c28477f0",
@@ -594,7 +720,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-saudades-sc/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/15190636/prefeitura-de-saudades-sc_1200x630.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-4b389ee741d3",
@@ -612,7 +738,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-prefeitura-paraguacu/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2021/04/01161145/ficha-tecnica-5-1024x632.png",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-74e10d7626fe",
@@ -630,7 +756,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-publico-21-dezembro-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/26164604/EDITAIS-PUBLICADOS.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-3650c4ebfa60",
@@ -648,7 +774,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-nacional-unificado/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/06/26164533/concurso-cnu-fb.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-b1371af5d440",
@@ -666,7 +792,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-pilar-do-sul-sp/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/26085254/prefeitura-de-pilar-do-sul-sp-sp_1200x630.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-261523119147",
@@ -684,7 +810,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-trt-mt-cargos-e-vagas/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/01180705/concurso-trt-mt.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-19673088a80c",
@@ -702,7 +828,7 @@
       "source_url": "https://concursos.estrategia.com/portal/discursiva-anpd/",
       "image_url": "",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-627af7c78d68",
@@ -720,7 +846,7 @@
       "source_url": "https://concursosnobrasil.com/concursos/2026/12/21/concurso-anpd-tem-edital-publicado-50-vagas-abertas/",
       "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/concurso.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-bda0b4349d22",
@@ -738,7 +864,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-cdhu-sp/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/10084942/concurso-cdhu.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-bc3dbccea70e",
@@ -756,7 +882,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concursos-parana-pr/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/06/10131453/Concursos-Parana.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-5816a471490e",
@@ -774,7 +900,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concursos-funcoes-essenciais-a-justica/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/05102015/Concursos-Funcoes-Essenciais-a-Justica.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-de8124593536",
@@ -792,7 +918,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concursos-educacao/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2024/04/15125222/banner-concursos-educacao_com-texto-aplicado-1-1-1024x190.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-cb725a291992",
@@ -810,7 +936,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-pm-pr/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2023/12/07154107/whatsapp_13851.png",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-ff01edc4d9b2",
@@ -828,7 +954,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-ifsc/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/05165943/Concurso-IFSC.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-d6c7680d8aae",
@@ -846,7 +972,7 @@
       "source_url": "https://concursos.estrategia.com/portal/prova-dissertativa-ifg-ebtt/",
       "image_url": "",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-96642cdd7638",
@@ -864,7 +990,25 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-pi/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/06/10131439/Concursos-Piaui.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "conc-aabba08715da",
+      "title": "Discursiva CAU-SC: Quadrix cobra redação de 20 a 30 linhas nos seis cargos",
+      "subtitle": ".texto-justificado p,.texto-justificado li{text-align:justify}.texto-justificado figure.wp-block-table{overflow-x:auto;margin:28px 0}.texto-justificado figure.wp-block-table…",
+      "state": "Santa Catarina",
+      "salary_max": 12383.0,
+      "salary_band": "10k_15k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Quadrix",
+      "career_area": "Carreira Fiscal & Controle",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Estratégia Concursos",
+      "source_url": "https://concursos.estrategia.com/portal/discursiva-cau-sc/",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 0
     },
     {
       "id": "conc-a35b21b0e962",
@@ -882,7 +1026,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-prefeitura-acorizal/",
       "image_url": "",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-eafe60dc9947",
@@ -900,7 +1044,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-sesa-ap/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/07/09192640/Concurso-SESA-AP.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-71d38ad99b2f",
@@ -918,7 +1062,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-ministerio-da-saude-temporarios/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/07/09172052/Concurso-Ministerio-da-Saude.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-0f1ea436221d",
@@ -936,7 +1080,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-tj-pb/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/08175435/Concurso-TJ-PB.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-83ec207b2b12",
@@ -954,24 +1098,6 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-planejamento-e-infraestrutura-df/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21064005/concurso-planejamento-e-infraestrutura-df.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-4cadb9c7f6b3",
-      "title": "Concurso SEEC DF: órgão publica edital com 723 vagas",
-      "subtitle": "Concurso SEEC DF tem edital publicado com salários de até R$ 11.433,75 e será organizado pelo Instituto CONSULPAM. O post Concurso SEEC DF: órgão publica edital com 723 vagas apareceu primeiro em…",
-      "state": "Distrito Federal",
-      "salary_max": 11433.0,
-      "salary_band": "10k_15k",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Administrativa & Tribunais",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/df/2026/12/21/concurso-seec-df-orgao-publica-edital-com-723-vagas/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/concurso-publico.jpg",
-      "published_at": "2026-12-21",
       "age_days": 1
     },
     {
@@ -990,7 +1116,25 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-planejamento-e-infraestrutura-df-edital-publicado-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21064005/concurso-planejamento-e-infraestrutura-df.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "conc-4cadb9c7f6b3",
+      "title": "Concurso SEEC DF: órgão publica edital com 723 vagas",
+      "subtitle": "Concurso SEEC DF tem edital publicado com salários de até R$ 11.433,75 e será organizado pelo Instituto CONSULPAM. O post Concurso SEEC DF: órgão publica edital com 723 vagas apareceu primeiro em…",
+      "state": "Distrito Federal",
+      "salary_max": 11433.0,
+      "salary_band": "10k_15k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Administrativa & Tribunais",
+      "education_level": "Nível Superior",
+      "source_name": "Concursos no Brasil",
+      "source_url": "https://concursosnobrasil.com/concursos/df/2026/12/21/concurso-seec-df-orgao-publica-edital-com-723-vagas/",
+      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/concurso-publico.jpg",
+      "published_at": "2026-12-21",
+      "age_days": 2
     },
     {
       "id": "conc-60f88330cad2",
@@ -1008,7 +1152,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-planejamento-urbano-e-infraestrutura-df/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2020/12/27121704/ficha-tecnica-1024x632.png",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-cdb6992a70ea",
@@ -1026,7 +1170,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-pge-ba-procurador-edital-publicado-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/13121442/concurso-pge-ba-procurador.webp",
       "published_at": "2026-12-19",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "conc-02f620526f8c",
@@ -1044,6 +1188,24 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-tj-sp-gabaritando-as-pegadinhas-de-direito-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/08175314/Concurso-TJ-SP.jpg",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-d17a541ad031",
+      "title": "Concurso Banco do Nordeste: banca definida; 744 vagas!",
+      "subtitle": "O concurso Banco do Nordeste está cada vez mais perto e acaba de ganhar novidades quentes para 2027! A Fundação Getúlio Vargas (FGV) foi anunciada como a banca organizadora do novo edital do Banco do…",
+      "state": "Nacional",
+      "salary_max": 10099.0,
+      "salary_band": "10k_15k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-banco-do-nordeste/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/08/21092301/concurso-banco-do-nordeste-nova-arte-peca-kv.webp",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1062,7 +1224,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-guarda-florianopolis-sc/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/07/09111928/Concurso-Florianopolis-SC.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-dc12b15b269f",
@@ -1080,6 +1242,24 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-seap-ma/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/09/07152435/Concurso-Penal-MA.jpg",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-bdc973929cd5",
+      "title": "Concurso Polícia Penal SE: novo edital está em tramitação!",
+      "subtitle": "O novo concurso Polícia Penal SE já deu seus primeiros passos e está em tramitação preliminar para a autorização da comissão organizadora . A informação foi confirmada pela secretária de Estado da…",
+      "state": "Sergipe",
+      "salary_max": 8445.0,
+      "salary_band": "ate_10k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-policia-penal-se-edital-tramitacao-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/09/07152629/Concurso-Penal-SE.jpg",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1098,7 +1278,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-ifsudeste-mg/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/02/27174836/Concurso-IF-SUDESTE-MG.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-dd6ac2b47717",
@@ -1116,7 +1296,7 @@
       "source_url": "https://blog.grancursosonline.com.br/edital-marinha-efomm-2028/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/06/13162249/Concurso-EFOMM.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-111d48c32023",
@@ -1134,6 +1314,42 @@
       "source_url": "https://concursosnobrasil.com/concursos/sc/2026/12/21/concurso-prefeitura-de-bom-jesus-em-sc-edital-e-inscricao/",
       "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/03/certame.jpg",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-86879ba73a28",
+      "title": "Concurso Vitória das Missões RS: 24 vagas; até R$7,2 mil. VEJA!",
+      "subtitle": "A Prefeitura de Vitória das Missões publicou o edital do Concurso Vitória das Missões RS , com 24 vagas imediatas e cadastro reserva para cargos de níveis fundamental, médio e superior . A seleção…",
+      "state": "Rio Grande do Sul",
+      "salary_max": 7214.0,
+      "salary_band": "ate_10k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-vitoria-das-missoes-rs/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21195544/prefeitura-de-vitoria-das-missoes-rs-rs_1200x630.webp",
+      "published_at": "2026-12-22",
+      "age_days": 1
+    },
+    {
+      "id": "conc-4d01a8bcd404",
+      "title": "Concurso Capela do Alto SP: edital publicado; 96 vagas!",
+      "subtitle": "O concurso Capela do Alto SP está com edital publicado! A Prefeitura Municipal de Capela do Alto oferece 24 vagas imediatas e 72 oportunidades em cadastro de reserva para cargos gerais. A seleção…",
+      "state": "São Paulo",
+      "salary_max": 5905.0,
+      "salary_band": "ate_10k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-capela-do-alto-sp/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21195439/prefeitura-de-capela-do-alto-sp-sp_1200x630.webp",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1152,7 +1368,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-pge-ba/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/01193132/concurso-pge-ba.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-53ccdfee84dc",
@@ -1170,7 +1386,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-pge-ba-edital-publicado-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/01193132/concurso-pge-ba.webp",
       "published_at": "2026-12-19",
-      "age_days": 3
+      "age_days": 4
     },
     {
       "id": "conc-21629a30d535",
@@ -1188,7 +1404,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-if-sudeste-mg/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2025/06/27101122/ficha-tecnica-1-1024x632.png",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-88359ce56f44",
@@ -1206,7 +1422,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-fundhas-sp/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/03155414/fundacao-helio-augusto-de-souza-de-sao-jose-dos-campos-sp-fu_1200x630.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-78cb91ad1514",
@@ -1224,7 +1440,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-crm-ac/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/03/02132009/concurso-crm-ac.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-3fd23a30a98c",
@@ -1242,24 +1458,6 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-ses-df-especialista-cargos-vagas/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/04/14064616/Concurso-SES-DF.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-b4c35b99d731",
-      "title": "Concurso SES DF salários: quanto ganha um Especialista em Saúde?",
-      "subtitle": "Se você está pensando em prestar o concurso SES DF Especialista 2027 , a remuneração inicial para todas as 25 especialidades é de R$ 4.191,37 para uma jornada de 20 horas semanais . Mas esse é apenas…",
-      "state": "Distrito Federal",
-      "salary_max": 4191.0,
-      "salary_band": "ate_10k",
-      "status": "Edital Publicado",
-      "banca_definida": 1,
-      "banca_nome": "Cebraspe",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-ses-df-especialista-remuneracao-beneficios/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/04/14064616/Concurso-SES-DF.jpg",
-      "published_at": "2026-12-21",
       "age_days": 1
     },
     {
@@ -1278,7 +1476,25 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-ses-df-especialista/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/07/09184932/Concurso-SES-DF.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "conc-b4c35b99d731",
+      "title": "Concurso SES DF salários: quanto ganha um Especialista em Saúde?",
+      "subtitle": "Se você está pensando em prestar o concurso SES DF Especialista 2027 , a remuneração inicial para todas as 25 especialidades é de R$ 4.191,37 para uma jornada de 20 horas semanais . Mas esse é apenas…",
+      "state": "Distrito Federal",
+      "salary_max": 4191.0,
+      "salary_band": "ate_10k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-ses-df-especialista-remuneracao-beneficios/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/04/14064616/Concurso-SES-DF.jpg",
+      "published_at": "2026-12-21",
+      "age_days": 2
     },
     {
       "id": "conc-5d891506ca53",
@@ -1296,6 +1512,24 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-prefeitura-campo-limpo-de-goias/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2025/06/27101122/ficha-tecnica-1-1024x632.png",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-bb3621d4251e",
+      "title": "Concurso IMPREV Viradouro SP: publicado! Até R$4 mil; veja!",
+      "subtitle": "O Instituto Municipal de Previdência de Viradouro publicou o edital do Concurso IMPREV Viradouro SP , organizado pelo INDEPAC – Instituto de Cultura, Desenvolvimento Educacional, Promoção Humana e…",
+      "state": "São Paulo",
+      "salary_max": 4000.0,
+      "salary_band": "ate_10k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-imprev-viradouro-sp/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1314,7 +1548,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-cref-ba-edital-publicado-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2023/05/08175715/Saiu-edital-Gran.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-099e996f935f",
@@ -1332,7 +1566,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-sme-belo-horizonte/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2026/03/04165630/image-22.png",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-1b0df77f7755",
@@ -1350,6 +1584,24 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-natividade-da-serra-sp/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/14185147/camara-de-natividade-da-serra-sp-sp_1200x630.webp",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-e6067f58f872",
+      "title": "Concurso Periquito MG: SAIU edital com 160 vagas!",
+      "subtitle": "O concurso Periquito MG está com edital publicado! A Prefeitura Municipal de Periquito MG oferece 160 vagas para cargos de níveis fundamental, médio/técnico e superior, com remuneração inicial de R$…",
+      "state": "Minas Gerais",
+      "salary_max": 3206.0,
+      "salary_band": "ate_10k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-periquito-mg/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/22175235/prefeitura-municipal-de-periquito-mg-mg_1200x630.webp",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1368,6 +1620,96 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-iss-parintins/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2026/01/08152215/image-94.png",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-aa34a5762b43",
+      "title": "Exame Nacional dos Cartórios: 7 mil inscritos; veja os resultados!",
+      "subtitle": "O 4º Exame Nacional dos Cartórios (ENAC 2026.2) conta com duas novas publicações do Conselho Nacional de Justiça (CNJ): a relação preliminar dos candidatos habilitados na prova objetiva , incluindo a…",
+      "state": "Nacional",
+      "salary_max": 0.0,
+      "salary_band": "a_definir",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/exame-nacional-dos-cartorios/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/01/06224455/Banners-Blog-ENAM-e-ENAC_2-Destaque_510x310-1.jpg",
+      "published_at": "2026-12-22",
+      "age_days": 1
+    },
+    {
+      "id": "conc-a08ca76865b7",
+      "title": "Notícias sobre edital de 22 de dezembro de 2026",
+      "subtitle": "Se você tinha medo de perder alguma informação importante, não se preocupe! Aqui você confere as principais notícias de edital e concursos do dia! Quem estuda para concursos públicos sabe que, com a…",
+      "state": "Nacional",
+      "salary_max": 0.0,
+      "salary_band": "a_definir",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "FGV",
+      "career_area": "Carreira Policial",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Estratégia Concursos",
+      "source_url": "https://concursos.estrategia.com/portal/principais-noticias-edital-concursos/",
+      "image_url": "",
+      "published_at": "2026-12-22",
+      "age_days": 1
+    },
+    {
+      "id": "conc-6785b501b87d",
+      "title": "Concurso Prefeitura de Quatá, em São Paulo: edital aberto",
+      "subtitle": "Concurso Prefeitura de Quatá oferece vagas em diversas áreas de atuação e contempla profissionais de todos os níveis de escolaridade. O post Concurso Prefeitura de Quatá, em São Paulo: edital aberto…",
+      "state": "São Paulo",
+      "salary_max": 0.0,
+      "salary_band": "a_definir",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Administrativa & Tribunais",
+      "education_level": "Nível Superior",
+      "source_name": "Concursos no Brasil",
+      "source_url": "https://concursosnobrasil.com/concursos/sp/2026/12/22/concurso-prefeitura-de-quata-em-sao-paulo-edital-aberto/",
+      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/03/concursospublicos.jpg",
+      "published_at": "2026-12-22",
+      "age_days": 1
+    },
+    {
+      "id": "conc-b13bd466e9e1",
+      "title": "Concurso TJ SP Cartórios: 14º edital terá banca própria; veja!",
+      "subtitle": "Acompanhando o concurso TJ SP Cartórios ? Saiba que o Conselho Nacional de Justiça (CNJ) autorizou o Tribunal de Justiça do Estado de São Paulo a realizar o 14º Concurso de Cartórios com banca…",
+      "state": "São Paulo",
+      "salary_max": 0.0,
+      "salary_band": "a_definir",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Vunesp",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-tj-sp-cartorios/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/10/30152441/concurso-tj-sp-cartorio.webp",
+      "published_at": "2026-12-22",
+      "age_days": 1
+    },
+    {
+      "id": "conc-dc3b030dcf4e",
+      "title": "Concurso DER SE: tramitação avança para nova comissão",
+      "subtitle": "O concurso DER SE está em tramitação preliminar para a autorização de uma comissão. A informação foi confirmada pela secretária de Estado da Administração de Sergipe, Lucivanda Nunes, durante…",
+      "state": "Sergipe",
+      "salary_max": 0.0,
+      "salary_band": "a_definir",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-der-se-tramitacao-nova-comissao-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/06/25110439/Concurso-DER-SE.jpg",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1386,42 +1728,6 @@
       "source_url": "https://blog.grancursosonline.com.br/cnu-funai-convoca-aprovados-e-enap-atualiza-classificacao/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/06/26164533/concurso-cnu-fb.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-6785b501b87d",
-      "title": "Concurso Prefeitura de Quatá, em São Paulo: edital aberto",
-      "subtitle": "Concurso Prefeitura de Quatá oferece vagas em diversas áreas de atuação e contempla profissionais de todos os níveis de escolaridade. O post Concurso Prefeitura de Quatá, em São Paulo: edital aberto…",
-      "state": "São Paulo",
-      "salary_max": 0.0,
-      "salary_band": "a_definir",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Administrativa & Tribunais",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/sp/2026/12/22/concurso-prefeitura-de-quata-em-sao-paulo-edital-aberto/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/03/concursospublicos.jpg",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-65898fd031fb",
-      "title": "Prova Nacional Docente: MEC lança painel de editais",
-      "subtitle": "O Ministério da Educação (MEC) lançou o Painel de Editais de Seleção de Professores , uma plataforma que reúne concursos públicos e processos seletivos simplificados que utilizam a nota da Prova…",
-      "state": "Nacional",
-      "salary_max": 0.0,
-      "salary_band": "a_definir",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/prova-nacional-docente-mec-lanca-painel-de-editais/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/04/06161953/Concurso-Unificado-para-Professores-_Prova-Nacional-Docente-PND.webp",
-      "published_at": "2026-12-21",
       "age_days": 1
     },
     {
@@ -1440,7 +1746,7 @@
       "source_url": "https://concursosnobrasil.com/concursos/sp/2026/12/21/concurso-prefeitura-de-tatui-em-sao-paulo-tem-40-vagas-abertas/",
       "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/03/concurso-publico-aberto.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-798551c8cefe",
@@ -1458,7 +1764,7 @@
       "source_url": "https://concursosnobrasil.com/concursos/pr/2026/12/21/bom-jesus-do-sul-pr-prefeitura-abre-novo-processo-seletivo/",
       "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/processo_seletivo.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-fa7daebd70a1",
@@ -1476,7 +1782,25 @@
       "source_url": "https://concursosnobrasil.com/concursos/es/2026/12/21/processo-seletivo-prefeitura-de-viana-es-tem-edital-publicado/",
       "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/processo-seletivo.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "conc-65898fd031fb",
+      "title": "Prova Nacional Docente: MEC lança painel de editais",
+      "subtitle": "O Ministério da Educação (MEC) lançou o Painel de Editais de Seleção de Professores , uma plataforma que reúne concursos públicos e processos seletivos simplificados que utilizam a nota da Prova…",
+      "state": "Nacional",
+      "salary_max": 0.0,
+      "salary_band": "a_definir",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/prova-nacional-docente-mec-lanca-painel-de-editais/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/04/06161953/Concurso-Unificado-para-Professores-_Prova-Nacional-Docente-PND.webp",
+      "published_at": "2026-12-21",
+      "age_days": 2
     },
     {
       "id": "conc-a91c9601c116",
@@ -1494,24 +1818,24 @@
       "source_url": "https://blog.grancursosonline.com.br/concursos-2027-50-mil-provimentos/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/04171743/concursos-2027.webp",
       "published_at": "2026-12-19",
-      "age_days": 3
+      "age_days": 4
     },
     {
-      "id": "conc-74c27bfb7e4e",
-      "title": "Concursos 2026: mais de 160 mil vagas; salários de até R$ 30 mil!",
-      "subtitle": "Fique por dentro dos Concursos 2026; são mais de 100 mil vagas previstas para diversas áreas, entre elas, fiscal, controle, tribuna, policial, saúde, câmara e muito mais! O cenário para 2026 é de…",
+      "id": "conc-06f13e1770f1",
+      "title": "Concurso Banco do Nordeste: FGV é a banca; 744 vagas!",
+      "subtitle": "Provas serão aplicadas em 33 cidades distintas; haverá vagas para Analista Bancário e Especialista Técnico do Concurso Banco do Nordeste 2027 Acesse agora o Grupo de Estudos para o BNB Quem está em…",
       "state": "Nacional",
-      "salary_max": 41716.0,
+      "salary_max": 45000.0,
       "salary_band": "acima_30k",
       "status": "Autorizado",
       "banca_definida": 1,
       "banca_nome": "Cebraspe",
-      "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
+      "career_area": "Saúde & Educação",
       "education_level": "Nível Médio,Nível Superior,Todas as Formações",
       "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/concursos-2026/",
-      "image_url": "https://dhg1h5j42swfq.cloudfront.net/2020/09/18141901/Coruja_Concursos%404x-506x1024.png",
-      "published_at": "2026-12-21",
+      "source_url": "https://concursos.estrategia.com/portal/concurso-bnb/",
+      "image_url": "https://dhg1h5j42swfq.cloudfront.net/2023/12/07154107/whatsapp_13851.png",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1530,7 +1854,25 @@
       "source_url": "https://concursos.estrategia.com/portal/concursos-sul/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2020/09/18141901/Coruja_Concursos%404x-506x1024.png",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
+    },
+    {
+      "id": "conc-74c27bfb7e4e",
+      "title": "Concursos 2026: mais de 160 mil vagas; salários de até R$ 30 mil!",
+      "subtitle": "Fique por dentro dos Concursos 2026; são mais de 100 mil vagas previstas para diversas áreas, entre elas, fiscal, controle, tribuna, policial, saúde, câmara e muito mais! O cenário para 2026 é de…",
+      "state": "Nacional",
+      "salary_max": 41716.0,
+      "salary_band": "acima_30k",
+      "status": "Autorizado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
+      "source_name": "Estratégia Concursos",
+      "source_url": "https://concursos.estrategia.com/portal/concursos-2026/",
+      "image_url": "https://dhg1h5j42swfq.cloudfront.net/2020/09/18141901/Coruja_Concursos%404x-506x1024.png",
+      "published_at": "2026-12-21",
+      "age_days": 2
     },
     {
       "id": "conc-7eeec46dbf08",
@@ -1548,6 +1890,42 @@
       "source_url": "https://blog.grancursosonline.com.br/concursos-2027-invisiveis/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/04171743/concursos-2027.webp",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-88d6a8700f74",
+      "title": "ENAP: saiba como funciona o exame da AGU!",
+      "subtitle": "O Exame Nacional da Advocacia Pública (ENAP) foi instituído pela Advocacia-Geral da União (AGU) como habilitação prévia para candidatos a quatro carreiras jurídicas. Conforme estabelece a Portaria…",
+      "state": "Nacional",
+      "salary_max": 35423.0,
+      "salary_band": "acima_30k",
+      "status": "Autorizado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
+      "education_level": "Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/enap-como-funciona/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/17154711/concurso-exame-nacional-da-advocacia-publica-enap.webp",
+      "published_at": "2026-12-22",
+      "age_days": 1
+    },
+    {
+      "id": "conc-fa69fe449af5",
+      "title": "Concurso BNB: FGV é a banca para 744 vagas! Confira",
+      "subtitle": "O próximo concurso Banco do Nordeste acaba de ganhar novidades! A Fundação Getúlio Vargas (FGV) foi oficialmente anunciada como organizadora do novo edital. Em vídeo publicado nesta terça-feira, 22…",
+      "state": "Nacional",
+      "salary_max": 27200.0,
+      "salary_band": "acima_20k",
+      "status": "Autorizado",
+      "banca_definida": 1,
+      "banca_nome": "FGV",
+      "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-banco-do-nordeste-banca-termo-referencia-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/08/21092301/concurso-banco-do-nordeste-nova-arte-peca-kv.webp",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1566,7 +1944,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-prf/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/01/10181402/concurso-prf.webp",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-77fe47076b5d",
@@ -1584,7 +1962,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concursos-sc/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2023/12/07154107/whatsapp_13851.png",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-dc2d7626f531",
@@ -1602,7 +1980,7 @@
       "source_url": "https://concursos.estrategia.com/portal/concurso-pmpr-2027-edital-em-janeiro/",
       "image_url": "",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-af6d82422af4",
@@ -1620,7 +1998,7 @@
       "source_url": "https://concursos.estrategia.com/portal/ministerio-saude-cnu-qual-concurso-vale/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2021/06/11164219/ministerio-da-saude.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
       "id": "conc-d3e0f27aae0c",
@@ -1638,6 +2016,24 @@
       "source_url": "https://concursos.estrategia.com/portal/concursos-guarda-municipal/",
       "image_url": "",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-9b11bf6f10ac",
+      "title": "Concurso Polícia Penal SE: novo edital em tramitação! Confira",
+      "subtitle": "O novo concurso Polícia Penal SE avançou nos bastidores e já está em tramitação preliminar para a autorização da comissão organizadora . A informação sobre a Polícia Penal do Sergipe foi confirmada…",
+      "state": "Sergipe",
+      "salary_max": 8445.0,
+      "salary_band": "ate_10k",
+      "status": "Autorizado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-policia-penal-se/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/09/07152629/Concurso-Penal-SE.jpg",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1656,7 +2052,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-setrabes-rr/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/01/18124023/concurso-setrabes-rr.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-fb2d13ac3664",
@@ -1674,6 +2070,24 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-pm-pr/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/06/10191539/Concurso-PM-PR.jpg",
       "published_at": "2026-12-21",
+      "age_days": 2
+    },
+    {
+      "id": "conc-15ffe50222f9",
+      "title": "Concurso Banco do Nordeste: FGV é a banca; 744 vagas!",
+      "subtitle": "Concurso Banco do Nordeste 2027: FGV é ANUNCIADA como banca do novo certame, que deve sair em breve! Atenção, concurseiros de plantão! Chegou a hora do Banco do Nordeste ter finalmente um novo…",
+      "state": "Nacional",
+      "salary_max": 6269.0,
+      "salary_band": "ate_10k",
+      "status": "Autorizado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Saúde & Educação",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Estratégia Concursos",
+      "source_url": "https://concursos.estrategia.com/portal/concurso-banco-nordeste-banca-definida/",
+      "image_url": "",
+      "published_at": "2026-12-22",
       "age_days": 1
     },
     {
@@ -1692,7 +2106,7 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-pm-pr-termo-referencia-fgv-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/06/10191539/Concurso-PM-PR.jpg",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
       "id": "conc-b3515aa88b93",
@@ -1710,456 +2124,42 @@
       "source_url": "https://blog.grancursosonline.com.br/concurso-pge-ma/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/01193141/concurso-pge-ma.webp",
       "published_at": "2026-12-21",
-      "age_days": 1
+      "age_days": 2
     },
     {
-      "id": "conc-2c950c328342",
-      "title": "Concurso Guarda Florianópolis SC: FEPESE é a banca! Veja",
-      "subtitle": "Movimentação importante sobre o Concurso Guarda Florianópolis SC ! A Prefeitura de Florianópolis definiu a Fundação de Estudos e Pesquisas Socioeconômicas (FEPESE) como banca organizadora do próximo…",
-      "state": "Santa Catarina",
-      "salary_max": 1370.0,
-      "salary_band": "ate_10k",
-      "status": "Autorizado",
-      "banca_definida": 1,
-      "banca_nome": "Fepese",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-guarda-florianopolis-sc-banca-definida-2026/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/07/09111928/Concurso-Florianopolis-SC.jpg",
-      "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-6bb4aba47ed7",
-      "title": "Concurso Câmara Porto Alegre RS tem FCC como banca!",
-      "subtitle": "O concurso Câmara Porto Alegre RS está avançando! A Prefeitura Municipal realizou a contratação direta da Fundação Carlos Chagas (FCC) como banca organizadora responsável por planejar e executar…",
-      "state": "Rio Grande do Sul",
-      "salary_max": 1150.0,
-      "salary_band": "ate_10k",
-      "status": "Autorizado",
-      "banca_definida": 1,
-      "banca_nome": "FCC",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-camara-porto-alegre-rs-banca-contratada-2026/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/07/09112729/Concurso-Porto-Alegre-RS.jpg",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-2620554d17cf",
-      "title": "Concurso Agetransp RJ: FGV tem contrato prorrogado",
-      "subtitle": "O primeiro concurso Agetransp RJ está avançando! A Agência Reguladora de Serviços Públicos Concedidos do Estado do Rio de Janeiro prorrogou o contrato com a Fundação Getulio Vargas (FGV), responsável…",
+      "id": "conc-5dcb28c8dbf2",
+      "title": "Concurso GCM Maricá RJ: banca definida! Saiba mais",
+      "subtitle": "Um novo Concurso GCM Maricá RJ vem aí, concurseiro! A Guarda Civil Municipal de Maricá, no estado do Rio de Janeiro , terá o Instituto Nacional de Seleções e Concursos (Instituto Selecon) como banca…",
       "state": "Rio de Janeiro",
-      "salary_max": 1146.0,
+      "salary_max": 1749.0,
       "salary_band": "ate_10k",
       "status": "Autorizado",
       "banca_definida": 1,
-      "banca_nome": "FGV",
+      "banca_nome": "Selecon",
       "career_area": "Carreiras Jurídicas",
       "education_level": "Nível Médio,Nível Superior",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-agetransp-rj/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/23132742/concurso-agetransp-rj.webp",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-gcm-marica-rj/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/06/03175238/Concursos-Prefeituras.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
+      "age_days": 1
     },
     {
-      "id": "conc-8743479d80e5",
-      "title": "Concurso SOPH RO: comissão formada. Confira!",
-      "subtitle": "O Concurso SOPH RO avançou para uma nova etapa. A Sociedade de Portos e Hidrovias do Estado de Rondônia instituiu a comissão responsável por coordenar as providências necessárias à realização do…",
-      "state": "Rondônia",
-      "salary_max": 0.0,
-      "salary_band": "a_definir",
+      "id": "conc-70d118129b6a",
+      "title": "Concurso GCM Maricá RJ: Instituto Selecon é a banca!",
+      "subtitle": "Movimentação importante sobre o Concurso GCM Maricá RJ ! O concurso da Guarda Civil Municipal de Maricá, no estado do Rio de Janeiro , terá o Instituto Nacional de Seleções e Concursos (Instituto…",
+      "state": "Rio de Janeiro",
+      "salary_max": 1749.0,
+      "salary_band": "ate_10k",
       "status": "Autorizado",
-      "banca_definida": 0,
-      "banca_nome": "",
+      "banca_definida": 1,
+      "banca_nome": "Selecon",
       "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior",
+      "education_level": "Nível Médio",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-soph-ro/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/01/22120019/concurso-soph-ro.webp",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-gcm-marica-rj-banca-definida-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2023/05/08175555/Fique-atento-Gran.jpg",
       "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-07c7c5e4fdd5",
-      "title": "Concurso PF 2027: diretor-geral prevê nova seleção!",
-      "subtitle": "Diretor-geral da Polícia Federal, Andrei Passos Rodrigues, manifesta expectativa de realização de um novo concurso PF em 2027 A Polícia Federal (PF) pode realizar um novo concurso público em 2027! A…",
-      "state": "Nacional",
-      "salary_max": 0.0,
-      "salary_band": "a_definir",
-      "status": "Autorizado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior,Todas as Formações",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/concurso-pf-2027-diretor-geral-previsao-novo-edital/",
-      "image_url": "",
-      "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-f01dd2ed34c8",
-      "title": "Questões de Matemática para concurso: como gabaritar?",
-      "subtitle": "Olá, futuro servidor público! Uma situação que observo com frequência em sala de aula é a do aluno que conhece a fórmula, realiza os cálculos e, mesmo assim, marca a alternativa incorreta. Muitas…",
-      "state": "Nacional",
-      "salary_max": 72000.0,
-      "salary_band": "acima_30k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Saúde & Educação",
-      "education_level": "Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/questoes-de-matematica-comentadas-para-concurso-publico/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21132019/Josimar-Padilha-Facebook.webp",
-      "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-d2daad74e684",
-      "title": "Receita Federal: PIS e Cofins na Importação",
-      "subtitle": "Olá, pessoal. No estudo para a Receita Federal, o PIS e Cofins na importação são contribuições federais que integram a tributação das operações de comércio exterior. Para os candidatos aos concursos…",
-      "state": "Nacional",
-      "salary_max": 50000.0,
-      "salary_band": "acima_30k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
-      "education_level": "Todas as Formações",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/pis-cofins-importacao/",
-      "image_url": "https://dhg1h5j42swfq.cloudfront.net/2026/07/05122552/image-27-1024x536.png",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-30e04ad99992",
-      "title": "Concursos Abertos de Prefeituras: mais de 40 editais",
-      "subtitle": "Confira neste artigo as vagas, cargos e salários dos Concursos Abertos de Prefeituras em todo o país! Novos concursos públicos para Prefeituras seguem sendo anunciados ou já estão com seus trâmites…",
-      "state": "Nacional",
-      "salary_max": 32414.0,
-      "salary_band": "acima_30k",
-      "status": "Previsto",
-      "banca_definida": 1,
-      "banca_nome": "FGV",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/concursos-abertos-prefeituras/",
-      "image_url": "https://dhg1h5j42swfq.cloudfront.net/2020/09/18141901/Coruja_Concursos%404x-506x1024.png",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-7c425b6bf66a",
-      "title": "Concurso PF: novo edital é esperado para 2027",
-      "subtitle": "O Concurso PF pode ter um novo edital e outro curso de formação profissional em 2027 , segundo expectativa apresentada pelo diretor-geral da Polícia Federal, Andrei Passos Rodrigues. A declaração…",
-      "state": "Nacional",
-      "salary_max": 26800.0,
-      "salary_band": "acima_20k",
-      "status": "Previsto",
-      "banca_definida": 1,
-      "banca_nome": "Cebraspe",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-pf-previsao-de-novo-concurso-em-2027/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/01/10183105/concurso-pf-policia-federal.webp",
-      "published_at": "2026-12-20",
-      "age_days": 2
-    },
-    {
-      "id": "conc-2327dfbb3e90",
-      "title": "Concurso Praia Grande SP: provas em fevereiro para 33 vagas!",
-      "subtitle": "O edital do Concurso Prefeitura de Praia Grande (SP) oferta oportunidades para níveis fundamental, médio e superior com salários de até R$ 25 mil O edital do concurso da Prefeitura de Praia Grande ,…",
-      "state": "São Paulo",
-      "salary_max": 25000.0,
-      "salary_band": "acima_20k",
-      "status": "Previsto",
-      "banca_definida": 1,
-      "banca_nome": "IBAM",
-      "career_area": "Saúde & Educação",
-      "education_level": "Nível Médio,Nível Superior",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/concurso-prefeitura-praia-grande/",
-      "image_url": "https://dhg1h5j42swfq.cloudfront.net/2021/06/08114424/ficha-tecnica-1-1024x632.png",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-8d19a062c533",
-      "title": "Prefeitura de Sombrio, em Santa Catarina, lança processo seletivo",
-      "subtitle": "Prefeitura de Sombrio, em Santa Catarina, divulga editais com vagas para diferentes níveis de escolaridade e vencimentos de até R$ 23 mil. O post Prefeitura de Sombrio, em Santa Catarina, lança…",
-      "state": "Santa Catarina",
-      "salary_max": 23000.0,
-      "salary_band": "acima_20k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Administrativa & Tribunais",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/sc/2026/12/21/prefeitura-de-sombrio-em-santa-catarina-lanca-processo-seletivo/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/processo-seletivo.jpg",
-      "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-ef45dd178599",
-      "title": "Concurso ANPD terá nomeação em massa pelo CR",
-      "subtitle": "Em entrevista ao “Bom dia, ministra”, Esther destacou que haverá mais nomeação pelo CR do Concurso ANPD 2027 A Agência Nacional de Proteção de Dados (ANPD) deve ter nomeações em massa através do…",
-      "state": "Nacional",
-      "salary_max": 17726.0,
-      "salary_band": "15k_20k",
-      "status": "Previsto",
-      "banca_definida": 1,
-      "banca_nome": "Cebraspe",
-      "career_area": "Tecnologia & Engenharia",
-      "education_level": "Nível Superior",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/concurso-anpd-nomeacao-pelo-cr-cadastro-reserva/",
-      "image_url": "",
-      "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-a08ca76865b7",
-      "title": "Notícias sobre edital de 21 de dezembro de 2026",
-      "subtitle": "Se você tinha medo de perder alguma informação importante, não se preocupe! Aqui você confere as principais notícias de edital e concursos do dia! Quem estuda para concursos públicos sabe que, com a…",
-      "state": "Nacional",
-      "salary_max": 17700.0,
-      "salary_band": "15k_20k",
-      "status": "Previsto",
-      "banca_definida": 1,
-      "banca_nome": "Fepese",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/principais-noticias-edital-concursos/",
-      "image_url": "",
-      "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-29e7f45d2340",
-      "title": "Concurso UENP (PR): instituição abre 20 vagas para professores",
-      "subtitle": "Concurso da Universidade Estadual do Norte do Paraná prevê vencimentos que chegam a R$ 17,3 mil mensais. O post Concurso UENP (PR): instituição abre 20 vagas para professores apareceu primeiro em…",
-      "state": "Paraná",
-      "salary_max": 17300.0,
-      "salary_band": "15k_20k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Saúde & Educação",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/pr/2026/12/22/concurso-uenp-pr-abre-20-vagas-para-professores/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/03/concursos-publicos.jpg",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-22ad7a5fdd9d",
-      "title": "Concurso Seduc MT: 1.000 vagas previstas para 2027!",
-      "subtitle": "O Concurso Seduc MT tem previsão de 1.000 vagas para Professor da Educação Básica na Lei de Diretrizes Orçamentárias (LDO) de 2027. Enquanto o novo edital da Secretaria de Estado de Educação de Mato…",
-      "state": "Mato Grosso",
-      "salary_max": 17078.0,
-      "salary_band": "15k_20k",
-      "status": "Previsto",
-      "banca_definida": 1,
-      "banca_nome": "FGV",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-seduc-mt/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/05153055/Concurso-SEDUC-MT.webp",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-9b05cca78ae4",
-      "title": "Concurso Anchieta ES: edital para cargos da Saúde",
-      "subtitle": "O concurso Anchieta Saúde oferece vagas para os níveis médio, técnico e superior A Prefeitura de Anchieta, no Espírito Santo, publicou o edital do concurso com oportunidades para diversos cargos da…",
-      "state": "Espírito Santo",
-      "salary_max": 14000.0,
-      "salary_band": "10k_15k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Saúde & Educação",
-      "education_level": "Nível Médio,Nível Superior",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/concurso-anchieta-es-saude/",
-      "image_url": "https://dhg1h5j42swfq.cloudfront.net/2021/06/08114424/ficha-tecnica-1-1024x632.png",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-3dd3ff822c39",
-      "title": "Processo seletivo IGESDF DF: edital e inscrição",
-      "subtitle": "Novo edital do IGESDF prevê remuneração de R$ 13,3 mil, contratação por prazo indeterminado e aplicação de prova objetiva. O post Processo seletivo IGESDF DF: edital e inscrição apareceu primeiro em…",
-      "state": "Distrito Federal",
-      "salary_max": 13300.0,
-      "salary_band": "10k_15k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Administrativa & Tribunais",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/df/2026/12/21/processo-seletivo-igesdf-df-edital-e-inscricao/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/processo_seletivo.jpg",
-      "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-de5e053329c3",
-      "title": "Concurso Sefaz SP: quando saem os gabaritos preliminares?",
-      "subtitle": "Gabaritos preliminares do Concurso Sefaz SP serão divulgados em 4 de janeiro de 2027; seleção oferta 60 vagas com iniciais de até R$ 11,3 mil Após a aplicação das provas do Concurso Sefaz SP (…",
-      "state": "São Paulo",
-      "salary_max": 11359.0,
-      "salary_band": "10k_15k",
-      "status": "Previsto",
-      "banca_definida": 1,
-      "banca_nome": "FCC",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/concurso-sefaz-sp-gabaritos-preliminares-2027/",
-      "image_url": "",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-df8a4e995660",
-      "title": "Concursos enxutos 2027: 7 editais com poucas matérias para estudar",
-      "subtitle": "Os concursos enxutos de 2027 reúnem editais previstos para bancos públicos, Câmaras Municipais e áreas administrativas de autarquias que cobram entre 5 e 7 disciplinas no máximo. Por exigirem um…",
-      "state": "Nacional",
-      "salary_max": 9874.0,
-      "salary_band": "ate_10k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
-      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concursos-enxutos-editais-poucas-materias-2027/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/17165209/Concursos-enxutos-2027-reinvencao.webp",
-      "published_at": "2026-12-20",
-      "age_days": 2
-    },
-    {
-      "id": "conc-a8773a925d61",
-      "title": "Concurso Campina Grande PB 2026: inscrições reabertas",
-      "subtitle": "Retificação reabre inscrições e altera data da prova para fevereiro de 2027 Acesse agora o Grupo de Estudos para o Concurso Campina Grande PB Atenção, corujas! A Prefeitura de Campina Grande , na…",
-      "state": "Paraíba",
-      "salary_max": 8816.0,
-      "salary_band": "ate_10k",
-      "status": "Previsto",
-      "banca_definida": 1,
-      "banca_nome": "Idecan",
-      "career_area": "Carreira Fiscal & Controle",
-      "education_level": "Nível Médio,Nível Superior",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/concurso-prefeitura-campina-grande-pb/",
-      "image_url": "https://dhg1h5j42swfq.cloudfront.net/2023/12/07154107/whatsapp_13851.png",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-514840ec04cd",
-      "title": "Concurso EFOMM: saiba todos os detalhes!",
-      "subtitle": "O concurso EFOMM acontece anualmente e oferta vagas de nível médio para ingresso na Escola de Formação de Oficiais da Marinha Mercante , onde são formados Oficiais em duas áreas: Náutica e Máquinas.…",
-      "state": "Nacional",
-      "salary_max": 7988.0,
-      "salary_band": "ate_10k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
-      "education_level": "Nível Médio,Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-marinha-mercante-efomm/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/06/13162249/Concurso-EFOMM.jpg",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-f28ea5000a2c",
-      "title": "Prefeitura de Vilhena RO abre 8 vagas em processo seletivo",
-      "subtitle": "Seleção da Prefeitura de Vilhena, em Rondônia, oferece salários de até R$ 7.500,00. As inscrições serão gratuitas. O post Prefeitura de Vilhena RO abre 8 vagas em processo seletivo apareceu primeiro…",
-      "state": "Rondônia",
-      "salary_max": 7500.0,
-      "salary_band": "ate_10k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Administrativa & Tribunais",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/ro/2026/12/21/prefeitura-de-vilhena-ro-abre-8-vagas-em-processo-seletivo/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/processo_seletivo-01.jpg",
-      "published_at": "2026-12-21",
-      "age_days": 1
-    },
-    {
-      "id": "conc-4238a5f3db59",
-      "title": "Concurso Prefeitura de Sambaíba (MA): saiu edital com 152 vagas",
-      "subtitle": "Prefeitura de Sambaíba, no Maranhão, anuncia concurso público para contratação de servidores efetivos, com vencimentos de até R$ 7,2 mil. O post Concurso Prefeitura de Sambaíba (MA): saiu edital com…",
-      "state": "Maranhão",
-      "salary_max": 7200.0,
-      "salary_band": "ate_10k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Administrativa & Tribunais",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/ma/2026/12/22/concurso-prefeitura-de-sambaiba-ma-saiu-edital-com-152-vagas/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/concurso-publico.jpg",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-57ec25c9ead0",
-      "title": "Processo seletivo FAMESP SP: edital e inscrição",
-      "subtitle": "Fundação para o Desenvolvimento Médico e Hospitalar oferece vagas em Botucatu, com remunerações de até R$ 6.577,10. O post Processo seletivo FAMESP SP: edital e inscrição apareceu primeiro em…",
-      "state": "São Paulo",
-      "salary_max": 6577.0,
-      "salary_band": "ate_10k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Saúde & Educação",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/sp/2026/12/22/processo-seletivo-famesp-sp-edital-e-inscricao/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/03/certame-no-brasil.jpg",
-      "published_at": "2026-12-22",
-      "age_days": 0
-    },
-    {
-      "id": "conc-0dfbf21aa924",
-      "title": "Prefeitura de Cotiporã RS anuncia 16 vagas em processo seletivo",
-      "subtitle": "Prefeitura de Cotiporã publica dois editais de seleção para diferentes níveis de formação, com salários de até R$ 6,1 mil. O post Prefeitura de Cotiporã RS anuncia 16 vagas em processo seletivo…",
-      "state": "Rio Grande do Sul",
-      "salary_max": 6100.0,
-      "salary_band": "ate_10k",
-      "status": "Previsto",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Administrativa & Tribunais",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/rs/2026/12/21/prefeitura-de-cotipora-rs-anuncia-16-vagas-em-processo-seletivo/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/03/concurso-publico-aberto.jpg",
-      "published_at": "2026-12-21",
       "age_days": 1
     }
   ]
