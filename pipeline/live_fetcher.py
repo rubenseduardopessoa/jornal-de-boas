@@ -61,48 +61,40 @@ LIVE_FEEDS: list[dict[str, Any]] = [
         "open_license": True,
     },
     {
-        "name": "ApexBrasil & Comércio Exterior",
-        "url": "https://news.google.com/rss/search?q=(ApexBrasil+OR+%22balan%C3%A7a+comercial%22+OR+%22acordo+Mercosul%22+OR+%22exporta%C3%A7%C3%B5es+brasileiras%22)+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+        "name": "Agência Brasil Pesquisa & Inovação",
+        "url": "https://agenciabrasil.ebc.com.br/rss/pesquisa-e-inovacao/feed.xml",
         "default_region": "Brasil",
-        "default_country": "Nacional",
+        "default_country": "Brasil",
         "trust_tier": "high",
         "always_positive_source": False,
-        "open_license": False,
-        "allow_text_only": True,
-        "google_news_rss": True,
+        "open_license": True,
     },
     {
-        "name": "Itamaraty & Diplomacia",
-        "url": "https://news.google.com/rss/search?q=(Itamaraty+OR+%22acordo+de+paz%22+OR+%22coopera%C3%A7%C3%A3o+internacional%22+OR+%22rela%C3%A7%C3%B5es+exteriores%22)+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+        "name": "Agência Brasil Geral",
+        "url": "https://agenciabrasil.ebc.com.br/rss/geral/feed.xml",
+        "default_region": "Brasil",
+        "default_country": "Brasil",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": True,
+    },
+    {
+        "name": "Agência Brasil Política",
+        "url": "https://agenciabrasil.ebc.com.br/rss/politica/feed.xml",
+        "default_region": "Brasil",
+        "default_country": "Brasil",
+        "trust_tier": "high",
+        "always_positive_source": False,
+        "open_license": True,
+    },
+    {
+        "name": "ONU News Saúde",
+        "url": "https://news.un.org/feed/subscribe/pt/news/topic/health/feed/rss.xml",
         "default_region": "Mundo",
         "default_country": "Global",
         "trust_tier": "high",
         "always_positive_source": False,
-        "open_license": False,
-        "allow_text_only": True,
-        "google_news_rss": True,
-    },
-    {
-        "name": "Energia Limpa Brasil",
-        "url": "https://news.google.com/rss/search?q=(%22energia+limpa%22+OR+%22energia+solar%22+OR+%22hidrog%C3%AAnio+verde%22+OR+%22energia+e%C3%B3lica%22)+Brasil+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-        "default_region": "Brasil",
-        "default_country": "Nacional",
-        "trust_tier": "high",
-        "always_positive_source": False,
-        "open_license": False,
-        "allow_text_only": True,
-        "google_news_rss": True,
-    },
-    {
-        "name": "Ciência & Pesquisa Brasil",
-        "url": "https://news.google.com/rss/search?q=(Embrapa+OR+Fiocruz+OR+Butantan+OR+Fapesp)+(descoberta+OR+inova%C3%A7%C3%A3o+OR+vacina+OR+recorde)+when:7d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
-        "default_region": "Brasil",
-        "default_country": "Nacional",
-        "trust_tier": "high",
-        "always_positive_source": False,
-        "open_license": False,
-        "allow_text_only": True,
-        "google_news_rss": True,
+        "open_license": True,
     },
     {
         "name": "Agência Brasil Internacional",
@@ -796,6 +788,8 @@ def fetch_live_articles(
             if not clean_desc:
                 clean_desc = title
             subtitle = _clean_sentence_trim(clean_desc, 220)
+            if "news.google.com" in link.lower():
+                continue
             if feed.get("open_license"):
                 # Fontes oficiais/licença aberta: matéria completa em até 7 parágrafos (100% legal com crédito)
                 full_body = _fetch_open_license_paragraphs(link, max_paras=7)
@@ -808,11 +802,6 @@ def fetch_live_articles(
                     ]
                     paras = [p for p in paras if len(p) > 45]
                     summary = "\n".join(paras[:6])[:2400] if paras else _clean_sentence_trim(clean_desc, 1600)
-            elif feed.get("google_news_rss"):
-                # Google News RSS: usa texto limpo do próprio item (evita redirect JS lento)
-                summary = _clean_sentence_trim(clean_desc, 420)
-                if summary.lower().startswith(title.lower()[:35]):
-                    summary = f"{title}. Notícia publicada originalmente por {item_source_name}."
             else:
                 # Portais privados (G1, BBC, CicloVivo, Phys.org): 3 parágrafos factuais completos (~900 chars)
                 # que entregam a informação de verdade sem copiar a reportagem inteira (citação jornalística segura)
@@ -823,6 +812,10 @@ def fetch_live_articles(
                         summary = _clean_sentence_trim(summary, 950)
                 else:
                     summary = _clean_sentence_trim(clean_desc, 520)
+
+            # Regra editorial inegociável: NUNCA publicar nota rasa de 1 frase (< 260 caracteres)
+            if len((summary or "").strip()) < 260:
+                continue
 
             # Avaliação pelo algoritmo editorial inteligente
             verdict = evaluator(title, subtitle, summary, feed["always_positive_source"])

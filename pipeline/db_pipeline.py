@@ -392,8 +392,9 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
         OPEN_SOURCES = {
             "Agência Brasil", "Agência Brasil Saúde", "Agência Brasil Educação",
             "Agência Brasil Economia", "Agência Brasil Internacional",
+            "Agência Brasil Pesquisa & Inovação", "Agência Brasil Geral", "Agência Brasil Política",
             "Agência Fiocruz", "Agência Câmara", "Agência Senado",
-            "ONU News", "ONU News Paz e Segurança", "NASA", "MIT News",
+            "ONU News", "ONU News Paz e Segurança", "ONU News Saúde", "NASA", "MIT News",
         }
         EN_SOURCES = {"NASA", "MIT News", "Phys.org Tech", "Positive News", "Good News Network", "ScienceDaily", "ScienceDaily Tech"}
         enriched_count = 0
@@ -433,6 +434,20 @@ def ingest_live_articles(sqlite_path: Path = SQLITE_PATH, purge_seed: bool = Tru
             elif r_sum and r_sum.endswith("…"):
                 clean_s = _clean_sentence_trim(r_sum.rstrip("…"), len(r_sum))
                 conn.execute("UPDATE articles SET summary = ? WHERE id = ?", (clean_s, row_id))
+
+        # Regra rígida anti-nota-rasa: remove qualquer redirect do Google News ou matéria com < 260 caracteres
+        conn.execute(
+            """
+            DELETE FROM articles
+            WHERE lower(source_url) LIKE '%news.google.com%'
+               OR summary LIKE '%Notícia publicada originalmente por%'
+               OR length(trim(summary)) < 260
+               OR lower(title) LIKE '%avançam sobre a vegetação%'
+               OR lower(title) LIKE '%onda de calor%'
+               OR lower(title) LIKE '%srag por covid%'
+               OR lower(title) LIKE '%viram rejeito%'
+            """
+        )
 
         # Deduplicação por título normalizado (nunca repete a mesma matéria com URLs diferentes)
         seen_titles: set[str] = set()
