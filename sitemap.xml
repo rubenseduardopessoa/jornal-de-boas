@@ -229,7 +229,19 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil-168240.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/china-diz-que-respondera-com-firmeza-caso-lei-dos-eua-que-restringe-44cbb3.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -247,13 +259,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/belem-celebra-o-natal-com-esperanca-de-paz-apos-varios-anos-de-guerr-801884.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil-168240.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -319,7 +331,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox-e500cb.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -343,19 +355,19 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox-e500cb.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/com-3-379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao-62edf3.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/7-das-maiores-descobertas-cientificas-de-2026-e-uma-revelacao-exclus-0cfaab.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/com-3-379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao-62edf3.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -373,13 +385,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/novas-pistas-de-tratamento-contra-o-cancer-e-teste-para-detectar-alz-cf7f7c.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/italia-intensifica-cobranca-de-impostos-sobre-gigantes-de-tecnologia-039641.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/italia-intensifica-cobranca-de-impostos-sobre-gigantes-de-tecnologia-039641.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/novas-pistas-de-tratamento-contra-o-cancer-e-teste-para-detectar-alz-cf7f7c.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -403,12 +415,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/sensor-vestivel-mostra-o-que-os-musculos-estao-fazendo-nao-apenas-co-d8da8f.html</loc>
-    <lastmod>2026-12-21</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/estudo-descobre-que-o-cerebro-sabe-quando-suas-percepcoes-sensoriais-7f8906.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
@@ -416,6 +422,12 @@
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/estudo-abre-caminho-para-uma-producao-de-amonia-mais-sustentavel-5b51f1.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/sensor-vestivel-mostra-o-que-os-musculos-estao-fazendo-nao-apenas-co-d8da8f.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
