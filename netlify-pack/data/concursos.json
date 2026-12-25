@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T16:23:31",
+  "generated_at": "2026-12-25T22:10:13",
   "total": 120,
   "items": [
     {
@@ -309,24 +309,6 @@
       "age_days": 2
     },
     {
-      "id": "conc-9c109cf903ce",
-      "title": "Concurso Receita Federal: inscrições abertas para 146 vagas!",
-      "subtitle": "O concurso Receita Federal abre as inscrições às 16h desta segunda-feira (21). A seleção oferta, ao todo, 146 vagas de nível superior na Carreira Tributária e Aduaneira. Os interessados podem se…",
-      "state": "Nacional",
-      "salary_max": 32504.0,
-      "salary_band": "acima_30k",
-      "status": "Edital Publicado",
-      "banca_definida": 1,
-      "banca_nome": "FGV",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
-      "published_at": "2026-12-21",
-      "age_days": 4
-    },
-    {
       "id": "conc-ee80b0e64e66",
       "title": "Concurso Receita Federal: cargos, vagas e salários em 2026",
       "subtitle": "O Concurso Receita Federal 2026 está com edital publicado e oferece 146 vagas de nível superior para a Carreira Tributária e Aduaneira. São 30 oportunidades para Auditor-Fiscal e 116 para…",
@@ -340,6 +322,24 @@
       "education_level": "Nível Superior,Todas as Formações",
       "source_name": "Gran Cursos",
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-cargos-e-salarios-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
+      "published_at": "2026-12-21",
+      "age_days": 4
+    },
+    {
+      "id": "conc-9c109cf903ce",
+      "title": "Concurso Receita Federal: inscrições abertas para 146 vagas!",
+      "subtitle": "O concurso Receita Federal abre as inscrições às 16h desta segunda-feira (21). A seleção oferta, ao todo, 146 vagas de nível superior na Carreira Tributária e Aduaneira. Os interessados podem se…",
+      "state": "Nacional",
+      "salary_max": 32504.0,
+      "salary_band": "acima_30k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "FGV",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-21",
       "age_days": 4
@@ -363,9 +363,9 @@
       "age_days": 6
     },
     {
-      "id": "conc-55556269e5cc",
-      "title": "Concurso Demerval Lobão PI: saiu edital; 376 vagas; confira!",
-      "subtitle": "O Concurso Demerval Lobão PI , da Prefeitura Municipal de Demerval Lobão , está com edital publicado para o provimento de cargos efetivos e formação de cadastro de reserva. Ao todo, são 376 vagas ,…",
+      "id": "conc-6d79fdb2e528",
+      "title": "Concurso Bom Jesus PI: SAIU! 156 vagas; até R$6,1 mil. Veja!",
+      "subtitle": "O Concurso Bom Jesus PI , da Prefeitura de Bom Jesus PI , está com edital publicado e oferece 156 vagas imediatas , além de três posições adicionais de cadastro de reserva , em 46 opções de…",
       "state": "Piauí",
       "salary_max": 30000.0,
       "salary_band": "acima_20k",
@@ -375,7 +375,7 @@
       "career_area": "Carreiras Jurídicas",
       "education_level": "Nível Médio,Nível Superior",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-demerval-lobao-pi/",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-bom-jesus-pi/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
       "published_at": "2026-12-24",
       "age_days": 1
@@ -399,9 +399,9 @@
       "age_days": 1
     },
     {
-      "id": "conc-6d79fdb2e528",
-      "title": "Concurso Bom Jesus PI: SAIU! 156 vagas; até R$6,1 mil. Veja!",
-      "subtitle": "O Concurso Bom Jesus PI , da Prefeitura de Bom Jesus PI , está com edital publicado e oferece 156 vagas imediatas , além de três posições adicionais de cadastro de reserva , em 46 opções de…",
+      "id": "conc-55556269e5cc",
+      "title": "Concurso Demerval Lobão PI: saiu edital; 376 vagas; confira!",
+      "subtitle": "O Concurso Demerval Lobão PI , da Prefeitura Municipal de Demerval Lobão , está com edital publicado para o provimento de cargos efetivos e formação de cadastro de reserva. Ao todo, são 376 vagas ,…",
       "state": "Piauí",
       "salary_max": 30000.0,
       "salary_band": "acima_20k",
@@ -411,7 +411,7 @@
       "career_area": "Carreiras Jurídicas",
       "education_level": "Nível Médio,Nível Superior",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-bom-jesus-pi/",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-demerval-lobao-pi/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
       "published_at": "2026-12-24",
       "age_days": 1
@@ -435,24 +435,6 @@
       "age_days": 2
     },
     {
-      "id": "conc-f1c1a0fd1589",
-      "title": "Concurso Serrinha BA: edital publicado! São 206 vagas. Confira!",
-      "subtitle": "A Prefeitura Municipal de Serrinha BA publicou o Edital nº 001/2026 do Concurso Serrinha BA , com 206 vagas , sendo 180 vagas imediatas e 106 de cadastro de reserva para cargos de níveis fundamental,…",
-      "state": "Bahia",
-      "salary_max": 30000.0,
-      "salary_band": "acima_20k",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-serrinha-ba/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
-      "published_at": "2026-12-23",
-      "age_days": 2
-    },
-    {
       "id": "conc-750e61659c1e",
       "title": "Concurso Campo do Meio MG: SAIU! São 226 vagas; saiba mais!",
       "subtitle": "A Prefeitura de Campo do Meio publicou o edital do Concurso Campo do Meio MG , que oferece 226 vagas para cargos de níveis fundamental I, fundamental completo, médio, médio técnico e superior . A…",
@@ -466,6 +448,24 @@
       "education_level": "Nível Médio,Nível Superior,Todas as Formações",
       "source_name": "Gran Cursos",
       "source_url": "https://blog.grancursosonline.com.br/concurso-campo-do-meio-mg/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
+      "published_at": "2026-12-23",
+      "age_days": 2
+    },
+    {
+      "id": "conc-f1c1a0fd1589",
+      "title": "Concurso Serrinha BA: edital publicado! São 206 vagas. Confira!",
+      "subtitle": "A Prefeitura Municipal de Serrinha BA publicou o Edital nº 001/2026 do Concurso Serrinha BA , com 206 vagas , sendo 180 vagas imediatas e 106 de cadastro de reserva para cargos de níveis fundamental,…",
+      "state": "Bahia",
+      "salary_max": 30000.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-serrinha-ba/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
       "published_at": "2026-12-23",
       "age_days": 2
@@ -507,24 +507,6 @@
       "age_days": 3
     },
     {
-      "id": "conc-48497cad486a",
-      "title": "Concurso Santana da Boa Vista RS: SAIU! 25 vagas; até R$15 mil!",
-      "subtitle": "A Prefeitura de Santana da Boa Vista publicou o Edital nº 001/2026 do Concurso Santana da Boa Vista RS , com 25 vagas imediatas e cadastro reserva para candidatos com escolaridade alfabetizada,…",
-      "state": "Rio Grande do Sul",
-      "salary_max": 30000.0,
-      "salary_band": "acima_20k",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-santana-da-boa-vista-rs/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
-      "published_at": "2026-12-21",
-      "age_days": 4
-    },
-    {
       "id": "conc-52b2e8edb203",
       "title": "Concurso SME Nova Ponte MG: edital publicado com 89 vagas!",
       "subtitle": "O edital do Concurso SME Nova Ponte MG , da Prefeitura Municipal de Nova Ponte , em Minas Gerais, acaba de ser publicado para o provimento de cargos efetivos e formação de cadastro de reserva na rede…",
@@ -538,6 +520,24 @@
       "education_level": "Nível Médio,Nível Superior",
       "source_name": "Gran Cursos",
       "source_url": "https://blog.grancursosonline.com.br/concurso-sme-nova-ponte-mg/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
+      "published_at": "2026-12-21",
+      "age_days": 4
+    },
+    {
+      "id": "conc-48497cad486a",
+      "title": "Concurso Santana da Boa Vista RS: SAIU! 25 vagas; até R$15 mil!",
+      "subtitle": "A Prefeitura de Santana da Boa Vista publicou o Edital nº 001/2026 do Concurso Santana da Boa Vista RS , com 25 vagas imediatas e cadastro reserva para candidatos com escolaridade alfabetizada,…",
+      "state": "Rio Grande do Sul",
+      "salary_max": 30000.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-santana-da-boa-vista-rs/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
       "published_at": "2026-12-21",
       "age_days": 4
@@ -615,24 +615,6 @@
       "age_days": 2
     },
     {
-      "id": "conc-580d17217262",
-      "title": "Concurso ANPD oferta 50 vagas e iniciais de R$17,7 mil!",
-      "subtitle": "O Concurso ANPD está com edital publicado para o cargo de Especialista em Regulação de Proteção de Dados. Organizada pelo Cebraspe, a seleção oferece 50 vagas imediatas e cadastro de reserva com até…",
-      "state": "Nacional",
-      "salary_max": 29119.0,
-      "salary_band": "acima_20k",
-      "status": "Edital Publicado",
-      "banca_definida": 1,
-      "banca_nome": "Cebraspe",
-      "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
-      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
-      "published_at": "2026-12-22",
-      "age_days": 3
-    },
-    {
       "id": "conc-0b6f33fc4f5c",
       "title": "Concurso ANPD: edital prevê 286 aprovados no cadastro",
       "subtitle": "O Concurso ANPD prevê 50 vagas imediatas e cadastro de reserva para até 286 aprovados no cargo de Especialista em Regulação de Proteção de Dados. O quantitativo amplia a atenção sobre a seleção…",
@@ -651,9 +633,27 @@
       "age_days": 3
     },
     {
-      "id": "conc-b63efb9a4110",
-      "title": "Concurso ANPD: plano de estudos pós-edital é hoje!",
-      "subtitle": "O Concurso ANPD , Agência Nacional de Proteção de Dados , terá uma aula ao vivo sobre plano de estudos pós-edital nesta segunda-feira, 21 de dezembro, às 13h . A transmissão será conduzida por Vitor…",
+      "id": "conc-580d17217262",
+      "title": "Concurso ANPD oferta 50 vagas e iniciais de R$17,7 mil!",
+      "subtitle": "O Concurso ANPD está com edital publicado para o cargo de Especialista em Regulação de Proteção de Dados. Organizada pelo Cebraspe, a seleção oferece 50 vagas imediatas e cadastro de reserva com até…",
+      "state": "Nacional",
+      "salary_max": 29119.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
+      "published_at": "2026-12-22",
+      "age_days": 3
+    },
+    {
+      "id": "conc-cc9f5b52695c",
+      "title": "Edital ANPD SAIU! 50 vagas mais CR; inscrições em 28/12!",
+      "subtitle": "O Edital ANPD , da Agência Nacional de Proteção de Dados , oferece 50 vagas imediatas para Especialista em Regulação de Proteção de Dados, além de cadastro de reserva. Organizada pelo Cebraspe , a…",
       "state": "Nacional",
       "salary_max": 29119.0,
       "salary_band": "acima_20k",
@@ -661,9 +661,9 @@
       "banca_definida": 1,
       "banca_nome": "Cebraspe",
       "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior",
+      "education_level": "Nível Superior,Todas as Formações",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-plano-de-estudos-pos-edital/",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-edital-publicado-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
       "published_at": "2026-12-21",
       "age_days": 4
@@ -687,9 +687,9 @@
       "age_days": 4
     },
     {
-      "id": "conc-cc9f5b52695c",
-      "title": "Edital ANPD SAIU! 50 vagas mais CR; inscrições em 28/12!",
-      "subtitle": "O Edital ANPD , da Agência Nacional de Proteção de Dados , oferece 50 vagas imediatas para Especialista em Regulação de Proteção de Dados, além de cadastro de reserva. Organizada pelo Cebraspe , a…",
+      "id": "conc-b63efb9a4110",
+      "title": "Concurso ANPD: plano de estudos pós-edital é hoje!",
+      "subtitle": "O Concurso ANPD , Agência Nacional de Proteção de Dados , terá uma aula ao vivo sobre plano de estudos pós-edital nesta segunda-feira, 21 de dezembro, às 13h . A transmissão será conduzida por Vitor…",
       "state": "Nacional",
       "salary_max": 29119.0,
       "salary_band": "acima_20k",
@@ -697,9 +697,9 @@
       "banca_definida": 1,
       "banca_nome": "Cebraspe",
       "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior,Todas as Formações",
+      "education_level": "Nível Superior",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-edital-publicado-2026/",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-anpd-plano-de-estudos-pos-edital/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2025/03/21144307/concurso-anpd.webp",
       "published_at": "2026-12-21",
       "age_days": 4
@@ -921,24 +921,6 @@
       "age_days": 3
     },
     {
-      "id": "conc-c3c129093880",
-      "title": "Concurso Receita Federal: inscrições começam hoje (21)!",
-      "subtitle": "O concurso Receita Federal 2026 abre as inscrições nesta segunda-feira, 21 de dezembro , para 146 vagas de nível superior na Carreira Tributária e Aduaneira. O prazo ficará disponível até 4 de…",
-      "state": "Nacional",
-      "salary_max": 22921.0,
-      "salary_band": "acima_20k",
-      "status": "Edital Publicado",
-      "banca_definida": 1,
-      "banca_nome": "FGV",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-inscricoes-abertas-2026/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
-      "published_at": "2026-12-21",
-      "age_days": 4
-    },
-    {
       "id": "conc-eb86c2f8253c",
       "title": "Concurso Receita Federal: passo a passo da inscrição!",
       "subtitle": "O Concurso Receita Federal está com inscrições abertas para 146 vagas de nível superior nos cargos de Auditor-Fiscal e Analista-Tributário. O procedimento é feito pela internet, na página da Fundação…",
@@ -952,6 +934,24 @@
       "education_level": "Nível Superior,Todas as Formações",
       "source_name": "Gran Cursos",
       "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-como-se-inscrever-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
+      "published_at": "2026-12-21",
+      "age_days": 4
+    },
+    {
+      "id": "conc-c3c129093880",
+      "title": "Concurso Receita Federal: inscrições começam hoje (21)!",
+      "subtitle": "O concurso Receita Federal 2026 abre as inscrições nesta segunda-feira, 21 de dezembro , para 146 vagas de nível superior na Carreira Tributária e Aduaneira. O prazo ficará disponível até 4 de…",
+      "state": "Nacional",
+      "salary_max": 22921.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "FGV",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-receita-federal-inscricoes-abertas-2026/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/05/15094507/concurso-receita-federal-facebook.jpg",
       "published_at": "2026-12-21",
       "age_days": 4
@@ -1713,24 +1713,6 @@
       "age_days": 4
     },
     {
-      "id": "conc-bcb985ef4f1f",
-      "title": "Edital Planejamento e Infraestrutura DF: SAIU! 723 vagas!",
-      "subtitle": "O edital Planejamento e Infraestrutura DF foi publicado com 217 vagas imediatas e 506 oportunidades para cadastro de reserva . A seleção da Secretaria de Estado de Economia do Distrito Federal…",
-      "state": "Distrito Federal",
-      "salary_max": 11433.0,
-      "salary_band": "10k_15k",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-planejamento-e-infraestrutura-df-edital-publicado-2026/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21064005/concurso-planejamento-e-infraestrutura-df.webp",
-      "published_at": "2026-12-21",
-      "age_days": 4
-    },
-    {
       "id": "conc-60f88330cad2",
       "title": "Concurso Planejamento Urbano DF: edital publicado! 723 vagas",
       "subtitle": "Concurso Planejamento Urbano DF oferta 217 vagas imediatas e 506 em cadastro de reserva, com salários de até R$ 11,4 mi l Suspenso desde o dia 18 de novembro de 2026, o concurso público para a…",
@@ -1745,6 +1727,24 @@
       "source_name": "Estratégia Concursos",
       "source_url": "https://concursos.estrategia.com/portal/concurso-planejamento-urbano-e-infraestrutura-df/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2020/12/27121704/ficha-tecnica-1024x632.png",
+      "published_at": "2026-12-21",
+      "age_days": 4
+    },
+    {
+      "id": "conc-bcb985ef4f1f",
+      "title": "Edital Planejamento e Infraestrutura DF: SAIU! 723 vagas!",
+      "subtitle": "O edital Planejamento e Infraestrutura DF foi publicado com 217 vagas imediatas e 506 oportunidades para cadastro de reserva . A seleção da Secretaria de Estado de Economia do Distrito Federal…",
+      "state": "Distrito Federal",
+      "salary_max": 11433.0,
+      "salary_band": "10k_15k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-planejamento-e-infraestrutura-df-edital-publicado-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21064005/concurso-planejamento-e-infraestrutura-df.webp",
       "published_at": "2026-12-21",
       "age_days": 4
     },
@@ -2037,24 +2037,6 @@
       "age_days": 1
     },
     {
-      "id": "conc-e9956fc45dfe",
-      "title": "Concurso Prefeitura de Vera Cruz RS: edital publicado; salários até R$ 8.487,00",
-      "subtitle": "Foi publicado em 08/12/2026 o edital nº 417/2026 do concurso público 01/2026 de Vera Cruz (RS) . Organizada pelo Instituto Legalle , a seleção oferece vagas imediatas e cadastro reserva para o…",
-      "state": "Rio Grande do Sul",
-      "salary_max": 8487.0,
-      "salary_band": "ate_10k",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Carreira Fiscal & Controle",
-      "education_level": "Nível Médio,Nível Superior",
-      "source_name": "Estratégia Concursos",
-      "source_url": "https://concursos.estrategia.com/portal/concurso-prefeitura-vera-cruz-rs/",
-      "image_url": "",
-      "published_at": "2026-12-24",
-      "age_days": 1
-    },
-    {
       "id": "conc-bdc973929cd5",
       "title": "Concurso Polícia Penal SE: novo edital está em tramitação!",
       "subtitle": "O novo concurso Polícia Penal SE já deu seus primeiros passos e está em tramitação preliminar para a autorização da comissão organizadora . A informação foi confirmada pela secretária de Estado da…",
@@ -2161,6 +2143,24 @@
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21195544/prefeitura-de-vitoria-das-missoes-rs-rs_1200x630.webp",
       "published_at": "2026-12-22",
       "age_days": 3
+    },
+    {
+      "id": "conc-8c677e8a4ad8",
+      "title": "Concurso Capão Bonito do Sul RS: inscrições abertas! Veja",
+      "subtitle": "Concurseiro, saiu o edital da Concurso de Capão Bonito do Sul! Segundo o documento, candidato que possui o nível fundamental, médio ou superior pode participar do concurso público da Prefeitura…",
+      "state": "Rio Grande do Sul",
+      "salary_max": 7013.0,
+      "salary_band": "ate_10k",
+      "status": "Edital Publicado",
+      "banca_definida": 1,
+      "banca_nome": "Cebraspe",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-de-capao-bonito-do-sul-rs/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
+      "published_at": "2026-12-23",
+      "age_days": 2
     }
   ]
 }
