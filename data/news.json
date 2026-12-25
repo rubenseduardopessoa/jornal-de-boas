@@ -1,12 +1,51 @@
 {
   "meta": {
-    "generated_at": "2026-12-25T02:17:17",
-    "active_documents": 55,
-    "high_impact_count": 42,
+    "generated_at": "2026-12-25T09:02:30",
+    "active_documents": 56,
+    "high_impact_count": 43,
     "standard_count": 13,
     "update_mode": "full_refresh"
   },
   "articles": [
+    {
+      "id": "live-6b53b2144dcb",
+      "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
+      "subtitle": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos…",
+      "summary": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos A biodiversidade brasileira concentra recursos genéticos de grande interesse científico e econômico. Um exemplo é o recente sequenciamento do genoma do açaí, por pesquisadores da Universidade Federal do Pará (UFPA) e da Embrapa publicado na revista Genome em junho deste ano.",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Clima & Natureza",
+      "impact_level": "high",
+      "source_name": "G1 Meio Ambiente",
+      "source_url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-riscos-para-a-amazonia.ghtml",
+      "published_at": "2026-12-25",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
+      "image_fallback": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
+      "image_alt": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
+      "retention_days": 10,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
+          "subtitle": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos…",
+          "summary": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos A biodiversidade brasileira concentra recursos genéticos de grande interesse científico e econômico. Um exemplo é o recente sequenciamento do genoma do açaí, por pesquisadores da Universidade Federal do Pará (UFPA) e da Embrapa publicado na revista Genome em junho deste ano."
+        },
+        "en": {
+          "title": "From açaí to cupuaçu: advances in biotechnology bring opportunities and risks to the Amazon",
+          "subtitle": "Recent sequencing of the açaí genome reinforces debate about who gets the profits after compounds of interest in plants and other organisms start to be produced in the laboratory Sergio Monti/Unlimphotos…",
+          "summary": "Recent sequencing of the açaí genome reinforces the debate about who gets the profits after compounds of interest in plants and other organisms start to be produced in the laboratory Sergio Monti/Unlimphotos Brazilian biodiversity concentrates genetic resources of great scientific and economic interest. One example is the recent sequencing of the açaí genome, by researchers from the Federal University of Pará (UFPA) and Embrapa published in Genome magazine in June this year."
+        },
+        "es": {
+          "title": "Del açaí al cupuaçu: los avances de la biotecnología traen oportunidades y riesgos para la Amazonía",
+          "subtitle": "La reciente secuenciación del genoma del açaí refuerza el debate sobre quién obtiene las ganancias después de que se comiencen a producir en el laboratorio compuestos de interés en plantas y otros organismos Sergio Monti/Unlimphotos…",
+          "summary": "La reciente secuenciación del genoma del açaí refuerza el debate sobre quién se queda con las ganancias después de que se comiencen a producir en laboratorio compuestos de interés en plantas y otros organismos Sergio Monti/Unlimphotos La biodiversidad brasileña concentra recursos genéticos de gran interés científico y económico. Un ejemplo es la reciente secuenciación del genoma del açaí, realizada por investigadores de la Universidad Federal de Pará (UFPA) y de Embrapa, publicada en la revista Genoma en junio de este año."
+        }
+      },
+      "slug": "do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-risc-144dcb"
+    },
     {
       "id": "live-55572a086711",
       "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
@@ -45,6 +84,45 @@
         }
       },
       "slug": "em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-086711"
+    },
+    {
+      "id": "live-83fe40556dde",
+      "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+      "subtitle": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia.",
+      "summary": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença.\nA autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram encontros e aglomerações, o que favoreceria a disseminação do coronavírus Sars-Cov-2, que provoca a doença.\nNa semana de 13 a 19 de dezembro, houve uma tendência de aumento dos casos de síndrome gripal por covid-19 em 23 unidades da federação. Somente neste ano, foram 412,3 mil casos.\nEntre os casos mais graves, que evoluem para Síndrome Respiratória Aguda Grave (SRAG), lideram os estados do Espírito Santo, de Mato Grosso do Sul, Minas Gerais, do Paraná, de Santa Catarina e do Rio de Janeiro. A covid-19 respondeu por 42,1% dos casos de SRAG com resultado positivo para vírus respiratórios e por 65,8% das mortes provocadas por SRAG no país, nas últimas quatro semanas.\nDe acordo com o Ministério da Saúde, as crianças menores de 2 anos têm a maior incidência de casos graves, e os idosos, a maior mortalidade.\nAlém dos idosos, as gestantes e crianças com menos de 2 anos, são públicos prioritários para a imunização contra o Sars-Cov-2.",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Curas & Medicina",
+      "impact_level": "high",
+      "source_name": "Agência Brasil Saúde",
+      "source_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
+      "published_at": "2026-12-24",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://imagens.ebc.com.br/gK-3Up6ArdYV9yWSeWUYTk9VFcA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_drive_thru_universidade_estadual_do_rio_de_janeiro_uerj_tnrgo_abr_2502214601_0.jpg?itok=yYha-OqU",
+      "image_fallback": "https://imagens.ebc.com.br/gK-3Up6ArdYV9yWSeWUYTk9VFcA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_drive_thru_universidade_estadual_do_rio_de_janeiro_uerj_tnrgo_abr_2502214601_0.jpg?itok=yYha-OqU",
+      "image_alt": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+      "retention_days": 10,
+      "age_days": 1,
+      "translations": {
+        "pt": {
+          "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
+          "subtitle": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia.",
+          "summary": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença.\nA autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram encontros e aglomerações, o que favoreceria a disseminação do coronavírus Sars-Cov-2, que provoca a doença.\nNa semana de 13 a 19 de dezembro, houve uma tendência de aumento dos casos de síndrome gripal por covid-19 em 23 unidades da federação. Somente neste ano, foram 412,3 mil casos.\nEntre os casos mais graves, que evoluem para Síndrome Respiratória Aguda Grave (SRAG), lideram os estados do Espírito Santo, de Mato Grosso do Sul, Minas Gerais, do Paraná, de Santa Catarina e do Rio de Janeiro. A covid-19 respondeu por 42,1% dos casos de SRAG com resultado positivo para vírus respiratórios e por 65,8% das mortes provocadas por SRAG no país, nas últimas quatro semanas.\nDe acordo com o Ministério da Saúde, as crianças menores de 2 anos têm a maior incidência de casos graves, e os idosos, a maior mortalidade.\nAlém dos idosos, as gestantes e crianças com menos de 2 anos, são públicos prioritários para a imunização contra o Sars-Cov-2."
+        },
+        "en": {
+          "title": "Around 95% of elderly people and pregnant women are late for the Covid vaccine",
+          "subtitle": "The Ministry of Health reported, this Thursday (24), that 95% of elderly people and pregnant women are not up to date with their vaccination against Covid-19.",
+          "summary": "The Ministry of Health reported, this Thursday (24), that 95% of elderly people and pregnant women are not up to date with their vaccination against Covid-19. Furthermore, 90% of children under 2 years of age did not receive any dose of the vaccine. According to the ministry, these are some of the people vulnerable to the worsening of the disease.\nThe health authority warns that end-of-year parties and holiday trips generate gatherings and crowds, which would favor the spread of the Sars-Cov-2 coronavirus, which causes the disease.\nIn the week of December 13th to 19th, there was a tendency for an increase in cases of flu syndrome caused by Covid-19 in 23 units of the federation. This year alone, there were 412.3 thousand cases.\nAmong the most serious cases, which evolve into Severe Acute Respiratory Syndrome (SARS), the states of Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná, Santa Catarina and Rio de Janeiro are leading. Covid-19 accounted for 42.1% of SARS cases testing positive for respiratory viruses and for 65.8% of deaths caused by SARS in the country in the last four weeks.\nAccording to the Ministry of Health, children under 2 years of age have the highest incidence of serious cases, and the elderly have the highest mortality.\nIn addition to the elderly, pregnant women and children under 2 years of age are priority groups for immunization against Sars-Cov-2."
+        },
+        "es": {
+          "title": "Alrededor del 95% de las personas mayores y las mujeres embarazadas llegan tarde a la vacuna Covid",
+          "subtitle": "El Ministerio de Salud informó, este jueves (24), que el 95% de las personas mayores y de las mujeres embarazadas no están al día con su vacunación contra el Covid-19.",
+          "summary": "El Ministerio de Salud informó, este jueves (24), que el 95% de las personas mayores y de las mujeres embarazadas no están al día con su vacunación contra el Covid-19. Además, el 90% de los niños menores de 2 años no recibieron ninguna dosis de la vacuna. Según el ministerio, estas son algunas de las personas vulnerables al empeoramiento de la enfermedad.\nLa autoridad sanitaria advierte que las fiestas de fin de año y los viajes vacacionales generan aglomeraciones y aglomeraciones, lo que favorecería la propagación del coronavirus Sars-Cov-2, causante de la enfermedad.\nEn la semana del 13 al 19 de diciembre se registró una tendencia al aumento de casos de síndrome gripal provocado por Covid-19 en 23 unidades de la federación. Sólo este año hubo 412,3 mil casos.\nEntre los casos más graves, que evolucionan hacia el Síndrome Respiratorio Agudo Severo (SARS), encabezan los estados de Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná, Santa Catarina y Río de Janeiro. La Covid-19 representó el 42,1% de los casos de SARS que dieron positivo a virus respiratorios y el 65,8% de las muertes causadas por el SARS en el país en las últimas cuatro semanas.\nSegún el Ministerio de Salud, los niños menores de 2 años tienen la mayor incidencia de casos graves y los ancianos tienen la mayor mortalidad.\nAdemás de los ancianos, las mujeres embarazadas y los niños menores de 2 años son grupos prioritarios para la inmunización contra el Sars-Cov-2."
+        }
+      },
+      "slug": "cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde"
     },
     {
       "id": "live-678f81bc44e4",
@@ -162,45 +240,6 @@
         }
       },
       "slug": "leao-xiv-celebra-segundo-natal-como-papa-com-apelo-a-paz-e-a-esperan-266e9b"
-    },
-    {
-      "id": "live-83fe40556dde",
-      "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-      "subtitle": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia.",
-      "summary": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença.\nA autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram encontros e aglomerações, o que favoreceria a disseminação do coronavírus Sars-Cov-2, que provoca a doença.\nNa semana de 13 a 19 de dezembro, houve uma tendência de aumento dos casos de síndrome gripal por covid-19 em 23 unidades da federação. Somente neste ano, foram 412,3 mil casos.\nEntre os casos mais graves, que evoluem para Síndrome Respiratória Aguda Grave (SRAG), lideram os estados do Espírito Santo, de Mato Grosso do Sul, Minas Gerais, do Paraná, de Santa Catarina e do Rio de Janeiro. A covid-19 respondeu por 42,1% dos casos de SRAG com resultado positivo para vírus respiratórios e por 65,8% das mortes provocadas por SRAG no país, nas últimas quatro semanas.\nDe acordo com o Ministério da Saúde, as crianças menores de 2 anos têm a maior incidência de casos graves, e os idosos, a maior mortalidade.\nAlém dos idosos, as gestantes e crianças com menos de 2 anos, são públicos prioritários para a imunização contra o Sars-Cov-2.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Curas & Medicina",
-      "impact_level": "high",
-      "source_name": "Agência Brasil Saúde",
-      "source_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/gK-3Up6ArdYV9yWSeWUYTk9VFcA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_drive_thru_universidade_estadual_do_rio_de_janeiro_uerj_tnrgo_abr_2502214601_0.jpg?itok=yYha-OqU",
-      "image_fallback": "https://imagens.ebc.com.br/gK-3Up6ArdYV9yWSeWUYTk9VFcA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_drive_thru_universidade_estadual_do_rio_de_janeiro_uerj_tnrgo_abr_2502214601_0.jpg?itok=yYha-OqU",
-      "image_alt": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-      "retention_days": 10,
-      "age_days": 1,
-      "translations": {
-        "pt": {
-          "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-          "subtitle": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia.",
-          "summary": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença.\nA autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram encontros e aglomerações, o que favoreceria a disseminação do coronavírus Sars-Cov-2, que provoca a doença.\nNa semana de 13 a 19 de dezembro, houve uma tendência de aumento dos casos de síndrome gripal por covid-19 em 23 unidades da federação. Somente neste ano, foram 412,3 mil casos.\nEntre os casos mais graves, que evoluem para Síndrome Respiratória Aguda Grave (SRAG), lideram os estados do Espírito Santo, de Mato Grosso do Sul, Minas Gerais, do Paraná, de Santa Catarina e do Rio de Janeiro. A covid-19 respondeu por 42,1% dos casos de SRAG com resultado positivo para vírus respiratórios e por 65,8% das mortes provocadas por SRAG no país, nas últimas quatro semanas.\nDe acordo com o Ministério da Saúde, as crianças menores de 2 anos têm a maior incidência de casos graves, e os idosos, a maior mortalidade.\nAlém dos idosos, as gestantes e crianças com menos de 2 anos, são públicos prioritários para a imunização contra o Sars-Cov-2."
-        },
-        "en": {
-          "title": "Around 95% of elderly people and pregnant women are late for the Covid vaccine",
-          "subtitle": "The Ministry of Health reported, this Thursday (24), that 95% of elderly people and pregnant women are not up to date with their vaccination against Covid-19.",
-          "summary": "The Ministry of Health reported, this Thursday (24), that 95% of elderly people and pregnant women are not up to date with their vaccination against Covid-19. Furthermore, 90% of children under 2 years of age did not receive any dose of the vaccine. According to the ministry, these are some of the people vulnerable to the worsening of the disease.\nThe health authority warns that end-of-year parties and holiday trips generate gatherings and crowds, which would favor the spread of the Sars-Cov-2 coronavirus, which causes the disease.\nIn the week of December 13th to 19th, there was a tendency for an increase in cases of flu syndrome caused by Covid-19 in 23 units of the federation. This year alone, there were 412.3 thousand cases.\nAmong the most serious cases, which evolve into Severe Acute Respiratory Syndrome (SARS), the states of Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná, Santa Catarina and Rio de Janeiro are leading. Covid-19 accounted for 42.1% of SARS cases testing positive for respiratory viruses and for 65.8% of deaths caused by SARS in the country in the last four weeks.\nAccording to the Ministry of Health, children under 2 years of age have the highest incidence of serious cases, and the elderly have the highest mortality.\nIn addition to the elderly, pregnant women and children under 2 years of age are priority groups for immunization against Sars-Cov-2."
-        },
-        "es": {
-          "title": "Alrededor del 95% de las personas mayores y las mujeres embarazadas llegan tarde a la vacuna Covid",
-          "subtitle": "El Ministerio de Salud informó, este jueves (24), que el 95% de las personas mayores y de las mujeres embarazadas no están al día con su vacunación contra el Covid-19.",
-          "summary": "El Ministerio de Salud informó, este jueves (24), que el 95% de las personas mayores y de las mujeres embarazadas no están al día con su vacunación contra el Covid-19. Además, el 90% de los niños menores de 2 años no recibieron ninguna dosis de la vacuna. Según el ministerio, estas son algunas de las personas vulnerables al empeoramiento de la enfermedad.\nLa autoridad sanitaria advierte que las fiestas de fin de año y los viajes vacacionales generan aglomeraciones y aglomeraciones, lo que favorecería la propagación del coronavirus Sars-Cov-2, causante de la enfermedad.\nEn la semana del 13 al 19 de diciembre se registró una tendencia al aumento de casos de síndrome gripal provocado por Covid-19 en 23 unidades de la federación. Sólo este año hubo 412,3 mil casos.\nEntre los casos más graves, que evolucionan hacia el Síndrome Respiratorio Agudo Severo (SARS), encabezan los estados de Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná, Santa Catarina y Río de Janeiro. La Covid-19 representó el 42,1% de los casos de SARS que dieron positivo a virus respiratorios y el 65,8% de las muertes causadas por el SARS en el país en las últimas cuatro semanas.\nSegún el Ministerio de Salud, los niños menores de 2 años tienen la mayor incidencia de casos graves y los ancianos tienen la mayor mortalidad.\nAdemás de los ancianos, las mujeres embarazadas y los niños menores de 2 años son grupos prioritarios para la inmunización contra el Sars-Cov-2."
-        }
-      },
-      "slug": "cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde"
     },
     {
       "id": "live-0144ac922b95",
@@ -788,84 +827,6 @@
       "slug": "nasa-cobrira-caminhadas-espaciais-nos-eua-para-corrigir-problema-ter-4c48d0"
     },
     {
-      "id": "live-59a41472e161",
-      "title": "Membros da comunidade do MIT eleitos para a Academia Nacional de Inventores em 2026",
-      "subtitle": "A Academia Nacional de Inventores (NAI) nomeou 15 afiliados do MIT como membros da Classe 2026 de Fellows NAI.",
-      "summary": "A Academia Nacional de Inventores (NAI) nomeou 15 afiliados do MIT como membros da Classe 2026 de Fellows NAI. Eles incluem Juejun Hu, professor do MIT no Departamento de Ciência e Engenharia de Materiais (DMSE), e Dina Katabi, professora do MIT no Departamento de Engenharia Elétrica e Ciência da Computação (EECS), bem como 13 ex-alunos adicionais do MIT. A bolsa NAI é a mais alta distinção profissional concedida exclusivamente a inventores.\nHu obteve um diploma de bacharel em ciência e engenharia de materiais pela Universidade Tsinghua em 2004 e um doutorado na mesma área pelo MIT em 2009. Ele ingressou no corpo docente do MIT em 2014, depois de atuar no corpo docente da Universidade de Delaware. Suas homenagens incluem o Prêmio Vittorio Gottardi e o Prêmio Robert L. Coble da American Ceramic Society. Ele é membro da American Ceramic Society, Optica e SPIE.\nDina Katabi SM '99, PhD '03 é professora Thuan (1990) e Nicole Pham no Departamento de Engenharia Elétrica e Ciência da Computação do MIT. Sua pesquisa abrange saúde digital, detecção sem fio, computação móvel, aprendizado de máquina e visão computacional. As contribuições de Katabi incluem protocolos de comunicação eficientes para a Internet, biossensores avançados sem contato e novos modelos de inteligência artificial que interpretam sinais fisiológicos. Ela é diretora do Centro de Redes Sem Fio e Computação Móvel do MIT e também membro do Laboratório de Ciência da Computação e Inteligência Artificial (CSAIL), onde lidera o Grupo de Pesquisa de Redes do MIT.\nKatabi é bolsista MacArthur; membro da Academia Americana de Artes e Ciências, da Academia Nacional de Ciências, da Academia Nacional de Engenharia e da Academia Nacional de Medicina; e ganhador do Prêmio ACM de Computação. Ela recebeu seu diploma de bacharel pela Universidade de Damasco e seu mestrado e doutorado em ciência da computação pelo MIT.\nOs 13 ex-alunos adicionais do MIT que foram eleitos para o NAI em 2026 incluem:\nRepresentando 16 países, a turma deste ano de 258 ilustres NAI Fellows reflete uma ampla gama de invenções em disciplinas e setores. Inclui 181 inventores de 115 universidades dos EUA; 37 de 29 agências governamentais e instituições de pesquisa sem fins lucrativos dos EUA; e 17 de 17 empresas dos EUA. A turma também inclui 23 bolsistas internacionais. Juntos, os bolsistas recém-eleitos detêm mais de 8.600 patentes nos EUA.\nOs 2026 NAI Fellows serão formalmente empossados ​​durante a 16ª Conferência Anual da Academia Nacional de Inventores em Arlington, Texas, em junho de 2027. Lá, eles receberão suas medalhas de um alto funcionário do Escritório de Marcas e Patentes dos EUA.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "MIT News",
-      "source_url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
-      "published_at": "2026-12-22",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB",
-      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB",
-      "image_alt": "Membros da comunidade do MIT eleitos para a Academia Nacional de Inventores em 2026",
-      "retention_days": 10,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "Membros da comunidade do MIT eleitos para a Academia Nacional de Inventores em 2026",
-          "subtitle": "A Academia Nacional de Inventores (NAI) nomeou 15 afiliados do MIT como membros da Classe 2026 de Fellows NAI.",
-          "summary": "A Academia Nacional de Inventores (NAI) nomeou 15 afiliados do MIT como membros da Classe 2026 de Fellows NAI. Eles incluem Juejun Hu, professor do MIT no Departamento de Ciência e Engenharia de Materiais (DMSE), e Dina Katabi, professora do MIT no Departamento de Engenharia Elétrica e Ciência da Computação (EECS), bem como 13 ex-alunos adicionais do MIT. A bolsa NAI é a mais alta distinção profissional concedida exclusivamente a inventores.\nHu obteve um diploma de bacharel em ciência e engenharia de materiais pela Universidade Tsinghua em 2004 e um doutorado na mesma área pelo MIT em 2009. Ele ingressou no corpo docente do MIT em 2014, depois de atuar no corpo docente da Universidade de Delaware. Suas homenagens incluem o Prêmio Vittorio Gottardi e o Prêmio Robert L. Coble da American Ceramic Society. Ele é membro da American Ceramic Society, Optica e SPIE.\nDina Katabi SM '99, PhD '03 é professora Thuan (1990) e Nicole Pham no Departamento de Engenharia Elétrica e Ciência da Computação do MIT. Sua pesquisa abrange saúde digital, detecção sem fio, computação móvel, aprendizado de máquina e visão computacional. As contribuições de Katabi incluem protocolos de comunicação eficientes para a Internet, biossensores avançados sem contato e novos modelos de inteligência artificial que interpretam sinais fisiológicos. Ela é diretora do Centro de Redes Sem Fio e Computação Móvel do MIT e também membro do Laboratório de Ciência da Computação e Inteligência Artificial (CSAIL), onde lidera o Grupo de Pesquisa de Redes do MIT.\nKatabi é bolsista MacArthur; membro da Academia Americana de Artes e Ciências, da Academia Nacional de Ciências, da Academia Nacional de Engenharia e da Academia Nacional de Medicina; e ganhador do Prêmio ACM de Computação. Ela recebeu seu diploma de bacharel pela Universidade de Damasco e seu mestrado e doutorado em ciência da computação pelo MIT.\nOs 13 ex-alunos adicionais do MIT que foram eleitos para o NAI em 2026 incluem:\nRepresentando 16 países, a turma deste ano de 258 ilustres NAI Fellows reflete uma ampla gama de invenções em disciplinas e setores. Inclui 181 inventores de 115 universidades dos EUA; 37 de 29 agências governamentais e instituições de pesquisa sem fins lucrativos dos EUA; e 17 de 17 empresas dos EUA. A turma também inclui 23 bolsistas internacionais. Juntos, os bolsistas recém-eleitos detêm mais de 8.600 patentes nos EUA.\nOs 2026 NAI Fellows serão formalmente empossados ​​durante a 16ª Conferência Anual da Academia Nacional de Inventores em Arlington, Texas, em junho de 2027. Lá, eles receberão suas medalhas de um alto funcionário do Escritório de Marcas e Patentes dos EUA."
-        },
-        "en": {
-          "title": "MIT community members elected to the National Academy of Inventors for 2026",
-          "subtitle": "The National Academy of Inventors (NAI) has named 15 MIT affiliates as members of the 2026 Class of NAI Fellows .",
-          "summary": "The National Academy of Inventors (NAI) has named 15 MIT affiliates as members of the 2026 Class of NAI Fellows . They include Juejun Hu, an MIT professor in the Department of Materials Science and Engineering (DMSE), and Dina Katabi, an MIT professor in the Department of Electrical Engineering and Computer Science (EECS), as well as 13 additional MIT alumni. NAI fellowship is the highest professional distinction awarded solely to inventors.\nHu earned a bachelor’s degree in materials science and engineering from Tsinghua University in 2004 and a PhD in the same field from MIT in 2009. He joined MIT's faculty in 2014 after serving on the faculty at the University of Delaware. His honors include the Vittorio Gottardi Prize and the Robert L. Coble Award from the American Ceramic Society. He is a fellow of the American Ceramic Society, Optica, and SPIE.\nDina Katabi SM ’99, PhD ’03 is the Thuan (1990) and Nicole Pham Professor in the Department of Electrical Engineering and Computer Science at MIT. Her research spans digital health, wireless sensing, mobile computing, machine learning, and computer vision. Katabi’s contributions include efficient communication protocols for the internet, advanced contactless biosensors, and novel artificial intelligence models that interpret physiological signals. She is director of the MIT Center for Wireless Networks and Mobile Computing and is also a member of the Computer Science and Artificial Intelligence Laboratory (CSAIL), where she leads the Networks at MIT Research Group.\nKatabi is a MacArthur Fellow; a member of the American Academy of Arts and Sciences, National Academy of Sciences, National Academy of Engineering, and National Academy of Medicine; and a recipient of the ACM Computing Prize. She received her bachelor’s degree from the University of Damascus and her MS and PhD in computer science from MIT.\nThe 13 additional MIT alumni who were elected to the NAI for 2026 include:\nRepresenting 16 countries, this year’s class of 258 distinguished NAI Fellows reflects a wide range of invention across disciplines and sectors. It includes 181 inventors from 115 U.S. universities; 37 from 29 U.S. government agencies and nonprofit research institutions; and 17 from 17 U.S. companies. The class also includes 23 international fellows. Together, the newly elected fellows hold more than 8,600 U.S. patents.\nThe 2026 NAI Fellows will be formally inducted during the National Academy of Inventors’ 16th Annual Conference in Arlington, Texas, in June 2027. There, they will receive their medals from a senior official of the U.S. Patent and Trademark Office."
-        },
-        "es": {
-          "title": "Miembros de la comunidad del MIT elegidos para la Academia Nacional de Inventores para 2026",
-          "subtitle": "La Academia Nacional de Inventores (NAI) ha nombrado a 15 afiliados del MIT como miembros de la Clase 2026 de becarios NAI.",
-          "summary": "La Academia Nacional de Inventores (NAI) ha nombrado a 15 afiliados del MIT como miembros de la Clase 2026 de becarios NAI. Entre ellos se incluyen Juejun Hu, profesor del MIT en el Departamento de Ciencia e Ingeniería de Materiales (DMSE), y Dina Katabi, profesora del MIT en el Departamento de Ingeniería Eléctrica y Ciencias de la Computación (EECS), así como 13 exalumnos adicionales del MIT. La beca NAI es la distinción profesional más alta otorgada únicamente a inventores.\nHu obtuvo una licenciatura en ciencia e ingeniería de materiales de la Universidad de Tsinghua en 2004 y un doctorado en el mismo campo del MIT en 2009. Se unió al cuerpo docente del MIT en 2014 después de trabajar en el cuerpo docente de la Universidad de Delaware. Sus honores incluyen el Premio Vittorio Gottardi y el Premio Robert L. Coble de la American Ceramic Society. Es miembro de la American Ceramic Society, Optica y SPIE.\nDina Katabi SM '99, PhD '03 es profesora Thuan (1990) y Nicole Pham en el Departamento de Ingeniería Eléctrica e Informática del MIT. Su investigación abarca la salud digital, la detección inalámbrica, la informática móvil, el aprendizaje automático y la visión por computadora. Las contribuciones de Katabi incluyen protocolos de comunicación eficientes para Internet, biosensores avanzados sin contacto y novedosos modelos de inteligencia artificial que interpretan señales fisiológicas. Es directora del Centro de Redes Inalámbricas y Computación Móvil del MIT y también es miembro del Laboratorio de Ciencias de la Computación e Inteligencia Artificial (CSAIL), donde dirige el Grupo de Investigación de Redes del MIT.\nKatabi es miembro de MacArthur; miembro de la Academia Estadounidense de Artes y Ciencias, la Academia Nacional de Ciencias, la Academia Nacional de Ingeniería y la Academia Nacional de Medicina; y ganador del Premio de Computación ACM. Recibió su licenciatura de la Universidad de Damasco y su maestría y doctorado en informática del MIT.\nLos 13 ex alumnos adicionales del MIT que fueron elegidos para la NAI para 2026 incluyen:\nEn representación de 16 países, la generación de este año de 258 distinguidos becarios NAI refleja una amplia gama de inventos en disciplinas y sectores. Incluye 181 inventores de 115 universidades estadounidenses; 37 de 29 agencias gubernamentales de EE. UU. e instituciones de investigación sin fines de lucro; y 17 de 17 empresas estadounidenses. La clase también incluye 23 becarios internacionales. Juntos, los becarios recién elegidos poseen más de 8.600 patentes estadounidenses.\nLos becarios NAI 2026 serán admitidos formalmente durante la 16.ª Conferencia Anual de la Academia Nacional de Inventores en Arlington, Texas, en junio de 2027. Allí, recibirán sus medallas de manos de un alto funcionario de la Oficina de Patentes y Marcas de EE. UU."
-        }
-      },
-      "slug": "membros-da-comunidade-do-mit-eleitos-para-a-academia-nacional-de-inv-72e161"
-    },
-    {
-      "id": "live-044a3e0cfaab",
-      "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-      "subtitle": "Da descoberta de partículas minúsculas à identificação de novas espécies de animais e plantas, relembre sete dos principais avanços científicos de",
-      "summary": "De partículas minúsculas a novas espécies de animais e plantas, 2026 trouxe uma série de descobertas científicas a celebrar.\nConfira sete dos principais avanços científicos do ano e, ao final da reportagem, uma revelação exclusiva.\nOs vestígios do naufrágio mais antigo do mundo foram descobertos nas proximidades da ilha de Kekova, na Turquia.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Clima & Natureza",
-      "impact_level": "high",
-      "source_name": "BBC News Brasil",
-      "source_url": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-22",
-      "read_time_min": 2,
-      "verified": 1,
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
-      "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
-      "image_alt": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-      "retention_days": 10,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
-          "subtitle": "Da descoberta de partículas minúsculas à identificação de novas espécies de animais e plantas, relembre sete dos principais avanços científicos de",
-          "summary": "De partículas minúsculas a novas espécies de animais e plantas, 2026 trouxe uma série de descobertas científicas a celebrar.\nConfira sete dos principais avanços científicos do ano e, ao final da reportagem, uma revelação exclusiva.\nOs vestígios do naufrágio mais antigo do mundo foram descobertos nas proximidades da ilha de Kekova, na Turquia."
-        },
-        "en": {
-          "title": "7 of the biggest scientific discoveries of 2026 — and an exclusive revelation",
-          "subtitle": "From discovering tiny particles to identifying new species of animals and plants, take a look back at seven of the world's most important scientific advances.",
-          "summary": "From discovering tiny particles to identifying new species of animals and plants, take a look back at seven of the world's most important scientific advances."
-        },
-        "es": {
-          "title": "7 de los mayores descubrimientos científicos de 2026 y una revelación exclusiva",
-          "subtitle": "Desde el descubrimiento de partículas diminutas hasta la identificación de nuevas especies de animales y plantas, eche un vistazo a siete de los avances científicos más importantes del mundo.",
-          "summary": "Desde el descubrimiento de partículas diminutas hasta la identificación de nuevas especies de animales y plantas, eche un vistazo a siete de los avances científicos más importantes del mundo."
-        }
-      },
-      "slug": "7-das-maiores-descobertas-cientificas-de-2026-e-uma-revelacao-exclus-0cfaab"
-    },
-    {
       "id": "live-43d9d070e118",
       "title": "Editora Fiocruz celebra produção editorial de 2026",
       "subtitle": "Editora Fiocruz celebra produção editorial de 2026 renata.moehlecke Ter, 22/12/2026 -",
@@ -903,84 +864,6 @@
         }
       },
       "slug": "editora-fiocruz-celebra-producao-editorial-de-2026-70e118"
-    },
-    {
-      "id": "live-7872180bb35b",
-      "title": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
-      "subtitle": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 -",
-      "summary": "Três estudos desenvolvidos pela Fiocruz, em parceria com o Instituto de Saúde Coletiva (ISC) da Universidade Federal da Bahia (UFBA) e a London School of Hygiene & Tropical Medicine (LSHTM), foram apresentados na The Union World Conference on Lung Health 2026 , realizada entre os dias 17 e 20 de novembro, no Rio de Janeiro (RJ). Os resultados apontam que a futura introdução de novas vacinas contra a tuberculose no Brasil pode evitar até 1,5 milhão de casos e cerca de 130 mil mortes pela doença até 2050.\nPesquisas apresentadas na conferência da The Union estimam ainda cerca de 130 mil mortes evitadas no país (foto: Divulgação)\nDa Fiocruz Bahia, integraram os trabalhos a estudante Kalene Elpídio, responsável pela apresentação de um dos estudos no evento, e a pesquisadora Theolis Bessa. Pelo ISC/UFBA, as apresentações foram conduzidas pela pesquisadora Mariana Ribeiro, do ISC, e pelo professor Vinícius Mendes, com participação do coordenador do ISC, Márcio Natividade.\nCombinando modelagem matemática, economia da saúde e análise de políticas públicas, as pesquisas, financiadas pelo Welcome Trust, avaliaram o impacto epidemiológico e os desafios operacionais envolvidos na incorporação de novos imunizantes contra a tuberculose no país.\nSegundo as projeções, a disponibilidade dessas vacinas aproxima o Brasil das metas globais de eliminação da doença. Os estudos ressaltam, no entanto, que o alcance desse cenário depende de financiamento contínuo e da garantia de abastecimento no Sistema Único de Saúde (SUS).",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Rio de Janeiro",
-      "category": "Curas & Medicina",
-      "impact_level": "high",
-      "source_name": "Agência Fiocruz",
-      "source_url": "https://agencia.fiocruz.br/novas-vacinas-contra-tuberculose-podem-evitar-15-milhao-de-casos-ate-2050",
-      "published_at": "2026-12-22",
-      "read_time_min": 2,
-      "verified": 1,
-      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/fiocruzbahia_d.jpg",
-      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/fiocruzbahia_d.jpg",
-      "image_alt": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
-      "retention_days": 10,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
-          "subtitle": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 -",
-          "summary": "Três estudos desenvolvidos pela Fiocruz, em parceria com o Instituto de Saúde Coletiva (ISC) da Universidade Federal da Bahia (UFBA) e a London School of Hygiene & Tropical Medicine (LSHTM), foram apresentados na The Union World Conference on Lung Health 2026 , realizada entre os dias 17 e 20 de novembro, no Rio de Janeiro (RJ). Os resultados apontam que a futura introdução de novas vacinas contra a tuberculose no Brasil pode evitar até 1,5 milhão de casos e cerca de 130 mil mortes pela doença até 2050.\nPesquisas apresentadas na conferência da The Union estimam ainda cerca de 130 mil mortes evitadas no país (foto: Divulgação)\nDa Fiocruz Bahia, integraram os trabalhos a estudante Kalene Elpídio, responsável pela apresentação de um dos estudos no evento, e a pesquisadora Theolis Bessa. Pelo ISC/UFBA, as apresentações foram conduzidas pela pesquisadora Mariana Ribeiro, do ISC, e pelo professor Vinícius Mendes, com participação do coordenador do ISC, Márcio Natividade.\nCombinando modelagem matemática, economia da saúde e análise de políticas públicas, as pesquisas, financiadas pelo Welcome Trust, avaliaram o impacto epidemiológico e os desafios operacionais envolvidos na incorporação de novos imunizantes contra a tuberculose no país.\nSegundo as projeções, a disponibilidade dessas vacinas aproxima o Brasil das metas globais de eliminação da doença. Os estudos ressaltam, no entanto, que o alcance desse cenário depende de financiamento contínuo e da garantia de abastecimento no Sistema Único de Saúde (SUS)."
-        },
-        "en": {
-          "title": "New tuberculosis vaccines could prevent 1.5 million cases by 2050",
-          "subtitle": "New tuberculosis vaccines could prevent 1.5 million cases by 2050 renata.moehlecke Ter, 12/22/2026 -",
-          "summary": "New tuberculosis vaccines could prevent 1.5 million cases by 2050 renata.moehlecke Ter, 12/22/2026 -"
-        },
-        "es": {
-          "title": "Nuevas vacunas contra la tuberculosis podrían prevenir 1,5 millones de casos en 2050",
-          "subtitle": "Las nuevas vacunas contra la tuberculosis podrían prevenir 1,5 millones de casos para 2050 renata.moehlecke Ter, 22/12/2026 -",
-          "summary": "Las nuevas vacunas contra la tuberculosis podrían prevenir 1,5 millones de casos para 2050 renata.moehlecke Ter, 22/12/2026 -"
-        }
-      },
-      "slug": "novas-vacinas-contra-tuberculose-podem-evitar-1-5-milhao-de-casos-at-0bb35b"
-    },
-    {
-      "id": "live-6cab24d9ddf2",
-      "title": "A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica",
-      "subtitle": "Os movimentos do robô ao longo do tempo são governados pela sua dinâmica, que muitas vezes é derivada das leis da física. Por isso, é extremamente importante garantir que qualquer…",
-      "summary": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Differential flatness transforms kinodynamic planning for compatible robots into a linear problem, enabling direct construction of polynomial trajectories. Parallel CPU checks for collisions and dynamic limits enable millisecond-scale planning. The approach may support reusable motion roadmaps and time-synchronized multi-robot coordination. This summary was automatically generated using AI.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html",
-      "published_at": "2026-12-22",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/digital-robot-arm.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/digital-robot-arm.jpg",
-      "image_alt": "A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica",
-      "retention_days": 10,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica",
-          "subtitle": "Os movimentos do robô ao longo do tempo são governados pela sua dinâmica, que muitas vezes é derivada das leis da física. Por isso, é extremamente importante garantir que qualquer…",
-          "summary": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Differential flatness transforms kinodynamic planning for compatible robots into a linear problem, enabling direct construction of polynomial trajectories. Parallel CPU checks for collisions and dynamic limits enable millisecond-scale planning. The approach may support reusable motion roadmaps and time-synchronized multi-robot coordination. This summary was automatically generated using AI."
-        },
-        "en": {
-          "title": "Research on ultrafast kinodynamic planning offers exciting opportunities for robotics",
-          "subtitle": "The robot's movements over time are governed by its dynamics, which are often derived from the laws of physics. Therefore, it is extremely important to ensure that any…",
-          "summary": "This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Differential flatness transforms kinodynamic planning for compatible robots into a linear problem, enabling direct construction of polynomial trajectories. Parallel CPU checks for collisions and dynamic limits enable millisecond-scale planning. The approach may support reusable motion roadmaps and time-synchronized multi-robot coordination. This summary was automatically generated using AI."
-        },
-        "es": {
-          "title": "La investigación sobre la planificación cinedinámica ultrarrápida ofrece interesantes oportunidades para la robótica",
-          "subtitle": "Los movimientos del robot a lo largo del tiempo se rigen por su dinámica, que a menudo se deriva de las leyes de la física. Por lo tanto, es extremadamente importante asegurarse de que cualquier…",
-          "summary": "Este artículo ha sido revisado de acuerdo con las políticas y el proceso editorial de Science X. Los editores han resaltado los siguientes atributos al tiempo que garantizan la credibilidad del contenido: Agregar a fuentes preferidas Obtener texto resumido instantáneo (GIST) La planitud diferencial transforma la planificación cinedinámica para robots compatibles en un problema lineal, lo que permite la construcción directa de trayectorias polinómicas. Las comprobaciones paralelas de la CPU en busca de colisiones y límites dinámicos permiten una planificación a escala de milisegundos. El enfoque puede admitir hojas de ruta de movimiento reutilizables y coordinación de múltiples robots sincronizada en el tiempo. Este resumen se generó automáticamente utilizando IA."
-        }
-      },
-      "slug": "a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2"
     },
     {
       "id": "live-87089262edf3",
@@ -1059,6 +942,162 @@
         }
       },
       "slug": "sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox-e500cb"
+    },
+    {
+      "id": "live-6cab24d9ddf2",
+      "title": "A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica",
+      "subtitle": "Os movimentos do robô ao longo do tempo são governados pela sua dinâmica, que muitas vezes é derivada das leis da física. Por isso, é extremamente importante garantir que qualquer…",
+      "summary": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Differential flatness transforms kinodynamic planning for compatible robots into a linear problem, enabling direct construction of polynomial trajectories. Parallel CPU checks for collisions and dynamic limits enable millisecond-scale planning. The approach may support reusable motion roadmaps and time-synchronized multi-robot coordination. This summary was automatically generated using AI.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "Phys.org Tech",
+      "source_url": "https://techxplore.com/news/2026-12-ultrafast-kinodynamic-opportunities-robotics.html",
+      "published_at": "2026-12-22",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/digital-robot-arm.jpg",
+      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/digital-robot-arm.jpg",
+      "image_alt": "A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica",
+      "retention_days": 10,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica",
+          "subtitle": "Os movimentos do robô ao longo do tempo são governados pela sua dinâmica, que muitas vezes é derivada das leis da física. Por isso, é extremamente importante garantir que qualquer…",
+          "summary": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Differential flatness transforms kinodynamic planning for compatible robots into a linear problem, enabling direct construction of polynomial trajectories. Parallel CPU checks for collisions and dynamic limits enable millisecond-scale planning. The approach may support reusable motion roadmaps and time-synchronized multi-robot coordination. This summary was automatically generated using AI."
+        },
+        "en": {
+          "title": "Research on ultrafast kinodynamic planning offers exciting opportunities for robotics",
+          "subtitle": "The robot's movements over time are governed by its dynamics, which are often derived from the laws of physics. Therefore, it is extremely important to ensure that any…",
+          "summary": "This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) Differential flatness transforms kinodynamic planning for compatible robots into a linear problem, enabling direct construction of polynomial trajectories. Parallel CPU checks for collisions and dynamic limits enable millisecond-scale planning. The approach may support reusable motion roadmaps and time-synchronized multi-robot coordination. This summary was automatically generated using AI."
+        },
+        "es": {
+          "title": "La investigación sobre la planificación cinedinámica ultrarrápida ofrece interesantes oportunidades para la robótica",
+          "subtitle": "Los movimientos del robot a lo largo del tiempo se rigen por su dinámica, que a menudo se deriva de las leyes de la física. Por lo tanto, es extremadamente importante asegurarse de que cualquier…",
+          "summary": "Este artículo ha sido revisado de acuerdo con las políticas y el proceso editorial de Science X. Los editores han resaltado los siguientes atributos al tiempo que garantizan la credibilidad del contenido: Agregar a fuentes preferidas Obtener texto resumido instantáneo (GIST) La planitud diferencial transforma la planificación cinedinámica para robots compatibles en un problema lineal, lo que permite la construcción directa de trayectorias polinómicas. Las comprobaciones paralelas de la CPU en busca de colisiones y límites dinámicos permiten una planificación a escala de milisegundos. El enfoque puede admitir hojas de ruta de movimiento reutilizables y coordinación de múltiples robots sincronizada en el tiempo. Este resumen se generó automáticamente utilizando IA."
+        }
+      },
+      "slug": "a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2"
+    },
+    {
+      "id": "live-59a41472e161",
+      "title": "Membros da comunidade do MIT eleitos para a Academia Nacional de Inventores em 2026",
+      "subtitle": "A Academia Nacional de Inventores (NAI) nomeou 15 afiliados do MIT como membros da Classe 2026 de Fellows NAI.",
+      "summary": "A Academia Nacional de Inventores (NAI) nomeou 15 afiliados do MIT como membros da Classe 2026 de Fellows NAI. Eles incluem Juejun Hu, professor do MIT no Departamento de Ciência e Engenharia de Materiais (DMSE), e Dina Katabi, professora do MIT no Departamento de Engenharia Elétrica e Ciência da Computação (EECS), bem como 13 ex-alunos adicionais do MIT. A bolsa NAI é a mais alta distinção profissional concedida exclusivamente a inventores.\nHu obteve um diploma de bacharel em ciência e engenharia de materiais pela Universidade Tsinghua em 2004 e um doutorado na mesma área pelo MIT em 2009. Ele ingressou no corpo docente do MIT em 2014, depois de atuar no corpo docente da Universidade de Delaware. Suas homenagens incluem o Prêmio Vittorio Gottardi e o Prêmio Robert L. Coble da American Ceramic Society. Ele é membro da American Ceramic Society, Optica e SPIE.\nDina Katabi SM '99, PhD '03 é professora Thuan (1990) e Nicole Pham no Departamento de Engenharia Elétrica e Ciência da Computação do MIT. Sua pesquisa abrange saúde digital, detecção sem fio, computação móvel, aprendizado de máquina e visão computacional. As contribuições de Katabi incluem protocolos de comunicação eficientes para a Internet, biossensores avançados sem contato e novos modelos de inteligência artificial que interpretam sinais fisiológicos. Ela é diretora do Centro de Redes Sem Fio e Computação Móvel do MIT e também membro do Laboratório de Ciência da Computação e Inteligência Artificial (CSAIL), onde lidera o Grupo de Pesquisa de Redes do MIT.\nKatabi é bolsista MacArthur; membro da Academia Americana de Artes e Ciências, da Academia Nacional de Ciências, da Academia Nacional de Engenharia e da Academia Nacional de Medicina; e ganhador do Prêmio ACM de Computação. Ela recebeu seu diploma de bacharel pela Universidade de Damasco e seu mestrado e doutorado em ciência da computação pelo MIT.\nOs 13 ex-alunos adicionais do MIT que foram eleitos para o NAI em 2026 incluem:\nRepresentando 16 países, a turma deste ano de 258 ilustres NAI Fellows reflete uma ampla gama de invenções em disciplinas e setores. Inclui 181 inventores de 115 universidades dos EUA; 37 de 29 agências governamentais e instituições de pesquisa sem fins lucrativos dos EUA; e 17 de 17 empresas dos EUA. A turma também inclui 23 bolsistas internacionais. Juntos, os bolsistas recém-eleitos detêm mais de 8.600 patentes nos EUA.\nOs 2026 NAI Fellows serão formalmente empossados ​​durante a 16ª Conferência Anual da Academia Nacional de Inventores em Arlington, Texas, em junho de 2027. Lá, eles receberão suas medalhas de um alto funcionário do Escritório de Marcas e Patentes dos EUA.",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "MIT News",
+      "source_url": "https://news.mit.edu/2026/mit-community-members-elected-national-academy-inventors-1222",
+      "published_at": "2026-12-22",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB",
+      "image_fallback": "https://news.mit.edu/sites/default/files/styles/news_article__cover_image__original/public/images/202612/hu-katabi-nai-2026.png?itok=-i-N7WdB",
+      "image_alt": "Membros da comunidade do MIT eleitos para a Academia Nacional de Inventores em 2026",
+      "retention_days": 10,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "Membros da comunidade do MIT eleitos para a Academia Nacional de Inventores em 2026",
+          "subtitle": "A Academia Nacional de Inventores (NAI) nomeou 15 afiliados do MIT como membros da Classe 2026 de Fellows NAI.",
+          "summary": "A Academia Nacional de Inventores (NAI) nomeou 15 afiliados do MIT como membros da Classe 2026 de Fellows NAI. Eles incluem Juejun Hu, professor do MIT no Departamento de Ciência e Engenharia de Materiais (DMSE), e Dina Katabi, professora do MIT no Departamento de Engenharia Elétrica e Ciência da Computação (EECS), bem como 13 ex-alunos adicionais do MIT. A bolsa NAI é a mais alta distinção profissional concedida exclusivamente a inventores.\nHu obteve um diploma de bacharel em ciência e engenharia de materiais pela Universidade Tsinghua em 2004 e um doutorado na mesma área pelo MIT em 2009. Ele ingressou no corpo docente do MIT em 2014, depois de atuar no corpo docente da Universidade de Delaware. Suas homenagens incluem o Prêmio Vittorio Gottardi e o Prêmio Robert L. Coble da American Ceramic Society. Ele é membro da American Ceramic Society, Optica e SPIE.\nDina Katabi SM '99, PhD '03 é professora Thuan (1990) e Nicole Pham no Departamento de Engenharia Elétrica e Ciência da Computação do MIT. Sua pesquisa abrange saúde digital, detecção sem fio, computação móvel, aprendizado de máquina e visão computacional. As contribuições de Katabi incluem protocolos de comunicação eficientes para a Internet, biossensores avançados sem contato e novos modelos de inteligência artificial que interpretam sinais fisiológicos. Ela é diretora do Centro de Redes Sem Fio e Computação Móvel do MIT e também membro do Laboratório de Ciência da Computação e Inteligência Artificial (CSAIL), onde lidera o Grupo de Pesquisa de Redes do MIT.\nKatabi é bolsista MacArthur; membro da Academia Americana de Artes e Ciências, da Academia Nacional de Ciências, da Academia Nacional de Engenharia e da Academia Nacional de Medicina; e ganhador do Prêmio ACM de Computação. Ela recebeu seu diploma de bacharel pela Universidade de Damasco e seu mestrado e doutorado em ciência da computação pelo MIT.\nOs 13 ex-alunos adicionais do MIT que foram eleitos para o NAI em 2026 incluem:\nRepresentando 16 países, a turma deste ano de 258 ilustres NAI Fellows reflete uma ampla gama de invenções em disciplinas e setores. Inclui 181 inventores de 115 universidades dos EUA; 37 de 29 agências governamentais e instituições de pesquisa sem fins lucrativos dos EUA; e 17 de 17 empresas dos EUA. A turma também inclui 23 bolsistas internacionais. Juntos, os bolsistas recém-eleitos detêm mais de 8.600 patentes nos EUA.\nOs 2026 NAI Fellows serão formalmente empossados ​​durante a 16ª Conferência Anual da Academia Nacional de Inventores em Arlington, Texas, em junho de 2027. Lá, eles receberão suas medalhas de um alto funcionário do Escritório de Marcas e Patentes dos EUA."
+        },
+        "en": {
+          "title": "MIT community members elected to the National Academy of Inventors for 2026",
+          "subtitle": "The National Academy of Inventors (NAI) has named 15 MIT affiliates as members of the 2026 Class of NAI Fellows .",
+          "summary": "The National Academy of Inventors (NAI) has named 15 MIT affiliates as members of the 2026 Class of NAI Fellows . They include Juejun Hu, an MIT professor in the Department of Materials Science and Engineering (DMSE), and Dina Katabi, an MIT professor in the Department of Electrical Engineering and Computer Science (EECS), as well as 13 additional MIT alumni. NAI fellowship is the highest professional distinction awarded solely to inventors.\nHu earned a bachelor’s degree in materials science and engineering from Tsinghua University in 2004 and a PhD in the same field from MIT in 2009. He joined MIT's faculty in 2014 after serving on the faculty at the University of Delaware. His honors include the Vittorio Gottardi Prize and the Robert L. Coble Award from the American Ceramic Society. He is a fellow of the American Ceramic Society, Optica, and SPIE.\nDina Katabi SM ’99, PhD ’03 is the Thuan (1990) and Nicole Pham Professor in the Department of Electrical Engineering and Computer Science at MIT. Her research spans digital health, wireless sensing, mobile computing, machine learning, and computer vision. Katabi’s contributions include efficient communication protocols for the internet, advanced contactless biosensors, and novel artificial intelligence models that interpret physiological signals. She is director of the MIT Center for Wireless Networks and Mobile Computing and is also a member of the Computer Science and Artificial Intelligence Laboratory (CSAIL), where she leads the Networks at MIT Research Group.\nKatabi is a MacArthur Fellow; a member of the American Academy of Arts and Sciences, National Academy of Sciences, National Academy of Engineering, and National Academy of Medicine; and a recipient of the ACM Computing Prize. She received her bachelor’s degree from the University of Damascus and her MS and PhD in computer science from MIT.\nThe 13 additional MIT alumni who were elected to the NAI for 2026 include:\nRepresenting 16 countries, this year’s class of 258 distinguished NAI Fellows reflects a wide range of invention across disciplines and sectors. It includes 181 inventors from 115 U.S. universities; 37 from 29 U.S. government agencies and nonprofit research institutions; and 17 from 17 U.S. companies. The class also includes 23 international fellows. Together, the newly elected fellows hold more than 8,600 U.S. patents.\nThe 2026 NAI Fellows will be formally inducted during the National Academy of Inventors’ 16th Annual Conference in Arlington, Texas, in June 2027. There, they will receive their medals from a senior official of the U.S. Patent and Trademark Office."
+        },
+        "es": {
+          "title": "Miembros de la comunidad del MIT elegidos para la Academia Nacional de Inventores para 2026",
+          "subtitle": "La Academia Nacional de Inventores (NAI) ha nombrado a 15 afiliados del MIT como miembros de la Clase 2026 de becarios NAI.",
+          "summary": "La Academia Nacional de Inventores (NAI) ha nombrado a 15 afiliados del MIT como miembros de la Clase 2026 de becarios NAI. Entre ellos se incluyen Juejun Hu, profesor del MIT en el Departamento de Ciencia e Ingeniería de Materiales (DMSE), y Dina Katabi, profesora del MIT en el Departamento de Ingeniería Eléctrica y Ciencias de la Computación (EECS), así como 13 exalumnos adicionales del MIT. La beca NAI es la distinción profesional más alta otorgada únicamente a inventores.\nHu obtuvo una licenciatura en ciencia e ingeniería de materiales de la Universidad de Tsinghua en 2004 y un doctorado en el mismo campo del MIT en 2009. Se unió al cuerpo docente del MIT en 2014 después de trabajar en el cuerpo docente de la Universidad de Delaware. Sus honores incluyen el Premio Vittorio Gottardi y el Premio Robert L. Coble de la American Ceramic Society. Es miembro de la American Ceramic Society, Optica y SPIE.\nDina Katabi SM '99, PhD '03 es profesora Thuan (1990) y Nicole Pham en el Departamento de Ingeniería Eléctrica e Informática del MIT. Su investigación abarca la salud digital, la detección inalámbrica, la informática móvil, el aprendizaje automático y la visión por computadora. Las contribuciones de Katabi incluyen protocolos de comunicación eficientes para Internet, biosensores avanzados sin contacto y novedosos modelos de inteligencia artificial que interpretan señales fisiológicas. Es directora del Centro de Redes Inalámbricas y Computación Móvil del MIT y también es miembro del Laboratorio de Ciencias de la Computación e Inteligencia Artificial (CSAIL), donde dirige el Grupo de Investigación de Redes del MIT.\nKatabi es miembro de MacArthur; miembro de la Academia Estadounidense de Artes y Ciencias, la Academia Nacional de Ciencias, la Academia Nacional de Ingeniería y la Academia Nacional de Medicina; y ganador del Premio de Computación ACM. Recibió su licenciatura de la Universidad de Damasco y su maestría y doctorado en informática del MIT.\nLos 13 ex alumnos adicionales del MIT que fueron elegidos para la NAI para 2026 incluyen:\nEn representación de 16 países, la generación de este año de 258 distinguidos becarios NAI refleja una amplia gama de inventos en disciplinas y sectores. Incluye 181 inventores de 115 universidades estadounidenses; 37 de 29 agencias gubernamentales de EE. UU. e instituciones de investigación sin fines de lucro; y 17 de 17 empresas estadounidenses. La clase también incluye 23 becarios internacionales. Juntos, los becarios recién elegidos poseen más de 8.600 patentes estadounidenses.\nLos becarios NAI 2026 serán admitidos formalmente durante la 16.ª Conferencia Anual de la Academia Nacional de Inventores en Arlington, Texas, en junio de 2027. Allí, recibirán sus medallas de manos de un alto funcionario de la Oficina de Patentes y Marcas de EE. UU."
+        }
+      },
+      "slug": "membros-da-comunidade-do-mit-eleitos-para-a-academia-nacional-de-inv-72e161"
+    },
+    {
+      "id": "live-044a3e0cfaab",
+      "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+      "subtitle": "Da descoberta de partículas minúsculas à identificação de novas espécies de animais e plantas, relembre sete dos principais avanços científicos de",
+      "summary": "De partículas minúsculas a novas espécies de animais e plantas, 2026 trouxe uma série de descobertas científicas a celebrar.\nConfira sete dos principais avanços científicos do ano e, ao final da reportagem, uma revelação exclusiva.\nOs vestígios do naufrágio mais antigo do mundo foram descobertos nas proximidades da ilha de Kekova, na Turquia.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Clima & Natureza",
+      "impact_level": "high",
+      "source_name": "BBC News Brasil",
+      "source_url": "https://www.bbc.com/portuguese/articles/c67881912d9eo?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-22",
+      "read_time_min": 2,
+      "verified": 1,
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+      "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/5243/live/4dc14cf0-f872-11f1-aaf2-df08abe20933.jpg",
+      "image_alt": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+      "retention_days": 10,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva",
+          "subtitle": "Da descoberta de partículas minúsculas à identificação de novas espécies de animais e plantas, relembre sete dos principais avanços científicos de",
+          "summary": "De partículas minúsculas a novas espécies de animais e plantas, 2026 trouxe uma série de descobertas científicas a celebrar.\nConfira sete dos principais avanços científicos do ano e, ao final da reportagem, uma revelação exclusiva.\nOs vestígios do naufrágio mais antigo do mundo foram descobertos nas proximidades da ilha de Kekova, na Turquia."
+        },
+        "en": {
+          "title": "7 of the biggest scientific discoveries of 2026 — and an exclusive revelation",
+          "subtitle": "From discovering tiny particles to identifying new species of animals and plants, take a look back at seven of the world's most important scientific advances.",
+          "summary": "From discovering tiny particles to identifying new species of animals and plants, take a look back at seven of the world's most important scientific advances."
+        },
+        "es": {
+          "title": "7 de los mayores descubrimientos científicos de 2026 y una revelación exclusiva",
+          "subtitle": "Desde el descubrimiento de partículas diminutas hasta la identificación de nuevas especies de animales y plantas, eche un vistazo a siete de los avances científicos más importantes del mundo.",
+          "summary": "Desde el descubrimiento de partículas diminutas hasta la identificación de nuevas especies de animales y plantas, eche un vistazo a siete de los avances científicos más importantes del mundo."
+        }
+      },
+      "slug": "7-das-maiores-descobertas-cientificas-de-2026-e-uma-revelacao-exclus-0cfaab"
+    },
+    {
+      "id": "live-7872180bb35b",
+      "title": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+      "subtitle": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 -",
+      "summary": "Três estudos desenvolvidos pela Fiocruz, em parceria com o Instituto de Saúde Coletiva (ISC) da Universidade Federal da Bahia (UFBA) e a London School of Hygiene & Tropical Medicine (LSHTM), foram apresentados na The Union World Conference on Lung Health 2026 , realizada entre os dias 17 e 20 de novembro, no Rio de Janeiro (RJ). Os resultados apontam que a futura introdução de novas vacinas contra a tuberculose no Brasil pode evitar até 1,5 milhão de casos e cerca de 130 mil mortes pela doença até 2050.\nPesquisas apresentadas na conferência da The Union estimam ainda cerca de 130 mil mortes evitadas no país (foto: Divulgação)\nDa Fiocruz Bahia, integraram os trabalhos a estudante Kalene Elpídio, responsável pela apresentação de um dos estudos no evento, e a pesquisadora Theolis Bessa. Pelo ISC/UFBA, as apresentações foram conduzidas pela pesquisadora Mariana Ribeiro, do ISC, e pelo professor Vinícius Mendes, com participação do coordenador do ISC, Márcio Natividade.\nCombinando modelagem matemática, economia da saúde e análise de políticas públicas, as pesquisas, financiadas pelo Welcome Trust, avaliaram o impacto epidemiológico e os desafios operacionais envolvidos na incorporação de novos imunizantes contra a tuberculose no país.\nSegundo as projeções, a disponibilidade dessas vacinas aproxima o Brasil das metas globais de eliminação da doença. Os estudos ressaltam, no entanto, que o alcance desse cenário depende de financiamento contínuo e da garantia de abastecimento no Sistema Único de Saúde (SUS).",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Rio de Janeiro",
+      "category": "Curas & Medicina",
+      "impact_level": "high",
+      "source_name": "Agência Fiocruz",
+      "source_url": "https://agencia.fiocruz.br/novas-vacinas-contra-tuberculose-podem-evitar-15-milhao-de-casos-ate-2050",
+      "published_at": "2026-12-22",
+      "read_time_min": 2,
+      "verified": 1,
+      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/fiocruzbahia_d.jpg",
+      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/fiocruzbahia_d.jpg",
+      "image_alt": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+      "retention_days": 10,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050",
+          "subtitle": "Novas vacinas contra tuberculose podem evitar 1,5 milhão de casos até 2050 renata.moehlecke Ter, 22/12/2026 -",
+          "summary": "Três estudos desenvolvidos pela Fiocruz, em parceria com o Instituto de Saúde Coletiva (ISC) da Universidade Federal da Bahia (UFBA) e a London School of Hygiene & Tropical Medicine (LSHTM), foram apresentados na The Union World Conference on Lung Health 2026 , realizada entre os dias 17 e 20 de novembro, no Rio de Janeiro (RJ). Os resultados apontam que a futura introdução de novas vacinas contra a tuberculose no Brasil pode evitar até 1,5 milhão de casos e cerca de 130 mil mortes pela doença até 2050.\nPesquisas apresentadas na conferência da The Union estimam ainda cerca de 130 mil mortes evitadas no país (foto: Divulgação)\nDa Fiocruz Bahia, integraram os trabalhos a estudante Kalene Elpídio, responsável pela apresentação de um dos estudos no evento, e a pesquisadora Theolis Bessa. Pelo ISC/UFBA, as apresentações foram conduzidas pela pesquisadora Mariana Ribeiro, do ISC, e pelo professor Vinícius Mendes, com participação do coordenador do ISC, Márcio Natividade.\nCombinando modelagem matemática, economia da saúde e análise de políticas públicas, as pesquisas, financiadas pelo Welcome Trust, avaliaram o impacto epidemiológico e os desafios operacionais envolvidos na incorporação de novos imunizantes contra a tuberculose no país.\nSegundo as projeções, a disponibilidade dessas vacinas aproxima o Brasil das metas globais de eliminação da doença. Os estudos ressaltam, no entanto, que o alcance desse cenário depende de financiamento contínuo e da garantia de abastecimento no Sistema Único de Saúde (SUS)."
+        },
+        "en": {
+          "title": "New tuberculosis vaccines could prevent 1.5 million cases by 2050",
+          "subtitle": "New tuberculosis vaccines could prevent 1.5 million cases by 2050 renata.moehlecke Ter, 12/22/2026 -",
+          "summary": "New tuberculosis vaccines could prevent 1.5 million cases by 2050 renata.moehlecke Ter, 12/22/2026 -"
+        },
+        "es": {
+          "title": "Nuevas vacunas contra la tuberculosis podrían prevenir 1,5 millones de casos en 2050",
+          "subtitle": "Las nuevas vacunas contra la tuberculosis podrían prevenir 1,5 millones de casos para 2050 renata.moehlecke Ter, 22/12/2026 -",
+          "summary": "Las nuevas vacunas contra la tuberculosis podrían prevenir 1,5 millones de casos para 2050 renata.moehlecke Ter, 22/12/2026 -"
+        }
+      },
+      "slug": "novas-vacinas-contra-tuberculose-podem-evitar-1-5-milhao-de-casos-at-0bb35b"
     },
     {
       "id": "live-892ee1f74838",
@@ -1529,43 +1568,43 @@
       "slug": "nasa-concede-contratos-para-expandir-o-desenvolvimento-da-base-lunar-ae5899"
     },
     {
-      "id": "live-2af335e4a152",
-      "title": "Sensor magnético quântico permite navegação em ambientes sem GPS",
-      "subtitle": "Desde a década de 1990, o Sistema de Posicionamento Global (GPS) tem sido o padrão ouro para as necessidades de posicionamento, navegação e cronometragem (PNT) dos Estados Unidos - pense no Google Maps,…",
-      "summary": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) A quantum diamond sensor uses nitrogen-vacancy centers to measure the magnitude and direction of Earth’s magnetic field for map-based navigation without GPS. In flight tests, it enabled navigation where field magnitude varied too little for scalar sensors and doubled positioning accuracy under more typical conditions. This summary was automatically generated using AI.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
+      "id": "live-732022b9779b",
+      "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
+      "subtitle": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do…",
+      "summary": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331 milhões de transações em 24 horas.\nSomente no último dia 18, foram feitas 331,3 milhões de transferências via Pix para usuários finais. Segundo o BC, a movimentação em volume de dinheiro atingiu R$ 220,7 bilhões em um único dia.\n“O resultado é mais uma demonstração da importância do Pix como infraestrutura digital pública, para o funcionamento da economia nacional”, informou o BC em comunicado.\nO recorde diário anterior tinha sido registrado em 4 de dezembro, com 330,5 milhões de transações num único dia. Naquela data, a movimentação somou R$ 188,2 bilhões.\nCriado em novembro de 2020, o Pix acumulou no fim de novembro 188,4 milhões de usuários, conforme as estatísticas mensais mais recentes.\nDesse total, 169,3 milhões eram pessoas físicas; e 19,05 milhões, pessoas jurídicas.\nNo mês passado, segundo os dados consolidados mais recentes, o sistema alcançou a marca de R$ 3,86 trilhões movimentados.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Política & Cidadania",
       "impact_level": "high",
-      "source_name": "Phys.org Tech",
-      "source_url": "https://techxplore.com/news/2026-12-quantum-magnetic-sensor-enables-gps.html",
+      "source_name": "Agência Brasil Economia",
+      "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
       "published_at": "2026-12-21",
-      "read_time_min": 3,
+      "read_time_min": 6,
       "verified": 1,
-      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-magnetic-senso.jpg",
-      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-magnetic-senso.jpg",
-      "image_alt": "Sensor magnético quântico permite navegação em ambientes sem GPS",
+      "image_url": "https://imagens.ebc.com.br/P-zCx90jaTHdMHRK9alpvPk78mM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8276.jpg?itok=6_otKxR4",
+      "image_fallback": "https://imagens.ebc.com.br/P-zCx90jaTHdMHRK9alpvPk78mM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8276.jpg?itok=6_otKxR4",
+      "image_alt": "Pix bate recorde e supera 331 milhões de transações em um dia",
       "retention_days": 10,
       "age_days": 4,
       "translations": {
         "pt": {
-          "title": "Sensor magnético quântico permite navegação em ambientes sem GPS",
-          "subtitle": "Desde a década de 1990, o Sistema de Posicionamento Global (GPS) tem sido o padrão ouro para as necessidades de posicionamento, navegação e cronometragem (PNT) dos Estados Unidos - pense no Google Maps,…",
-          "summary": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) A quantum diamond sensor uses nitrogen-vacancy centers to measure the magnitude and direction of Earth’s magnetic field for map-based navigation without GPS. In flight tests, it enabled navigation where field magnitude varied too little for scalar sensors and doubled positioning accuracy under more typical conditions. This summary was automatically generated using AI."
+          "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
+          "subtitle": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do…",
+          "summary": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331 milhões de transações em 24 horas.\nSomente no último dia 18, foram feitas 331,3 milhões de transferências via Pix para usuários finais. Segundo o BC, a movimentação em volume de dinheiro atingiu R$ 220,7 bilhões em um único dia.\n“O resultado é mais uma demonstração da importância do Pix como infraestrutura digital pública, para o funcionamento da economia nacional”, informou o BC em comunicado.\nO recorde diário anterior tinha sido registrado em 4 de dezembro, com 330,5 milhões de transações num único dia. Naquela data, a movimentação somou R$ 188,2 bilhões.\nCriado em novembro de 2020, o Pix acumulou no fim de novembro 188,4 milhões de usuários, conforme as estatísticas mensais mais recentes.\nDesse total, 169,3 milhões eram pessoas físicas; e 19,05 milhões, pessoas jurídicas.\nNo mês passado, segundo os dados consolidados mais recentes, o sistema alcançou a marca de R$ 3,86 trilhões movimentados."
         },
         "en": {
-          "title": "Quantum magnetic sensor allows navigation in environments without GPS",
-          "subtitle": "Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States' positioning, navigation, and timing (PNT) needs - think Google Maps,…",
-          "summary": "This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) A quantum diamond sensor uses nitrogen-vacancy centers to measure the magnitude and direction of Earth’s magnetic field for map-based navigation without GPS. In flight tests, it enabled navigation where field magnitude varied too little for scalar sensors and doubled positioning accuracy under more typical conditions. This summary was automatically generated using AI."
+          "title": "Pix breaks record and surpasses 331 million transactions in one day",
+          "subtitle": "The Central Bank's (BC) instant transfer system, Pix broke a new record last Friday (18), the deadline for paying the second installment of…",
+          "summary": "The Central Bank's (BC) instant transfer system, Pix broke a new record last Friday (18), the deadline for paying the second installment of the thirteenth. For the first time, the modality surpassed the mark of 331 million transactions in 24 hours.…"
         },
         "es": {
-          "title": "El sensor magnético cuántico permite la navegación en entornos sin GPS",
-          "subtitle": "Desde la década de 1990, el Sistema de Posicionamiento Global (GPS) ha sido el estándar de oro para las necesidades de posicionamiento, navegación y sincronización (PNT) de los Estados Unidos; piense en Google Maps,…",
-          "summary": "Este artículo ha sido revisado de acuerdo con las políticas y el proceso editorial de Science X. Los editores han resaltado los siguientes atributos al tiempo que garantizan la credibilidad del contenido: Agregar a fuentes preferidas Obtener texto resumido instantáneo (GIST) Un sensor de diamante cuántico utiliza centros de vacantes de nitrógeno para medir la magnitud y la dirección del campo magnético de la Tierra para la navegación basada en mapas sin GPS. En las pruebas de vuelo, permitió la navegación donde la magnitud del campo variaba muy poco para los sensores escalares y duplicó la precisión del posicionamiento en condiciones más típicas. Este resumen se generó automáticamente utilizando IA."
+          "title": "Pix bate récord y supera las 331 millones de transacciones en un día",
+          "subtitle": "El sistema de transferencias instantáneas del Banco Central (BC), Pix, batió un nuevo récord el pasado viernes (18), fecha límite para el pago de la segunda cuota de…",
+          "summary": "El sistema de transferencias instantáneas del Banco Central (BC), Pix, batió un nuevo récord el pasado viernes (18), cuando venció el plazo para pagar la segunda cuota de la decimotercera. Por primera vez, la modalidad superó la marca de 331 millones de transacciones en 24 horas.…"
         }
       },
-      "slug": "sensor-magnetico-quantico-permite-navegacao-em-ambientes-sem-gps-e4a152"
+      "slug": "pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia-b9779b"
     },
     {
       "id": "live-04b78b178c6d",
@@ -1607,43 +1646,43 @@
       "slug": "o-sensor-de-visao-ai-de-ultima-geracao-ve-e-processa-informacoes-com-178c6d"
     },
     {
-      "id": "live-732022b9779b",
-      "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
-      "subtitle": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do…",
-      "summary": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331 milhões de transações em 24 horas.\nSomente no último dia 18, foram feitas 331,3 milhões de transferências via Pix para usuários finais. Segundo o BC, a movimentação em volume de dinheiro atingiu R$ 220,7 bilhões em um único dia.\n“O resultado é mais uma demonstração da importância do Pix como infraestrutura digital pública, para o funcionamento da economia nacional”, informou o BC em comunicado.\nO recorde diário anterior tinha sido registrado em 4 de dezembro, com 330,5 milhões de transações num único dia. Naquela data, a movimentação somou R$ 188,2 bilhões.\nCriado em novembro de 2020, o Pix acumulou no fim de novembro 188,4 milhões de usuários, conforme as estatísticas mensais mais recentes.\nDesse total, 169,3 milhões eram pessoas físicas; e 19,05 milhões, pessoas jurídicas.\nNo mês passado, segundo os dados consolidados mais recentes, o sistema alcançou a marca de R$ 3,86 trilhões movimentados.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Política & Cidadania",
+      "id": "live-2af335e4a152",
+      "title": "Sensor magnético quântico permite navegação em ambientes sem GPS",
+      "subtitle": "Desde a década de 1990, o Sistema de Posicionamento Global (GPS) tem sido o padrão ouro para as necessidades de posicionamento, navegação e cronometragem (PNT) dos Estados Unidos - pense no Google Maps,…",
+      "summary": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) A quantum diamond sensor uses nitrogen-vacancy centers to measure the magnitude and direction of Earth’s magnetic field for map-based navigation without GPS. In flight tests, it enabled navigation where field magnitude varied too little for scalar sensors and doubled positioning accuracy under more typical conditions. This summary was automatically generated using AI.",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Ciência & Tecnologia",
       "impact_level": "high",
-      "source_name": "Agência Brasil Economia",
-      "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia",
+      "source_name": "Phys.org Tech",
+      "source_url": "https://techxplore.com/news/2026-12-quantum-magnetic-sensor-enables-gps.html",
       "published_at": "2026-12-21",
-      "read_time_min": 6,
+      "read_time_min": 3,
       "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/P-zCx90jaTHdMHRK9alpvPk78mM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8276.jpg?itok=6_otKxR4",
-      "image_fallback": "https://imagens.ebc.com.br/P-zCx90jaTHdMHRK9alpvPk78mM=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8276.jpg?itok=6_otKxR4",
-      "image_alt": "Pix bate recorde e supera 331 milhões de transações em um dia",
+      "image_url": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-magnetic-senso.jpg",
+      "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/quantum-magnetic-senso.jpg",
+      "image_alt": "Sensor magnético quântico permite navegação em ambientes sem GPS",
       "retention_days": 10,
       "age_days": 4,
       "translations": {
         "pt": {
-          "title": "Pix bate recorde e supera 331 milhões de transações em um dia",
-          "subtitle": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do…",
-          "summary": "Sistema de transferências instantâneas do Banco Central (BC), o Pix bateu novo recorde na última sexta-feira (18), data limite para o pagamento da segunda parcela do décimo terceiro. Pela primeira vez, a modalidade superou a marca de 331 milhões de transações em 24 horas.\nSomente no último dia 18, foram feitas 331,3 milhões de transferências via Pix para usuários finais. Segundo o BC, a movimentação em volume de dinheiro atingiu R$ 220,7 bilhões em um único dia.\n“O resultado é mais uma demonstração da importância do Pix como infraestrutura digital pública, para o funcionamento da economia nacional”, informou o BC em comunicado.\nO recorde diário anterior tinha sido registrado em 4 de dezembro, com 330,5 milhões de transações num único dia. Naquela data, a movimentação somou R$ 188,2 bilhões.\nCriado em novembro de 2020, o Pix acumulou no fim de novembro 188,4 milhões de usuários, conforme as estatísticas mensais mais recentes.\nDesse total, 169,3 milhões eram pessoas físicas; e 19,05 milhões, pessoas jurídicas.\nNo mês passado, segundo os dados consolidados mais recentes, o sistema alcançou a marca de R$ 3,86 trilhões movimentados."
+          "title": "Sensor magnético quântico permite navegação em ambientes sem GPS",
+          "subtitle": "Desde a década de 1990, o Sistema de Posicionamento Global (GPS) tem sido o padrão ouro para as necessidades de posicionamento, navegação e cronometragem (PNT) dos Estados Unidos - pense no Google Maps,…",
+          "summary": "This article has been reviewed according to Science X's editorial process and policies . Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) A quantum diamond sensor uses nitrogen-vacancy centers to measure the magnitude and direction of Earth’s magnetic field for map-based navigation without GPS. In flight tests, it enabled navigation where field magnitude varied too little for scalar sensors and doubled positioning accuracy under more typical conditions. This summary was automatically generated using AI."
         },
         "en": {
-          "title": "Pix breaks record and surpasses 331 million transactions in one day",
-          "subtitle": "The Central Bank's (BC) instant transfer system, Pix broke a new record last Friday (18), the deadline for paying the second installment of…",
-          "summary": "The Central Bank's (BC) instant transfer system, Pix broke a new record last Friday (18), the deadline for paying the second installment of the thirteenth. For the first time, the modality surpassed the mark of 331 million transactions in 24 hours.…"
+          "title": "Quantum magnetic sensor allows navigation in environments without GPS",
+          "subtitle": "Since the 1990s, the Global Positioning System (GPS) has been the gold standard for the United States' positioning, navigation, and timing (PNT) needs - think Google Maps,…",
+          "summary": "This article has been reviewed according to Science X's editorial process and policies. Editors have highlighted the following attributes while ensuring the content's credibility: Add to Preferred Sources Get Instant Summarized Text (GIST) A quantum diamond sensor uses nitrogen-vacancy centers to measure the magnitude and direction of Earth’s magnetic field for map-based navigation without GPS. In flight tests, it enabled navigation where field magnitude varied too little for scalar sensors and doubled positioning accuracy under more typical conditions. This summary was automatically generated using AI."
         },
         "es": {
-          "title": "Pix bate récord y supera las 331 millones de transacciones en un día",
-          "subtitle": "El sistema de transferencias instantáneas del Banco Central (BC), Pix, batió un nuevo récord el pasado viernes (18), fecha límite para el pago de la segunda cuota de…",
-          "summary": "El sistema de transferencias instantáneas del Banco Central (BC), Pix, batió un nuevo récord el pasado viernes (18), cuando venció el plazo para pagar la segunda cuota de la decimotercera. Por primera vez, la modalidad superó la marca de 331 millones de transacciones en 24 horas.…"
+          "title": "El sensor magnético cuántico permite la navegación en entornos sin GPS",
+          "subtitle": "Desde la década de 1990, el Sistema de Posicionamiento Global (GPS) ha sido el estándar de oro para las necesidades de posicionamiento, navegación y sincronización (PNT) de los Estados Unidos; piense en Google Maps,…",
+          "summary": "Este artículo ha sido revisado de acuerdo con las políticas y el proceso editorial de Science X. Los editores han resaltado los siguientes atributos al tiempo que garantizan la credibilidad del contenido: Agregar a fuentes preferidas Obtener texto resumido instantáneo (GIST) Un sensor de diamante cuántico utiliza centros de vacantes de nitrógeno para medir la magnitud y la dirección del campo magnético de la Tierra para la navegación basada en mapas sin GPS. En las pruebas de vuelo, permitió la navegación donde la magnitud del campo variaba muy poco para los sensores escalares y duplicó la precisión del posicionamiento en condiciones más típicas. Este resumen se generó automáticamente utilizando IA."
         }
       },
-      "slug": "pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia-b9779b"
+      "slug": "sensor-magnetico-quantico-permite-navegacao-em-ambientes-sem-gps-e4a152"
     },
     {
       "id": "live-3139b81164b9",
