@@ -241,6 +241,12 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/sob-influencia-do-el-nino-nova-york-registra-natal-de-calor-atipico-6d9908.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -265,12 +271,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95.html</loc>
-    <lastmod>2026-12-24</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/fragil-tregua-de-natal-entra-em-vigor-na-ucrania-e-zelensky-propoe-p-a33cf4.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
@@ -278,6 +278,12 @@
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/belem-celebra-o-natal-com-esperanca-de-paz-apos-varios-anos-de-guerr-801884.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
