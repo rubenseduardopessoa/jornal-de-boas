@@ -2,231 +2,237 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://jornaldeboas.com.br/</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/promocoes.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/cotacoes.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/ferramentas.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/feriados.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/tempo.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.95</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/entretenimento.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/sobre.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/contato.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.5</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/privacidade.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/termos.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/edital-publicado.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/autorizados.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/previstos-2027.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/acima-30-mil.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/acima-20-mil.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/acima-10-mil.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/nivel-medio.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/nivel-superior.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/banca-cebraspe.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/banca-fgv.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/banca-fcc.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/banca-vunesp.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/carreira-fiscal.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/carreira-policial.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/carreira-juridica.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/comercio-exterior.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/nacional.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/ba.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/df.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/go.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/mg.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/pr.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/rj.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/rs.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/sc.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/concursos/sp.html</loc>
-    <lastmod>2026-12-24</lastmod>
+    <lastmod>2026-12-25</lastmod>
     <changefreq>hourly</changefreq>
     <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-086711.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4.html</loc>
@@ -247,7 +253,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/fragil-tregua-de-natal-entra-em-vigor-na-ucrania-e-zelensky-propoe-p-a33cf4.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -259,7 +265,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/fragil-tregua-de-natal-entra-em-vigor-na-ucrania-e-zelensky-propoe-p-a33cf4.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -343,7 +349,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/com-3-379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao-62edf3.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/membros-da-comunidade-do-mit-eleitos-para-a-academia-nacional-de-inv-72e161.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/7-das-maiores-descobertas-cientificas-de-2026-e-uma-revelacao-exclus-0cfaab.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -361,31 +373,19 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/membros-da-comunidade-do-mit-eleitos-para-a-academia-nacional-de-inv-72e161.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/7-das-maiores-descobertas-cientificas-de-2026-e-uma-revelacao-exclus-0cfaab.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/com-3-379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao-62edf3.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox-e500cb.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/o-verao-de-2027-vai-medir-quem-as-cidades-conseguem-proteger-cf9b61.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -398,6 +398,12 @@
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/italia-intensifica-cobranca-de-impostos-sobre-gigantes-de-tecnologia-039641.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/o-verao-de-2027-vai-medir-quem-as-cidades-conseguem-proteger-cf9b61.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -463,13 +469,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia-b9779b.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/o-sensor-de-visao-ai-de-ultima-geracao-ve-e-processa-informacoes-com-178c6d.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/o-sensor-de-visao-ai-de-ultima-geracao-ve-e-processa-informacoes-com-178c6d.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/pix-bate-recorde-e-supera-331-milhoes-de-transacoes-em-um-dia-b9779b.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -511,18 +517,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/as-decisoes-que-salvaram-os-sobreviventes-do-acidente-aereo-nos-ande-787fc2.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/governo-federal-edita-medida-provisoria-para-proteger-depositos-no-b-44e3ac.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/como-proteger-seus-dados-pessoais-ao-comprar-uma-viagem-de-ferias-pe-6987b7.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>daily</changefreq>
@@ -541,37 +535,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/apod-2026-19-de-dezembro-pinhole-panorama-solargraph-7bf73c.html</loc>
-    <lastmod>2026-12-19</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/fiocruz-e-censipam-regional-manaus-discutem-parceria-no-fornecimento-b5f946.html</loc>
-    <lastmod>2026-12-18</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/inteligencia-artificial-na-matematica-e-eleita-o-maior-avanco-cienti-f68e14.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/saude-distribuira-25-mil-doses-da-vacina-contra-mpox-a-partir-de-sex-b5dfaa.html</loc>
-    <lastmod>2026-12-17</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/premio-jovem-cientista-reconhece-pesquisas-que-usam-ia-em-prol-da-so-ada81c.html</loc>
-    <lastmod>2026-12-16</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/alianca-pela-mobilidade-sustentavel-soma-r-650-milhoes-em-investimen-ad519b.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -585,12 +555,6 @@
   <url>
     <loc>https://jornaldeboas.com.br/noticia/uniao-europeia-quer-proibir-demissoes-decididas-por-inteligencia-art-2936c5.html</loc>
     <lastmod>2026-12-15</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/ministra-luciana-santos-anuncia-criacao-do-instituto-nacional-de-int-275219.html</loc>
-    <lastmod>2026-12-14</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>

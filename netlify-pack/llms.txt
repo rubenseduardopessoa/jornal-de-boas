@@ -14,12 +14,13 @@
 - [Sobre o Jornal De Boas](https://jornaldeboas.com.br/sobre.html): Linha editorial apartidária e critérios de verificação.
 
 ## Últimas Notícias Publicadas
+- [Em pronunciamento, Lula celebra fim da escala 6x1 e das bets](https://jornaldeboas.com.br/noticia/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-086711.html)
 - [O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping](https://jornaldeboas.com.br/noticia/o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4.html)
 - [China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor](https://jornaldeboas.com.br/noticia/china-diz-que-respondera-com-firmeza-caso-lei-dos-eua-que-restringe-44cbb3.html)
 - [Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança](https://jornaldeboas.com.br/noticia/leao-xiv-celebra-segundo-natal-como-papa-com-apelo-a-paz-e-a-esperan-266e9b.html)
-- [Frágil trégua de Natal entra em vigor na Ucrânia e Zelensky propõe prolongar cessar-fogo até janeiro](https://jornaldeboas.com.br/noticia/fragil-tregua-de-natal-entra-em-vigor-na-ucrania-e-zelensky-propoe-p-a33cf4.html)
-- [Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa](https://jornaldeboas.com.br/noticia/petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95.html)
 - [Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada](https://jornaldeboas.com.br/noticia/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde.html)
+- [Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa](https://jornaldeboas.com.br/noticia/petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95.html)
+- [Frágil trégua de Natal entra em vigor na Ucrânia e Zelensky propõe prolongar cessar-fogo até janeiro](https://jornaldeboas.com.br/noticia/fragil-tregua-de-natal-entra-em-vigor-na-ucrania-e-zelensky-propoe-p-a33cf4.html)
 - [Belém celebra o Natal com esperança de paz após vários anos de guerra](https://jornaldeboas.com.br/noticia/belem-celebra-o-natal-com-esperanca-de-paz-apos-varios-anos-de-guerr-801884.html)
 - [Ondas de calor são desastres silenciosos, alerta pesquisadora](https://jornaldeboas.com.br/noticia/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora-26e0b2.html)
 - [Recordar TV especial de Natal celebra Clara Nunes na TV Brasil](https://jornaldeboas.com.br/noticia/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil-168240.html)
@@ -28,4 +29,3 @@
 - [Drones lunares MoonFall da NASA tomando forma no JPL](https://jornaldeboas.com.br/noticia/drones-lunares-moonfall-da-nasa-tomando-forma-no-jpl-8abb7c.html)
 - [Fiocruz e Universidade de Aveiro renovam cooperação em CT&I](https://jornaldeboas.com.br/noticia/fiocruz-e-universidade-de-aveiro-renovam-cooperacao-em-ct-i-a9182a.html)
 - [2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros](https://jornaldeboas.com.br/noticia/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-br-86604f.html)
-- [Lei destina R$ 15,2 milhões a investimentos em três estatais](https://jornaldeboas.com.br/noticia/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais-afe341.html)
