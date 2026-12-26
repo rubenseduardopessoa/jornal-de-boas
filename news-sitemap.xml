@@ -46,6 +46,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/como-a-menopausa-expulsa-mulheres-de-seus-empregos-no-auge-da-carrei-830042.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T12:00:00-03:00</news:publication_date>
+      <news:title>Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-risc-144dcb.html</loc>
     <news:news>
       <news:publication>
@@ -54,17 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T12:00:00-03:00</news:publication_date>
       <news:title>Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-086711.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:00:00-03:00</news:publication_date>
-      <news:title>Em pronunciamento, Lula celebra fim da escala 6x1 e das bets</news:title>
     </news:news>
   </url>
   <url>
@@ -79,6 +79,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-086711.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T12:00:00-03:00</news:publication_date>
+      <news:title>Em pronunciamento, Lula celebra fim da escala 6x1 e das bets</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/sob-influencia-do-el-nino-nova-york-registra-natal-de-calor-atipico-6d9908.html</loc>
     <news:news>
       <news:publication>
@@ -90,17 +101,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/china-diz-que-respondera-com-firmeza-caso-lei-dos-eua-que-restringe-44cbb3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde.html</loc>
     <news:news>
       <news:publication>
@@ -109,6 +109,17 @@
       </news:publication>
       <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
       <news:title>Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/china-diz-que-respondera-com-firmeza-caso-lei-dos-eua-que-restringe-44cbb3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
+      <news:title>China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor</news:title>
     </news:news>
   </url>
   <url>
@@ -200,17 +211,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/fiocruz-e-universidade-de-aveiro-renovam-cooperacao-em-ct-i-a9182a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:00:00-03:00</news:publication_date>
-      <news:title>Fiocruz e Universidade de Aveiro renovam cooperação em CT&amp;I</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/drones-lunares-moonfall-da-nasa-tomando-forma-no-jpl-8abb7c.html</loc>
     <news:news>
       <news:publication>
@@ -219,17 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-23T12:00:00-03:00</news:publication_date>
       <news:title>Drones lunares MoonFall da NASA tomando forma no JPL</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/o-curiosity-mars-rover-da-nasa-se-torna-a-missao-de-superficie-de-op-98195c.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-23T12:00:00-03:00</news:publication_date>
-      <news:title>O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa</news:title>
     </news:news>
   </url>
   <url>
@@ -252,6 +241,28 @@
       </news:publication>
       <news:publication_date>2026-12-23T12:00:00-03:00</news:publication_date>
       <news:title>2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/fiocruz-e-universidade-de-aveiro-renovam-cooperacao-em-ct-i-a9182a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00-03:00</news:publication_date>
+      <news:title>Fiocruz e Universidade de Aveiro renovam cooperação em CT&amp;I</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/o-curiosity-mars-rover-da-nasa-se-torna-a-missao-de-superficie-de-op-98195c.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T12:00:00-03:00</news:publication_date>
+      <news:title>O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa</news:title>
     </news:news>
   </url>
   <url>
@@ -288,17 +299,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox-e500cb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
-      <news:title>São Paulo distribui 2.800 frascos de vacina contra vírus Mpox</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/com-3-379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao-62edf3.html</loc>
     <news:news>
       <news:publication>
@@ -310,14 +310,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/sao-paulo-distribui-2-800-frascos-de-vacina-contra-virus-mpox-e500cb.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
-      <news:title>A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica</news:title>
+      <news:title>São Paulo distribui 2.800 frascos de vacina contra vírus Mpox</news:title>
     </news:news>
   </url>
   <url>
@@ -329,6 +329,28 @@
       </news:publication>
       <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
       <news:title>7 das maiores descobertas científicas de 2026 — e uma revelação exclusiva</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/membros-da-comunidade-do-mit-eleitos-para-a-academia-nacional-de-inv-72e161.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
+      <news:title>Membros da comunidade do MIT eleitos para a Academia Nacional de Inventores em 2026</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
+      <news:title>A pesquisa sobre planejamento cinodinâmico ultrarrápido oferece oportunidades interessantes para a robótica</news:title>
     </news:news>
   </url>
   <url>
@@ -351,17 +373,6 @@
       </news:publication>
       <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
       <news:title>Editora Fiocruz celebra produção editorial de 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/membros-da-comunidade-do-mit-eleitos-para-a-academia-nacional-de-inv-72e161.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-22T12:00:00-03:00</news:publication_date>
-      <news:title>Membros da comunidade do MIT eleitos para a Academia Nacional de Inventores em 2026</news:title>
     </news:news>
   </url>
   <url>
@@ -483,17 +494,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T12:00:00-03:00</news:publication_date>
       <news:title>Aprovada criação de 48 cargos de desembargador federal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/a-tecnologia-que-permite-ver-atraves-das-paredes-usando-apenas-um-ro-990845.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T12:00:00-03:00</news:publication_date>
-      <news:title>A tecnologia que permite ver através das paredes (usando apenas um roteador wi-fi)</news:title>
     </news:news>
   </url>
 </urlset>
