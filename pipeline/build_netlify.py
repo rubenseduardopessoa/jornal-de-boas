@@ -2068,6 +2068,7 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hub
         ("/promocoes.html", today, "hourly", "0.95"),
         ("/cotacoes.html", today, "hourly", "0.95"),
         ("/emprestimos.html", today, "weekly", "0.95"),
+        ("/correcao-monetaria.html", today, "weekly", "0.95"),
         ("/ferramentas.html", today, "weekly", "0.95"),
         ("/feriados.html", today, "weekly", "0.90"),
         ("/tempo.html", today, "hourly", "0.95"),
@@ -2145,6 +2146,7 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hub
 - [Caçador de Promoções & Milhas]({base}/promocoes.html): Transferências bonificadas de milhas (Livelo, Esfera, Smiles, Latam Pass, Azul), passagens aéreas, pacotes de viagem e cashback.
 - [Entretenimento & Cultura]({base}/entretenimento.html): Shows, orquestras, teatro e exposições filtráveis por estado do Brasil.
 - [Dólar Hoje & Conversor de Moedas]({base}/cotacoes.html): Cotação ao vivo de Dólar, Euro, Libra e Bitcoin.
+- [Atualização de Valores e Correção Monetária (Selic, IPCA, IGP-M e CDI)]({base}/correcao-monetaria.html): Corrija valores por período inicial e final com dados oficiais do Banco Central.
 - [Simulador de Empréstimos & Financiamentos SAC e Price]({base}/emprestimos.html): Simule parcelas na Tabela SAC e Price ou descubra a taxa de juros real (% a.m. e % a.a.) a partir da parcela.
 - [Calculadoras Gratuitas]({base}/ferramentas.html): Salário Líquido (INSS/IRRF), Empréstimos SAC/Price, Descobrir Taxa de Juros, Milhas x Dinheiro, Juros Compostos (Poupança x CDB/Selic) e Férias + 13º.
 - [Próximo Feriado & Feriados Prolongados]({base}/feriados.html): Contagem regressiva e calendário nacional 2026/2027.
@@ -2202,6 +2204,7 @@ def main() -> None:
 
     # 2a. Páginas evergreen de altíssima busca no Google (Dólar, Calculadoras, Feriados e Tempo)
     from utility_pages import (
+        build_correcao_page,
         build_cotacoes_page,
         build_emprestimos_page,
         build_feriados_page,
@@ -2210,6 +2213,7 @@ def main() -> None:
     )
     pages["cotacoes.html"] = build_cotacoes_page(cfg, page)
     pages["emprestimos.html"] = build_emprestimos_page(cfg, page)
+    pages["correcao-monetaria.html"] = build_correcao_page(cfg, page)
     pages["ferramentas.html"] = build_ferramentas_page(cfg, page)
     pages["feriados.html"] = build_feriados_page(cfg, page)
     pages["tempo.html"] = build_tempo_page(cfg, page)

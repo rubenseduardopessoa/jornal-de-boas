@@ -205,6 +205,14 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
                 },
                 {
                     "@type": "Question",
+                    "name": "Como fazer atualização de valores e correção monetária pela Selic, IPCA ou IGP-M?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Na calculadora de Atualização e Correção Monetária do Jornal De Boas você escolhe o índice oficial (Selic, IPCA, IGP-M ou CDI), informa o valor original e o período inicial e final para calcular a correção usando as séries oficiais do Banco Central do Brasil.",
+                    },
+                },
+                {
+                    "@type": "Question",
                     "name": "Como calcular o salário líquido com descontos de INSS e IRRF?",
                     "acceptedAnswer": {
                         "@type": "Answer",
@@ -223,10 +231,10 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
         },
     ]
     extra_head = f"""
-  <meta name="keywords" content="calculadora salario liquido 2026, simulador de emprestimo, simulador de empréstimo, simulador de financiamento, tabela sac e price, calculo de taxa de juros, cálculo de taxa de juros, descobrir taxa de juros emprestimo, corrigir valor pela selic, atualizar valor pelo ipca, correcao monetaria, correção monetária, atualizar valor igpm, calculadora correcao monetaria banco central, calculadora inss irrf, calculadora de milhas, calculadora juros compostos, simulador cdb poupanca, calculadora ferias, Jornal De Boas" />
+  <meta name="keywords" content="calculadora salario liquido 2026, atualizacao de valores, atualização de valores, correcao monetaria, correção monetária, corrigir valor pela selic, atualizar valor pelo ipca, atualizar valor igpm, calculadora correcao monetaria banco central, simulador de emprestimo, simulador de empréstimo, simulador de financiamento, tabela sac e price, calculo de taxa de juros, cálculo de taxa de juros, descobrir taxa de juros emprestimo, calculadora inss irrf, calculadora de milhas, calculadora juros compostos, simulador cdb poupanca, calculadora ferias, Jornal De Boas" />
   <link rel="canonical" href="{base}/ferramentas.html" />
-  <meta property="og:title" content="Calculadoras Gratuitas: Salário Líquido, Empréstimos SAC/Price, Taxa de Juros e Milhas — Jornal De Boas" />
-  <meta property="og:description" content="Simule empréstimos e financiamentos (SAC e Price), descubra a taxa de juros real da parcela, calcule salário líquido (INSS/IRRF), milhas, CDB e férias grátis." />
+  <meta property="og:title" content="Calculadoras: Salário Líquido, Empréstimos (SAC/Price), Correção Monetária (Selic/IPCA) e Milhas — Jornal De Boas" />
+  <meta property="og:description" content="Faça atualização de valores e correção monetária (Selic, IPCA, IGP-M, CDI), simule empréstimos SAC/Price, descubra taxa de juros real e calcule salário líquido grátis." />
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
   <style>
     .calc-tabs{{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}}
@@ -907,6 +915,167 @@ def build_emprestimos_page(cfg: dict, page_fn: Callable) -> str:
     return page_fn(
         "Simulador de Financiamento (SAC e Price) e Cálculo de Taxa de Juros",
         "Simule empréstimos e financiamentos na Tabela SAC e Price ou descubra a taxa de juros real (% a.m. e % a.a.) pelo valor da parcela grátis no Jornal De Boas.",
+        body,
+        extra_head=extra_head,
+    )
+
+
+def build_correcao_page(cfg: dict, page_fn: Callable) -> str:
+    """Página dedicada /correcao-monetaria.html — Atualização de Valores e Correção Monetária (Selic, IPCA, IGP-M, CDI)."""
+    base = cfg["siteUrl"]
+    schema = [
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Calculadora de Atualização de Valores e Correção Monetária (Selic, IPCA, IGP-M e CDI) — Jornal De Boas",
+            "url": f"{base}/correcao-monetaria.html",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "All",
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"},
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Jornal De Boas", "item": f"{base}/"},
+                {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": f"{base}/ferramentas.html"},
+                {"@type": "ListItem", "position": 3, "name": "Atualização de Valores e Correção Monetária", "item": f"{base}/correcao-monetaria.html"},
+            ],
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Como fazer atualização de valores pela Taxa Selic ou IPCA?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Informe o valor original, selecione o índice desejado (Taxa Selic, IPCA, IGP-M ou CDI) e escolha o mês/ano inicial e final. A ferramenta consulta automaticamente as séries oficiais do Banco Central do Brasil e mostra o valor corrigido na hora.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "Qual índice usar: Selic, IPCA ou IGP-M?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "O IPCA é a inflação oficial do país (IBGE), muito usado para medir perda do poder de compra; a Taxa Selic é a taxa básica de juros usada em tributos federais e processos judiciais; e o IGP-M (FGV) é tradicionalmente usado no reajuste de contratos e aluguéis.",
+                    },
+                },
+            ],
+        },
+    ]
+    extra_head = f"""
+  <meta name="keywords" content="atualizacao de valores, atualização de valores, correcao monetaria, correção monetária, corrigir valor pela selic, atualizar valor pela selic, corrigir valor pelo ipca, atualizar valor pelo ipca, correcao monetaria igpm, calculadora correcao monetaria, atualizar dinheiro antigo, calcular correcao monetaria banco central, reajuste de aluguel igpm ipca, Jornal De Boas" />
+  <link rel="canonical" href="{base}/correcao-monetaria.html" />
+  <meta property="og:title" content="Atualização de Valores e Correção Monetária (Selic, IPCA, IGP-M e CDI) — Jornal De Boas" />
+  <meta property="og:description" content="Atualize qualquer valor antigo pela Taxa Selic, IPCA, IGP-M ou CDI com data inicial e final usando os índices oficiais do Banco Central do Brasil." />
+  <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
+  <style>
+    .calc-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px;margin:14px 0}}
+    .calc-out{{margin-top:16px;padding:18px 20px;border-radius:16px;background:rgba(5,150,105,.08);border:1px solid rgba(5,150,105,.25);display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px}}
+    .calc-kpi small{{display:block;font-size:.74rem;color:var(--ink-3);font-weight:700;text-transform:uppercase}}
+    .calc-kpi strong{{font-family:var(--font-serif);font-size:1.45rem;color:var(--ink)}}
+  </style>"""
+
+    body = """
+  <section class="card" style="margin-bottom:22px">
+    <div class="kicker">● Correção Monetária Oficial · Dados do Banco Central do Brasil</div>
+    <h1>Atualização de Valores e Correção Monetária (Selic, IPCA, IGP-M e CDI)</h1>
+    <p class="lead">Corrija valores de forma simples e clara: escolha o <strong>índice oficial</strong>, digite o <strong>valor</strong> e informe o <strong>período inicial e final</strong>.</p>
+  </section>
+
+  <section class="card">
+    <div class="calc-grid">
+      <div class="field"><label for="cmValor">Valor original (R$)</label><input id="cmValor" type="number" value="1000" min="1" step="100" /></div>
+      <div class="field"><label for="cmIdx">Índice usado na correção</label>
+        <select id="cmIdx">
+          <option value="4390|Taxa Selic (Banco Central)">Taxa Selic (juros básicos / processos)</option>
+          <option value="433|IPCA (Inflação oficial — IBGE)">IPCA (inflação oficial — IBGE)</option>
+          <option value="189|IGP-M (FGV — aluguéis e contratos)">IGP-M (FGV — aluguéis e contratos)</option>
+          <option value="4391|CDI (Rendimento renda fixa)">CDI (renda fixa)</option>
+        </select>
+      </div>
+      <div class="field"><label for="cmIni">Mês/Ano Inicial</label><input id="cmIni" type="month" value="2022-01" /></div>
+      <div class="field"><label for="cmFim">Mês/Ano Final</label><input id="cmFim" type="month" value="2026-11" /></div>
+    </div>
+    <button type="button" class="btn" id="cmBtn" style="margin-top:4px">Calcular valor atualizado</button>
+    <div class="calc-out" id="cmOut"></div>
+    <p id="cmNote" style="font-size:.8rem;color:var(--ink-3);margin:10px 0 0"></p>
+  </section>
+
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
+
+  <section class="card" style="margin-top:24px">
+    <h2 style="margin-top:0">Qual índice escolher na atualização de valores?</h2>
+    <p><strong>Taxa Selic:</strong> é a taxa básica de juros da economia, muito utilizada para atualizar tributos federais, precatórios e cálculos judiciais.</p>
+    <p><strong>IPCA (IBGE):</strong> é o índice oficial da inflação no Brasil, ideal para saber quanto um valor antigo representa hoje em poder de compra.</p>
+    <p><strong>IGP-M (FGV):</strong> muito utilizado no reajuste anual de contratos de aluguel e serviços.</p>
+    <p><strong>CDI:</strong> principal referência de rendimento de CDBs e aplicações de renda fixa.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
+      <a class="tool-btn" href="/emprestimos.html">🏦 Simulador de Empréstimos (SAC &amp; Price)</a>
+      <a class="tool-btn" href="/ferramentas.html">💼 Salário Líquido, Milhas &amp; Férias</a>
+      <a class="tool-btn" href="/cotacoes.html">💵 Dólar &amp; Euro Hoje</a>
+      <a class="tool-btn" href="/concursos.html">🏛️ Radar de Concursos</a>
+    </div>
+  </section>
+
+  <script>
+    (function(){
+      function brl(v){ return Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" }); }
+      var cache = {};
+      function run(){
+        var val = Math.max(0, parseFloat(document.getElementById("cmValor").value) || 0);
+        var parts = document.getElementById("cmIdx").value.split("|");
+        var serie = parts[0], idxLabel = parts[1];
+        var ini = document.getElementById("cmIni").value, fim = document.getElementById("cmFim").value;
+        var outEl = document.getElementById("cmOut"), noteEl = document.getElementById("cmNote");
+        if (!val || !ini || !fim || ini > fim) {
+          outEl.innerHTML = '<div class="calc-kpi"><small>Atenção</small><strong style="font-size:1.05rem">Informe um valor e um período válido (inicial menor ou igual ao final).</strong></div>';
+          noteEl.textContent = "";
+          return;
+        }
+        var pI = ini.split("-"), pF = fim.split("-");
+        var dIni = "01/" + pI[1] + "/" + pI[0];
+        var lastDay = new Date(parseInt(pF[0], 10), parseInt(pF[1], 10), 0).getDate();
+        var dFim = String(lastDay).padStart(2, "0") + "/" + pF[1] + "/" + pF[0];
+        var key = serie + "|" + dIni + "|" + dFim;
+        function show(rows){
+          if (!rows || !rows.length) {
+            outEl.innerHTML = '<div class="calc-kpi"><small>Sem dados para o período</small><strong style="font-size:1.05rem">O Banco Central ainda não divulgou o índice para esse mês. Tente um mês anterior.</strong></div>';
+            noteEl.textContent = "";
+            return;
+          }
+          var fator = 1.0;
+          rows.forEach(function(r){
+            var t = parseFloat(String(r.valor || "0").replace(",", "."));
+            if (!isNaN(t)) fator *= (1 + t / 100);
+          });
+          var atual = val * fator, diff = atual - val, pct = (fator - 1) * 100;
+          outEl.innerHTML =
+            '<div class="calc-kpi"><small>Valor Atualizado</small><strong style="color:var(--accent)">' + brl(atual) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Correção Acumulada</small><strong>' + (pct >= 0 ? "+" : "") + pct.toFixed(2) + '%</strong></div>' +
+            '<div class="calc-kpi"><small>Diferença (Correção)</small><strong>' + (diff >= 0 ? "+" : "") + brl(diff) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Índice Aplicado</small><strong style="font-size:1rem">' + idxLabel + '</strong></div>';
+          noteEl.textContent = "Fonte oficial: Banco Central do Brasil (SGS série " + serie + ") · Período apurado: " + rows[0].data.slice(3) + " até " + rows[rows.length - 1].data.slice(3) + " (" + rows.length + (rows.length === 1 ? " mês" : " meses") + ").";
+        }
+        if (cache[key]) { show(cache[key]); return; }
+        outEl.innerHTML = '<div class="calc-kpi"><small>Consultando Banco Central...</small><strong style="font-size:1.05rem">Calculando ' + idxLabel + '...</strong></div>';
+        noteEl.textContent = "";
+        fetch("https://api.bcb.gov.br/dados/serie/bcdata.sgs." + serie + "/dados?formato=json&dataInicial=" + dIni + "&dataFinal=" + dFim)
+          .then(function(r){ if (!r.ok) throw new Error(); return r.json(); })
+          .then(function(rows){ cache[key] = rows; show(rows); })
+          .catch(function(){ outEl.innerHTML = '<div class="calc-kpi"><small>Banco Central indisponível no momento</small><strong style="font-size:1rem">Tente novamente em instantes.</strong></div>'; });
+      }
+      document.getElementById("cmBtn").addEventListener("click", run);
+      ["cmValor","cmIdx","cmIni","cmFim"].forEach(function(id){ document.getElementById(id).addEventListener("change", run); });
+      run();
+    })();
+  </script>"""
+
+    return page_fn(
+        "Atualização de Valores e Correção Monetária (Selic, IPCA, IGP-M e CDI)",
+        "Faça atualização de valores e correção monetária pela Taxa Selic, IPCA, IGP-M ou CDI com período inicial e final usando dados oficiais do Banco Central no Jornal De Boas.",
         body,
         extra_head=extra_head,
     )
