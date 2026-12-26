@@ -199,6 +199,12 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/concursos/pe.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/concursos/pr.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>hourly</changefreq>
@@ -253,13 +259,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/belem-celebra-o-natal-com-esperanca-de-paz-apos-varios-anos-de-guerr-801884.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -271,13 +277,13 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/belem-celebra-o-natal-com-esperanca-de-paz-apos-varios-anos-de-guerr-801884.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -313,12 +319,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais-afe341.html</loc>
-    <lastmod>2026-12-23</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/o-curiosity-mars-rover-da-nasa-se-torna-a-missao-de-superficie-de-op-98195c.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
@@ -343,7 +343,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/ceia-de-natal-para-todos-os-gostos-6c8fec.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais-afe341.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -355,13 +355,19 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/ceia-de-natal-para-todos-os-gostos-6c8fec.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/de-ormuz-a-inteligencia-artificial-os-choques-que-marcaram-a-economi-7049ec.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/nasa-cobrira-caminhadas-espaciais-nos-eua-para-corrigir-problema-ter-4c48d0.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/com-3-379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao-62edf3.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -373,7 +379,19 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/com-3-379-casos-de-mpox-brasil-reforca-importancia-da-vacinacao-62edf3.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/membros-da-comunidade-do-mit-eleitos-para-a-academia-nacional-de-inv-72e161.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/7-das-maiores-descobertas-cientificas-de-2026-e-uma-revelacao-exclus-0cfaab.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -391,19 +409,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/7-das-maiores-descobertas-cientificas-de-2026-e-uma-revelacao-exclus-0cfaab.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/membros-da-comunidade-do-mit-eleitos-para-a-academia-nacional-de-inv-72e161.html</loc>
-    <lastmod>2026-12-22</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/a-pesquisa-sobre-planejamento-cinodinamico-ultrarrapido-oferece-opor-d9ddf2.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/nasa-define-lancamento-de-short-stack-do-artemis-iii-e-cobertura-de-f74838.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>
@@ -421,7 +427,7 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/nasa-define-lancamento-de-short-stack-do-artemis-iii-e-cobertura-de-f74838.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/nasa-cobrira-caminhadas-espaciais-nos-eua-para-corrigir-problema-ter-4c48d0.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>

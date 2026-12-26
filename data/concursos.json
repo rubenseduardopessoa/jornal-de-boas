@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T02:18:32",
+  "generated_at": "2026-12-26T08:13:40",
   "total": 120,
   "items": [
     {
@@ -1929,6 +1929,24 @@
       "age_days": 3
     },
     {
+      "id": "conc-16b04115be1d",
+      "title": "Concurso Prefeitura de Moreilândia PE: edital republicado com 248 vagas imediatas",
+      "subtitle": "A Prefeitura de Moreilândia (PE) republicou o edital nº 001/2026 em 04 de novembro de 2026 . Organizado pelo Instituto Consulpam , o concurso oferece 248 vagas imediatas e 592 oportunidades em…",
+      "state": "Pernambuco",
+      "salary_max": 10000.0,
+      "salary_band": "ate_10k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreira Fiscal & Controle",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Estratégia Concursos",
+      "source_url": "https://concursos.estrategia.com/portal/concurso-prefeitura-moreilandia/",
+      "image_url": "",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
       "id": "conc-60ffe29f0f19",
       "title": "Concurso Baixa Grande do Ribeiro PI: SAIU; até R$ 10 mil!",
       "subtitle": "O concurso Baixa Grande do Ribeiro PI oferece 41 vagas imediatas e 9 posições em cadastro de reserva na Prefeitura de Baixa Grande do Ribeiro. São 21 opções de nível superior, com vencimentos…",
@@ -2143,24 +2161,6 @@
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21195544/prefeitura-de-vitoria-das-missoes-rs-rs_1200x630.webp",
       "published_at": "2026-12-22",
       "age_days": 4
-    },
-    {
-      "id": "conc-8c677e8a4ad8",
-      "title": "Concurso Capão Bonito do Sul RS: inscrições abertas! Veja",
-      "subtitle": "Concurseiro, saiu o edital da Concurso de Capão Bonito do Sul! Segundo o documento, candidato que possui o nível fundamental, médio ou superior pode participar do concurso público da Prefeitura…",
-      "state": "Rio Grande do Sul",
-      "salary_max": 7013.0,
-      "salary_band": "ate_10k",
-      "status": "Edital Publicado",
-      "banca_definida": 1,
-      "banca_nome": "Cebraspe",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-de-capao-bonito-do-sul-rs/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
-      "published_at": "2026-12-23",
-      "age_days": 3
     }
   ]
 }
