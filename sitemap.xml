@@ -37,6 +37,36 @@
     <priority>0.95</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/rescisao.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/inss-mei.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/porcentagem.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.95</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/combustivel.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/saude.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/ferramentas.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>

@@ -256,13 +256,24 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
 
     body = """
   <section class="card" style="margin-bottom:22px">
-    <div class="kicker">● Ferramentas Gratuitas de Finanças, Empréstimos, Carreira &amp; Viagens</div>
-    <h1>Calculadoras Inteligentes: Salário, Empréstimos (SAC/Price) &amp; Juros</h1>
-    <p class="lead">Simule grátis <strong>Empréstimos e Financiamentos (Tabela SAC e Price)</strong>, <strong>Descubra a Taxa de Juros real</strong> de qualquer parcela, calcule <strong>Salário Líquido (INSS + IRRF)</strong>, <strong>Milhas × Dinheiro</strong>, <strong>Juros Compostos</strong> e <strong>Férias + 13º</strong>.</p>
+    <div class="kicker">● Central de Cálculos, Finanças &amp; Atualizações Monetárias</div>
+    <h1>Central de Cálculos &amp; Finanças do Jornal De Boas</h1>
+    <p class="lead">Escolha o módulo que você precisa abaixo — cada calculadora abre em sua própria tela limpa, sem poluição visual e 100% gratuita.</p>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:16px">
+      <a class="rel-card" style="padding:16px" href="/emprestimos.html"><div style="padding:0"><span>Financiamentos</span><strong>🏦 Empréstimos (SAC &amp; Price) + Taxa de Juros</strong></div></a>
+      <a class="rel-card" style="padding:16px" href="/correcao-monetaria.html"><div style="padding:0"><span>Banco Central</span><strong>📊 Atualização de Valores (Selic, IPCA, IGP-M)</strong></div></a>
+      <a class="rel-card" style="padding:16px" href="/rescisao.html"><div style="padding:0"><span>Trabalhista CLT</span><strong>📄 Rescisão Trabalhista &amp; Multa 40% FGTS</strong></div></a>
+      <a class="rel-card" style="padding:16px" href="/inss-mei.html"><div style="padding:0"><span>Previdência &amp; PJ</span><strong>🏛️ Aposentadoria (INSS) &amp; Controle MEI</strong></div></a>
+      <a class="rel-card" style="padding:16px" href="/porcentagem.html"><div style="padding:0"><span>Dia a Dia</span><strong>% Porcentagem, Descontos &amp; Regra de 3</strong></div></a>
+      <a class="rel-card" style="padding:16px" href="/combustivel.html"><div style="padding:0"><span>Economia</span><strong>⛽ Álcool ou Gasolina &amp; Custo de Viagem</strong></div></a>
+      <a class="rel-card" style="padding:16px" href="/saude.html"><div style="padding:0"><span>Bem-Estar</span><strong>💚 IMC, Peso Ideal &amp; Água Diária</strong></div></a>
+      <a class="rel-card" style="padding:16px" href="/cotacoes.html"><div style="padding:0"><span>Câmbio ao Vivo</span><strong>💵 Dólar, Euro, Libra &amp; Bitcoin Hoje</strong></div></a>
+    </div>
   </section>
 
+  <h2 style="margin:0 0 12px;font-size:1.15rem">⚡ Cálculos Rápidos na Hora</h2>
   <div class="calc-tabs" role="tablist">
-    <button type="button" class="calc-tab active" data-pane="paneSal">💼 Salário Líquido</button>
+    <button type="button" class="calc-tab active" data-pane="paneSal">💼 Salário &amp; Descontos</button>
     <button type="button" class="calc-tab" data-pane="paneEmp">🏦 Empréstimo (SAC &amp; Price)</button>
     <button type="button" class="calc-tab" data-pane="paneTaxa">🔎 Descobrir Taxa de Juros</button>
     <button type="button" class="calc-tab" data-pane="paneCorr">📊 Corrigir Valor (Selic / IPCA)</button>
@@ -687,8 +698,8 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
   </script>"""
 
     return page_fn(
-        "Calculadoras Gratuitas: Salário Líquido, Empréstimos SAC e Price, Taxa de Juros e Milhas",
-        "Simule empréstimos e financiamentos (Tabela SAC e Price), descubra a taxa de juros real da parcela, calcule salário líquido (INSS e IRRF), milhas, CDB e férias no Jornal De Boas.",
+        "Central de Cálculos & Finanças: Empréstimos, Correção Monetária, Rescisão e Mais",
+        "Acesse a Central de Cálculos & Finanças do Jornal De Boas: empréstimos SAC/Price, taxa de juros, atualização de valores (Selic/IPCA), rescisão CLT, INSS/MEI, porcentagem, combustível e IMC.",
         body,
         extra_head=extra_head,
     )

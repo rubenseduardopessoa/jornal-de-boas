@@ -2069,6 +2069,11 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hub
         ("/cotacoes.html", today, "hourly", "0.95"),
         ("/emprestimos.html", today, "weekly", "0.95"),
         ("/correcao-monetaria.html", today, "weekly", "0.95"),
+        ("/rescisao.html", today, "weekly", "0.95"),
+        ("/inss-mei.html", today, "weekly", "0.90"),
+        ("/porcentagem.html", today, "weekly", "0.95"),
+        ("/combustivel.html", today, "weekly", "0.90"),
+        ("/saude.html", today, "weekly", "0.90"),
         ("/ferramentas.html", today, "weekly", "0.95"),
         ("/feriados.html", today, "weekly", "0.90"),
         ("/tempo.html", today, "hourly", "0.95"),
@@ -2148,7 +2153,12 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hub
 - [Dólar Hoje & Conversor de Moedas]({base}/cotacoes.html): Cotação ao vivo de Dólar, Euro, Libra e Bitcoin.
 - [Atualização de Valores e Correção Monetária (Selic, IPCA, IGP-M e CDI)]({base}/correcao-monetaria.html): Corrija valores por período inicial e final com dados oficiais do Banco Central.
 - [Simulador de Empréstimos & Financiamentos SAC e Price]({base}/emprestimos.html): Simule parcelas na Tabela SAC e Price ou descubra a taxa de juros real (% a.m. e % a.a.) a partir da parcela.
-- [Calculadoras Gratuitas]({base}/ferramentas.html): Salário Líquido (INSS/IRRF), Empréstimos SAC/Price, Descobrir Taxa de Juros, Milhas x Dinheiro, Juros Compostos (Poupança x CDB/Selic) e Férias + 13º.
+- [Central de Cálculos & Finanças]({base}/ferramentas.html): Hub completo com módulos dedicados de finanças, trabalhista e dia a dia.
+- [Calculadora de Rescisão Trabalhista & FGTS]({base}/rescisao.html): Estimativa completa de rescisão CLT e multa de 40% do FGTS.
+- [Simulador de Aposentadoria (INSS) & MEI]({base}/inss-mei.html): Tempo para aposentadoria e controle de teto/DAS do MEI.
+- [Calculadora de Porcentagem & Regra de 3]({base}/porcentagem.html): Porcentagens, descontos, variação percentual e regra de 3 simples.
+- [Álcool ou Gasolina & Custo de Viagem]({base}/combustivel.html): Comparador de combustível e gasto total de viagem.
+- [Calculadora de IMC & Água Diária]({base}/saude.html): Índice de Massa Corporal (OMS), peso saudável e hidratação diária.
 - [Próximo Feriado & Feriados Prolongados]({base}/feriados.html): Contagem regressiva e calendário nacional 2026/2027.
 - [Previsão do Tempo Hoje]({base}/tempo.html): Temperatura e previsão de 5 dias nas 27 capitais do Brasil.
 - [Sobre o Jornal De Boas]({base}/sobre.html): Linha editorial apartidária e critérios de verificação.
@@ -2211,9 +2221,21 @@ def main() -> None:
         build_ferramentas_page,
         build_tempo_page,
     )
+    from extra_calculators import (
+        build_combustivel_page,
+        build_inss_mei_page,
+        build_porcentagem_page,
+        build_rescisao_page,
+        build_saude_page,
+    )
     pages["cotacoes.html"] = build_cotacoes_page(cfg, page)
     pages["emprestimos.html"] = build_emprestimos_page(cfg, page)
     pages["correcao-monetaria.html"] = build_correcao_page(cfg, page)
+    pages["rescisao.html"] = build_rescisao_page(cfg, page)
+    pages["inss-mei.html"] = build_inss_mei_page(cfg, page)
+    pages["porcentagem.html"] = build_porcentagem_page(cfg, page)
+    pages["combustivel.html"] = build_combustivel_page(cfg, page)
+    pages["saude.html"] = build_saude_page(cfg, page)
     pages["ferramentas.html"] = build_ferramentas_page(cfg, page)
     pages["feriados.html"] = build_feriados_page(cfg, page)
     pages["tempo.html"] = build_tempo_page(cfg, page)

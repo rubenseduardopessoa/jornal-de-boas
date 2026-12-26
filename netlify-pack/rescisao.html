@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Rescisão Trabalhista CLT e Multa 40% FGTS — Jornal De Boas</title>
+  <meta name="description" content="Calcule grátis sua rescisão trabalhista CLT (saldo de salário, aviso prévio, 13º, férias + 1/3 e multa do FGTS) no Jornal De Boas." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="theme-color" content="#0d2822" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600;6..72,700&family=Playfair+Display:wght@700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  
+  <meta name="keywords" content="calcular rescisao, calcular rescisão, calculo rescisao trabalhista, cálculo rescisão trabalhista, quanto vou receber de rescisao, multa 40 fgts, calculadora rescisao clt, aviso previo indenizado, ferias proporcionais, decimo terceiro proporcional, Jornal De Boas" />
+  <link rel="canonical" href="https://jornaldeboas.com.br/rescisao.html" />
+  <meta property="og:title" content="Calculadora de Rescisão Trabalhista CLT &amp; Multa 40% FGTS — Jornal De Boas" />
+  <meta property="og:description" content="Estime grátis quanto você vai receber de rescisão trabalhista (saldo de salário, aviso prévio, 13º, férias + 1/3 e multa do FGTS)." />
+  <script type="application/ld+json">[{"@context": "https://schema.org", "@type": "WebApplication", "name": "Calculadora de Rescisão Trabalhista e FGTS — Jornal De Boas", "url": "https://jornaldeboas.com.br/rescisao.html", "applicationCategory": "FinanceApplication", "operatingSystem": "All", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"}}, {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Jornal De Boas", "item": "https://jornaldeboas.com.br/"}, {"@type": "ListItem", "position": 2, "name": "Cálculos & Finanças", "item": "https://jornaldeboas.com.br/ferramentas.html"}, {"@type": "ListItem", "position": 3, "name": "Calculadora de Rescisão Trabalhista e FGTS", "item": "https://jornaldeboas.com.br/rescisao.html"}]}, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Como calcular o valor da rescisão trabalhista CLT?", "acceptedAnswer": {"@type": "Answer", "text": "Informe o último salário bruto, o motivo do desligamento, os dias trabalhados no mês, meses do ano para 13º proporcional, férias vencidas e o saldo do FGTS para ver a estimativa completa na hora."}}, {"@type": "Question", "name": "Quando tenho direito à multa de 40% do FGTS?", "acceptedAnswer": {"@type": "Answer", "text": "Na demissão sem justa causa o empregador paga multa de 40% sobre o saldo do FGTS. No acordo consensual (CLT), a multa é de 20%."}}]}]</script>
+  <style>
+    .calc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px;margin:14px 0}
+    .calc-out{margin-top:16px;padding:18px 20px;border-radius:16px;background:rgba(5,150,105,.08);border:1px solid rgba(5,150,105,.25);display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px}
+    .calc-kpi small{display:block;font-size:.74rem;color:var(--ink-3);font-weight:700;text-transform:uppercase}
+    .calc-kpi strong{font-family:var(--font-serif);font-size:1.42rem;color:var(--ink)}
+    .sub-card{margin-top:20px}
+    .mod-nav{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+  </style>
+  <style>
+:root{--bg:#f7faf9;--surface:#ffffff;--border:rgba(15,23,42,.09);--ink:#0f172a;--ink-2:#334155;--ink-3:#64748b;--accent:#059669;--accent-2:#0284c7;
+--font-masthead:"Playfair Display",Georgia,serif;--font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+[data-theme="dark"]{--bg:#0c1211;--surface:#131d1b;--border:rgba(232,224,206,.12);--ink:#f3efe4;--ink-2:#c2bcb0;--ink-3:#8c867b;--accent:#34d399;--accent-2:#38bdf8}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;transition:background .3s ease,color .3s ease}
+.read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .08s linear}
+header{background:var(--surface);backdrop-filter:blur(18px);border-top:2px solid var(--ink);border-bottom:3px double var(--border);position:sticky;top:0;z-index:20}
+.nav{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:inline-flex;align-items:center;gap:11px;font-family:var(--font-masthead);font-size:1.55rem;font-weight:900;letter-spacing:-.02em;color:var(--ink);text-decoration:none}
+.brand img{width:36px;height:36px;border-radius:9px;display:block}
+.back{font-size:.86rem;font-weight:600;color:var(--accent);text-decoration:none}
+.back:hover{text-decoration:underline}
+.theme-btn{width:34px;height:34px;border-radius:999px;border:1px solid var(--border);background:var(--bg);color:var(--ink);cursor:pointer;display:grid;place-items:center;font-size:.9rem}
+.lang-pill{display:inline-flex;gap:2px;padding:3px;border-radius:999px;border:1px solid var(--border);background:var(--bg)}
+.lang-btn{border:0;background:transparent;color:var(--ink-3);font:700 .72rem var(--font-sans);padding:4px 9px;border-radius:999px;cursor:pointer}
+.lang-btn.active{background:var(--ink);color:var(--bg)}
+main{max-width:960px;margin:36px auto 56px;padding:0 24px}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:22px;padding:clamp(24px,4vw,48px);box-shadow:0 12px 36px -18px rgba(14,31,27,.12)}
+h1{font-family:var(--font-masthead);font-size:clamp(1.85rem,3.1vw,2.65rem);font-weight:800;line-height:1.15;letter-spacing:-.02em;margin-bottom:12px}
+.updated{color:var(--ink-3);font-size:.85rem;margin-bottom:24px}
+.lead{color:var(--ink-2);font-size:1.08rem;margin-bottom:24px;line-height:1.6}
+h2{font-family:var(--font-masthead);font-size:1.45rem;font-weight:800;margin:28px 0 10px}
+p,li{color:var(--ink-2);font-size:.98rem}
+p{margin-bottom:14px}
+ul{margin:6px 0 18px 22px}
+li{margin-bottom:6px}
+a{color:var(--accent)}
+.box{margin-top:22px;padding:18px 22px;border-radius:14px;background:rgba(5,150,105,.07);border:1px solid rgba(5,150,105,.22)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;background:linear-gradient(135deg,#059669,#0284c7);color:#fff;font-weight:700;font-size:.9rem;text-decoration:none;border:0;cursor:pointer}
+.btn:hover{opacity:.94}
+.kicker{font-size:.76rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);margin-bottom:10px}
+.article-hero{margin:20px 0 8px;border-radius:16px;overflow:hidden;background:#0d1c1d;max-height:520px;display:flex;justify-content:center}
+.article-hero img{width:100%;height:auto;max-height:520px;object-fit:cover;display:block}
+.photo-credit{font-size:.76rem;color:var(--ink-3);text-align:right;margin-bottom:22px}
+.tools-bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;padding:12px 16px;margin:18px 0 24px;border-radius:14px;background:var(--bg);border:1px solid var(--border)}
+.tool-group{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.tool-btn{display:inline-flex;align-items:center;gap:6px;padding:7px 13px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:600 .8rem var(--font-sans);cursor:pointer;text-decoration:none}
+.tool-btn:hover{border-color:var(--accent);color:var(--accent)}
+.tool-btn.wa{background:#16a34a;color:#fff;border-color:transparent}
+.tool-btn.wa:hover{opacity:.92;color:#fff}
+.article-body{font-family:var(--font-serif);font-size:var(--art-size,1.12rem);color:var(--ink);line-height:1.85;margin-bottom:26px}
+.article-body p:first-of-type::first-letter{font-family:var(--font-masthead);font-size:3.2rem;font-weight:900;float:left;line-height:.85;padding-right:10px;padding-top:4px;color:var(--accent)}
+.related{margin-top:42px}
+.related h2{margin:0 0 18px}
+.rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.rel-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);transition:transform .2s ease}
+.rel-card:hover{transform:translateY(-3px)}
+.rel-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
+.rel-card div{padding:14px 16px}
+.rel-card span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.rel-card strong{font-family:var(--font-serif);font-size:1.05rem;line-height:1.25;display:block}
+.contact-form{display:grid;gap:16px;margin-top:22px}
+.field{display:flex;flex-direction:column;gap:6px}
+.field label{font-size:.86rem;font-weight:700;color:var(--ink)}
+.field input,.field select,.field textarea{width:100%;padding:12px 15px;border-radius:12px;border:1px solid var(--border);background:var(--bg);color:var(--ink);font:500 .95rem var(--font-sans);outline:none;transition:border-color .2s ease}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--accent);background:#fff}
+.field textarea{min-height:130px;resize:vertical}
+.form-status{display:none;padding:14px 18px;border-radius:12px;font-size:.92rem;font-weight:600}
+.form-status.ok{display:block;background:rgba(5,150,105,.12);color:#065f46;border:1px solid rgba(5,150,105,.3)}
+.form-status.err{display:block;background:rgba(220,38,38,.1);color:#991b1b;border:1px solid rgba(220,38,38,.25)}
+footer{max-width:960px;margin:0 auto;padding:0 24px 40px;color:var(--ink-3);font-size:.82rem;display:flex;flex-wrap:wrap;gap:8px 18px;justify-content:center}
+footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;cursor:pointer;text-decoration:underline}
+@media(max-width:680px){
+  html,body{overflow-x:clip;max-width:100%}
+  .nav{padding:12px 14px;flex-wrap:wrap;gap:10px}
+  .brand{font-size:1.25rem}
+  main{margin:20px auto 40px;padding:0 14px}
+  .card{padding:20px 18px;border-radius:16px}
+  .tools-bar{padding:10px 12px}
+  .conc-filters,.mod-filters{grid-template-columns:1fr!important;padding:14px}
+  .conc-grid,.mod-grid,.promo-grid,.rel-grid{grid-template-columns:1fr!important}
+  .nl-box{padding:20px 16px;border-radius:16px}
+}
+</style>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-8710315114355854" crossorigin="anonymous"></script>
+  <script src="/config.js"></script>
+  <script src="/site.js" defer></script>
+</head>
+<body>
+  <div class="read-progress" id="readProgress" aria-hidden="true"></div>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a><button type="button" class="theme-btn" id="pageThemeBtn" aria-label="Alternar modo claro e noturno" title="Alternar tema">🌙</button></div></div></header>
+  <main>
+
+  <section class="card" style="margin-bottom:22px">
+    <div class="kicker">● Cálculos Trabalhistas · Estimativa Rápida CLT</div>
+    <h1>Calculadora de Rescisão Trabalhista &amp; Multa do FGTS</h1>
+    <p class="lead">Calcule em segundos o valor estimado do seu acerto: <strong>saldo de salário</strong>, <strong>aviso prévio</strong>, <strong>13º proporcional</strong>, <strong>férias + 1/3</strong> e <strong>multa do FGTS</strong>.</p>
+  </section>
+
+  <section class="card">
+    <div class="calc-grid">
+      <div class="field"><label for="rSal">Último salário bruto (R$)</label><input id="rSal" type="number" value="4000" min="100" step="100" /></div>
+      <div class="field"><label for="rTipo">Motivo do desligamento</label>
+        <select id="rTipo">
+          <option value="sem_justa">Demissão sem justa causa</option>
+          <option value="pedido">Pedido de demissão</option>
+          <option value="acordo">Acordo entre empresa e funcionário</option>
+          <option value="justa">Demissão por justa causa</option>
+        </select>
+      </div>
+      <div class="field"><label for="rDias">Dias trabalhados no último mês</label><input id="rDias" type="number" value="15" min="0" max="31" /></div>
+      <div class="field"><label for="rMeses13">Meses trabalhados no ano (p/ 13º)</label><input id="rMeses13" type="number" value="6" min="0" max="12" /></div>
+      <div class="field"><label for="rMesesFer">Meses de férias proporcionais</label><input id="rMesesFer" type="number" value="6" min="0" max="12" /></div>
+      <div class="field"><label for="rFerVenc">Possui férias vencidas?</label><select id="rFerVenc"><option value="0">Não</option><option value="1">Sim (1 período)</option></select></div>
+      <div class="field"><label for="rAviso">Aviso prévio indenizado?</label><select id="rAviso"><option value="1">Sim (indenizado)</option><option value="0">Não (trabalhado)</option></select></div>
+      <div class="field"><label for="rFgts">Saldo atual do FGTS (R$)</label><input id="rFgts" type="number" value="12000" min="0" step="500" /></div>
+    </div>
+    <div class="calc-out" id="rOut"></div>
+    <p style="font-size:.78rem;color:var(--ink-3);margin:12px 0 0">Simulação informativa de verbas brutas (não substitui conferência contábil ou homologação trabalhista).</p>
+  </section>
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
+  <section class="card" style="margin-top:24px">
+    <div style="font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-bottom:8px">Central de Cálculos &amp; Finanças</div>
+    <div class="mod-nav">
+      <a class="tool-btn" href="/ferramentas.html">🧮 Todos os Cálculos</a>
+      <a class="tool-btn" href="/emprestimos.html">🏦 Empréstimos (SAC &amp; Price)</a>
+      <a class="tool-btn" href="/correcao-monetaria.html">📊 Correção Monetária (Selic/IPCA)</a>
+      <a class="tool-btn" href="/rescisao.html">📄 Rescisão &amp; FGTS</a>
+      <a class="tool-btn" href="/inss-mei.html">🏛️ INSS, Aposentadoria &amp; MEI</a>
+      <a class="tool-btn" href="/porcentagem.html">% Porcentagem &amp; Regra de 3</a>
+      <a class="tool-btn" href="/combustivel.html">⛽ Álcool ou Gasolina</a>
+      <a class="tool-btn" href="/saude.html">💚 IMC &amp; Água Diária</a>
+    </div>
+  </section>
+  <script>
+    (function(){
+      function brl(v){ return Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" }); }
+      function calc(){
+        var sal = Math.max(0, parseFloat(document.getElementById("rSal").value) || 0);
+        var tipo = document.getElementById("rTipo").value;
+        var dias = Math.min(31, Math.max(0, parseInt(document.getElementById("rDias").value, 10) || 0));
+        var m13 = Math.min(12, Math.max(0, parseInt(document.getElementById("rMeses13").value, 10) || 0));
+        var mFer = Math.min(12, Math.max(0, parseInt(document.getElementById("rMesesFer").value, 10) || 0));
+        var venc = document.getElementById("rFerVenc").value === "1";
+        var avisoInd = document.getElementById("rAviso").value === "1";
+        var fgts = Math.max(0, parseFloat(document.getElementById("rFgts").value) || 0);
+
+        var saldoSal = (sal / 30) * dias;
+        var ferVenc = venc ? sal * (4 / 3) : 0;
+        var aviso = 0, dec13 = 0, ferProp = 0, multaFgts = 0, saqueFgts = 0;
+
+        if (tipo === "sem_justa") {
+          aviso = avisoInd ? sal : 0;
+          dec13 = (sal / 12) * m13;
+          ferProp = ((sal / 12) * mFer) * (4 / 3);
+          multaFgts = fgts * 0.40;
+          saqueFgts = fgts + multaFgts;
+        } else if (tipo === "acordo") {
+          aviso = avisoInd ? sal * 0.5 : 0;
+          dec13 = (sal / 12) * m13;
+          ferProp = ((sal / 12) * mFer) * (4 / 3);
+          multaFgts = fgts * 0.20;
+          saqueFgts = (fgts + multaFgts) * 0.80;
+        } else if (tipo === "pedido") {
+          dec13 = (sal / 12) * m13;
+          ferProp = ((sal / 12) * mFer) * (4 / 3);
+        }
+        var totalVerbas = saldoSal + aviso + dec13 + ferProp + ferVenc;
+        document.getElementById("rOut").innerHTML =
+          '<div class="calc-kpi"><small>Total Verbas Rescisórias (Bruto)</small><strong style="color:var(--accent)">' + brl(totalVerbas) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Multa FGTS</small><strong>' + brl(multaFgts) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Saque Estimado FGTS</small><strong>' + brl(saqueFgts) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Total Geral (Verbas + FGTS)</small><strong style="color:var(--accent)">' + brl(totalVerbas + saqueFgts) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Saldo de Salário</small><strong>' + brl(saldoSal) + '</strong></div>' +
+          '<div class="calc-kpi"><small>13º Proporcional</small><strong>' + brl(dec13) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Férias + 1/3 (Prop. + Venc.)</small><strong>' + brl(ferProp + ferVenc) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Aviso Prévio Indenizado</small><strong>' + brl(aviso) + '</strong></div>';
+      }
+      ["rSal","rTipo","rDias","rMeses13","rMesesFer","rFerVenc","rAviso","rFgts"].forEach(function(id){
+        document.getElementById(id).addEventListener("input", calc);
+        document.getElementById(id).addEventListener("change", calc);
+      });
+      calc();
+    })();
+  </script>
+  </main>
+  <script>
+    (function(){
+      var tb = document.getElementById("pageThemeBtn");
+      function applyT(t){ document.documentElement.setAttribute("data-theme", t); localStorage.setItem("de-boas-theme-v2", t); if(tb) tb.textContent = t === "dark" ? "☀️" : "🌙"; }
+      applyT(localStorage.getItem("de-boas-theme-v2") || "light");
+      if(tb) tb.onclick = function(){ applyT(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark"); };
+      var bar = document.getElementById("readProgress");
+      if(bar) window.addEventListener("scroll", function(){
+        var h = document.documentElement.scrollHeight - window.innerHeight;
+        bar.style.width = (h > 0 ? Math.min(100, (window.scrollY / h) * 100) : 0) + "%";
+      }, { passive: true });
+    })();
+  </script>
+  <footer>
+    <span>© 2026 Jornal De Boas</span>
+    <a href="/">Notícias que fazem bem</a>
+    <a href="/concursos.html">Concursos Abertos</a>
+    <a href="/promocoes.html">Promoções &amp; Milhas</a>
+    <a href="/entretenimento.html">Entretenimento</a>
+    <a href="/sobre.html">Sobre</a>
+    <a href="/privacidade.html">Privacidade</a>
+    <a href="/termos.html">Termos de Uso</a>
+    <a href="/contato.html">Contato</a>
+    <button type="button" data-cookie-prefs>Preferências de cookies</button>
+  </footer>
+</body>
+</html>

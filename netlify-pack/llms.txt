@@ -10,7 +10,12 @@
 - [Dólar Hoje & Conversor de Moedas](https://jornaldeboas.com.br/cotacoes.html): Cotação ao vivo de Dólar, Euro, Libra e Bitcoin.
 - [Atualização de Valores e Correção Monetária (Selic, IPCA, IGP-M e CDI)](https://jornaldeboas.com.br/correcao-monetaria.html): Corrija valores por período inicial e final com dados oficiais do Banco Central.
 - [Simulador de Empréstimos & Financiamentos SAC e Price](https://jornaldeboas.com.br/emprestimos.html): Simule parcelas na Tabela SAC e Price ou descubra a taxa de juros real (% a.m. e % a.a.) a partir da parcela.
-- [Calculadoras Gratuitas](https://jornaldeboas.com.br/ferramentas.html): Salário Líquido (INSS/IRRF), Empréstimos SAC/Price, Descobrir Taxa de Juros, Milhas x Dinheiro, Juros Compostos (Poupança x CDB/Selic) e Férias + 13º.
+- [Central de Cálculos & Finanças](https://jornaldeboas.com.br/ferramentas.html): Hub completo com módulos dedicados de finanças, trabalhista e dia a dia.
+- [Calculadora de Rescisão Trabalhista & FGTS](https://jornaldeboas.com.br/rescisao.html): Estimativa completa de rescisão CLT e multa de 40% do FGTS.
+- [Simulador de Aposentadoria (INSS) & MEI](https://jornaldeboas.com.br/inss-mei.html): Tempo para aposentadoria e controle de teto/DAS do MEI.
+- [Calculadora de Porcentagem & Regra de 3](https://jornaldeboas.com.br/porcentagem.html): Porcentagens, descontos, variação percentual e regra de 3 simples.
+- [Álcool ou Gasolina & Custo de Viagem](https://jornaldeboas.com.br/combustivel.html): Comparador de combustível e gasto total de viagem.
+- [Calculadora de IMC & Água Diária](https://jornaldeboas.com.br/saude.html): Índice de Massa Corporal (OMS), peso saudável e hidratação diária.
 - [Próximo Feriado & Feriados Prolongados](https://jornaldeboas.com.br/feriados.html): Contagem regressiva e calendário nacional 2026/2027.
 - [Previsão do Tempo Hoje](https://jornaldeboas.com.br/tempo.html): Temperatura e previsão de 5 dias nas 27 capitais do Brasil.
 - [Sobre o Jornal De Boas](https://jornaldeboas.com.br/sobre.html): Linha editorial apartidária e critérios de verificação.
