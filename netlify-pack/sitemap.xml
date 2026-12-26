@@ -73,6 +73,54 @@
     <priority>0.3</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticias/noticias-hoje.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticias/noticias-boas.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticias/noticias-brasil.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticias/noticias-mundo.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticias/saude-curas.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticias/ciencia-tecnologia.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticias/meio-ambiente-energia.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticias/diplomacia-economia.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>hourly</changefreq>
+    <priority>0.90</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/concursos/edital-publicado.html</loc>
     <lastmod>2026-12-26</lastmod>
     <changefreq>hourly</changefreq>

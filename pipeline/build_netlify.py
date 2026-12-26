@@ -1907,13 +1907,158 @@ def build_brand_assets(out: Path) -> None:
     og.save(out / "og-image.jpg", quality=92)
 
 
+def build_noticias_seo_hubs(cfg: dict, articles: list[dict], out_dir: Path) -> list[dict]:
+    """Gera 8 páginas SEO estáticas de alto volume para buscas de notícias em /noticias/*.html."""
+    base = cfg["siteUrl"]
+    today = date.today().isoformat()
+    year = date.today().year
+    hub_dir = out_dir / "noticias"
+    hub_dir.mkdir(parents=True, exist_ok=True)
+
+    hubs = [
+        ("noticias-hoje", f"Notícias Hoje ({year}) — Últimas Notícias Boas do Brasil e do Mundo",
+         "Acompanhe as últimas notícias de hoje no Brasil e no mundo atualizadas a cada hora: ciência, saúde, economia positiva, tecnologia e diplomacia sem violência.",
+         "noticias hoje, notícias hoje, ultimas noticias, últimas notícias, ultimas noticias hoje, noticias de hoje, jornal hoje, noticias agora, Jornal De Boas",
+         lambda a: True),
+        ("noticias-boas", f"Notícias Boas Hoje — Boas Notícias e Jornalismo Positivo ({year})",
+         "Portal brasileiro dedicado exclusivamente a notícias boas, leves, positivas e 100% verificadas sobre curas, descobertas científicas, meio ambiente e conquistas reais.",
+         "noticias boas, notícias boas, boas noticias, boas notícias, noticias positivas, notícias positivas, noticias leves, noticias que fazem bem, jornal de boas",
+         lambda a: True),
+        ("noticias-brasil", f"Notícias do Brasil Hoje — Últimas Notícias Positivas ({year})",
+         "Veja as principais notícias do Brasil hoje com foco em avanços reais: saúde, ciência, educação, economia, energia limpa e políticas públicas que funcionam.",
+         "noticias brasil, notícias brasil, noticias do brasil hoje, últimas notícias brasil, boas noticias brasil, jornal brasil hoje",
+         lambda a: a.get("region") == "Brasil"),
+        ("noticias-mundo", f"Notícias do Mundo Hoje — Notícias Internacionais Positivas ({year})",
+         "Últimas notícias internacionais de hoje traduzidas para o português: ciência mundial, acordos de paz, diplomacia, tecnologia e avanços humanos.",
+         "noticias mundo, notícias mundo, noticias internacionais, noticias do mundo hoje, ultimas noticias mundo, diplomacia internacional",
+         lambda a: a.get("region") != "Brasil"),
+        ("saude-curas", f"Notícias de Saúde, Medicina e Curas Hoje ({year})",
+         "Acompanhe as últimas notícias de saúde, novas vacinas, avanços médicos, pesquisas da Fiocruz e descobertas que salvam vidas no Brasil e no mundo.",
+         "noticias saude, notícias saúde, noticias medicina, avancos medicina, curas e medicina, novas vacinas, fiocruz noticias",
+         lambda a: "Curas" in (a.get("category") or "") or "Medicina" in (a.get("category") or "")),
+        ("ciencia-tecnologia", f"Notícias de Ciência, Tecnologia e Inovação Hoje ({year})",
+         "Descobertas científicas, espaço (NASA), inteligência artificial positiva e inovações tecnológicas do MIT, universidades e centros de pesquisa.",
+         "noticias ciencia, notícias ciência, noticias tecnologia, inovacao tecnologica, descobertas cientificas, nasa noticias, inteligencia artificial",
+         lambda a: "Ciência" in (a.get("category") or "") or "Tecnologia" in (a.get("category") or "")),
+        ("meio-ambiente-energia", f"Notícias de Meio Ambiente, Clima e Energia Limpa ({year})",
+         "Últimas notícias sobre preservação ambiental, energia solar e eólica, reflorestamento e soluções climáticas reais no Brasil e no planeta.",
+         "noticias meio ambiente, notícias meio ambiente, energia limpa, energia solar brasil, sustentabilidade, clima e natureza",
+         lambda a: any(k in (a.get("category") or "") for k in ("Clima", "Natureza", "Energia"))),
+        ("diplomacia-economia", f"Notícias de Diplomacia, Comércio Exterior e Economia Positiva ({year})",
+         "Acompanhe notícias de diplomacia, acordos comerciais, exportações, balança comercial, cidadania e economia positiva no Brasil e no mundo.",
+         "noticias economia, notícias economia, diplomacia, comercio exterior, acordos comerciais, balanca comercial, politica e cidadania",
+         lambda a: any(k in (a.get("category") or "") for k in ("Diplomacia", "Comércio", "Política", "Economia", "Paz"))),
+    ]
+
+    generated: list[dict] = []
+    for slug, title, desc, kw, pred in hubs:
+        matched = [a for a in articles if pred(a)]
+        if not matched:
+            matched = articles[:18]
+        rel_path = f"/noticias/{slug}.html"
+        full_url = f"{base}{rel_path}"
+
+        schema = [
+            {
+                "@context": "https://schema.org",
+                "@type": "CollectionPage",
+                "name": title,
+                "url": full_url,
+                "description": desc,
+                "inLanguage": "pt-BR",
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "itemListElement": [
+                    {"@type": "ListItem", "position": 1, "name": "Jornal De Boas", "item": f"{base}/"},
+                    {"@type": "ListItem", "position": 2, "name": "Notícias", "item": f"{base}/noticias/noticias-hoje.html"},
+                    {"@type": "ListItem", "position": 3, "name": title, "item": full_url},
+                ],
+            },
+        ]
+
+        cards = []
+        for a in matched[:24]:
+            art_href = f"/noticia/{a['slug']}.html" if a.get("slug") else "/"
+            img_tag = f'<img src="{esc(a["image_url"])}" alt="{esc(a["title"])}" loading="lazy" onerror="this.remove()" />' if a.get("image_url") else ""
+            cards.append(
+                f'<a class="rel-card" href="{art_href}">{img_tag}<div>'
+                f'<span>{esc(a.get("category", ""))} · {esc(a.get("country", a.get("region", "")))} · {esc(a.get("published_at", ""))}</span>'
+                f'<strong>{esc(a["title"])}</strong>'
+                f'<p style="font-size:.86rem;color:var(--ink-2);margin:8px 0 0">{esc(a.get("subtitle", ""))}</p>'
+                f'</div></a>'
+            )
+
+        extra_head = f"""
+  <meta name="keywords" content="{esc(kw)}" />
+  <link rel="canonical" href="{esc(full_url)}" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="{esc(title)} — Jornal De Boas" />
+  <meta property="og:description" content="{esc(desc)}" />
+  <meta property="og:url" content="{esc(full_url)}" />
+  <meta property="og:image" content="{base}/og-image.jpg" />
+  <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>"""
+
+        body = f"""<div class="card" style="margin-bottom:24px">
+    <div class="kicker"><a href="/" style="color:var(--accent);text-decoration:none">← Capa do Jornal De Boas</a> · Atualizado a cada hora</div>
+    <h1>{esc(title)}</h1>
+    <p class="lead" style="margin-bottom:14px">{esc(desc)}</p>
+    <div style="display:flex;flex-wrap:wrap;gap:8px">
+      <a class="tool-btn" href="/noticias/noticias-hoje.html">Notícias Hoje</a>
+      <a class="tool-btn" href="/noticias/noticias-boas.html">Notícias Boas</a>
+      <a class="tool-btn" href="/noticias/noticias-brasil.html">Brasil</a>
+      <a class="tool-btn" href="/noticias/noticias-mundo.html">Mundo</a>
+      <a class="tool-btn" href="/noticias/saude-curas.html">Saúde &amp; Curas</a>
+      <a class="tool-btn" href="/noticias/ciencia-tecnologia.html">Ciência &amp; Tech</a>
+      <a class="tool-btn" href="/noticias/meio-ambiente-energia.html">Meio Ambiente &amp; Energia</a>
+      <a class="tool-btn" href="/noticias/diplomacia-economia.html">Diplomacia &amp; Economia</a>
+    </div>
+  </div>
+  <div class="ad-slot" data-slot="top" aria-hidden="true"></div>
+  <section class="rel-grid">{''.join(cards)}</section>
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>"""
+
+        (hub_dir / f"{slug}.html").write_text(page(title, desc, body, extra_head=extra_head), encoding="utf-8")
+        generated.append({"path": rel_path, "lastmod": today, "url": full_url, "title": title})
+    return generated
+
+
 # ----------------------------------------------------------------------------- seo files
 def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hubs: list[dict] | None = None) -> None:
     base = cfg["siteUrl"]
     today = date.today().isoformat()
 
     (out / "robots.txt").write_text(
-        f"User-agent: *\nAllow: /\nDisallow: /404.html\n\nUser-agent: Googlebot-News\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n\nSitemap: {base}/sitemap.xml\n",
+        f"User-agent: *\nAllow: /\nDisallow: /404.html\n\nUser-agent: Googlebot-News\nAllow: /\n\nUser-agent: Mediapartners-Google\nAllow: /\n\nSitemap: {base}/sitemap.xml\nSitemap: {base}/news-sitemap.xml\n",
+        encoding="utf-8",
+    )
+
+    # Google News Sitemap oficial (/news-sitemap.xml) para indexação acelerada de notícias recentes
+    news_items = []
+    for a in article_entries[:45]:
+        pub_date = a.get("lastmod") or today
+        if len(pub_date) == 10:
+            pub_date = pub_date + "T12:00:00-03:00"
+        news_items.append(
+            f"""  <url>
+    <loc>{xml_escape(a['url'])}</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>{xml_escape(pub_date)}</news:publication_date>
+      <news:title>{xml_escape(a['title'])}</news:title>
+    </news:news>
+  </url>"""
+        )
+    (out / "news-sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n'
+        '        xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">\n'
+        + "\n".join(news_items)
+        + "\n</urlset>\n",
         encoding="utf-8",
     )
 
@@ -2069,8 +2214,10 @@ def main() -> None:
         (ROOT / name).write_text(content, encoding="utf-8")
         (PACK / name).write_text(content, encoding="utf-8")
 
-    # 2b. Páginas SEO programáticas de Concursos (/concursos/*.html)
+    # 2b. Páginas SEO programáticas de Concursos (/concursos/*.html) e Notícias (/noticias/*.html)
     conc_hubs = build_concursos_seo_hubs(cfg, conc_data, PACK)
+    news_hubs = build_noticias_seo_hubs(cfg, articles, PACK)
+    all_hubs = news_hubs + conc_hubs
 
     for extra_json in ("entertainment.json", "concursos.json", "promocoes.json"):
         src_j = ROOT / "data" / extra_json
@@ -2102,8 +2249,8 @@ def main() -> None:
 
     # 4. Marca 4K (DB) e SEO completo
     build_brand_assets(PACK)
-    build_seo_files(PACK, cfg, article_entries, extra_hubs=conc_hubs)
-    for name in ("robots.txt", "sitemap.xml", "feed.xml", "manifest.webmanifest", "ads.txt", "favicon.svg", "llms.txt"):
+    build_seo_files(PACK, cfg, article_entries, extra_hubs=all_hubs)
+    for name in ("robots.txt", "sitemap.xml", "news-sitemap.xml", "feed.xml", "manifest.webmanifest", "ads.txt", "favicon.svg", "llms.txt"):
         if (PACK / name).exists():
             shutil.copy2(PACK / name, ROOT / name)
 

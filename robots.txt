@@ -9,3 +9,4 @@ User-agent: Mediapartners-Google
 Allow: /
 
 Sitemap: https://jornaldeboas.com.br/sitemap.xml
+Sitemap: https://jornaldeboas.com.br/news-sitemap.xml
