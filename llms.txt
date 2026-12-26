@@ -8,7 +8,8 @@
 - [Caçador de Promoções & Milhas](https://jornaldeboas.com.br/promocoes.html): Transferências bonificadas de milhas (Livelo, Esfera, Smiles, Latam Pass, Azul), passagens aéreas, pacotes de viagem e cashback.
 - [Entretenimento & Cultura](https://jornaldeboas.com.br/entretenimento.html): Shows, orquestras, teatro e exposições filtráveis por estado do Brasil.
 - [Dólar Hoje & Conversor de Moedas](https://jornaldeboas.com.br/cotacoes.html): Cotação ao vivo de Dólar, Euro, Libra e Bitcoin.
-- [Calculadoras Gratuitas](https://jornaldeboas.com.br/ferramentas.html): Salário Líquido (INSS/IRRF), Milhas x Dinheiro, Juros Compostos (Poupança x CDB/Selic) e Férias + 13º.
+- [Simulador de Empréstimos & Financiamentos SAC e Price](https://jornaldeboas.com.br/emprestimos.html): Simule parcelas na Tabela SAC e Price ou descubra a taxa de juros real (% a.m. e % a.a.) a partir da parcela.
+- [Calculadoras Gratuitas](https://jornaldeboas.com.br/ferramentas.html): Salário Líquido (INSS/IRRF), Empréstimos SAC/Price, Descobrir Taxa de Juros, Milhas x Dinheiro, Juros Compostos (Poupança x CDB/Selic) e Férias + 13º.
 - [Próximo Feriado & Feriados Prolongados](https://jornaldeboas.com.br/feriados.html): Contagem regressiva e calendário nacional 2026/2027.
 - [Previsão do Tempo Hoje](https://jornaldeboas.com.br/tempo.html): Temperatura e previsão de 5 dias nas 27 capitais do Brasil.
 - [Sobre o Jornal De Boas](https://jornaldeboas.com.br/sobre.html): Linha editorial apartidária e critérios de verificação.

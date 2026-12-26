@@ -177,7 +177,7 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
         {
             "@context": "https://schema.org",
             "@type": "WebApplication",
-            "name": "Calculadoras Gratuitas: Salário Líquido, Milhas, Juros Compostos e Férias — Jornal De Boas",
+            "name": "Calculadoras Gratuitas: Salário Líquido, Empréstimos SAC e Price, Taxa de Juros, Milhas e Férias — Jornal De Boas",
             "url": f"{base}/ferramentas.html",
             "applicationCategory": "FinanceApplication",
             "operatingSystem": "All",
@@ -187,6 +187,22 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
             "@context": "https://schema.org",
             "@type": "FAQPage",
             "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Qual a diferença entre Tabela SAC e Tabela Price no financiamento?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Na Tabela Price todas as parcelas são fixas do início ao fim. Na Tabela SAC a amortização é constante, então a primeira parcela começa mais alta e vai diminuindo todo mês, gerando menos juros pagos no total.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "Como descobrir a taxa de juros real de um empréstimo pelo valor da parcela?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Basta informar o valor emprestado, a quantidade de parcelas e o valor da parcela mensal na aba Descobrir Taxa de Juros do Jornal De Boas para obter imediatamente a taxa real ao mês (% a.m.) e ao ano (% a.a.).",
+                    },
+                },
                 {
                     "@type": "Question",
                     "name": "Como calcular o salário líquido com descontos de INSS e IRRF?",
@@ -207,32 +223,40 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
         },
     ]
     extra_head = f"""
-  <meta name="keywords" content="calculadora salario liquido 2026, calculadora salário líquido, calcular salario liquido, calculadora inss irrf, calculadora de milhas, quanto vale 1000 milhas, calculadora juros compostos, simulador cdb poupanca, calculadora ferias, calcular ferias, calculadora decimo terceiro, Jornal De Boas" />
+  <meta name="keywords" content="calculadora salario liquido 2026, simulador de emprestimo, simulador de empréstimo, simulador de financiamento, tabela sac e price, calculo de taxa de juros, cálculo de taxa de juros, descobrir taxa de juros emprestimo, calcular parcelas financiamento, amortizacao sac price, calculadora inss irrf, calculadora de milhas, calculadora juros compostos, simulador cdb poupanca, calculadora ferias, Jornal De Boas" />
   <link rel="canonical" href="{base}/ferramentas.html" />
-  <meta property="og:title" content="Calculadoras Gratuitas: Salário Líquido, Milhas, CDB e Férias — Jornal De Boas" />
-  <meta property="og:description" content="Calcule grátis seu salário líquido (INSS e IRRF), se compensa usar milhas ou dinheiro, rendimento de juros compostos/CDB e valor de férias + 13º." />
+  <meta property="og:title" content="Calculadoras Gratuitas: Salário Líquido, Empréstimos SAC/Price, Taxa de Juros e Milhas — Jornal De Boas" />
+  <meta property="og:description" content="Simule empréstimos e financiamentos (SAC e Price), descubra a taxa de juros real da parcela, calcule salário líquido (INSS/IRRF), milhas, CDB e férias grátis." />
   <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
   <style>
     .calc-tabs{{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:20px}}
     .calc-tab{{padding:10px 16px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:700 .86rem var(--font-sans);cursor:pointer}}
-    .calc-tab.active{{background:var(--ink);color:#fff;border-color:transparent}}
+    .calc-tab.active{{background:var(--ink);color:var(--bg);border-color:transparent}}
     .calc-pane{{display:none}}
     .calc-pane.active{{display:block}}
-    .calc-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:14px;margin:14px 0}}
+    .calc-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin:14px 0}}
     .calc-out{{margin-top:16px;padding:18px 20px;border-radius:16px;background:rgba(5,150,105,.08);border:1px solid rgba(5,150,105,.25);display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}}
     .calc-kpi small{{display:block;font-size:.74rem;color:var(--ink-3);font-weight:700;text-transform:uppercase}}
-    .calc-kpi strong{{font-family:var(--font-serif);font-size:1.5rem;color:var(--ink)}}
+    .calc-kpi strong{{font-family:var(--font-serif);font-size:1.45rem;color:var(--ink)}}
+    .amort-wrap{{margin-top:16px;overflow-x:auto;border:1px solid var(--border);border-radius:14px;max-height:360px;overflow-y:auto}}
+    .amort-tbl{{width:100%;border-collapse:collapse;font-size:.82rem}}
+    .amort-tbl th{{position:sticky;top:0;background:var(--bg);padding:9px 10px;text-align:right;font-weight:800;color:var(--ink-3);border-bottom:1px solid var(--border)}}
+    .amort-tbl th:first-child,.amort-tbl td:first-child{{text-align:center}}
+    .amort-tbl td{{padding:8px 10px;text-align:right;border-bottom:1px solid var(--border);color:var(--ink-2)}}
+    .rate-alert{{margin-top:12px;padding:12px 15px;border-radius:12px;font-size:.86rem;font-weight:600;background:rgba(217,119,6,.12);border:1px solid rgba(217,119,6,.3);color:var(--ink)}}
   </style>"""
 
     body = """
   <section class="card" style="margin-bottom:22px">
-    <div class="kicker">● Ferramentas Gratuitas de Finanças, Carreira &amp; Viagens</div>
-    <h1>Calculadoras Inteligentes do Jornal De Boas</h1>
-    <p class="lead">Simule em segundos seu <strong>Salário Líquido (INSS + IRRF)</strong>, <strong>Milhas × Dinheiro</strong>, <strong>Juros Compostos (Poupança × CDB)</strong> e <strong>Férias + 13º Salário</strong>.</p>
+    <div class="kicker">● Ferramentas Gratuitas de Finanças, Empréstimos, Carreira &amp; Viagens</div>
+    <h1>Calculadoras Inteligentes: Salário, Empréstimos (SAC/Price) &amp; Juros</h1>
+    <p class="lead">Simule grátis <strong>Empréstimos e Financiamentos (Tabela SAC e Price)</strong>, <strong>Descubra a Taxa de Juros real</strong> de qualquer parcela, calcule <strong>Salário Líquido (INSS + IRRF)</strong>, <strong>Milhas × Dinheiro</strong>, <strong>Juros Compostos</strong> e <strong>Férias + 13º</strong>.</p>
   </section>
 
   <div class="calc-tabs" role="tablist">
     <button type="button" class="calc-tab active" data-pane="paneSal">💼 Salário Líquido</button>
+    <button type="button" class="calc-tab" data-pane="paneEmp">🏦 Empréstimo / Financiamento (SAC &amp; Price)</button>
+    <button type="button" class="calc-tab" data-pane="paneTaxa">🔎 Descobrir Taxa de Juros</button>
     <button type="button" class="calc-tab" data-pane="paneMilhas">✈️ Milhas × Dinheiro</button>
     <button type="button" class="calc-tab" data-pane="paneJuros">📈 Juros Compostos / CDB</button>
     <button type="button" class="calc-tab" data-pane="paneFerias">🏖️ Férias &amp; 13º</button>
@@ -254,7 +278,52 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
     </div>
   </section>
 
-  <!-- 2. MILHAS X DINHEIRO -->
+  <!-- 2. EMPRÉSTIMO & FINANCIAMENTO (SAC / PRICE) -->
+  <section class="card calc-pane" id="paneEmp">
+    <h2 style="margin-top:0">🏦 Simulador de Empréstimo &amp; Financiamento (Tabela SAC e Price)</h2>
+    <p>Informe o <strong>valor financiado</strong>, o <strong>prazo</strong> e a <strong>taxa de juros</strong> para ver as parcelas, o total de juros e comparar <strong>SAC × Price</strong> na hora:</p>
+    <div class="calc-grid">
+      <div class="field"><label for="eValor">Valor do empréstimo / financiamento (R$)</label><input id="eValor" type="number" value="50000" min="100" step="500" /></div>
+      <div class="field"><label for="ePrazo">Prazo</label><input id="ePrazo" type="number" value="48" min="1" max="420" step="1" /></div>
+      <div class="field"><label for="ePrazoUn">Unidade do prazo</label>
+        <select id="ePrazoUn"><option value="m">Meses</option><option value="a">Anos</option></select>
+      </div>
+      <div class="field"><label for="eTaxa">Taxa de juros (%)</label><input id="eTaxa" type="number" value="1.49" min="0" max="50" step="0.05" /></div>
+      <div class="field"><label for="eTaxaUn">Período da taxa</label>
+        <select id="eTaxaUn"><option value="m">% ao mês (a.m.)</option><option value="a">% ao ano (a.a.)</option></select>
+      </div>
+      <div class="field"><label for="eSis">Sistema de amortização</label>
+        <select id="eSis">
+          <option value="compare">Comparar SAC × Price</option>
+          <option value="price">Tabela Price (parcelas fixas)</option>
+          <option value="sac">Tabela SAC (parcelas decrescentes)</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-out" id="outEmp"></div>
+    <details style="margin-top:14px">
+      <summary style="cursor:pointer;font-weight:700;color:var(--accent);font-size:.9rem">📋 Ver tabela completa de parcelas mês a mês (amortização, juros e saldo devedor)</summary>
+      <div class="amort-wrap" id="outEmpTable"></div>
+    </details>
+    <div style="margin-top:14px;display:flex;flex-wrap:wrap;gap:10px">
+      <a class="tool-btn" href="/emprestimos.html">🔗 Página dedicada de Simulador de Financiamento ↗</a>
+    </div>
+  </section>
+
+  <!-- 3. DESCOBRIR TAXA DE JUROS REAL -->
+  <section class="card calc-pane" id="paneTaxa">
+    <h2 style="margin-top:0">🔎 Descobrir a Taxa de Juros Real do Empréstimo</h2>
+    <p>O banco ou loja só te passou o valor da parcela? Coloque o <strong>valor emprestado</strong>, a <strong>quantidade de parcelas</strong> e o <strong>valor de cada parcela</strong> para descobrir exatamente qual taxa de juros estão cobrando:</p>
+    <div class="calc-grid">
+      <div class="field"><label for="tValor">Valor emprestado / financiado (R$)</label><input id="tValor" type="number" value="20000" min="50" step="500" /></div>
+      <div class="field"><label for="tMeses">Número de parcelas (meses)</label><input id="tMeses" type="number" value="36" min="1" max="420" step="1" /></div>
+      <div class="field"><label for="tParcela">Valor da parcela mensal (R$)</label><input id="tParcela" type="number" value="850" min="1" step="10" /></div>
+    </div>
+    <div class="calc-out" id="outTaxa"></div>
+    <div id="outTaxaAlert"></div>
+  </section>
+
+  <!-- 4. MILHAS X DINHEIRO -->
   <section class="card calc-pane" id="paneMilhas">
     <h2 style="margin-top:0">✈️ Calculadora de Milhas × Dinheiro</h2>
     <p>Descubra na hora se compensa emitir sua passagem com milhas (Smiles, Latam Pass, Azul) ou pagar em reais:</p>
@@ -318,6 +387,121 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
           document.getElementById(btn.dataset.pane).classList.add("active");
         });
       });
+
+      // Abre aba direta via ?aba=emprestimo ou ?aba=taxa
+      try {
+        var abaParam = (new URLSearchParams(location.search).get("aba") || location.hash.replace("#", "")).toLowerCase();
+        var mapAba = { emprestimo: "paneEmp", financiamento: "paneEmp", sac: "paneEmp", price: "paneEmp", taxa: "paneTaxa", juros: "paneJuros", milhas: "paneMilhas", ferias: "paneFerias" };
+        if (mapAba[abaParam]) {
+          var targetBtn = document.querySelector('.calc-tab[data-pane="' + mapAba[abaParam] + '"]');
+          if (targetBtn) targetBtn.click();
+        }
+      } catch(e){}
+
+      // Simulador Empréstimo / Financiamento (SAC e Price)
+      function calcEmp(){
+        var pv = Math.max(0, parseFloat(document.getElementById("eValor").value) || 0);
+        var prazoRaw = Math.max(1, parseInt(document.getElementById("ePrazo").value, 10) || 1);
+        var n = document.getElementById("ePrazoUn").value === "a" ? prazoRaw * 12 : prazoRaw;
+        n = Math.min(480, Math.max(1, n));
+        var taxaRaw = Math.max(0, parseFloat(document.getElementById("eTaxa").value) || 0) / 100;
+        var i = document.getElementById("eTaxaUn").value === "a" ? (Math.pow(1 + taxaRaw, 1 / 12) - 1) : taxaRaw;
+        var sis = document.getElementById("eSis").value;
+
+        var pmtPrice = i > 0 ? pv * (i * Math.pow(1 + i, n)) / (Math.pow(1 + i, n) - 1) : (pv / n);
+        var totalPrice = pmtPrice * n;
+        var jurosPrice = totalPrice - pv;
+
+        var amortSac = pv / n;
+        var primSac = amortSac + pv * i;
+        var ultSac = amortSac + amortSac * i;
+        var totalSac = 0;
+        var rowsSac = [], rowsPrice = [];
+        var saldoS = pv, saldoP = pv;
+        for (var m = 1; m <= n; m++) {
+          var jS = saldoS * i;
+          var pS = amortSac + jS;
+          saldoS = Math.max(0, saldoS - amortSac);
+          totalSac += pS;
+          if (m <= 360) rowsSac.push('<tr><td>' + m + '</td><td>' + brl(pS) + '</td><td>' + brl(amortSac) + '</td><td>' + brl(jS) + '</td><td>' + brl(saldoS) + '</td></tr>');
+
+          var jP = saldoP * i;
+          var aP = pmtPrice - jP;
+          saldoP = Math.max(0, saldoP - aP);
+          if (m <= 360) rowsPrice.push('<tr><td>' + m + '</td><td>' + brl(pmtPrice) + '</td><td>' + brl(aP) + '</td><td>' + brl(jP) + '</td><td>' + brl(saldoP) + '</td></tr>');
+        }
+        var jurosSac = totalSac - pv;
+        var taxaAnualEf = (Math.pow(1 + i, 12) - 1) * 100;
+
+        if (sis === "price") {
+          document.getElementById("outEmp").innerHTML =
+            '<div class="calc-kpi"><small>Parcela Fixa (Price)</small><strong style="color:var(--accent)">' + brl(pmtPrice) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Total de Juros</small><strong>' + brl(jurosPrice) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Total Pago (' + n + 'x)</small><strong>' + brl(totalPrice) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Taxa Equivalente</small><strong>' + (i * 100).toFixed(2) + '% a.m. · ' + taxaAnualEf.toFixed(2) + '% a.a.</strong></div>';
+          document.getElementById("outEmpTable").innerHTML = '<table class="amort-tbl"><thead><tr><th>Mês</th><th>Parcela (Price)</th><th>Amortização</th><th>Juros</th><th>Saldo Devedor</th></tr></thead><tbody>' + rowsPrice.join("") + '</tbody></table>';
+        } else if (sis === "sac") {
+          document.getElementById("outEmp").innerHTML =
+            '<div class="calc-kpi"><small>1ª Parcela (SAC)</small><strong style="color:var(--accent)">' + brl(primSac) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Última Parcela (SAC)</small><strong>' + brl(ultSac) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Total de Juros (SAC)</small><strong>' + brl(jurosSac) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Total Pago (' + n + 'x)</small><strong>' + brl(totalSac) + '</strong></div>';
+          document.getElementById("outEmpTable").innerHTML = '<table class="amort-tbl"><thead><tr><th>Mês</th><th>Parcela (SAC)</th><th>Amortização</th><th>Juros</th><th>Saldo Devedor</th></tr></thead><tbody>' + rowsSac.join("") + '</tbody></table>';
+        } else {
+          var econ = Math.max(0, totalPrice - totalSac);
+          document.getElementById("outEmp").innerHTML =
+            '<div class="calc-kpi"><small>Price (Parcela Fixa)</small><strong>' + brl(pmtPrice) + '</strong><small style="margin-top:4px">Total: ' + brl(totalPrice) + '</small></div>' +
+            '<div class="calc-kpi"><small>SAC (1ª → Última)</small><strong style="color:var(--accent)">' + brl(primSac) + ' → ' + brl(ultSac) + '</strong><small style="margin-top:4px">Total: ' + brl(totalSac) + '</small></div>' +
+            '<div class="calc-kpi"><small>Economia no SAC</small><strong style="color:var(--accent)">' + brl(econ) + '</strong><small style="margin-top:4px">menos juros pagos</small></div>' +
+            '<div class="calc-kpi"><small>Taxa Efetiva</small><strong>' + (i * 100).toFixed(2) + '% a.m.</strong><small style="margin-top:4px">' + taxaAnualEf.toFixed(2) + '% ao ano</small></div>';
+          document.getElementById("outEmpTable").innerHTML = '<table class="amort-tbl"><thead><tr><th>Mês</th><th>Parcela (SAC)</th><th>Amortização</th><th>Juros</th><th>Saldo Devedor</th></tr></thead><tbody>' + rowsSac.join("") + '</tbody></table>';
+        }
+      }
+      ["eValor","ePrazo","ePrazoUn","eTaxa","eTaxaUn","eSis"].forEach(function(id){ document.getElementById(id).addEventListener("input", calcEmp); document.getElementById(id).addEventListener("change", calcEmp); });
+      calcEmp();
+
+      // Descobrir Taxa de Juros Real (Busca Binária Tabela Price)
+      function calcTaxa(){
+        var pv = Math.max(0, parseFloat(document.getElementById("tValor").value) || 0);
+        var n = Math.max(1, parseInt(document.getElementById("tMeses").value, 10) || 1);
+        var pmt = Math.max(0, parseFloat(document.getElementById("tParcela").value) || 0);
+        var total = pmt * n;
+        var juros = total - pv;
+        var alertEl = document.getElementById("outTaxaAlert");
+        if (pv <= 0 || pmt <= 0) {
+          document.getElementById("outTaxa").innerHTML = '<div class="calc-kpi"><small>Aguardando dados</small><strong>Preencha os campos</strong></div>';
+          alertEl.innerHTML = "";
+          return;
+        }
+        if (total < pv - 0.01) {
+          document.getElementById("outTaxa").innerHTML =
+            '<div class="calc-kpi"><small>Total das Parcelas</small><strong>' + brl(total) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Valor Emprestado</small><strong>' + brl(pv) + '</strong></div>';
+          alertEl.innerHTML = '<div class="rate-alert">⚠️ O total das parcelas (' + brl(total) + ') está menor que o valor emprestado (' + brl(pv) + '). Confira os números digitados.</div>';
+          return;
+        }
+        var lo = 0, hi = 1.0;
+        for (var k = 0; k < 80; k++) {
+          var mid = (lo + hi) / 2;
+          var est = mid > 0 ? pv * (mid * Math.pow(1 + mid, n)) / (Math.pow(1 + mid, n) - 1) : (pv / n);
+          if (est > pmt) hi = mid; else lo = mid;
+        }
+        var iMes = (lo + hi) / 2;
+        var iAno = Math.pow(1 + iMes, 12) - 1;
+        var pctJuros = pv > 0 ? (juros / pv) * 100 : 0;
+        document.getElementById("outTaxa").innerHTML =
+          '<div class="calc-kpi"><small>Taxa de Juros Real (ao mês)</small><strong style="color:var(--accent)">' + (iMes * 100).toFixed(2) + '% a.m.</strong></div>' +
+          '<div class="calc-kpi"><small>Taxa Efetiva (ao ano)</small><strong>' + (iAno * 100).toFixed(2) + '% a.a.</strong></div>' +
+          '<div class="calc-kpi"><small>Total Pago no Contrato</small><strong>' + brl(total) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Total Só de Juros</small><strong>' + brl(juros) + ' (+' + pctJuros.toFixed(1) + '%)</strong></div>';
+        if (iMes * 100 >= 4.0) {
+          alertEl.innerHTML = '<div class="rate-alert">💡 Atenção: taxa acima de 4% ao mês (' + (iAno * 100).toFixed(1) + '% ao ano). Vale comparar propostas ou consultar a taxa média do Banco Central antes de assinar.</div>';
+        } else {
+          alertEl.innerHTML = "";
+        }
+      }
+      ["tValor","tMeses","tParcela"].forEach(function(id){ document.getElementById(id).addEventListener("input", calcTaxa); });
+      calcTaxa();
 
       // 1. Salário Líquido (INSS progressivo + IRRF)
       function calcSal(){
@@ -412,8 +596,234 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
   </script>"""
 
     return page_fn(
-        "Calculadoras Gratuitas: Salário Líquido, Milhas, Juros Compostos e Férias",
-        "Calcule grátis seu salário líquido (INSS e IRRF), milhas vs dinheiro, juros compostos (Poupança vs CDB/Selic) e férias + 13º no Jornal De Boas.",
+        "Calculadoras Gratuitas: Salário Líquido, Empréstimos SAC e Price, Taxa de Juros e Milhas",
+        "Simule empréstimos e financiamentos (Tabela SAC e Price), descubra a taxa de juros real da parcela, calcule salário líquido (INSS e IRRF), milhas, CDB e férias no Jornal De Boas.",
+        body,
+        extra_head=extra_head,
+    )
+
+
+def build_emprestimos_page(cfg: dict, page_fn: Callable) -> str:
+    """Página dedicada /emprestimos.html — Simulador de Financiamento SAC e Price + Descobrir Taxa de Juros."""
+    base = cfg["siteUrl"]
+    schema = [
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Simulador de Financiamento SAC e Price + Calculadora de Taxa de Juros — Jornal De Boas",
+            "url": f"{base}/emprestimos.html",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "All",
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "BRL"},
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Jornal De Boas", "item": f"{base}/"},
+                {"@type": "ListItem", "position": 2, "name": "Calculadoras", "item": f"{base}/ferramentas.html"},
+                {"@type": "ListItem", "position": 3, "name": "Simulador de Empréstimos e Financiamentos", "item": f"{base}/emprestimos.html"},
+            ],
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+                {
+                    "@type": "Question",
+                    "name": "Como calcular financiamento pela Tabela SAC e Tabela Price?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "Informe o valor financiado, o prazo (em meses ou anos) e a taxa de juros (% ao mês ou ao ano). O simulador do Jornal De Boas calcula na hora a parcela fixa da Tabela Price, as parcelas decrescentes da Tabela SAC, o total de juros pagos e a tabela mês a mês.",
+                    },
+                },
+                {
+                    "@type": "Question",
+                    "name": "Como descobrir a taxa de juros de um empréstimo pelo valor da parcela?",
+                    "acceptedAnswer": {
+                        "@type": "Answer",
+                        "text": "No modo Descobrir Taxa de Juros desta página, digite o valor emprestado, a quantidade de parcelas e o valor da prestação mensal. A calculadora encontra automaticamente a taxa real mensal (% a.m.) e anual (% a.a.).",
+                    },
+                },
+            ],
+        },
+    ]
+    extra_head = f"""
+  <meta name="keywords" content="simulador de financiamento, simulador de emprestimo, simulador de empréstimo, calculo de emprestimos, cálculo de empréstimos, tabela sac e price, simulador sac e price, calculo de taxa de juros, cálculo de taxa de juros, descobrir taxa de juros emprestimo, calcular juros da parcela, financiamento imobiliario sac price, financiamento veiculo, amortizacao sac, Jornal De Boas" />
+  <link rel="canonical" href="{base}/emprestimos.html" />
+  <meta property="og:title" content="Simulador de Financiamento (SAC e Price) &amp; Descobrir Taxa de Juros — Jornal De Boas" />
+  <meta property="og:description" content="Simule parcelas de empréstimos e financiamentos na Tabela SAC e Price ou descubra a taxa de juros real (% a.m. e % a.a.) a partir do valor da parcela." />
+  <script type="application/ld+json">{json.dumps(schema, ensure_ascii=False)}</script>
+  <style>
+    .mode-switch{{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:18px}}
+    .mode-btn{{padding:11px 18px;border-radius:999px;border:1px solid var(--border);background:var(--surface);color:var(--ink);font:700 .88rem var(--font-sans);cursor:pointer}}
+    .mode-btn.active{{background:var(--ink);color:var(--bg);border-color:transparent}}
+    .mode-pane{{display:none}}
+    .mode-pane.active{{display:block}}
+    .calc-grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(195px,1fr));gap:14px;margin:14px 0}}
+    .calc-out{{margin-top:16px;padding:18px 20px;border-radius:16px;background:rgba(5,150,105,.08);border:1px solid rgba(5,150,105,.25);display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px}}
+    .calc-kpi small{{display:block;font-size:.74rem;color:var(--ink-3);font-weight:700;text-transform:uppercase}}
+    .calc-kpi strong{{font-family:var(--font-serif);font-size:1.45rem;color:var(--ink)}}
+    .amort-wrap{{margin-top:14px;overflow-x:auto;border:1px solid var(--border);border-radius:14px;max-height:380px;overflow-y:auto}}
+    .amort-tbl{{width:100%;border-collapse:collapse;font-size:.82rem}}
+    .amort-tbl th{{position:sticky;top:0;background:var(--bg);padding:9px 10px;text-align:right;font-weight:800;color:var(--ink-3);border-bottom:1px solid var(--border)}}
+    .amort-tbl th:first-child,.amort-tbl td:first-child{{text-align:center}}
+    .amort-tbl td{{padding:8px 10px;text-align:right;border-bottom:1px solid var(--border);color:var(--ink-2)}}
+    .rate-alert{{margin-top:12px;padding:12px 15px;border-radius:12px;font-size:.86rem;font-weight:600;background:rgba(217,119,6,.12);border:1px solid rgba(217,119,6,.3);color:var(--ink)}}
+  </style>"""
+
+    body = """
+  <section class="card" style="margin-bottom:22px">
+    <div class="kicker">● Simulador Financeiro Gratuito · SAC, Price &amp; Taxa Real de Juros</div>
+    <h1>Simulador de Empréstimos, Financiamento (SAC e Price) e Taxa de Juros</h1>
+    <p class="lead">Escolha abaixo: <strong>simule parcelas pelo valor, prazo e taxa (SAC × Price)</strong> ou <strong>descubra a taxa de juros real</strong> que estão cobrando em um empréstimo a partir da parcela.</p>
+  </section>
+
+  <div class="mode-switch" role="tablist">
+    <button type="button" class="mode-btn active" data-mp="mpSim">🏦 Simular Parcelas (SAC &amp; Price)</button>
+    <button type="button" class="mode-btn" data-mp="mpTaxa">🔎 Descobrir Taxa de Juros do Empréstimo</button>
+  </div>
+
+  <section class="card mode-pane active" id="mpSim">
+    <h2 style="margin-top:0">🏦 Simular Empréstimo ou Financiamento (Valor + Prazo + Taxa)</h2>
+    <div class="calc-grid">
+      <div class="field"><label for="deValor">Valor financiado / emprestado (R$)</label><input id="deValor" type="number" value="100000" min="100" step="1000" /></div>
+      <div class="field"><label for="dePrazo">Prazo</label><input id="dePrazo" type="number" value="60" min="1" max="420" step="1" /></div>
+      <div class="field"><label for="dePrazoUn">Unidade</label><select id="dePrazoUn"><option value="m">Meses</option><option value="a">Anos</option></select></div>
+      <div class="field"><label for="deTaxa">Taxa de juros (%)</label><input id="deTaxa" type="number" value="1.25" min="0" max="50" step="0.05" /></div>
+      <div class="field"><label for="deTaxaUn">Período da taxa</label><select id="deTaxaUn"><option value="m">% ao mês (a.m.)</option><option value="a">% ao ano (a.a.)</option></select></div>
+      <div class="field"><label for="deSis">Sistema</label>
+        <select id="deSis">
+          <option value="compare">Comparar SAC × Price</option>
+          <option value="price">Tabela Price (parcelas fixas)</option>
+          <option value="sac">Tabela SAC (parcelas decrescentes)</option>
+        </select>
+      </div>
+    </div>
+    <div class="calc-out" id="deOut"></div>
+    <details style="margin-top:14px" open>
+      <summary style="cursor:pointer;font-weight:700;color:var(--accent);font-size:.9rem">📋 Tabela de amortização mês a mês</summary>
+      <div class="amort-wrap" id="deTable"></div>
+    </details>
+  </section>
+
+  <section class="card mode-pane" id="mpTaxa">
+    <h2 style="margin-top:0">🔎 Descobrir a Taxa de Juros Real (Valor + Prazo + Parcela)</h2>
+    <p>Coloque os dados da proposta que o banco ou financeira te enviou e descubra exatamente a <strong>taxa de juros mensal (% a.m.)</strong> e <strong>anual (% a.a.)</strong> embutida:</p>
+    <div class="calc-grid">
+      <div class="field"><label for="dtValor">Valor emprestado (R$)</label><input id="dtValor" type="number" value="25000" min="50" step="500" /></div>
+      <div class="field"><label for="dtMeses">Quantidade de parcelas (meses)</label><input id="dtMeses" type="number" value="48" min="1" max="420" step="1" /></div>
+      <div class="field"><label for="dtParcela">Valor da parcela mensal (R$)</label><input id="dtParcela" type="number" value="890" min="1" step="10" /></div>
+    </div>
+    <div class="calc-out" id="dtOut"></div>
+    <div id="dtAlert"></div>
+  </section>
+
+  <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>
+
+  <section class="card" style="margin-top:24px">
+    <h2 style="margin-top:0">Dúvidas frequentes: Tabela SAC × Price e Cálculo de Juros</h2>
+    <p><strong>Qual compensa mais: Tabela SAC ou Tabela Price?</strong><br />No <strong>SAC</strong>, você amortiza o mesmo valor da dívida todo mês, por isso a 1ª parcela é mais alta e vai caindo — no final você paga <strong>menos juros</strong>. Na <strong>Price</strong>, todas as parcelas têm o mesmo valor, o que facilita caber no orçamento inicial, mas o total de juros ao fim do contrato é maior.</p>
+    <p><strong>Como funciona o cálculo para descobrir a taxa de juros?</strong><br />Com o valor financiado, o número de parcelas e o valor de cada prestação, o simulador resolve a equação financeira da Tabela Price e devolve com precisão a taxa mensal (% a.m.), a taxa efetiva anual (% a.a.) e o total pago apenas em juros.</p>
+    <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
+      <a class="tool-btn" href="/ferramentas.html">💼 Calculadora de Salário Líquido &amp; Milhas</a>
+      <a class="tool-btn" href="/cotacoes.html">💵 Dólar &amp; Euro Hoje</a>
+      <a class="tool-btn" href="/concursos.html">🏛️ Radar de Concursos</a>
+      <a class="tool-btn" href="/promocoes.html">🏷️ Promoções &amp; Milhas</a>
+    </div>
+  </section>
+
+  <script>
+    (function(){
+      function brl(v){ return Number(v || 0).toLocaleString("pt-BR", { style: "currency", currency: "BRL" }); }
+      document.querySelectorAll(".mode-btn").forEach(function(btn){
+        btn.addEventListener("click", function(){
+          document.querySelectorAll(".mode-btn").forEach(function(b){ b.classList.remove("active"); });
+          document.querySelectorAll(".mode-pane").forEach(function(p){ p.classList.remove("active"); });
+          btn.classList.add("active");
+          document.getElementById(btn.dataset.mp).classList.add("active");
+        });
+      });
+
+      function runSim(){
+        var pv = Math.max(0, parseFloat(document.getElementById("deValor").value) || 0);
+        var pr = Math.max(1, parseInt(document.getElementById("dePrazo").value, 10) || 1);
+        var n = Math.min(480, document.getElementById("dePrazoUn").value === "a" ? pr * 12 : pr);
+        var tx = Math.max(0, parseFloat(document.getElementById("deTaxa").value) || 0) / 100;
+        var i = document.getElementById("deTaxaUn").value === "a" ? (Math.pow(1 + tx, 1 / 12) - 1) : tx;
+        var sis = document.getElementById("deSis").value;
+
+        var pmtP = i > 0 ? pv * (i * Math.pow(1 + i, n)) / (Math.pow(1 + i, n) - 1) : (pv / n);
+        var totP = pmtP * n, jurP = totP - pv;
+        var amS = pv / n, primS = amS + pv * i, ultS = amS + amS * i, totS = 0;
+        var rS = [], rP = [], sS = pv, sP = pv;
+        for (var m = 1; m <= n; m++) {
+          var jS = sS * i, pS = amS + jS; sS = Math.max(0, sS - amS); totS += pS;
+          if (m <= 360) rS.push('<tr><td>' + m + '</td><td>' + brl(pS) + '</td><td>' + brl(amS) + '</td><td>' + brl(jS) + '</td><td>' + brl(sS) + '</td></tr>');
+          var jP = sP * i, aP = pmtP - jP; sP = Math.max(0, sP - aP);
+          if (m <= 360) rP.push('<tr><td>' + m + '</td><td>' + brl(pmtP) + '</td><td>' + brl(aP) + '</td><td>' + brl(jP) + '</td><td>' + brl(sP) + '</td></tr>');
+        }
+        var jurS = totS - pv, efA = (Math.pow(1 + i, 12) - 1) * 100;
+        if (sis === "price") {
+          document.getElementById("deOut").innerHTML =
+            '<div class="calc-kpi"><small>Parcela Fixa (Price)</small><strong style="color:var(--accent)">' + brl(pmtP) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Total de Juros</small><strong>' + brl(jurP) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Total Pago (' + n + 'x)</small><strong>' + brl(totP) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Taxa Efetiva</small><strong>' + (i * 100).toFixed(2) + '% a.m. · ' + efA.toFixed(2) + '% a.a.</strong></div>';
+          document.getElementById("deTable").innerHTML = '<table class="amort-tbl"><thead><tr><th>Mês</th><th>Parcela (Price)</th><th>Amortização</th><th>Juros</th><th>Saldo Devedor</th></tr></thead><tbody>' + rP.join("") + '</tbody></table>';
+        } else if (sis === "sac") {
+          document.getElementById("deOut").innerHTML =
+            '<div class="calc-kpi"><small>1ª Parcela (SAC)</small><strong style="color:var(--accent)">' + brl(primS) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Última Parcela (SAC)</small><strong>' + brl(ultS) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Total de Juros (SAC)</small><strong>' + brl(jurS) + '</strong></div>' +
+            '<div class="calc-kpi"><small>Total Pago (' + n + 'x)</small><strong>' + brl(totS) + '</strong></div>';
+          document.getElementById("deTable").innerHTML = '<table class="amort-tbl"><thead><tr><th>Mês</th><th>Parcela (SAC)</th><th>Amortização</th><th>Juros</th><th>Saldo Devedor</th></tr></thead><tbody>' + rS.join("") + '</tbody></table>';
+        } else {
+          document.getElementById("deOut").innerHTML =
+            '<div class="calc-kpi"><small>Price (Parcela Fixa)</small><strong>' + brl(pmtP) + '</strong><small style="margin-top:4px">Total: ' + brl(totP) + '</small></div>' +
+            '<div class="calc-kpi"><small>SAC (1ª → Última)</small><strong style="color:var(--accent)">' + brl(primS) + ' → ' + brl(ultS) + '</strong><small style="margin-top:4px">Total: ' + brl(totS) + '</small></div>' +
+            '<div class="calc-kpi"><small>Economia no SAC</small><strong style="color:var(--accent)">' + brl(Math.max(0, totP - totS)) + '</strong><small style="margin-top:4px">menos juros</small></div>' +
+            '<div class="calc-kpi"><small>Taxa Efetiva</small><strong>' + (i * 100).toFixed(2) + '% a.m.</strong><small style="margin-top:4px">' + efA.toFixed(2) + '% ao ano</small></div>';
+          document.getElementById("deTable").innerHTML = '<table class="amort-tbl"><thead><tr><th>Mês</th><th>Parcela (SAC)</th><th>Amortização</th><th>Juros</th><th>Saldo Devedor</th></tr></thead><tbody>' + rS.join("") + '</tbody></table>';
+        }
+      }
+      ["deValor","dePrazo","dePrazoUn","deTaxa","deTaxaUn","deSis"].forEach(function(id){ document.getElementById(id).addEventListener("input", runSim); document.getElementById(id).addEventListener("change", runSim); });
+      runSim();
+
+      function runTaxa(){
+        var pv = Math.max(0, parseFloat(document.getElementById("dtValor").value) || 0);
+        var n = Math.max(1, parseInt(document.getElementById("dtMeses").value, 10) || 1);
+        var pmt = Math.max(0, parseFloat(document.getElementById("dtParcela").value) || 0);
+        var tot = pmt * n, jur = tot - pv;
+        var al = document.getElementById("dtAlert");
+        if (pv <= 0 || pmt <= 0) { document.getElementById("dtOut").innerHTML = ""; al.innerHTML = ""; return; }
+        if (tot < pv - 0.01) {
+          document.getElementById("dtOut").innerHTML = '<div class="calc-kpi"><small>Total das Parcelas</small><strong>' + brl(tot) + '</strong></div><div class="calc-kpi"><small>Valor Emprestado</small><strong>' + brl(pv) + '</strong></div>';
+          al.innerHTML = '<div class="rate-alert">⚠️ O total das parcelas (' + brl(tot) + ') é menor que o valor emprestado (' + brl(pv) + '). Confira os dados informados.</div>';
+          return;
+        }
+        var lo = 0, hi = 1.0;
+        for (var k = 0; k < 80; k++) {
+          var mid = (lo + hi) / 2;
+          var est = mid > 0 ? pv * (mid * Math.pow(1 + mid, n)) / (Math.pow(1 + mid, n) - 1) : (pv / n);
+          if (est > pmt) hi = mid; else lo = mid;
+        }
+        var im = (lo + hi) / 2, ia = Math.pow(1 + im, 12) - 1, pct = pv > 0 ? (jur / pv) * 100 : 0;
+        document.getElementById("dtOut").innerHTML =
+          '<div class="calc-kpi"><small>Taxa de Juros Real (ao mês)</small><strong style="color:var(--accent)">' + (im * 100).toFixed(2) + '% a.m.</strong></div>' +
+          '<div class="calc-kpi"><small>Taxa Efetiva (ao ano)</small><strong>' + (ia * 100).toFixed(2) + '% a.a.</strong></div>' +
+          '<div class="calc-kpi"><small>Total Pago no Contrato</small><strong>' + brl(tot) + '</strong></div>' +
+          '<div class="calc-kpi"><small>Total Só de Juros</small><strong>' + brl(jur) + ' (+' + pct.toFixed(1) + '%)</strong></div>';
+        al.innerHTML = im * 100 >= 4.0 ? '<div class="rate-alert">💡 Atenção: taxa acima de 4% ao mês (' + (ia * 100).toFixed(1) + '% ao ano). Vale comparar ofertas antes de fechar.</div>' : '';
+      }
+      ["dtValor","dtMeses","dtParcela"].forEach(function(id){ document.getElementById(id).addEventListener("input", runTaxa); });
+      runTaxa();
+    })();
+  </script>"""
+
+    return page_fn(
+        "Simulador de Financiamento (SAC e Price) e Cálculo de Taxa de Juros",
+        "Simule empréstimos e financiamentos na Tabela SAC e Price ou descubra a taxa de juros real (% a.m. e % a.a.) pelo valor da parcela grátis no Jornal De Boas.",
         body,
         extra_head=extra_head,
     )
