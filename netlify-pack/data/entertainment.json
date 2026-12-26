@@ -1,7 +1,79 @@
 {
-  "generated_at": "2026-12-26T08:53:38",
+  "generated_at": "2026-12-26T14:50:43",
   "total": 60,
   "items": [
+    {
+      "id": "ent-5bf066995ad5",
+      "title": "Por que a joaninha tem pintas? O aviso colorido que espanta os predadores",
+      "subtitle": "As pintas vermelhas e pretas da joaninha funcionam como um aviso. Algumas espécies, como a de sete pintas, têm defesa química, e a cor chamativa sinaliza isso antes de qualquer…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/joaninha-tem-pintas-aviso-colorido-espanta-predadores/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/joaninha-tem-pintas-aviso-colorido-espanta-predadores-corpo1-r1.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "ent-956a23cbd0e3",
+      "title": "Ficção científica animada: 5 obras marcantes para conhecer",
+      "subtitle": "As produções de animação de ficção científica expandem os limites da linguagem visual do cinema ao criar mundos futuristas sem as limitações orçamentárias ou físicas das filmagens…",
+      "state": "Nacional",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/cinema/ficcao-cientifica-animada-5-obras-marcantes-para-conhecer/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/‘Ray-Gunn-une-charme-do-noir-a-inventividade-da-animacao-em-aventura-futurista.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "ent-6f1e5021bbce",
+      "title": "Esponja de maquiagem: por que molhar antes de usar e como lavar para não acumular sujeira",
+      "subtitle": "A esponja de maquiagem deve ser molhada e bem espremida antes de encostar na base. Cheia de água, a espuma absorve menos produto, e o acabamento na pele fica mais uniforme e…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/saude-bem-estar/esponja-maquiagem-molhar-antes-usar-lavar-nao-acumular/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/esponja-maquiagem-molhar-antes-usar-lavar-nao-acumular-corpo1-r1.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "ent-ef961606ae30",
+      "title": "Por que o gato quase sempre cai em pé? O reflexo que gira o corpo no ar",
+      "subtitle": "O gato cai em pé porque um reflexo de endireitamento reorganiza o corpo durante a queda, e o ouvido interno fornece a referência de posição. Para entender o que esse reflexo…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/gato-quase-sempre-cai-pe-reflexo-gira-corpo/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/gato-quase-sempre-cai-pe-reflexo-gira-corpo-corpo1-r1.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "ent-2352788d80bc",
+      "title": "Black Alien lança ‘Gizelda Records: O Novo Velho Gus’, EP que resgata vocais antigos",
+      "subtitle": "Black Alien e o produtor Barba Negra lançaram, na sexta, 25, o EP Gizelda Records: O Novo Velho Gus , com cinco faixas construídas a partir de gravações do rapper anteriores ao…",
+      "state": "Nacional",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/musica/black-alien-lanca-gizelda-records-o-novo-velho-gus-ep-que-resgata-vocais-antigos/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/black_alien_rafaelstrabelli_1.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "ent-fd3c0c3d72f2",
+      "title": "5 filmes polêmicos que foram proibidos no Brasil e onde assistir no streaming",
+      "subtitle": "O drama Eu Vos Saúdo Maria (1985), dirigido pelo cineasta franco-suíço Jean-Luc Godard , está disponível nos catálogos de streaming cerca de quatro décadas após ter sido…",
+      "state": "Nacional",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/entretenimento/5-filmes-polemicos-que-foram-proibidos-no-brasil-e-onde-assistir-no-streaming/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/alex_em_laranja_mecanica_reproducao_warner_bros.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
     {
       "id": "ent-b048f706c23c",
       "title": "Hoi An, no Vietnã: a cidade antiga das lanternas coloridas que se acendem no rio em noites de lua cheia",
@@ -11,6 +83,18 @@
       "source_name": "Catraca Livre",
       "source_url": "https://catracalivre.com.br/noticias/hoi-an-vietna-cidade-antiga-lanternas-coloridas-acendem/",
       "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/hoi-an-vietna-cidade-antiga-lanternas-coloridas-acendem-corpo1-r2.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "ent-14aeb3c09b0a",
+      "title": "Por que o cavalo consegue dormir em pé? O mecanismo das patas que trava sem esforço",
+      "subtitle": "O cavalo dorme em pé porque tem, nas patas, um sistema de travas que segura joelhos e jarretes sem exigir força constante dos músculos. Esse recurso permite cochilos curtos e…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/cavalo-consegue-dormir-pe-mecanismo-patas-trava-sem/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/cavalo-consegue-dormir-pe-mecanismo-patas-trava-sem-corpo1-r1.jpg",
       "published_at": "2026-12-26",
       "age_days": 0
     },
@@ -39,38 +123,14 @@
       "age_days": 0
     },
     {
-      "id": "ent-ef961606ae30",
-      "title": "Por que o gato quase sempre cai em pé? O reflexo que gira o corpo no ar",
-      "subtitle": "O gato cai em pé porque um reflexo de endireitamento reorganiza o corpo durante a queda, e o ouvido interno fornece a referência de posição. Para entender o que esse reflexo…",
+      "id": "ent-c11b8a363441",
+      "title": "Por que o bico do tucano é tão grande? A função que vai além de pegar frutas",
+      "subtitle": "O bico do tucano-toco é o maior em relação ao tamanho do corpo de todas as aves, e ele serve para muito mais do que pegar frutas. Estudos mostram que essa estrutura funciona como…",
       "state": "Nacional",
-      "category": "Teatro & Cultura",
+      "category": "Exposições & Museus",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/gato-quase-sempre-cai-pe-reflexo-gira-corpo/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/gato-quase-sempre-cai-pe-reflexo-gira-corpo-corpo1-r1.jpg",
-      "published_at": "2026-12-26",
-      "age_days": 0
-    },
-    {
-      "id": "ent-5bf066995ad5",
-      "title": "Por que a joaninha tem pintas? O aviso colorido que espanta os predadores",
-      "subtitle": "As pintas vermelhas e pretas da joaninha funcionam como um aviso. Algumas espécies, como a de sete pintas, têm defesa química, e a cor chamativa sinaliza isso antes de qualquer…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/joaninha-tem-pintas-aviso-colorido-espanta-predadores/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/joaninha-tem-pintas-aviso-colorido-espanta-predadores-corpo1-r1.jpg",
-      "published_at": "2026-12-26",
-      "age_days": 0
-    },
-    {
-      "id": "ent-6f1e5021bbce",
-      "title": "Esponja de maquiagem: por que molhar antes de usar e como lavar para não acumular sujeira",
-      "subtitle": "A esponja de maquiagem deve ser molhada e bem espremida antes de encostar na base. Cheia de água, a espuma absorve menos produto, e o acabamento na pele fica mais uniforme e…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/saude-bem-estar/esponja-maquiagem-molhar-antes-usar-lavar-nao-acumular/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/esponja-maquiagem-molhar-antes-usar-lavar-nao-acumular-corpo1-r1.jpg",
+      "source_url": "https://catracalivre.com.br/noticias/bico-tucano-tao-grande-funcao-vai-alem-pegar/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/bico-tucano-tao-grande-funcao-vai-alem-pegar-corpo1-r1.jpg",
       "published_at": "2026-12-26",
       "age_days": 0
     },
@@ -85,30 +145,6 @@
       "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/rimel-empelota-truque-tirar-excesso-gargalo-pentear-cilios-corpo1-r1.jpg",
       "published_at": "2026-12-26",
       "age_days": 0
-    },
-    {
-      "id": "ent-dc7b94c067f2",
-      "title": "5 rádios icônicas dos jogos de GTA que marcaram a história da franquia",
-      "subtitle": "A desenvolvedora Rockstar Games transformou a trilha sonora interativa em um pilar fundamental da cultura pop ao conceber as estações de rádio da franquia Grand Theft Auto .…",
-      "state": "Nacional",
-      "category": "Shows & Música",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/rs-gaming/5-radios-iconicas-dos-jogos-de-gta-que-marcaram-a-historia-da-franquia/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/08/gta-6-rockstar-rolling-stone.jpg",
-      "published_at": "2026-12-25",
-      "age_days": 1
-    },
-    {
-      "id": "ent-b7cd4dd50b2c",
-      "title": "5 filmes-concerto de rock essenciais que todo fã precisa assistir",
-      "subtitle": "A história do rock e a do cinema caminham juntas desde que diretores consagrados decidiram levar a energia dos palcos para as salas de exibição. Filmes-concerto tornaram-se marcos…",
-      "state": "Nacional",
-      "category": "Orquestra & Clássica",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/cinema/5-filmes-concerto-de-rock-essenciais-que-todo-fa-precisa-assistir/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/06/the-cure-robert-smith-2026-foto-Xavi-Torrent-Getty-Images-2280112114.jpg",
-      "published_at": "2026-12-25",
-      "age_days": 1
     },
     {
       "id": "ent-a5e1829cd99d",
@@ -135,14 +171,26 @@
       "age_days": 1
     },
     {
-      "id": "ent-00addd4c1f34",
-      "title": "Cudillero, na Espanha: a vila de pescadores com casas coloridas em anfiteatro sobre o porto",
-      "subtitle": "Cudillero fica na costa das Astúrias, no norte da Espanha, e tem um desenho que surpreende: as casas sobem em degraus pela encosta até o mar. A vila é pequena, mas cada ponto de…",
+      "id": "ent-dc7b94c067f2",
+      "title": "5 rádios icônicas dos jogos de GTA que marcaram a história da franquia",
+      "subtitle": "A desenvolvedora Rockstar Games transformou a trilha sonora interativa em um pilar fundamental da cultura pop ao conceber as estações de rádio da franquia Grand Theft Auto .…",
       "state": "Nacional",
-      "category": "Teatro & Dança",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/cudillero-espanha-vila-pescadores-casas-coloridas-anfiteatro-sobre/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/cudillero-espanha-vila-pescadores-casas-coloridas-anfiteatro-sobre-corpo1-r1.jpg",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/rs-gaming/5-radios-iconicas-dos-jogos-de-gta-que-marcaram-a-historia-da-franquia/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/08/gta-6-rockstar-rolling-stone.jpg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
+      "id": "ent-b7cd4dd50b2c",
+      "title": "5 filmes-concerto de rock essenciais que todo fã precisa assistir",
+      "subtitle": "A história do rock e a do cinema caminham juntas desde que diretores consagrados decidiram levar a energia dos palcos para as salas de exibição. Filmes-concerto tornaram-se marcos…",
+      "state": "Nacional",
+      "category": "Orquestra & Clássica",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/cinema/5-filmes-concerto-de-rock-essenciais-que-todo-fa-precisa-assistir/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/06/the-cure-robert-smith-2026-foto-Xavi-Torrent-Getty-Images-2280112114.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -159,6 +207,18 @@
       "age_days": 1
     },
     {
+      "id": "ent-00addd4c1f34",
+      "title": "Cudillero, na Espanha: a vila de pescadores com casas coloridas em anfiteatro sobre o porto",
+      "subtitle": "Cudillero fica na costa das Astúrias, no norte da Espanha, e tem um desenho que surpreende: as casas sobem em degraus pela encosta até o mar. A vila é pequena, mas cada ponto de…",
+      "state": "Nacional",
+      "category": "Teatro & Dança",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/cudillero-espanha-vila-pescadores-casas-coloridas-anfiteatro-sobre/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/cudillero-espanha-vila-pescadores-casas-coloridas-anfiteatro-sobre-corpo1-r1.jpg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
       "id": "ent-785c1465a900",
       "title": "Ondas sem calor: a trança antes de dormir que deixa o cabelo ondulado de manhã",
       "subtitle": "Para acordar com ondas sem calor, nada de babyliss. Basta trançar o cabelo levemente úmido antes de dormir e soltar de manhã. Você vai precisar de um pente de dentes largos, um…",
@@ -167,18 +227,6 @@
       "source_name": "Catraca Livre",
       "source_url": "https://catracalivre.com.br/saude-bem-estar/ondas-sem-calor-tranca-antes-dormir-deixa-cabelo/",
       "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/ondas-sem-calor-tranca-antes-dormir-deixa-cabelo-corpo1-r1.jpg",
-      "published_at": "2026-12-25",
-      "age_days": 1
-    },
-    {
-      "id": "ent-4a1b2317ea2e",
-      "title": "Cróton perdendo as folhas coloridas: o que a luz tem a ver com isso e como recuperar",
-      "subtitle": "O cróton (Codiaeum variegatum) depende de muita claridade para manter o amarelo, o laranja e o vermelho das folhas. Com pouca luz, o verde toma conta e a queda começa. Para…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/croton-perdendo-folhas-coloridas-luz-tem-ver-isso/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/croton-perdendo-folhas-coloridas-luz-tem-ver-isso-corpo1-r1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -195,14 +243,14 @@
       "age_days": 1
     },
     {
-      "id": "ent-973b8bb52975",
-      "title": "Coque baixo despojado: como fazer o penteado rápido que segura com só dois grampos",
-      "subtitle": "O coque baixo despojado fica pronto em quatro movimentos: rabo na altura da nuca, torção, enrolada e dois grampos cruzados em X. Você só precisa de um elástico, dos grampos e de…",
+      "id": "ent-4a1b2317ea2e",
+      "title": "Cróton perdendo as folhas coloridas: o que a luz tem a ver com isso e como recuperar",
+      "subtitle": "O cróton (Codiaeum variegatum) depende de muita claridade para manter o amarelo, o laranja e o vermelho das folhas. Com pouca luz, o verde toma conta e a queda começa. Para…",
       "state": "Nacional",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/saude-bem-estar/coque-baixo-despojado-fazer-penteado-rapido-segura-so/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/coque-baixo-despojado-fazer-penteado-rapido-segura-so-corpo1-r1.jpg",
+      "source_url": "https://catracalivre.com.br/noticias/croton-perdendo-folhas-coloridas-luz-tem-ver-isso/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/croton-perdendo-folhas-coloridas-luz-tem-ver-isso-corpo1-r1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -219,6 +267,30 @@
       "age_days": 1
     },
     {
+      "id": "ent-2fa1bfbf0406",
+      "title": "A praia brasileira que está no radar do turismo mundial em 2027",
+      "subtitle": "Uma antiga vila de pescadores no litoral oeste do Ceará começa a ganhar protagonismo no turismo internacional. A Praia do Preá, no município de Cruz, é o único destino brasileiro…",
+      "state": "Ceará",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/viagem-livre/a-praia-brasileira-que-esta-no-radar-do-turismo-mundial-em-2027/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2020/08/praia-prea-corona.jpeg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
+      "id": "ent-973b8bb52975",
+      "title": "Coque baixo despojado: como fazer o penteado rápido que segura com só dois grampos",
+      "subtitle": "O coque baixo despojado fica pronto em quatro movimentos: rabo na altura da nuca, torção, enrolada e dois grampos cruzados em X. Você só precisa de um elástico, dos grampos e de…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/saude-bem-estar/coque-baixo-despojado-fazer-penteado-rapido-segura-so/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/coque-baixo-despojado-fazer-penteado-rapido-segura-so-corpo1-r1.jpg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
       "id": "ent-45aeae716cf1",
       "title": "Colmar, na França: a cidade de casas enxaimel coloridas e canais que parece cenário de conto",
       "subtitle": "Colmar fica na Alsácia, no leste da França, e reúne casas enxaimel, canais e pontes em um centro que parece saído de uma história infantil. Para quem gosta de lugares de contos de…",
@@ -231,14 +303,14 @@
       "age_days": 1
     },
     {
-      "id": "ent-2fa1bfbf0406",
-      "title": "A praia brasileira que está no radar do turismo mundial em 2027",
-      "subtitle": "Uma antiga vila de pescadores no litoral oeste do Ceará começa a ganhar protagonismo no turismo internacional. A Praia do Preá, no município de Cruz, é o único destino brasileiro…",
-      "state": "Ceará",
+      "id": "ent-9dfc31e9e032",
+      "title": "Évora, em Portugal: a cidade murada do Alentejo com templo romano e capela feita de ossos",
+      "subtitle": "Évora é uma cidade do Alentejo, no sul de Portugal, e seu centro histórico reúne muralhas, um templo romano e uma capela cujas paredes são cobertas de ossos. Em poucos quarteirões…",
+      "state": "Nacional",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/viagem-livre/a-praia-brasileira-que-esta-no-radar-do-turismo-mundial-em-2027/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2020/08/praia-prea-corona.jpeg",
+      "source_url": "https://catracalivre.com.br/noticias/evora-portugal-cidade-murada-alentejo-templo-romano-capela/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/evora-portugal-cidade-murada-alentejo-templo-romano-capela-corpo1-r1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -267,18 +339,6 @@
       "age_days": 1
     },
     {
-      "id": "ent-9dfc31e9e032",
-      "title": "Évora, em Portugal: a cidade murada do Alentejo com templo romano e capela feita de ossos",
-      "subtitle": "Évora é uma cidade do Alentejo, no sul de Portugal, e seu centro histórico reúne muralhas, um templo romano e uma capela cujas paredes são cobertas de ossos. Em poucos quarteirões…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/evora-portugal-cidade-murada-alentejo-templo-romano-capela/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/evora-portugal-cidade-murada-alentejo-templo-romano-capela-corpo1-r1.jpg",
-      "published_at": "2026-12-25",
-      "age_days": 1
-    },
-    {
       "id": "ent-beb466cbeeee",
       "title": "Onde assistir à série ‘Harry Potter’, nova adaptação da obra de J.K. Rowling?",
       "subtitle": "Uma das produções mais aguardadas — e divisivas — dos últimos anos, Harry Potter , nova adaptação da obra de J.K. Rowling , que promete maior fidelidade ao revisitar a saga do…",
@@ -287,6 +347,30 @@
       "source_name": "Rolling Stone Brasil",
       "source_url": "https://rollingstone.com.br/entretenimento/onde-assistir-a-serie-harry-potter-nova-adaptacao-da-obra-de-j-k-rowling/",
       "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/Onde-assistir-a-serie-Harry-Potter-nova-adaptacao-da-obra-de-J.K.-Rowling-DivulgacaoHBO.jpg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
+      "id": "ent-5398254c1c99",
+      "title": "Alan Watts, filósofo britânico: “A única maneira de entender a mudança é mergulhar nela, mover-se com ela e entrar na dança”",
+      "subtitle": "O filósofo britânico Alan Watts ficou conhecido por apresentar ideias do Oriente a leitores ocidentais, e uma de suas frases sobre a mudança aparece com frequência em citações.…",
+      "state": "Nacional",
+      "category": "Teatro & Dança",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/alan-watts-filosofo-britanico-unica-maneira-entender-mudanca/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/alan-watts-filosofo-britanico-unica-maneira-entender-mudanca-corpo1-r1.jpg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
+      "id": "ent-b56c381b1f8a",
+      "title": "‘Harry Potter’, nova adaptação da obra de J.K. Rowling, estreia no streaming",
+      "subtitle": "Uma das produções mais aguardadas — e divisivas — dos últimos anos, Harry Potter , nova adaptação da obra de J.K. Rowling , que promete maior fidelidade ao revisitar a saga do…",
+      "state": "Nacional",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/entretenimento/harry-potter-nova-adaptacao-da-obra-de-j-k-rowling-estreia-no-streaming/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/Harry-Potter-nova-adaptacao-da-obra-de-J.K.-Rowling-estreia-no-streaming-DivulgacaoHBO.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -315,28 +399,16 @@
       "age_days": 1
     },
     {
-      "id": "ent-b56c381b1f8a",
-      "title": "‘Harry Potter’, nova adaptação da obra de J.K. Rowling, estreia no streaming",
-      "subtitle": "Uma das produções mais aguardadas — e divisivas — dos últimos anos, Harry Potter , nova adaptação da obra de J.K. Rowling , que promete maior fidelidade ao revisitar a saga do…",
-      "state": "Nacional",
-      "category": "Shows & Música",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/entretenimento/harry-potter-nova-adaptacao-da-obra-de-j-k-rowling-estreia-no-streaming/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/Harry-Potter-nova-adaptacao-da-obra-de-J.K.-Rowling-estreia-no-streaming-DivulgacaoHBO.jpg",
-      "published_at": "2026-12-25",
-      "age_days": 1
-    },
-    {
-      "id": "ent-5398254c1c99",
-      "title": "Alan Watts, filósofo britânico: “A única maneira de entender a mudança é mergulhar nela, mover-se com ela e entrar na dança”",
-      "subtitle": "O filósofo britânico Alan Watts ficou conhecido por apresentar ideias do Oriente a leitores ocidentais, e uma de suas frases sobre a mudança aparece com frequência em citações.…",
-      "state": "Nacional",
-      "category": "Teatro & Dança",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/alan-watts-filosofo-britanico-unica-maneira-entender-mudanca/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/alan-watts-filosofo-britanico-unica-maneira-entender-mudanca-corpo1-r1.jpg",
-      "published_at": "2026-12-25",
-      "age_days": 1
+      "id": "ent-827073168240",
+      "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
+      "subtitle": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro . Gravado…",
+      "state": "Rio de Janeiro",
+      "category": "Cultura & Festivais",
+      "source_name": "Agência Brasil Cultura",
+      "source_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
+      "image_url": "",
+      "published_at": "2026-12-24",
+      "age_days": 2
     },
     {
       "id": "ent-3778f5716e36",
@@ -363,26 +435,14 @@
       "age_days": 2
     },
     {
-      "id": "ent-827073168240",
-      "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
-      "subtitle": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro . Gravado…",
-      "state": "Rio de Janeiro",
-      "category": "Cultura & Festivais",
-      "source_name": "Agência Brasil Cultura",
-      "source_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
-      "image_url": "",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-d3c7372bd1ff",
-      "title": "‘Vingadores: Doomsday’: por que Robert Downey Jr. vive o Doutor Destino?",
-      "subtitle": "A escalação de Robert Downey Jr. para interpretar o vilão Victor von Doom em Vingadores: Doomsday (2026) marcou uma guinada nos rumos da Marvel Studios . Revelado na San Diego…",
+      "id": "ent-33b756446ea1",
+      "title": "David Pastor Vico, filósofo espanhol: “Precisamos dos outros para conhecer a nós mesmos”. Por que o autoconhecimento não se faz sozinho",
+      "subtitle": "Para David Pastor Vico, filósofo espanhol, o autoconhecimento depende de convivência. A frase “precisamos dos outros para conhecer a nós mesmos”, em tradução livre do espanhol,…",
       "state": "Nacional",
-      "category": "Shows & Música",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/cinema/vingadores-doomsday-por-que-robert-downey-jr-vive-o-doutor-destino/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2025/07/o-doutor-destino-vivido-por-robert-downey-jr-aparece-em-quarteto-fantastico-primeiros-passos-2163995107.jpg",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/david-pastor-vico-filosofo-espanhol-precisamos-outros-conhecer/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/david-pastor-vico-filosofo-espanhol-precisamos-outros-conhecer-corpo1-r1.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -399,14 +459,14 @@
       "age_days": 2
     },
     {
-      "id": "ent-33b756446ea1",
-      "title": "David Pastor Vico, filósofo espanhol: “Precisamos dos outros para conhecer a nós mesmos”. Por que o autoconhecimento não se faz sozinho",
-      "subtitle": "Para David Pastor Vico, filósofo espanhol, o autoconhecimento depende de convivência. A frase “precisamos dos outros para conhecer a nós mesmos”, em tradução livre do espanhol,…",
+      "id": "ent-d3c7372bd1ff",
+      "title": "‘Vingadores: Doomsday’: por que Robert Downey Jr. vive o Doutor Destino?",
+      "subtitle": "A escalação de Robert Downey Jr. para interpretar o vilão Victor von Doom em Vingadores: Doomsday (2026) marcou uma guinada nos rumos da Marvel Studios . Revelado na San Diego…",
       "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/david-pastor-vico-filosofo-espanhol-precisamos-outros-conhecer/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/david-pastor-vico-filosofo-espanhol-precisamos-outros-conhecer-corpo1-r1.jpg",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/cinema/vingadores-doomsday-por-que-robert-downey-jr-vive-o-doutor-destino/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2025/07/o-doutor-destino-vivido-por-robert-downey-jr-aparece-em-quarteto-fantastico-primeiros-passos-2163995107.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -423,18 +483,6 @@
       "age_days": 2
     },
     {
-      "id": "ent-0abd698bf206",
-      "title": "Paranapiacaba, em Santo André: a vila inglesa da ferrovia coberta de neblina na Serra do Mar",
-      "subtitle": "Paranapiacaba fica no alto da Serra do Mar, em Santo André, no ABC Paulista. A vila foi construída por ingleses e ainda guarda casas de madeira, uma torre de relógio e um clima de…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/paranapiacaba-santo-andre-vila-inglesa-ferrovia-coberta-neblina/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/paranapiacaba-santo-andre-vila-inglesa-ferrovia-coberta-neblina-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
       "id": "ent-749c8ef9df5e",
       "title": "Pastor-alemão: o que o padrão oficial diz sobre o temperamento da raça e para quem ele é indicado",
       "subtitle": "O padrão oficial da raça descreve o pastor-alemão como um cão equilibrado, corajoso e autoconfiante , e indica o uso para companhia, guarda, proteção, utilidade e pastoreio. Esse…",
@@ -447,14 +495,14 @@
       "age_days": 2
     },
     {
-      "id": "ent-ae2b736ecf1d",
-      "title": "Olinda, em Pernambuco: a cidade das ladeiras coloridas e igrejas barrocas que é patrimônio mundial",
-      "subtitle": "Olinda, no litoral de Pernambuco, tem um centro histórico inscrito na lista do Patrimônio Mundial desde 1982 . A cidade fica vizinha a Recife e reúne ruas de encosta, casarios de…",
-      "state": "Pernambuco",
+      "id": "ent-0abd698bf206",
+      "title": "Paranapiacaba, em Santo André: a vila inglesa da ferrovia coberta de neblina na Serra do Mar",
+      "subtitle": "Paranapiacaba fica no alto da Serra do Mar, em Santo André, no ABC Paulista. A vila foi construída por ingleses e ainda guarda casas de madeira, uma torre de relógio e um clima de…",
+      "state": "Nacional",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/olinda-pernambuco-cidade-ladeiras-coloridas-igrejas-barrocas-patrimonio/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/olinda-pernambuco-cidade-ladeiras-coloridas-igrejas-barrocas-patrimonio-corpo1-r1.jpg",
+      "source_url": "https://catracalivre.com.br/noticias/paranapiacaba-santo-andre-vila-inglesa-ferrovia-coberta-neblina/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/paranapiacaba-santo-andre-vila-inglesa-ferrovia-coberta-neblina-corpo1-r1.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -467,18 +515,6 @@
       "source_name": "Catraca Livre",
       "source_url": "https://catracalivre.com.br/saude-bem-estar/unhas-descascam-pontas-habitos-dia-dia-enfraquecem-manicures/",
       "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/unhas-descascam-pontas-habitos-dia-dia-enfraquecem-manicures-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-db4cb8d199f4",
-      "title": "Deezer lança filtro que oculta músicas, álbuns e artistas gerados por IA nas buscas",
-      "subtitle": "A Deezer ativou na última segunda, 21, um filtro que permite ocultar das buscas músicas feitas por inteligência artificial . Com a opção ativada, deixam de aparecer faixas, álbuns…",
-      "state": "Nacional",
-      "category": "Shows & Música",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/musica/deezer-lanca-filtro-que-oculta-musicas-albuns-e-artistas-gerados-por-ia-nas-buscas/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/08/Deezer-Club-chega-ao-Brasil-com-experiencia-exclusiva-para-os-fas-Divulgacao.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -507,14 +543,26 @@
       "age_days": 2
     },
     {
-      "id": "ent-1f5aec33524a",
-      "title": "Prender a respiração durante a musculação interfere na pressão arterial",
-      "subtitle": "Ao levantar um peso mais pesado ou realizar as últimas repetições de um exercício, muitas pessoas prendem involuntariamente a respiração. Embora pareça um movimento natural…",
-      "state": "Nacional",
+      "id": "ent-ae2b736ecf1d",
+      "title": "Olinda, em Pernambuco: a cidade das ladeiras coloridas e igrejas barrocas que é patrimônio mundial",
+      "subtitle": "Olinda, no litoral de Pernambuco, tem um centro histórico inscrito na lista do Patrimônio Mundial desde 1982 . A cidade fica vizinha a Recife e reúne ruas de encosta, casarios de…",
+      "state": "Pernambuco",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/saude-bem-estar/prender-a-respiracao-durante-a-musculacao-interfere-na-pressao-arterial/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/quantas-vezes-por-semana-e-preciso-fazer-musculacao-depois-d-capa.jpg",
+      "source_url": "https://catracalivre.com.br/noticias/olinda-pernambuco-cidade-ladeiras-coloridas-igrejas-barrocas-patrimonio/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/olinda-pernambuco-cidade-ladeiras-coloridas-igrejas-barrocas-patrimonio-corpo1-r1.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "ent-db4cb8d199f4",
+      "title": "Deezer lança filtro que oculta músicas, álbuns e artistas gerados por IA nas buscas",
+      "subtitle": "A Deezer ativou na última segunda, 21, um filtro que permite ocultar das buscas músicas feitas por inteligência artificial . Com a opção ativada, deixam de aparecer faixas, álbuns…",
+      "state": "Nacional",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/musica/deezer-lanca-filtro-que-oculta-musicas-albuns-e-artistas-gerados-por-ia-nas-buscas/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/08/Deezer-Club-chega-ao-Brasil-com-experiencia-exclusiva-para-os-fas-Divulgacao.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -555,14 +603,14 @@
       "age_days": 2
     },
     {
-      "id": "ent-0d28a288d56f",
-      "title": "O que Daniel Radcliffe pensa sobre voltar a viver Harry Potter no teatro? Ator responde",
-      "subtitle": "Após os colegas Tom Felton e Rupert Grint voltarem aos papéis de Draco Malfoy e Rony Weasley , respectivamente, na peça Harry Potter e a Criança Amaldiçoada , que dá continuidade…",
+      "id": "ent-1f5aec33524a",
+      "title": "Prender a respiração durante a musculação interfere na pressão arterial",
+      "subtitle": "Ao levantar um peso mais pesado ou realizar as últimas repetições de um exercício, muitas pessoas prendem involuntariamente a respiração. Embora pareça um movimento natural…",
       "state": "Nacional",
-      "category": "Teatro & Dança",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/cinema/o-que-daniel-radcliffe-pensa-sobre-voltar-a-viver-harry-potter-no-teatro-ator-responde/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/O-que-Daniel-Radcliffe-pensa-sobre-voltar-a-viver-Harry-Potter-em-Harry-Potter-e-a-Crianca-Amaldicoada-Ator-responde-DivulgacaoWarner-Bros.-Pictures.jpg",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/saude-bem-estar/prender-a-respiracao-durante-a-musculacao-interfere-na-pressao-arterial/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/quantas-vezes-por-semana-e-preciso-fazer-musculacao-depois-d-capa.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -579,14 +627,14 @@
       "age_days": 2
     },
     {
-      "id": "ent-0045215e4194",
-      "title": "Epic Games proíbe o uso de ‘Fortnite’ e ‘Fall Guys’ para treinar IA a partir de janeiro",
-      "subtitle": "A Epic Games incluiu nos novos termos de serviço de seus jogos uma proibição ao uso de códigos e conteúdos extraídos deles para treinar sistemas de inteligência artificial…",
+      "id": "ent-0d28a288d56f",
+      "title": "O que Daniel Radcliffe pensa sobre voltar a viver Harry Potter no teatro? Ator responde",
+      "subtitle": "Após os colegas Tom Felton e Rupert Grint voltarem aos papéis de Draco Malfoy e Rony Weasley , respectivamente, na peça Harry Potter e a Criança Amaldiçoada , que dá continuidade…",
       "state": "Nacional",
-      "category": "Shows & Música",
+      "category": "Teatro & Dança",
       "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/rs-gaming/epic-games-proibe-o-uso-de-fortnite-e-fall-guys-para-treinar-ia-a-partir-de-janeiro/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/fortnite-epic-games.jpg",
+      "source_url": "https://rollingstone.com.br/cinema/o-que-daniel-radcliffe-pensa-sobre-voltar-a-viver-harry-potter-no-teatro-ator-responde/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/O-que-Daniel-Radcliffe-pensa-sobre-voltar-a-viver-Harry-Potter-em-Harry-Potter-e-a-Crianca-Amaldicoada-Ator-responde-DivulgacaoWarner-Bros.-Pictures.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -603,6 +651,18 @@
       "age_days": 2
     },
     {
+      "id": "ent-0045215e4194",
+      "title": "Epic Games proíbe o uso de ‘Fortnite’ e ‘Fall Guys’ para treinar IA a partir de janeiro",
+      "subtitle": "A Epic Games incluiu nos novos termos de serviço de seus jogos uma proibição ao uso de códigos e conteúdos extraídos deles para treinar sistemas de inteligência artificial…",
+      "state": "Nacional",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/rs-gaming/epic-games-proibe-o-uso-de-fortnite-e-fall-guys-para-treinar-ia-a-partir-de-janeiro/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/fortnite-epic-games.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
       "id": "ent-d841c1395c60",
       "title": "‘Cara de pidão’ dos cães: cientistas investigam se o olhar que derrete os donos é natural ou aprendido",
       "subtitle": "Os cães têm um músculo acima dos olhos que os lobos não têm, e pesquisas associam essa diferença à convivência com as pessoas. Ainda não se sabe, porém, se o filhote já nasce com…",
@@ -611,42 +671,6 @@
       "source_name": "Catraca Livre",
       "source_url": "https://catracalivre.com.br/noticias/cara-pidao-caes-cientistas-investigam-olhar-derrete-donos/",
       "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/cara-pidao-caes-cientistas-investigam-olhar-derrete-donos-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-5bd28b2ec664",
-      "title": "Por que os gatos dormem tanto? As horas de sono por dia e o instinto de caçador por trás",
-      "subtitle": "Um gato pode passar a maior parte do dia enrolado no sofá e, de repente, sair em disparada atrás de uma sombra. Esse vaivém não é preguiça nem defeito. O corpo do felino foi…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/gatos-dormem-tanto-horas-sono-dia-instinto-cacador/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/gatos-dormem-tanto-horas-sono-dia-instinto-cacador-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-7bcd3fe89b88",
-      "title": "Última temporada de ‘Emily em Paris’, com Lily Collins, estreia na Netflix",
-      "subtitle": "Uma das séries de maior audiência da Netflix, Emily em Paris , protagonizada por Lily Collins ( MaXXXine ), chegou ao fim. Os episódios da sexta e última temporada da produção já…",
-      "state": "Nacional",
-      "category": "Shows & Música",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/entretenimento/ultima-temporada-de-emily-em-paris-com-lily-collins-estreia-na-netflix/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/Ultima-temporada-de-Emily-em-Paris-com-Lily-Collins-estreia-na-Netflix-Divulgacao.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-e6fe24e1da86",
-      "title": "Botox capilar ou progressiva: qual a diferença entre os dois tratamentos e o que cada um faz no fio",
-      "subtitle": "Entre botox capilar ou progressiva, a diferença principal está no que acontece com o formato do cabelo. O botox é um tratamento que repõe e sela o fio para diminuir o frizz, sem…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/saude-bem-estar/botox-capilar-progressiva-qual-diferenca-entre-dois-tratamentos/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/botox-capilar-progressiva-qual-diferenca-entre-dois-tratamentos-corpo1-r1.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -663,30 +687,6 @@
       "age_days": 2
     },
     {
-      "id": "ent-513c3c777d3e",
-      "title": "Laguna, em Santa Catarina: a cidade onde os botos ajudam os pescadores a jogar a rede",
-      "subtitle": "Em Laguna, no sul de Santa Catarina, parte da pesca de tainha depende de um parceiro que não usa rede nem barco: o boto-da-tainha , que conduz os cardumes para perto dos…",
-      "state": "Santa Catarina",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/laguna-santa-catarina-cidade-onde-botos-ajudam-pescadores/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/laguna-santa-catarina-cidade-onde-botos-ajudam-pescadores-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-0c5e96726421",
-      "title": "Alecrim em vaso que seca de repente: o erro de rega que mata a planta e como evitar",
-      "subtitle": "Quando o alecrim em vaso começa a secar, a reação natural é regar mais. Só que o alecrim costuma morrer por excesso de rega , e a terra encharcada pode esconder o problema.…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/alecrim-vaso-seca-repente-erro-rega-mata-planta/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/alecrim-vaso-seca-repente-erro-rega-mata-planta-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
       "id": "ent-4fc99f65cd0b",
       "title": "Para a costela no forno não ficar seca, não use óleo; coloque uma tigela de água junto",
       "subtitle": "A costela ressecada no forno quase sempre perde a água antes de o colágeno ter tempo de virar maciez. A tigela de água colocada junto à assadeira cria vapor, que retarda essa…",
@@ -699,28 +699,28 @@
       "age_days": 2
     },
     {
-      "id": "ent-8d179c61a80a",
-      "title": "Sesc 80 anos: presente amargo",
-      "subtitle": "Sesc 80 anos: presente amargo Em “comemoração” aos seus oitentas anos, o Sesc acaba de ganhar um presente amargo: uma medida que poderá retirar quase R$ 600 milhões dos recursos…",
+      "id": "ent-5bd28b2ec664",
+      "title": "Por que os gatos dormem tanto? As horas de sono por dia e o instinto de caçador por trás",
+      "subtitle": "Um gato pode passar a maior parte do dia enrolado no sofá e, de repente, sair em disparada atrás de uma sombra. Esse vaivém não é preguiça nem defeito. O corpo do felino foi…",
       "state": "Nacional",
-      "category": "Exposições & Museus",
-      "source_name": "Revista Concerto",
-      "source_url": "http://www.concerto.com.br/textos/opiniao/sesc-80-anos-presente-amargo",
-      "image_url": "http://www.concerto.com.br/sites/default/files/inline-images/w-Sesc_IA.jpg",
-      "published_at": "2026-12-23",
-      "age_days": 3
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/gatos-dormem-tanto-horas-sono-dia-instinto-cacador/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/gatos-dormem-tanto-horas-sono-dia-instinto-cacador-corpo1-r1.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
     },
     {
-      "id": "ent-2255dc1253cd",
-      "title": "Radialista Mara Régia entra para galeria do Museu da Imagem e do Som",
-      "subtitle": "A jornalista e radialista da Empresa Brasil de Comunicação (EBC) Mara Régia vai integrar a galeria do tradicional projeto “Depoimentos para a Posteridade”, promovido pela Fundação…",
-      "state": "Nacional",
-      "category": "Exposições & Museus",
-      "source_name": "Agência Brasil Cultura",
-      "source_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
+      "id": "ent-513c3c777d3e",
+      "title": "Laguna, em Santa Catarina: a cidade onde os botos ajudam os pescadores a jogar a rede",
+      "subtitle": "Em Laguna, no sul de Santa Catarina, parte da pesca de tainha depende de um parceiro que não usa rede nem barco: o boto-da-tainha , que conduz os cardumes para perto dos…",
+      "state": "Santa Catarina",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/laguna-santa-catarina-cidade-onde-botos-ajudam-pescadores/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/laguna-santa-catarina-cidade-onde-botos-ajudam-pescadores-corpo1-r1.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
     }
   ]
 }
