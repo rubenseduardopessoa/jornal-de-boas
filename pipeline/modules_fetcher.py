@@ -109,9 +109,9 @@ ENT_BLOCKED = (
 
 def detect_brazil_state(text: str) -> str:
     low = text.lower()
-    # 1. Siglas explícitas em órgãos (ex.: TJ-SP, SEFAZ/MG, PM BA, TCE-DF)
+    # 1. Siglas explícitas em órgãos (ex.: TJ-SP, TCDF, SEFAZ/MG, PM BA, PC-DF, PGDF)
     for uf, state_name in STATE_ACRONYMS.items():
-        if re.search(rf"(?:[-/\s(]|(?:tj|pm|pc|mp|dp|tc|tce|trf|trt|tre|sefaz|detran|prefeitura|governo|camara|assembleia|universidade|uf|if)[-\s/]?){uf}(?![a-zA-ZÀ-ÿ])", text):
+        if re.search(rf"(?:[-/\s(]|(?:[Tt][Jj]|[Pp][Mm]|[Pp][Cc]|[Mm][Pp]|[Dd][Pp]|[Tt][Cc]|[Tt][Cc][Ee]|[Tt][Cc][Mm]|[Tt][Rr][Ff]|[Tt][Rr][Tt]|[Tt][Rr][Ee]|[Pp][Gg]|[Pp][Gg][Ee]|[Cc][Bb][Mm]|[Ss][Ee][Ff][Aa][Zz]|[Dd][Ee][Tt][Rr][Aa][Nn]|[Pp]refeitura|[Gg]overno|[Cc]amara|[Aa]ssembleia|[Uu][Ff]|[Ii][Ff])[-\s/]?){uf}(?![a-zA-ZÀ-ÿ])", text):
             return state_name
     # 2. Nomes de estados e capitais
     for state_name, kws in BRAZIL_STATE_KEYWORDS:
@@ -171,11 +171,62 @@ def classify_salary_band(salary: float) -> str:
     return "acima_30k"
 
 
-def detect_exam_status(text: str) -> str:
-    low = text.lower()
-    if any(k in low for k in ("edital publicado", "inscrições abertas", "inscricoes abertas", "edital aberto", "edital lançado", "edital sai", "saiu o edital", "vagas abertas", "edital nº", "abertas as inscrições")):
+GENERIC_ROUNDUP_PATTERNS = (
+    r"^\s*concursos\b",
+    r"^\s*concurso p[uú]blico\s*:",
+    r"\bmelhores concursos\b",
+    r"\blista de concursos\b",
+    r"\bpanorama\b",
+    r"\bconfira os editais\b",
+    r"\beditais abertos e previstos\b",
+    r"\bvagas previstas no brasil\b",
+    r"\boportunidades previstas\b",
+    r"\bplano de estudos\b",
+    r"\bo que priorizar\b",
+    r"\blinha do tempo\b",
+    r"\bpasso a passo\b",
+    r"\baula ao vivo\b",
+    r"\bsimulado\b",
+    r"\bwebin[aá]rio\b",
+    r"\bcomo estudar\b",
+    r"\bassinatura ilimitada\b",
+    r"\bgabaritos?\b",
+    r"\bresultado (?:final|preliminar|definitivo)\b",
+    r"\bhomologa[cç][aã]o\b",
+    r"\bhomologad[oa]\b",
+    r"\blocais? de prova\b",
+    r"\bprova aplicada\b",
+    r"\bcorre[cç][aã]o extraoficial\b",
+    r"\brecursos contra\b",
+    r"\bconvoca[cç][aã]o para\b",
+)
+
+
+def is_non_specific_exam_post(title: str) -> bool:
+    """Bloqueia listas genéricas ('Concursos 2027', 'Concursos Jurídicos') e notas pós-prova (gabarito/resultado)."""
+    low = (title or "").strip().lower()
+    return any(re.search(pat, low) for pat in GENERIC_ROUNDUP_PATTERNS)
+
+
+def detect_exam_status(title: str, subtitle: str = "") -> str:
+    t_low = (title or "").lower()
+    lead_low = f"{t_low} {(subtitle or '').lower()}"
+    pub_keys = (
+        "edital publicado", "inscrições abertas", "inscricoes abertas",
+        "edital aberto", "edital lançado", "edital lancado", "edital saiu",
+        "saiu o edital", "saiu!", "vagas abertas", "edital nº",
+        "abertas as inscrições", "abre inscrições", "abre inscricoes",
+        "inscrições em ", "inscricoes em ",
+    )
+    if any(k in t_low for k in pub_keys):
         return "Edital Publicado"
-    if any(k in low for k in ("autorizado", "autorização", "autorizacao", "comissão formada", "comissao formada", "banca definida", "banca escolhida", "banca contratada")):
+    if any(k in t_low for k in ("previsto", "previstos", "previstas", "em estudo")):
+        return "Previsto"
+    if any(k in t_low for k in ("autorizado", "autorização", "autorizacao", "comissão formada", "comissao formada", "banca definida", "banca escolhida", "banca contratada")):
+        return "Autorizado"
+    if any(k in lead_low for k in pub_keys):
+        return "Edital Publicado"
+    if any(k in lead_low for k in ("autorizado", "autorização", "autorizacao", "comissão formada", "comissao formada", "banca definida", "banca escolhida", "banca contratada")):
         return "Autorizado"
     return "Previsto"
 
@@ -410,8 +461,10 @@ def collect_concursos(conn: sqlite3.Connection) -> int:
             full_text = f"{title} {clean}"
             low = full_text.lower()
 
-            # Filtra só pautas realmente de concurso público / processo seletivo / edital
-            if not any(k in low for k in ("concurso", "edital", "vagas", "processo seletivo", "certame", "banca", "nomeação", "aprovados")):
+            # Filtra só pautas realmente de concurso público específico (bloqueia listas genéricas e gabaritos)
+            if is_non_specific_exam_post(title):
+                continue
+            if not any(k in low for k in ("concurso", "edital", "vagas", "processo seletivo", "certame", "banca")):
                 continue
 
             subtitle = clean[:200].rsplit(" ", 1)[0] + ("…" if len(clean) > 200 else "")
@@ -422,7 +475,7 @@ def collect_concursos(conn: sqlite3.Connection) -> int:
             state = detect_brazil_state(f"{title} {subtitle}")
             salary_max = extract_max_salary(full_text)
             salary_band = classify_salary_band(salary_max)
-            status = detect_exam_status(full_text)
+            status = detect_exam_status(title, subtitle)
             banca_def, banca_nome = detect_banca(full_text)
             career_area = detect_career_area(full_text)
             education_level = detect_education_levels(full_text)
@@ -445,6 +498,18 @@ def collect_concursos(conn: sqlite3.Connection) -> int:
             upserted += cur.rowcount
             count += 1
         print(f"[Concursos] {feed['name']}: {count} concursos coletados")
+
+    # Higienização e reclassificação de todos os registros existentes (remove listas genéricas e gabaritos)
+    for row_id, r_title, r_sub in conn.execute("SELECT id, title, subtitle FROM public_exams").fetchall():
+        if is_non_specific_exam_post(r_title):
+            conn.execute("DELETE FROM public_exams WHERE id = ?", (row_id,))
+        else:
+            new_state = detect_brazil_state(f"{r_title} {r_sub}")
+            new_status = detect_exam_status(r_title, r_sub)
+            conn.execute(
+                "UPDATE public_exams SET state = ?, status = ? WHERE id = ?",
+                (new_state, new_status, row_id),
+            )
     return upserted
 
 

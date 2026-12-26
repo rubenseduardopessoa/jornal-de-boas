@@ -1,7 +1,55 @@
 {
-  "generated_at": "2026-12-26T08:13:40",
+  "generated_at": "2026-12-26T08:53:38",
   "total": 80,
   "items": [
+    {
+      "id": "promo-a57603262a04",
+      "title": "Porto Bank vai exigir gasto mínimo para uso de salas VIP de graça com os cartões de crédito",
+      "subtitle": "Mais mudanças a caminho dos cartões Porto Bank! A partir de abril de 2027, será necessário gastar pelo menos R$ 5 mil por mês para utilizar o benefício de acesso grátis a salas VIP ,…",
+      "category": "Descontos, Cashback & Vouchers",
+      "has_deadline": 0,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhorescartoes.com.br/gasto-minimo-salas-vip-cartoes-porto.html",
+      "image_url": "",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "promo-4aaac20677b6",
+      "title": "Qual conta digital rende mais? 15 opções que superam a poupança em 2027",
+      "subtitle": "Qual banco ou conta digital rende mais? Se você ainda deixa sua reserva financeira na poupança dos “bancões”, lamento informar, mas está perdendo dinheiro. Atualmente há muitas contas e…",
+      "category": "Descontos, Cashback & Vouchers",
+      "has_deadline": 0,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhorescartoes.com.br/contas-digitais-rendem-mais-que-poupanca.html",
+      "image_url": "https://www.melhorescartoes.com.br/wp-content/uploads/2024/07/99-pay-contas-mais-que-poupanca.png",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "promo-5b8e2c8fb715",
+      "title": "Os melhores cartões de crédito para quem gasta até R$ 5 mil por mês",
+      "subtitle": "Quer saber quais são os melhores cartões de crédito para quem gasta até R$ 5 mil por mês? Neste guia, reunimos opções que oferecem acúmulo de pontos, cashback e isenção de anuidade, tudo…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/os-melhores-cartoes-de-credito-para-quem-gasta-ate-r-5-mil-por-mes/",
+      "image_url": "",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "promo-f70c229c9eb2",
+      "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
+      "subtitle": "Promoções de cartões de crédito promoção validade portobank Garanta 1 ano de anuidade grátis nos cartões Black ou Infinite do Porto Bank 04/01 ver mais bradesco Cartões Bradesco United ou…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html",
+      "image_url": "",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
     {
       "id": "promo-3b611c4feeca",
       "title": "5 programas para enviar os 5.000 pontos bônus da Revolut sem deságio",
@@ -10,18 +58,6 @@
       "has_deadline": 1,
       "source_name": "Passageiro de Primeira",
       "source_url": "https://passageirodeprimeira.com/5-programas-para-enviar-5-000-pontos-bonus-revolut-sem-desagio/",
-      "image_url": "",
-      "published_at": "2026-12-25",
-      "age_days": 1
-    },
-    {
-      "id": "promo-65c6778e10e3",
-      "title": "10 formas de ganhar mais pontos Esfera sem mudar sua rotina",
-      "subtitle": "A Esfera, programa de pontos e recompensa do Santander, possui diversas maneiras de acumular pontos que podem ser incorporadas ao seu dia a dia. Compras on-line, pagamentos com cartão de…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/10-formas-ganhar-mais-pontos-esfera-sem-mudar-rotina/",
       "image_url": "",
       "published_at": "2026-12-25",
       "age_days": 1
@@ -39,6 +75,30 @@
       "age_days": 1
     },
     {
+      "id": "promo-79a938093028",
+      "title": "Singapore Airlines oferece 30% de desconto em trechos selecionados no KrisFlyer",
+      "subtitle": "O KrisFlyer, programa de fidelidade da Singapore Airlines, lançou mais uma edição da promoção \"Krisflyer Spontaneous Escapes\". Na campanha, o programa oferece desconto de 30% nas emissões…",
+      "category": "Descontos, Cashback & Vouchers",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/singapore-airlines-oferece-30-desconto-trechos-selecionados-krisflyer/",
+      "image_url": "",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
+      "id": "promo-65c6778e10e3",
+      "title": "10 formas de ganhar mais pontos Esfera sem mudar sua rotina",
+      "subtitle": "A Esfera, programa de pontos e recompensa do Santander, possui diversas maneiras de acumular pontos que podem ser incorporadas ao seu dia a dia. Compras on-line, pagamentos com cartão de…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/10-formas-ganhar-mais-pontos-esfera-sem-mudar-rotina/",
+      "image_url": "",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
       "id": "promo-18981b2b3cc5",
       "title": "Grupos.promo: Veja como receber ofertas de pontos e milhas pelo WhatsApp sem pagar nada",
       "subtitle": "Os grupos gratuitos do grupos.promo estão bombando! Você pode entrar em cinco grupos temáticos, como Cupons e Ofertas, Radar das Milhas e Alerta Câmbio, tudo de graça e direto no seu…",
@@ -51,13 +111,13 @@
       "age_days": 1
     },
     {
-      "id": "promo-79a938093028",
-      "title": "Singapore Airlines oferece 30% de desconto em trechos selecionados no KrisFlyer",
-      "subtitle": "O KrisFlyer, programa de fidelidade da Singapore Airlines, lançou mais uma edição da promoção \"Krisflyer Spontaneous Escapes\". Na campanha, o programa oferece desconto de 30% nas emissões…",
-      "category": "Descontos, Cashback & Vouchers",
+      "id": "promo-c8eb8e80b484",
+      "title": "Best Ways to Redeem Points for Car Rentals and Maximize Value",
+      "subtitle": "Many travelers assume that redeeming credit card points for car rentals is inherently wasteful compared to booking international business class flights or luxury resorts. Conventional…",
+      "category": "Pacotes & Hotéis",
       "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/singapore-airlines-oferece-30-desconto-trechos-selecionados-krisflyer/",
+      "source_name": "Império das Milhas",
+      "source_url": "https://imperiodasmilhas.com/best-ways-to-redeem-points-for-car-rentals/",
       "image_url": "",
       "published_at": "2026-12-25",
       "age_days": 1
@@ -75,6 +135,18 @@
       "age_days": 1
     },
     {
+      "id": "promo-76b16977a5e6",
+      "title": "Ganhe até 15% de cashback na compra de créditos Uber",
+      "subtitle": "A véspera de Natal está favorável para você economizar no Uber! São até 15% de cashback na compra de créditos do aplicativo no PicPay e Inter, válido por tempo limitado. Confira os detalhes…",
+      "category": "Descontos, Cashback & Vouchers",
+      "has_deadline": 1,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhorescartoes.com.br/uber-ate-15-cashback-2-ofertas-dez26.html",
+      "image_url": "",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
       "id": "promo-1f510a7b7cb7",
       "title": "Vale no site todo! Corra e resgate o novo cupom de R$ 40 OFF no Mercado Livre",
       "subtitle": "Não importa a compra, dá para garantir um descontinho bom no Mercado Livre! As duas únicas condições para economizar são: resgatar o cupom a tempo e atingir o valor mínimo de R$ 399 em…",
@@ -87,14 +159,14 @@
       "age_days": 2
     },
     {
-      "id": "promo-76b16977a5e6",
-      "title": "Ganhe até 15% de cashback na compra de créditos Uber",
-      "subtitle": "A véspera de Natal está favorável para você economizar no Uber! São até 15% de cashback na compra de créditos do aplicativo no PicPay e Inter, válido por tempo limitado. Confira os detalhes…",
+      "id": "promo-56e332a40ea0",
+      "title": "Oportunidade! Mala de bordo Swiss Move por apenas R$ 130 com cupom na loja oficial",
+      "subtitle": "A loja oficial da Swiss Move no Mercado Livre está com uma ótima oportunidade para quem precisa de uma mala nova para as próximas viagens. O modelo de bordo Tokio 10kg está saindo por…",
       "category": "Descontos, Cashback & Vouchers",
       "has_deadline": 1,
       "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhorescartoes.com.br/uber-ate-15-cashback-2-ofertas-dez26.html",
-      "image_url": "",
+      "source_url": "https://www.melhorescartoes.com.br/mala-bordo-swiss-move-cupom-mercado-livre-24dez26.html",
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_817584-MLB117022594909_092026-F-mala-de-viagem-abs-rodas-duplas-360o-tokio-swiss-move.webp",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -123,18 +195,6 @@
       "age_days": 2
     },
     {
-      "id": "promo-56e332a40ea0",
-      "title": "Oportunidade! Mala de bordo Swiss Move por apenas R$ 130 com cupom na loja oficial",
-      "subtitle": "A loja oficial da Swiss Move no Mercado Livre está com uma ótima oportunidade para quem precisa de uma mala nova para as próximas viagens. O modelo de bordo Tokio 10kg está saindo por…",
-      "category": "Descontos, Cashback & Vouchers",
-      "has_deadline": 1,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhorescartoes.com.br/mala-bordo-swiss-move-cupom-mercado-livre-24dez26.html",
-      "image_url": "https://http2.mlstatic.com/D_NQ_NP_2X_817584-MLB117022594909_092026-F-mala-de-viagem-abs-rodas-duplas-360o-tokio-swiss-move.webp",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
       "id": "promo-35cf863c8241",
       "title": "Mais um! Mercado Livre oferece cupom de até 15% de desconto em compras",
       "subtitle": "Presente de Natal!🎄O Mercado Livre liberou novos cupons nesta quinta-feira (24) com até 15% off de desconto em compras. Além disso, há cupons para categorias selecionadas ainda ativos, com…",
@@ -159,18 +219,6 @@
       "age_days": 2
     },
     {
-      "id": "promo-243f0b902274",
-      "title": "Esquentou? Ar condicionado e ventilação com até 42% de desconto + cupom de 10% OFF na Amazon",
-      "subtitle": "Planejando comprar um ar condicionado e ainda não encontrou o ideal? A Amazon está com descontos imperdíveis na categoria! Além disso, há um cupom extra de 10% de desconto para…",
-      "category": "Descontos, Cashback & Vouchers",
-      "has_deadline": 1,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/esquentou-ar-condicionado-e-ventilacao-com-ate-42-de-desconto-cupom-de-10-off-na-amazon/",
-      "image_url": "",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
       "id": "promo-66a30777e6f8",
       "title": "Oportunidade para emitir a Primeira Classe da Lufthansa comprando milhas no Miles&More",
       "subtitle": "A Lufthansa está oferecendo uma oportunidade imperdível para emitir passagens na Primeira Classe através do Miles&More, com uma campanha que garante 60% de bônus na compra de milhas. Os…",
@@ -178,6 +226,18 @@
       "has_deadline": 1,
       "source_name": "Passageiro de Primeira",
       "source_url": "https://passageirodeprimeira.com/oportunidade-para-emitir-a-primeira-classe-da-lufthansa-comprando-milhas-no-milesmore-2/",
+      "image_url": "",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "promo-243f0b902274",
+      "title": "Esquentou? Ar condicionado e ventilação com até 42% de desconto + cupom de 10% OFF na Amazon",
+      "subtitle": "Planejando comprar um ar condicionado e ainda não encontrou o ideal? A Amazon está com descontos imperdíveis na categoria! Além disso, há um cupom extra de 10% de desconto para…",
+      "category": "Descontos, Cashback & Vouchers",
+      "has_deadline": 1,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/esquentou-ar-condicionado-e-ventilacao-com-ate-42-de-desconto-cupom-de-10-off-na-amazon/",
       "image_url": "",
       "published_at": "2026-12-24",
       "age_days": 2
@@ -207,6 +267,30 @@
       "age_days": 2
     },
     {
+      "id": "promo-f5665b94478b",
+      "title": "Bélgica! Passagens aéreas para Bruxelas a partir de 55 mil milhas o trecho",
+      "subtitle": "Bom preço para garantir sua próxima Eurotrip com rumo à Bélgica! Encontramos passagens aéreas para Bruxelas no Latam Pass a partir de 55.311 milhas o trecho + taxas aeroportuárias. Os…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhoresdestinos.com.br/milhas/passagens-bruxelas-latam-dez26",
+      "image_url": "",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "promo-a383ca73bb37",
+      "title": "Menor preço: Projetor Epson Smart EF-30 por apenas R$ 1.457,91!",
+      "subtitle": "O Mercado Livre acabou de soltar uma oferta especial que deixa um dos principais projetores portáteis do mercado pelo menor preço que já encontramos . O modelo EF-30 Smart, da Epson, está…",
+      "category": "Descontos, Cashback & Vouchers",
+      "has_deadline": 0,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhorescartoes.com.br/oferta-projetor-epson-smart-ef-30-24dez26.html",
+      "image_url": "https://http2.mlstatic.com/D_NQ_NP_621975-MLA106257713123_012026-F.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
       "id": "promo-cbcda64ff840",
       "title": "Azul estreia amanhã voos inéditos e de curta duração entre Belo Horizonte para Punta del Este",
       "subtitle": "No dia de Natal, a companhia aérea Azul estreará voos diretos entre Belo Horizonte e Punta del Este, no Uruguai. A operação é inédita e terá como foco a alta temporada de verão – por isso,…",
@@ -214,6 +298,54 @@
       "has_deadline": 0,
       "source_name": "Melhores Destinos",
       "source_url": "https://www.melhoresdestinos.com.br/voos-bh-punta-del-este-azul.html",
+      "image_url": "",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "promo-385d6ee4adfb",
+      "title": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
+      "subtitle": "Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Miami (MIA). Os voos são operados pela American Airlines e a emissão pode ser feita a…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
+      "image_url": "",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "promo-7c32c50dc311",
+      "title": "Retrospectiva 2026! Os melhores paranauês do PP",
+      "subtitle": "Mais uma Retrospectiva 2026 e não poderia ser diferente: os melhores paranauês publicados aqui no PP! \"Paranauê\" é o que chamamos as oportunidades em que podemos comprar um produto, comprar…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/retrospectiva-2026-os-melhores-paranaues-do-pp/",
+      "image_url": "",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "promo-0d413ee93cf2",
+      "title": "Viaje em família e economize até 53% em resorts na Hoteis.com",
+      "subtitle": "A Hoteis.com está com um ótimo desconto para garantir sua próxima hospedagem! Separamos 5 sugestões de resorts para você viajar em família com até 53% de desconto. Nessa oferta, ainda é…",
+      "category": "Pacotes & Hotéis",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/viaje-familia-economize-ate-53-resorts-hoteis-com/",
+      "image_url": "",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "promo-b3a4459ee7f5",
+      "title": "Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas",
+      "subtitle": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Santiago (SCL) a partir de 42 mil pontos Azul Fidelidade +…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas/",
       "image_url": "",
       "published_at": "2026-12-24",
       "age_days": 2
@@ -243,85 +375,13 @@
       "age_days": 2
     },
     {
-      "id": "promo-385d6ee4adfb",
-      "title": "Smiles tem passagens para Miami a partir de 71 mil milhas + taxas",
-      "subtitle": "Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre São Paulo (GRU) e Miami (MIA). Os voos são operados pela American Airlines e a emissão pode ser feita a…",
+      "id": "promo-c212f1d9c666",
+      "title": "Porto Bank eleva pontuação do Gold e do Platinum e terá novas regras para cartões em 2027",
+      "subtitle": "Porto Bank aumenta a pontuação do Gold e do Platinum, reajusta anuidades e muda a validade dos pontos em janeiro de 2027. O post Porto Bank eleva pontuação do Gold e do Platinum e terá…",
       "category": "Milhas & Pontos",
       "has_deadline": 0,
       "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/smiles-tem-passagens-para-miami-a-partir-de-71-mil-milhas-taxas/",
-      "image_url": "",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "promo-b3a4459ee7f5",
-      "title": "Voe de São Paulo para Santiago a partir de 42 mil pontos Azul + taxas",
-      "subtitle": "[Alerta] Alerta direto dos Grupos do PP no WhatsApp! Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Santiago (SCL) a partir de 42 mil pontos Azul Fidelidade +…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/voe-de-sao-paulo-para-santiago-a-partir-de-42-mil-pontos-azul-taxas/",
-      "image_url": "",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "promo-7c32c50dc311",
-      "title": "Retrospectiva 2026! Os melhores paranauês do PP",
-      "subtitle": "Mais uma Retrospectiva 2026 e não poderia ser diferente: os melhores paranauês publicados aqui no PP! \"Paranauê\" é o que chamamos as oportunidades em que podemos comprar um produto, comprar…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/retrospectiva-2026-os-melhores-paranaues-do-pp/",
-      "image_url": "",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "promo-f5665b94478b",
-      "title": "Bélgica! Passagens aéreas para Bruxelas a partir de 55 mil milhas o trecho",
-      "subtitle": "Bom preço para garantir sua próxima Eurotrip com rumo à Bélgica! Encontramos passagens aéreas para Bruxelas no Latam Pass a partir de 55.311 milhas o trecho + taxas aeroportuárias. Os…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhoresdestinos.com.br/milhas/passagens-bruxelas-latam-dez26",
-      "image_url": "",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "promo-0d413ee93cf2",
-      "title": "Viaje em família e economize até 53% em resorts na Hoteis.com",
-      "subtitle": "A Hoteis.com está com um ótimo desconto para garantir sua próxima hospedagem! Separamos 5 sugestões de resorts para você viajar em família com até 53% de desconto. Nessa oferta, ainda é…",
-      "category": "Pacotes & Hotéis",
-      "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/viaje-familia-economize-ate-53-resorts-hoteis-com/",
-      "image_url": "",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "promo-a383ca73bb37",
-      "title": "Menor preço: Projetor Epson Smart EF-30 por apenas R$ 1.457,91!",
-      "subtitle": "O Mercado Livre acabou de soltar uma oferta especial que deixa um dos principais projetores portáteis do mercado pelo menor preço que já encontramos . O modelo EF-30 Smart, da Epson, está…",
-      "category": "Descontos, Cashback & Vouchers",
-      "has_deadline": 0,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhorescartoes.com.br/oferta-projetor-epson-smart-ef-30-24dez26.html",
-      "image_url": "https://http2.mlstatic.com/D_NQ_NP_621975-MLA106257713123_012026-F.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "promo-f70c229c9eb2",
-      "title": "Promoções de milhas, cartões, cashback e cupons válidas hoje!",
-      "subtitle": "Promoções de cartões de crédito promoção validade portobank Garanta 1 ano de anuidade grátis nos cartões Black ou Infinite do Porto Bank 04/01 ver mais bradesco Cartões Bradesco United ou…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhorescartoes.com.br/resumo-promocoes-cartoes-credito-milhas-pontos-cashback.html",
+      "source_url": "https://passageirodeprimeira.com/porto-bank-eleva-pontuacao-do-gold-e-do-platinum-e-reajusta-anuidades/",
       "image_url": "",
       "published_at": "2026-12-24",
       "age_days": 2
@@ -334,18 +394,6 @@
       "has_deadline": 0,
       "source_name": "Passageiro de Primeira",
       "source_url": "https://passageirodeprimeira.com/voe-para-lima-a-partir-de-13-mil-avios-taxas-o-trecho/",
-      "image_url": "",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "promo-c212f1d9c666",
-      "title": "Porto Bank eleva pontuação do Gold e do Platinum e terá novas regras para cartões em 2027",
-      "subtitle": "Porto Bank aumenta a pontuação do Gold e do Platinum, reajusta anuidades e muda a validade dos pontos em janeiro de 2027. O post Porto Bank eleva pontuação do Gold e do Platinum e terá…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/porto-bank-eleva-pontuacao-do-gold-e-do-platinum-e-reajusta-anuidades/",
       "image_url": "",
       "published_at": "2026-12-24",
       "age_days": 2
@@ -399,13 +447,37 @@
       "age_days": 3
     },
     {
-      "id": "promo-dd4015654057",
-      "title": "Costa do Sauipe All Inclusive! Pacotes com voos + resorts à beira-mar a partir de R$ 3.885 por pessoa com cupom",
-      "subtitle": "A Costa do Sauípe é o destino ideal para quem busca férias em família à beira-mar. Com diferentes opções de lazer, praias encantadoras e atividades para todas as idades, os resorts do…",
-      "category": "Passagens Aéreas",
+      "id": "promo-f7e8929b1f13",
+      "title": "Site todo! Mercado Livre oferece cupom de até R$ 40 de desconto em compras",
+      "subtitle": "O Mercado Livre liberou um novo cupom nesta quarta-feira (23) com até R$ 40 de desconto em compras. Além disso, há cupons para categorias selecionadas ainda ativos, com até 35% OFF. O post…",
+      "category": "Descontos, Cashback & Vouchers",
       "has_deadline": 1,
-      "source_name": "Melhores Destinos",
-      "source_url": "https://www.melhoresdestinos.com.br/promocao/pacote-viagem-costa-sauipe-all-inclusive-23-12-26",
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-10-de-desconto-em-compras/",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
+      "id": "promo-4fa9f1e1d9bf",
+      "title": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
+      "subtitle": "[Oferta] Muito bom! O Shopping LATAM Pass está oferecendo até 10 milhas por real gasto nas compras da Magalu até hoje (23). Clientes do Clube LATAM Pass com o Cartão LATAM Pass Itaú…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 1,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu/",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
+      "id": "promo-5aa6d9889e0f",
+      "title": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 – Ganhe 25 mil pontos em 1 ano!",
+      "subtitle": "Oportunidade para quem ainda não é assinante do Clube Livelo 💳 Em uma nova oferta, o programa está oferecendo até 13.000 pontos bônus em novas assinaturas do Clube Essencial com o cupom…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 1,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -435,49 +507,25 @@
       "age_days": 3
     },
     {
-      "id": "promo-f7e8929b1f13",
-      "title": "Site todo! Mercado Livre oferece cupom de até R$ 40 de desconto em compras",
-      "subtitle": "O Mercado Livre liberou um novo cupom nesta quarta-feira (23) com até R$ 40 de desconto em compras. Além disso, há cupons para categorias selecionadas ainda ativos, com até 35% OFF. O post…",
+      "id": "promo-dd4015654057",
+      "title": "Costa do Sauipe All Inclusive! Pacotes com voos + resorts à beira-mar a partir de R$ 3.885 por pessoa com cupom",
+      "subtitle": "A Costa do Sauípe é o destino ideal para quem busca férias em família à beira-mar. Com diferentes opções de lazer, praias encantadoras e atividades para todas as idades, os resorts do…",
+      "category": "Passagens Aéreas",
+      "has_deadline": 1,
+      "source_name": "Melhores Destinos",
+      "source_url": "https://www.melhoresdestinos.com.br/promocao/pacote-viagem-costa-sauipe-all-inclusive-23-12-26",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
+      "id": "promo-d2b01f375ac6",
+      "title": "Vai mudar! Garanta 1 ano de anuidade grátis nos cartões Black ou Infinite do Porto Bank",
+      "subtitle": "Esses são os últimos dias para solicitar um cartão Porto Bank e garantir 1 ano de anuidade grátis ! É que a partir do dia 4 de janeiro de 2027 , o banco vai passar a oferecer somente 6…",
       "category": "Descontos, Cashback & Vouchers",
       "has_deadline": 1,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/mercado-livre-oferece-cupom-de-ate-10-de-desconto-em-compras/",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-5aa6d9889e0f",
-      "title": "Clube Livelo Essencial tem milheiro a partir de R$ 21,55 – Ganhe 25 mil pontos em 1 ano!",
-      "subtitle": "Oportunidade para quem ainda não é assinante do Clube Livelo 💳 Em uma nova oferta, o programa está oferecendo até 13.000 pontos bônus em novas assinaturas do Clube Essencial com o cupom…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 1,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/clube-livelo-essencial-tem-milheiro-a-partir-de-r-2155-ganhe-25-mil-pontos-em-1-ano/",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-4fa9f1e1d9bf",
-      "title": "Shopping LATAM Pass oferece até 10 milhas por real gasto na Magalu",
-      "subtitle": "[Oferta] Muito bom! O Shopping LATAM Pass está oferecendo até 10 milhas por real gasto nas compras da Magalu até hoje (23). Clientes do Clube LATAM Pass com o Cartão LATAM Pass Itaú…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 1,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/shopping-latam-pass-oferece-ate-10-milhas-por-real-gasto-na-magalu/",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-cff0fa313012",
-      "title": "Termina 18h! Receba até 375.000 pontos ao assinar o Clube Livelo – CPM a partir de R$ 22,45",
-      "subtitle": "[Oferta] Muito bom! O Clube Livelo está oferecendo até 95 mil pontos bônus em novas assinaturas, totalizando até 375.000 pontos ao longo de 12 meses, com CPM a partir de R$ 22,45. A…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 1,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/termina-18h-receba-ate-375-000-pontos-ao-assinar-o-clube-livelo-cpm-a-partir-de-r-2245/",
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhorescartoes.com.br/anuidade-gratis-1-ano-cartoes-porto-bank-ultimos-dias-dez26.html",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -495,13 +543,13 @@
       "age_days": 3
     },
     {
-      "id": "promo-d2b01f375ac6",
-      "title": "Vai mudar! Garanta 1 ano de anuidade grátis nos cartões Black ou Infinite do Porto Bank",
-      "subtitle": "Esses são os últimos dias para solicitar um cartão Porto Bank e garantir 1 ano de anuidade grátis ! É que a partir do dia 4 de janeiro de 2027 , o banco vai passar a oferecer somente 6…",
-      "category": "Descontos, Cashback & Vouchers",
+      "id": "promo-cff0fa313012",
+      "title": "Termina 18h! Receba até 375.000 pontos ao assinar o Clube Livelo – CPM a partir de R$ 22,45",
+      "subtitle": "[Oferta] Muito bom! O Clube Livelo está oferecendo até 95 mil pontos bônus em novas assinaturas, totalizando até 375.000 pontos ao longo de 12 meses, com CPM a partir de R$ 22,45. A…",
+      "category": "Milhas & Pontos",
       "has_deadline": 1,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhorescartoes.com.br/anuidade-gratis-1-ano-cartoes-porto-bank-ultimos-dias-dez26.html",
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/termina-18h-receba-ate-375-000-pontos-ao-assinar-o-clube-livelo-cpm-a-partir-de-r-2245/",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -531,18 +579,6 @@
       "age_days": 3
     },
     {
-      "id": "promo-9e6548447a4d",
-      "title": "Prometido para janeiro pelo governo, primeiro voo internacional de Cuiabá ainda não tem data de estreia",
-      "subtitle": "O primeiro voo internacional da história do Aeroporto de Cuiabá, que deverá ligar a capital de Mato Grosso a Buenos Aires, na Argentina, ainda não tem data de estreia confirmada. Em…",
-      "category": "Passagens Aéreas",
-      "has_deadline": 0,
-      "source_name": "Melhores Destinos",
-      "source_url": "https://www.melhoresdestinos.com.br/voos-cuiaba-buenos-aires.html",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
       "id": "promo-1e123599a803",
       "title": "Última chamada! Mais de 300 mil voos nacionais da Azul, Gol e Latam a partir de R$ 304 ida e volta!",
       "subtitle": "Este é oficialmente o último post de promoções de passagens aéreas do ano (ou não, afinal a gente tá sempre de olho!). Bora aproveitar os melhores preços da Azul, Gol e Latam, com voos a…",
@@ -555,13 +591,13 @@
       "age_days": 3
     },
     {
-      "id": "promo-71ba7b9b5359",
-      "title": "Ícone de Punta del Este, antigo Hotel Conrad vai virar Fasano e shopping de luxo; veja como vai ficar",
-      "subtitle": "O antigo Conrad (atual Enjoy), um dos hotéis mais emblemáticos de Punta del Este, no Uruguai, dará lugar a um complexo de luxo do grupo brasileiro JHSF, dono do Fasano. Com inauguração por…",
-      "category": "Pacotes & Hotéis",
+      "id": "promo-9e6548447a4d",
+      "title": "Prometido para janeiro pelo governo, primeiro voo internacional de Cuiabá ainda não tem data de estreia",
+      "subtitle": "O primeiro voo internacional da história do Aeroporto de Cuiabá, que deverá ligar a capital de Mato Grosso a Buenos Aires, na Argentina, ainda não tem data de estreia confirmada. Em…",
+      "category": "Passagens Aéreas",
       "has_deadline": 0,
       "source_name": "Melhores Destinos",
-      "source_url": "https://www.melhoresdestinos.com.br/fasano-punta-del-este.html",
+      "source_url": "https://www.melhoresdestinos.com.br/voos-cuiaba-buenos-aires.html",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -579,13 +615,13 @@
       "age_days": 3
     },
     {
-      "id": "promo-01446391b374",
-      "title": "Última chance! Ganhe até R$ 100 OFF pra comprar no site todo no Esquenta 1.1 Shopee",
-      "subtitle": "A Shopee renovou pela última vez os cupons do Esquenta 1.1. Tem até R$ 100 de desconto para você aproveitar no site todo, além de oportunidades de economia para quem vai comprar em lojas…",
-      "category": "Descontos, Cashback & Vouchers",
+      "id": "promo-71ba7b9b5359",
+      "title": "Ícone de Punta del Este, antigo Hotel Conrad vai virar Fasano e shopping de luxo; veja como vai ficar",
+      "subtitle": "O antigo Conrad (atual Enjoy), um dos hotéis mais emblemáticos de Punta del Este, no Uruguai, dará lugar a um complexo de luxo do grupo brasileiro JHSF, dono do Fasano. Com inauguração por…",
+      "category": "Pacotes & Hotéis",
       "has_deadline": 0,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhorescartoes.com.br/cupons-shopee-23dez26.html",
+      "source_name": "Melhores Destinos",
+      "source_url": "https://www.melhoresdestinos.com.br/fasano-punta-del-este.html",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -598,6 +634,18 @@
       "has_deadline": 0,
       "source_name": "Melhores Destinos",
       "source_url": "https://www.melhoresdestinos.com.br/hotel-aeroporto-fortaleza.html",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
+      "id": "promo-01446391b374",
+      "title": "Última chance! Ganhe até R$ 100 OFF pra comprar no site todo no Esquenta 1.1 Shopee",
+      "subtitle": "A Shopee renovou pela última vez os cupons do Esquenta 1.1. Tem até R$ 100 de desconto para você aproveitar no site todo, além de oportunidades de economia para quem vai comprar em lojas…",
+      "category": "Descontos, Cashback & Vouchers",
+      "has_deadline": 0,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhorescartoes.com.br/cupons-shopee-23dez26.html",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -627,18 +675,6 @@
       "age_days": 3
     },
     {
-      "id": "promo-02dadab57e6c",
-      "title": "Muito bom! Abra sua Conta Global Revolut e ganhe 5.000 pontos que podem virar Avios",
-      "subtitle": "A Revolut está oferecendo 5.000 pontos para abrir sua Conta Global através do nosso link e acumular R$ 150 em gastos com o cartão. Aproveite para enviar o saldo sem deságio para diversos…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/muito-bom-abra-conta-global-revolut-ganhe-5-000-pontos-podem-virar-avios/",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
       "id": "promo-317d8de4a9c3",
       "title": "Clientes Magno e Diamante da GOL agora podem postergar voos diretamente pelo app ou site",
       "subtitle": "A GOL anunciou que clientes das categorias Diamante e Magno da Smiles agora podem postergar seus voos diretamente pelo aplicativo ou site da companhia, tornando o processo mais ágil. A…",
@@ -651,6 +687,18 @@
       "age_days": 3
     },
     {
+      "id": "promo-02dadab57e6c",
+      "title": "Muito bom! Abra sua Conta Global Revolut e ganhe 5.000 pontos que podem virar Avios",
+      "subtitle": "A Revolut está oferecendo 5.000 pontos para abrir sua Conta Global através do nosso link e acumular R$ 150 em gastos com o cartão. Aproveite para enviar o saldo sem deságio para diversos…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/muito-bom-abra-conta-global-revolut-ganhe-5-000-pontos-podem-virar-avios/",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
       "id": "promo-5d35f2147554",
       "title": "Novo teto de Pontos Qualificáveis para serviços terrestres do LATAM Pass começa em janeiro",
       "subtitle": "A partir de 1º de janeiro, o LATAM Pass limita a 50 mil por ano os Pontos Qualificáveis obtidos com hotéis, aluguel de carros e outros serviços terrestres. O post Novo teto de Pontos…",
@@ -658,78 +706,6 @@
       "has_deadline": 0,
       "source_name": "Passageiro de Primeira",
       "source_url": "https://passageirodeprimeira.com/novo-teto-de-pontos-qualificaveis-para-servicos-terrestres-do-latam-pass-comeca-em-janeiro/",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-6d9eef5bcfe6",
-      "title": "Muito bom! Latam Pass tem voos de São Paulo para Orlando por 82 mil milhas IDA E VOLTA",
-      "subtitle": "Ótima oportunidade para garantir suas passagens aéreas para os Estados Unidos no precinho! Encontramos voos da Latam para Orlando por apenas 82.593 milhas Latam Pass IDA E VOLTA + taxas…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-1b5771e08d45",
-      "title": "AMAE Lounge inaugura nova sala VIP no embarque doméstico do Aeroporto de Florianópolis",
-      "subtitle": "A AMAE Lounge inaugurou uma nova sala VIP no Aeroporto Internacional de Florianópolis, localizada na área de embarque doméstico, com capacidade para até 68 passageiros. O espaço oferece…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/amae-lounge-inaugura-nova-sala-vip-no-embarque-domestico-do-aeroporto-de-florianopolis/",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-a0b671df0545",
-      "title": "Executiva da American Airlines para Miami a partir de 166 mil milhas Smiles + taxas",
-      "subtitle": "Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre Rio de Janeiro (GIG) e Miami (MIA). Os voos são operados pela American Airlines e a emissão pode ser feita…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/executiva-a-american-airlines-para-miami-a-partir-de-166-mil-milhas-smiles-taxas/",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-a333f6fd0174",
-      "title": "Chile 🇨🇱 Passagens aéreas para Santiago a partir de R$ 1.271 ida e volta",
-      "subtitle": "Santiago é uma cidade moderna, organizada, limpa e com ótima gastronomia e vida noturna. É também o lugar mais prático para quem quer conhecer a neve pela primeira vez. Aproveite então que…",
-      "category": "Passagens Aéreas",
-      "has_deadline": 0,
-      "source_name": "Melhores Destinos",
-      "source_url": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-chile-santiago-23-12-26",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-f80e90f2e6a2",
-      "title": "África do Sul com bagagem! Voos diretos para a Cidade do Cabo por 73 mil milhas Smiles o trecho",
-      "subtitle": "A Smiles está com promoção de passagens aéreas para a Cidade do Cabo, na África do Sul, por 73.000 milhas o trecho + taxas, saindo do Aeroporto de Guarulhos, em São Paulo. São voos DIRETOS…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-9e7868948fdc",
-      "title": "Supermercado, auto e ferramentas: aproveite até 15% OFF com novos cupons Mercado Livre",
-      "subtitle": "Abram, alas, para os novos cupons de desconto do Mercado Livre! Os códigos da vez são para supermercado, pets e para itens auto e ferramentas. A porcentagem dos descontos chega a 15% e o…",
-      "category": "Descontos, Cashback & Vouchers",
-      "has_deadline": 0,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhorescartoes.com.br/cupom-mercado-livre-15h-23dez26.html",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -759,13 +735,37 @@
       "age_days": 3
     },
     {
-      "id": "promo-d5c4a122fb5a",
-      "title": "Feliz Natal! Veja como acompanhar o voo do Papai Noel no Flightradar24 a partir de hoje",
-      "subtitle": "Todos os anos, milhões de pessoas acompanham milhões de voos no Flightradar24, a maior plataforma de monitoramento de aeronaves do mundo. Geralmente, as atenções estão voltadas a aeronaves…",
-      "category": "Passagens Aéreas",
+      "id": "promo-9e7868948fdc",
+      "title": "Supermercado, auto e ferramentas: aproveite até 15% OFF com novos cupons Mercado Livre",
+      "subtitle": "Abram, alas, para os novos cupons de desconto do Mercado Livre! Os códigos da vez são para supermercado, pets e para itens auto e ferramentas. A porcentagem dos descontos chega a 15% e o…",
+      "category": "Descontos, Cashback & Vouchers",
       "has_deadline": 0,
-      "source_name": "Melhores Destinos",
-      "source_url": "https://www.melhoresdestinos.com.br/voo-papai-noel-flightradar.html",
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhorescartoes.com.br/cupom-mercado-livre-15h-23dez26.html",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
+      "id": "promo-f80e90f2e6a2",
+      "title": "África do Sul com bagagem! Voos diretos para a Cidade do Cabo por 73 mil milhas Smiles o trecho",
+      "subtitle": "A Smiles está com promoção de passagens aéreas para a Cidade do Cabo, na África do Sul, por 73.000 milhas o trecho + taxas, saindo do Aeroporto de Guarulhos, em São Paulo. São voos DIRETOS…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhoresdestinos.com.br/milhas/voos-cidade-cabo-africa-sa-dez26",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
+      "id": "promo-6d9eef5bcfe6",
+      "title": "Muito bom! Latam Pass tem voos de São Paulo para Orlando por 82 mil milhas IDA E VOLTA",
+      "subtitle": "Ótima oportunidade para garantir suas passagens aéreas para os Estados Unidos no precinho! Encontramos voos da Latam para Orlando por apenas 82.593 milhas Latam Pass IDA E VOLTA + taxas…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhoresdestinos.com.br/milhas/voos-latam-orlando-dez26",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -783,13 +783,37 @@
       "age_days": 3
     },
     {
-      "id": "promo-3acbd4b6c3e3",
-      "title": "Como receber alertas grátis de passagens com milhas no WhatsApp",
-      "subtitle": "Que tal receber alertas grátis de passagens com milhas diretamente no WhatsApp? Com o grupo gratuito do Passageiro de Primeira, você recebe diariamente as melhores oportunidades de resgates…",
+      "id": "promo-d5c4a122fb5a",
+      "title": "Feliz Natal! Veja como acompanhar o voo do Papai Noel no Flightradar24 a partir de hoje",
+      "subtitle": "Todos os anos, milhões de pessoas acompanham milhões de voos no Flightradar24, a maior plataforma de monitoramento de aeronaves do mundo. Geralmente, as atenções estão voltadas a aeronaves…",
+      "category": "Passagens Aéreas",
+      "has_deadline": 0,
+      "source_name": "Melhores Destinos",
+      "source_url": "https://www.melhoresdestinos.com.br/voo-papai-noel-flightradar.html",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
+      "id": "promo-1b5771e08d45",
+      "title": "AMAE Lounge inaugura nova sala VIP no embarque doméstico do Aeroporto de Florianópolis",
+      "subtitle": "A AMAE Lounge inaugurou uma nova sala VIP no Aeroporto Internacional de Florianópolis, localizada na área de embarque doméstico, com capacidade para até 68 passageiros. O espaço oferece…",
       "category": "Milhas & Pontos",
       "has_deadline": 0,
       "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/como-receber-alertas-gratis-de-passagens-com-milhas/",
+      "source_url": "https://passageirodeprimeira.com/amae-lounge-inaugura-nova-sala-vip-no-embarque-domestico-do-aeroporto-de-florianopolis/",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
+      "id": "promo-a333f6fd0174",
+      "title": "Chile 🇨🇱 Passagens aéreas para Santiago a partir de R$ 1.271 ida e volta",
+      "subtitle": "Santiago é uma cidade moderna, organizada, limpa e com ótima gastronomia e vida noturna. É também o lugar mais prático para quem quer conhecer a neve pela primeira vez. Aproveite então que…",
+      "category": "Passagens Aéreas",
+      "has_deadline": 0,
+      "source_name": "Melhores Destinos",
+      "source_url": "https://www.melhoresdestinos.com.br/promocao/passagens-aereas-chile-santiago-23-12-26",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -807,6 +831,30 @@
       "age_days": 3
     },
     {
+      "id": "promo-3acbd4b6c3e3",
+      "title": "Como receber alertas grátis de passagens com milhas no WhatsApp",
+      "subtitle": "Que tal receber alertas grátis de passagens com milhas diretamente no WhatsApp? Com o grupo gratuito do Passageiro de Primeira, você recebe diariamente as melhores oportunidades de resgates…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/como-receber-alertas-gratis-de-passagens-com-milhas/",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
+      "id": "promo-a0b671df0545",
+      "title": "Executiva da American Airlines para Miami a partir de 166 mil milhas Smiles + taxas",
+      "subtitle": "Em nossas pesquisas, encontramos disponibilidade de bilhetes de ida e volta entre Rio de Janeiro (GIG) e Miami (MIA). Os voos são operados pela American Airlines e a emissão pode ser feita…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/executiva-a-american-airlines-para-miami-a-partir-de-166-mil-milhas-smiles-taxas/",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
       "id": "promo-db288bc8fd14",
       "title": "Voo do Papai Noel pode ser visto ao vivo no Flightradar24",
       "subtitle": "O Flightradar24 mostra em tempo real a viagem do Papai Noel, que parte do Polo Norte. Saiba como encontrar o trenó no mapa. O post Voo do Papai Noel pode ser visto ao vivo no Flightradar24…",
@@ -814,18 +862,6 @@
       "has_deadline": 0,
       "source_name": "Passageiro de Primeira",
       "source_url": "https://passageirodeprimeira.com/voo-do-papai-noel-pode-ser-visto-ao-vivo-no-flightradar24/",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-0a4b71fb6936",
-      "title": "Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho",
-      "subtitle": "Planejando a próxima viagem? Encontramos passagens aéreas nacionais no Latam Pass a partir de 3.613 milhas o trecho + taxas aeroportuárias. Para aproveitar, é só acessar o site da Latam .…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -843,6 +879,18 @@
       "age_days": 3
     },
     {
+      "id": "promo-0a4b71fb6936",
+      "title": "Latam Pass tem passagens aéreas nacionais a partir de 3.613 milhas o trecho",
+      "subtitle": "Planejando a próxima viagem? Encontramos passagens aéreas nacionais no Latam Pass a partir de 3.613 milhas o trecho + taxas aeroportuárias. Para aproveitar, é só acessar o site da Latam .…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Melhores Cartões",
+      "source_url": "https://www.melhoresdestinos.com.br/milhas/voos-promo-latam-pass-dez26",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
       "id": "promo-117fff6fa73c",
       "title": "Cartões de crédito que acumulam 4 pontos ou mais por dólar gasto",
       "subtitle": "Lista reúne os cartões de crédito que acumulam 4 pontos ou mais por dólar gasto, com pontuação, programa de fidelidade, anuidade e política de isenção. O post Cartões de crédito que…",
@@ -850,18 +898,6 @@
       "has_deadline": 0,
       "source_name": "Passageiro de Primeira",
       "source_url": "https://passageirodeprimeira.com/cartoes-de-credito-4-pontos-ou-mais-por-dolar-gasto/",
-      "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "promo-1318eff7c5ca",
-      "title": "Muito barato! Voe para a Cidade do Cabo a partir de 73 mil milhas Smiles + taxas",
-      "subtitle": "Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Cidade do Cabo (CPT). Os voos são operados pela South African e a emissão pode ser feita a partir de 73.000…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 0,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/muito-barato-voe-para-a-cidade-do-cabo-a-partir-de-73-mil-milhas-smiles-taxas/",
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
@@ -879,6 +915,18 @@
       "age_days": 3
     },
     {
+      "id": "promo-1318eff7c5ca",
+      "title": "Muito barato! Voe para a Cidade do Cabo a partir de 73 mil milhas Smiles + taxas",
+      "subtitle": "Encontramos disponibilidade de bilhetes ida e volta entre São Paulo (GRU) e Cidade do Cabo (CPT). Os voos são operados pela South African e a emissão pode ser feita a partir de 73.000…",
+      "category": "Milhas & Pontos",
+      "has_deadline": 0,
+      "source_name": "Passageiro de Primeira",
+      "source_url": "https://passageirodeprimeira.com/muito-barato-voe-para-a-cidade-do-cabo-a-partir-de-73-mil-milhas-smiles-taxas/",
+      "image_url": "",
+      "published_at": "2026-12-23",
+      "age_days": 3
+    },
+    {
       "id": "promo-f1377522137a",
       "title": "Má notícia! Mastercard vai encerrar três benefícios do cartão Platinum – veja o que muda",
       "subtitle": "A Mastercard vai encerrar três importantes benefícios dos cartões Platinum. A partir de 2027, o MasterAssist Plus (seguro de viagem internacional), o MasterSeguro de Automóveis (seguro para…",
@@ -889,30 +937,6 @@
       "image_url": "",
       "published_at": "2026-12-23",
       "age_days": 3
-    },
-    {
-      "id": "promo-18917990c796",
-      "title": "ÚLTIMO DIA! 3 meses grátis nos Alertas do PP",
-      "subtitle": "Muito bom! Assine o plano anual dos Alertas de Viagem do PP e ganhe 3 meses grátis, totalizando 15 meses pelo preço de 12. A oferta é válida de 15 a 22 de dezembro e é a chance perfeita…",
-      "category": "Descontos, Cashback & Vouchers",
-      "has_deadline": 1,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/alertas-de-viagem-no-natal-3-meses-gratis/",
-      "image_url": "",
-      "published_at": "2026-12-22",
-      "age_days": 4
-    },
-    {
-      "id": "promo-1d7253729d62",
-      "title": "Vai deixar o carro no aeroporto? Aproveite 10% de desconto da Estapar",
-      "subtitle": "Muito bom! O Passageiro de Primeira tem um cupom exclusivo para garantir 10% de desconto em reservas de estacionamento com a Estapar em aeroportos brasileiros. Utilize o código 'PP10' até…",
-      "category": "Descontos, Cashback & Vouchers",
-      "has_deadline": 1,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/vai-deixar-o-carro-no-aeroporto-aproveite-10-de-desconto-da-estapar/",
-      "image_url": "",
-      "published_at": "2026-12-22",
-      "age_days": 4
     },
     {
       "id": "promo-5e9304e56612",
@@ -927,38 +951,14 @@
       "age_days": 4
     },
     {
-      "id": "promo-466a65cf4dbc",
-      "title": "Prorrogado! Cliente Nubank Ultravioleta pode ativar o Modo LATAM Pass e ganhar 35% de bônus na 1ª transferência",
-      "subtitle": "O LATAM Pass está oferecendo 35% de bônus na primeira transferência automática de pontos para clientes Nubank Ultravioleta que ativarem o Modo LATAM Pass pela primeira vez no aplicativo da…",
-      "category": "Milhas & Pontos",
-      "has_deadline": 1,
-      "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/prorrogado-cliente-nubank-ultravioleta-ativar-modo-latam-pass-ganhar-35-bonus-1a-transferencia/",
-      "image_url": "",
-      "published_at": "2026-12-22",
-      "age_days": 4
-    },
-    {
-      "id": "promo-f9b4085c2edf",
-      "title": "Mais um! Mercado Livre oferece cupom de até 15% de desconto em compras",
-      "subtitle": "O Mercado Livre liberou novos cupons nesta terça-feira (22) com até 15% de desconto em compras. As ofertas têm períodos de vigência distintos, mas podem esgotar a qualquer momento. O post…",
+      "id": "promo-18917990c796",
+      "title": "ÚLTIMO DIA! 3 meses grátis nos Alertas do PP",
+      "subtitle": "Muito bom! Assine o plano anual dos Alertas de Viagem do PP e ganhe 3 meses grátis, totalizando 15 meses pelo preço de 12. A oferta é válida de 15 a 22 de dezembro e é a chance perfeita…",
       "category": "Descontos, Cashback & Vouchers",
       "has_deadline": 1,
       "source_name": "Passageiro de Primeira",
-      "source_url": "https://passageirodeprimeira.com/site-todo-mercado-livre-oferece-cupom-de-ate-r-40-de-desconto-em-compras/",
+      "source_url": "https://passageirodeprimeira.com/alertas-de-viagem-no-natal-3-meses-gratis/",
       "image_url": "",
-      "published_at": "2026-12-22",
-      "age_days": 4
-    },
-    {
-      "id": "promo-72be5928825d",
-      "title": "Oferta relâmpago no Mercado Livre: mala American Tourister por apenas R$ 339 com cupom",
-      "subtitle": "Tem oferta relâmpago ativa agora na loja oficial da American Tourister no Mercado Livre. O tamanho grande da mala Zanzibar está por apenas R$ 339 ! Em outros sites, esse mesmo modelo chega…",
-      "category": "Descontos, Cashback & Vouchers",
-      "has_deadline": 1,
-      "source_name": "Melhores Cartões",
-      "source_url": "https://www.melhorescartoes.com.br/oferta-mala-american-tourister-meli-22dez26.html",
-      "image_url": "https://http2.mlstatic.com/D_Q_NP_876184-MLB122497334537_112026-F-mala-grande-mascfem-zanzibar-azul-american-tourister.webp",
       "published_at": "2026-12-22",
       "age_days": 4
     }

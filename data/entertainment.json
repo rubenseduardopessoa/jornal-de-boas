@@ -1,7 +1,19 @@
 {
-  "generated_at": "2026-12-26T08:13:40",
+  "generated_at": "2026-12-26T08:53:38",
   "total": 60,
   "items": [
+    {
+      "id": "ent-b048f706c23c",
+      "title": "Hoi An, no Vietnã: a cidade antiga das lanternas coloridas que se acendem no rio em noites de lua cheia",
+      "subtitle": "Hoi An, no Vietnã, fica a cerca de 30 km de Da Nang, e a cidade antiga ganha outro ar quando a lua fica cheia. Nessas noites, milhares de lanternas são acesas, e algumas delas são…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/hoi-an-vietna-cidade-antiga-lanternas-coloridas-acendem/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/hoi-an-vietna-cidade-antiga-lanternas-coloridas-acendem-corpo1-r2.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
     {
       "id": "ent-1f72f97a1839",
       "title": "Tiara e faixa de cabelo: como usar sem apertar a cabeça e 3 jeitos de combinar",
@@ -15,14 +27,14 @@
       "age_days": 0
     },
     {
-      "id": "ent-5f1f8168243d",
-      "title": "Rímel que empelota: o truque de tirar o excesso no gargalo e pentear os cílios",
-      "subtitle": "O rímel que empelota quase sempre chega aos cílios em excesso. Tirar a sobra no gargalo do tubo, aplicar em zigue-zague desde a raiz e pentear os fios deixa o olhar definido, sem…",
+      "id": "ent-cfc876bd160e",
+      "title": "Base que fica alaranjada no rosto depois de um tempo: por que ela oxida e como escolher",
+      "subtitle": "A base que sai do frasco no tom certo e fica alaranjada horas depois está reagindo, principalmente, com a oleosidade da pele. O ar, o suor e o que foi passado por baixo da…",
       "state": "Nacional",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/saude-bem-estar/rimel-empelota-truque-tirar-excesso-gargalo-pentear-cilios/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/rimel-empelota-truque-tirar-excesso-gargalo-pentear-cilios-corpo1-r1.jpg",
+      "source_url": "https://catracalivre.com.br/saude-bem-estar/base-fica-alaranjada-rosto-depois-tempo-ela-oxida/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/base-fica-alaranjada-rosto-depois-tempo-ela-oxida-corpo1-r1.jpg",
       "published_at": "2026-12-26",
       "age_days": 0
     },
@@ -39,6 +51,18 @@
       "age_days": 0
     },
     {
+      "id": "ent-5bf066995ad5",
+      "title": "Por que a joaninha tem pintas? O aviso colorido que espanta os predadores",
+      "subtitle": "As pintas vermelhas e pretas da joaninha funcionam como um aviso. Algumas espécies, como a de sete pintas, têm defesa química, e a cor chamativa sinaliza isso antes de qualquer…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/joaninha-tem-pintas-aviso-colorido-espanta-predadores/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/joaninha-tem-pintas-aviso-colorido-espanta-predadores-corpo1-r1.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
       "id": "ent-6f1e5021bbce",
       "title": "Esponja de maquiagem: por que molhar antes de usar e como lavar para não acumular sujeira",
       "subtitle": "A esponja de maquiagem deve ser molhada e bem espremida antes de encostar na base. Cheia de água, a espuma absorve menos produto, e o acabamento na pele fica mais uniforme e…",
@@ -47,6 +71,18 @@
       "source_name": "Catraca Livre",
       "source_url": "https://catracalivre.com.br/saude-bem-estar/esponja-maquiagem-molhar-antes-usar-lavar-nao-acumular/",
       "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/esponja-maquiagem-molhar-antes-usar-lavar-nao-acumular-corpo1-r1.jpg",
+      "published_at": "2026-12-26",
+      "age_days": 0
+    },
+    {
+      "id": "ent-5f1f8168243d",
+      "title": "Rímel que empelota: o truque de tirar o excesso no gargalo e pentear os cílios",
+      "subtitle": "O rímel que empelota quase sempre chega aos cílios em excesso. Tirar a sobra no gargalo do tubo, aplicar em zigue-zague desde a raiz e pentear os fios deixa o olhar definido, sem…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/saude-bem-estar/rimel-empelota-truque-tirar-excesso-gargalo-pentear-cilios/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/rimel-empelota-truque-tirar-excesso-gargalo-pentear-cilios-corpo1-r1.jpg",
       "published_at": "2026-12-26",
       "age_days": 0
     },
@@ -63,6 +99,18 @@
       "age_days": 1
     },
     {
+      "id": "ent-b7cd4dd50b2c",
+      "title": "5 filmes-concerto de rock essenciais que todo fã precisa assistir",
+      "subtitle": "A história do rock e a do cinema caminham juntas desde que diretores consagrados decidiram levar a energia dos palcos para as salas de exibição. Filmes-concerto tornaram-se marcos…",
+      "state": "Nacional",
+      "category": "Orquestra & Clássica",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/cinema/5-filmes-concerto-de-rock-essenciais-que-todo-fa-precisa-assistir/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/06/the-cure-robert-smith-2026-foto-Xavi-Torrent-Getty-Images-2280112114.jpg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
       "id": "ent-a5e1829cd99d",
       "title": "Exposição no Rio traz a história de quilombos do Pará e do Maranhão",
       "subtitle": "A exposição Entre Mares, Rios e Florestas: Ofícios Quilombolas no Pará e no Maranhão , dá ao visitante a oportunidade de conhecer e observar uma história cultural ancestral, que…",
@@ -71,18 +119,6 @@
       "source_name": "Agência Brasil Cultura",
       "source_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/exposicao-no-rio-traz-historia-de-quilombos-do-para-e-do-maranhao",
       "image_url": "",
-      "published_at": "2026-12-25",
-      "age_days": 1
-    },
-    {
-      "id": "ent-00addd4c1f34",
-      "title": "Cudillero, na Espanha: a vila de pescadores com casas coloridas em anfiteatro sobre o porto",
-      "subtitle": "Cudillero fica na costa das Astúrias, no norte da Espanha, e tem um desenho que surpreende: as casas sobem em degraus pela encosta até o mar. A vila é pequena, mas cada ponto de…",
-      "state": "Nacional",
-      "category": "Teatro & Dança",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/cudillero-espanha-vila-pescadores-casas-coloridas-anfiteatro-sobre/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/cudillero-espanha-vila-pescadores-casas-coloridas-anfiteatro-sobre-corpo1-r1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -99,6 +135,18 @@
       "age_days": 1
     },
     {
+      "id": "ent-00addd4c1f34",
+      "title": "Cudillero, na Espanha: a vila de pescadores com casas coloridas em anfiteatro sobre o porto",
+      "subtitle": "Cudillero fica na costa das Astúrias, no norte da Espanha, e tem um desenho que surpreende: as casas sobem em degraus pela encosta até o mar. A vila é pequena, mas cada ponto de…",
+      "state": "Nacional",
+      "category": "Teatro & Dança",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/cudillero-espanha-vila-pescadores-casas-coloridas-anfiteatro-sobre/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/cudillero-espanha-vila-pescadores-casas-coloridas-anfiteatro-sobre-corpo1-r1.jpg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
       "id": "ent-de5d7375b67b",
       "title": "Ronda, na Espanha: a cidade dividida por um desfiladeiro de mais de 100 metros e ligada por uma ponte de pedra",
       "subtitle": "Ronda fica na província de Málaga, no sul da Espanha, em cima de um planalto cortado por uma fenda profunda. O El Tajo tem cerca de 120 metros de profundidade , ou seja, mais de…",
@@ -107,42 +155,6 @@
       "source_name": "Catraca Livre",
       "source_url": "https://catracalivre.com.br/noticias/ronda-espanha-cidade-dividida-desfiladeiro-100-metros-ligada/",
       "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/ronda-espanha-cidade-dividida-desfiladeiro-100-metros-ligada-corpo1-r1.jpg",
-      "published_at": "2026-12-25",
-      "age_days": 1
-    },
-    {
-      "id": "ent-b7cd4dd50b2c",
-      "title": "5 filmes-concerto de rock essenciais que todo fã precisa assistir",
-      "subtitle": "A história do rock e a do cinema caminham juntas desde que diretores consagrados decidiram levar a energia dos palcos para as salas de exibição. Filmes-concerto tornaram-se marcos…",
-      "state": "Nacional",
-      "category": "Orquestra & Clássica",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/cinema/5-filmes-concerto-de-rock-essenciais-que-todo-fa-precisa-assistir/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/06/the-cure-robert-smith-2026-foto-Xavi-Torrent-Getty-Images-2280112114.jpg",
-      "published_at": "2026-12-25",
-      "age_days": 1
-    },
-    {
-      "id": "ent-265d193266b7",
-      "title": "Manjar de coco com calda de ameixa: o ponto do creme para desenformar inteiro na ceia",
-      "subtitle": "O manjar de coco desenforma inteiro quando o creme engrossa de verdade na panela, começa a soltar do fundo e depois descansa gelado até firmar. Leite, leite de coco, açúcar e…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/gastronomia/manjar-coco-calda-ameixa-ponto-creme-desenformar-inteiro/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/manjar-coco-calda-ameixa-ponto-creme-desenformar-inteiro-corpo1-r1.jpg",
-      "published_at": "2026-12-25",
-      "age_days": 1
-    },
-    {
-      "id": "ent-4a1b2317ea2e",
-      "title": "Cróton perdendo as folhas coloridas: o que a luz tem a ver com isso e como recuperar",
-      "subtitle": "O cróton (Codiaeum variegatum) depende de muita claridade para manter o amarelo, o laranja e o vermelho das folhas. Com pouca luz, o verde toma conta e a queda começa. Para…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/croton-perdendo-folhas-coloridas-luz-tem-ver-isso/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/croton-perdendo-folhas-coloridas-luz-tem-ver-isso-corpo1-r1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -159,26 +171,26 @@
       "age_days": 1
     },
     {
-      "id": "ent-2fa1bfbf0406",
-      "title": "A praia brasileira que está no radar do turismo mundial em 2027",
-      "subtitle": "Uma antiga vila de pescadores no litoral oeste do Ceará começa a ganhar protagonismo no turismo internacional. A Praia do Preá, no município de Cruz, é o único destino brasileiro…",
-      "state": "Ceará",
+      "id": "ent-4a1b2317ea2e",
+      "title": "Cróton perdendo as folhas coloridas: o que a luz tem a ver com isso e como recuperar",
+      "subtitle": "O cróton (Codiaeum variegatum) depende de muita claridade para manter o amarelo, o laranja e o vermelho das folhas. Com pouca luz, o verde toma conta e a queda começa. Para…",
+      "state": "Nacional",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/viagem-livre/a-praia-brasileira-que-esta-no-radar-do-turismo-mundial-em-2027/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2020/08/praia-prea-corona.jpeg",
+      "source_url": "https://catracalivre.com.br/noticias/croton-perdendo-folhas-coloridas-luz-tem-ver-isso/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/croton-perdendo-folhas-coloridas-luz-tem-ver-isso-corpo1-r1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
     {
-      "id": "ent-45aeae716cf1",
-      "title": "Colmar, na França: a cidade de casas enxaimel coloridas e canais que parece cenário de conto",
-      "subtitle": "Colmar fica na Alsácia, no leste da França, e reúne casas enxaimel, canais e pontes em um centro que parece saído de uma história infantil. Para quem gosta de lugares de contos de…",
+      "id": "ent-265d193266b7",
+      "title": "Manjar de coco com calda de ameixa: o ponto do creme para desenformar inteiro na ceia",
+      "subtitle": "O manjar de coco desenforma inteiro quando o creme engrossa de verdade na panela, começa a soltar do fundo e depois descansa gelado até firmar. Leite, leite de coco, açúcar e…",
       "state": "Nacional",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/colmar-franca-cidade-casas-enxaimel-coloridas-canais-parece-2/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/colmar-franca-cidade-casas-enxaimel-coloridas-canais-parece-corpo1-r1-1.jpg",
+      "source_url": "https://catracalivre.com.br/gastronomia/manjar-coco-calda-ameixa-ponto-creme-desenformar-inteiro/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/manjar-coco-calda-ameixa-ponto-creme-desenformar-inteiro-corpo1-r1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -207,26 +219,26 @@
       "age_days": 1
     },
     {
-      "id": "ent-9dfc31e9e032",
-      "title": "Évora, em Portugal: a cidade murada do Alentejo com templo romano e capela feita de ossos",
-      "subtitle": "Évora é uma cidade do Alentejo, no sul de Portugal, e seu centro histórico reúne muralhas, um templo romano e uma capela cujas paredes são cobertas de ossos. Em poucos quarteirões…",
+      "id": "ent-45aeae716cf1",
+      "title": "Colmar, na França: a cidade de casas enxaimel coloridas e canais que parece cenário de conto",
+      "subtitle": "Colmar fica na Alsácia, no leste da França, e reúne casas enxaimel, canais e pontes em um centro que parece saído de uma história infantil. Para quem gosta de lugares de contos de…",
       "state": "Nacional",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/evora-portugal-cidade-murada-alentejo-templo-romano-capela/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/evora-portugal-cidade-murada-alentejo-templo-romano-capela-corpo1-r1.jpg",
+      "source_url": "https://catracalivre.com.br/noticias/colmar-franca-cidade-casas-enxaimel-coloridas-canais-parece-2/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/colmar-franca-cidade-casas-enxaimel-coloridas-canais-parece-corpo1-r1-1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
     {
-      "id": "ent-a9ee857bc8ae",
-      "title": "5 filmes de Natal para aproveitar a data mais mágica do ano",
-      "subtitle": "O Natal é a data mais mágica do ano. É uma época marcada por encontros, tradições e momentos especiais ao lado de quem amamos. E, para deixar o período ainda mais especial, poucas…",
-      "state": "Nacional",
+      "id": "ent-2fa1bfbf0406",
+      "title": "A praia brasileira que está no radar do turismo mundial em 2027",
+      "subtitle": "Uma antiga vila de pescadores no litoral oeste do Ceará começa a ganhar protagonismo no turismo internacional. A Praia do Preá, no município de Cruz, é o único destino brasileiro…",
+      "state": "Ceará",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/futuro-geek/5-filmes-de-natal-para-aproveitar-a-data-mais-magica-do-ano/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/macaulayculkin.jpg",
+      "source_url": "https://catracalivre.com.br/viagem-livre/a-praia-brasileira-que-esta-no-radar-do-turismo-mundial-em-2027/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2020/08/praia-prea-corona.jpeg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -243,26 +255,26 @@
       "age_days": 1
     },
     {
-      "id": "ent-5398254c1c99",
-      "title": "Alan Watts, filósofo britânico: “A única maneira de entender a mudança é mergulhar nela, mover-se com ela e entrar na dança”",
-      "subtitle": "O filósofo britânico Alan Watts ficou conhecido por apresentar ideias do Oriente a leitores ocidentais, e uma de suas frases sobre a mudança aparece com frequência em citações.…",
+      "id": "ent-a9ee857bc8ae",
+      "title": "5 filmes de Natal para aproveitar a data mais mágica do ano",
+      "subtitle": "O Natal é a data mais mágica do ano. É uma época marcada por encontros, tradições e momentos especiais ao lado de quem amamos. E, para deixar o período ainda mais especial, poucas…",
       "state": "Nacional",
-      "category": "Teatro & Dança",
+      "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/alan-watts-filosofo-britanico-unica-maneira-entender-mudanca/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/alan-watts-filosofo-britanico-unica-maneira-entender-mudanca-corpo1-r1.jpg",
+      "source_url": "https://catracalivre.com.br/futuro-geek/5-filmes-de-natal-para-aproveitar-a-data-mais-magica-do-ano/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/macaulayculkin.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
     {
-      "id": "ent-54f8549afc55",
-      "title": "Panela de alumínio escurecida por dentro: como clarear com água e limão sem arranhar",
-      "subtitle": "A panela de alumínio escurecida por dentro costuma clarear com uma fervura de água e suco de limão, seguida de uma lavagem leve. Você só precisa de limão, água, detergente neutro,…",
+      "id": "ent-9dfc31e9e032",
+      "title": "Évora, em Portugal: a cidade murada do Alentejo com templo romano e capela feita de ossos",
+      "subtitle": "Évora é uma cidade do Alentejo, no sul de Portugal, e seu centro histórico reúne muralhas, um templo romano e uma capela cujas paredes são cobertas de ossos. Em poucos quarteirões…",
       "state": "Nacional",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/panela-aluminio-escurecida-dentro-clarear-agua-limao-sem/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/panela-aluminio-escurecida-dentro-clarear-agua-limao-sem-corpo1-r1.jpg",
+      "source_url": "https://catracalivre.com.br/noticias/evora-portugal-cidade-murada-alentejo-templo-romano-capela/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/evora-portugal-cidade-murada-alentejo-templo-romano-capela-corpo1-r1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -291,6 +303,18 @@
       "age_days": 1
     },
     {
+      "id": "ent-54f8549afc55",
+      "title": "Panela de alumínio escurecida por dentro: como clarear com água e limão sem arranhar",
+      "subtitle": "A panela de alumínio escurecida por dentro costuma clarear com uma fervura de água e suco de limão, seguida de uma lavagem leve. Você só precisa de limão, água, detergente neutro,…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/panela-aluminio-escurecida-dentro-clarear-agua-limao-sem/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/panela-aluminio-escurecida-dentro-clarear-agua-limao-sem-corpo1-r1.jpg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
       "id": "ent-b56c381b1f8a",
       "title": "‘Harry Potter’, nova adaptação da obra de J.K. Rowling, estreia no streaming",
       "subtitle": "Uma das produções mais aguardadas — e divisivas — dos últimos anos, Harry Potter , nova adaptação da obra de J.K. Rowling , que promete maior fidelidade ao revisitar a saga do…",
@@ -299,6 +323,18 @@
       "source_name": "Rolling Stone Brasil",
       "source_url": "https://rollingstone.com.br/entretenimento/harry-potter-nova-adaptacao-da-obra-de-j-k-rowling-estreia-no-streaming/",
       "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/Harry-Potter-nova-adaptacao-da-obra-de-J.K.-Rowling-estreia-no-streaming-DivulgacaoHBO.jpg",
+      "published_at": "2026-12-25",
+      "age_days": 1
+    },
+    {
+      "id": "ent-5398254c1c99",
+      "title": "Alan Watts, filósofo britânico: “A única maneira de entender a mudança é mergulhar nela, mover-se com ela e entrar na dança”",
+      "subtitle": "O filósofo britânico Alan Watts ficou conhecido por apresentar ideias do Oriente a leitores ocidentais, e uma de suas frases sobre a mudança aparece com frequência em citações.…",
+      "state": "Nacional",
+      "category": "Teatro & Dança",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/alan-watts-filosofo-britanico-unica-maneira-entender-mudanca/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/alan-watts-filosofo-britanico-unica-maneira-entender-mudanca-corpo1-r1.jpg",
       "published_at": "2026-12-25",
       "age_days": 1
     },
@@ -339,6 +375,18 @@
       "age_days": 2
     },
     {
+      "id": "ent-d3c7372bd1ff",
+      "title": "‘Vingadores: Doomsday’: por que Robert Downey Jr. vive o Doutor Destino?",
+      "subtitle": "A escalação de Robert Downey Jr. para interpretar o vilão Victor von Doom em Vingadores: Doomsday (2026) marcou uma guinada nos rumos da Marvel Studios . Revelado na San Diego…",
+      "state": "Nacional",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/cinema/vingadores-doomsday-por-que-robert-downey-jr-vive-o-doutor-destino/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2025/07/o-doutor-destino-vivido-por-robert-downey-jr-aparece-em-quarteto-fantastico-primeiros-passos-2163995107.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
       "id": "ent-c969a1d26844",
       "title": "5 transformações mais marcantes e bizarras de Alexander Skarsgård no cinema",
       "subtitle": "A distribuidora Pandora Filmes confirmou a estreia nos cinemas brasileiros da comédia de fantasia Wicker: Feito Sob Medida , estrelada por Olivia Colman e Alexander Skarsgård . A…",
@@ -375,42 +423,6 @@
       "age_days": 2
     },
     {
-      "id": "ent-d3c7372bd1ff",
-      "title": "‘Vingadores: Doomsday’: por que Robert Downey Jr. vive o Doutor Destino?",
-      "subtitle": "A escalação de Robert Downey Jr. para interpretar o vilão Victor von Doom em Vingadores: Doomsday (2026) marcou uma guinada nos rumos da Marvel Studios . Revelado na San Diego…",
-      "state": "Nacional",
-      "category": "Shows & Música",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/cinema/vingadores-doomsday-por-que-robert-downey-jr-vive-o-doutor-destino/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2025/07/o-doutor-destino-vivido-por-robert-downey-jr-aparece-em-quarteto-fantastico-primeiros-passos-2163995107.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-db4cb8d199f4",
-      "title": "Deezer lança filtro que oculta músicas, álbuns e artistas gerados por IA nas buscas",
-      "subtitle": "A Deezer ativou na última segunda, 21, um filtro que permite ocultar das buscas músicas feitas por inteligência artificial . Com a opção ativada, deixam de aparecer faixas, álbuns…",
-      "state": "Nacional",
-      "category": "Shows & Música",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/musica/deezer-lanca-filtro-que-oculta-musicas-albuns-e-artistas-gerados-por-ia-nas-buscas/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/08/Deezer-Club-chega-ao-Brasil-com-experiencia-exclusiva-para-os-fas-Divulgacao.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-214a92fdbb83",
-      "title": "Hipócrates, médico e pensador grego: “A vida é breve, a arte é longa”. O que a frase quer dizer de verdade",
-      "subtitle": "A frase “A vida é breve, a arte é longa” aparece em cartazes, legendas e citações sobre o tempo que temos. Ela é atribuída a Hipócrates , médico da Grécia antiga, mas a fala de…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/hipocrates-medico-pensador-grego-vida-breve-arte-longa/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/hipocrates-medico-pensador-grego-vida-breve-arte-longa-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
       "id": "ent-0abd698bf206",
       "title": "Paranapiacaba, em Santo André: a vila inglesa da ferrovia coberta de neblina na Serra do Mar",
       "subtitle": "Paranapiacaba fica no alto da Serra do Mar, em Santo André, no ABC Paulista. A vila foi construída por ingleses e ainda guarda casas de madeira, uma torre de relógio e um clima de…",
@@ -435,18 +447,6 @@
       "age_days": 2
     },
     {
-      "id": "ent-5300d22cd179",
-      "title": "Unhas que descascam nas pontas: os hábitos do dia a dia que enfraquecem e o que manicures recomendam",
-      "subtitle": "Unhas que descascam nas pontas costumam melhorar quando a rotina muda: menos água e química direto na lâmina, mais hidratação e uma lixa usada com calma. Para começar, você…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/saude-bem-estar/unhas-descascam-pontas-habitos-dia-dia-enfraquecem-manicures/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/unhas-descascam-pontas-habitos-dia-dia-enfraquecem-manicures-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
       "id": "ent-ae2b736ecf1d",
       "title": "Olinda, em Pernambuco: a cidade das ladeiras coloridas e igrejas barrocas que é patrimônio mundial",
       "subtitle": "Olinda, no litoral de Pernambuco, tem um centro histórico inscrito na lista do Patrimônio Mundial desde 1982 . A cidade fica vizinha a Recife e reúne ruas de encosta, casarios de…",
@@ -459,6 +459,30 @@
       "age_days": 2
     },
     {
+      "id": "ent-5300d22cd179",
+      "title": "Unhas que descascam nas pontas: os hábitos do dia a dia que enfraquecem e o que manicures recomendam",
+      "subtitle": "Unhas que descascam nas pontas costumam melhorar quando a rotina muda: menos água e química direto na lâmina, mais hidratação e uma lixa usada com calma. Para começar, você…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/saude-bem-estar/unhas-descascam-pontas-habitos-dia-dia-enfraquecem-manicures/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/unhas-descascam-pontas-habitos-dia-dia-enfraquecem-manicures-corpo1-r1.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "ent-db4cb8d199f4",
+      "title": "Deezer lança filtro que oculta músicas, álbuns e artistas gerados por IA nas buscas",
+      "subtitle": "A Deezer ativou na última segunda, 21, um filtro que permite ocultar das buscas músicas feitas por inteligência artificial . Com a opção ativada, deixam de aparecer faixas, álbuns…",
+      "state": "Nacional",
+      "category": "Shows & Música",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/musica/deezer-lanca-filtro-que-oculta-musicas-albuns-e-artistas-gerados-por-ia-nas-buscas/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/08/Deezer-Club-chega-ao-Brasil-com-experiencia-exclusiva-para-os-fas-Divulgacao.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
       "id": "ent-170452c90e79",
       "title": "Plantas que aguentam sol forte o dia todo na varanda: 7 opções que não queimam no verão",
       "subtitle": "Varanda com sol da tarde castiga qualquer planta comum em poucas semanas de verão. Algumas espécies, porém, são adaptadas a essa exposição e mantêm a folhagem nos dias mais…",
@@ -467,6 +491,18 @@
       "source_name": "Catraca Livre",
       "source_url": "https://catracalivre.com.br/noticias/plantas-aguentam-sol-forte-dia-todo-varanda-7/",
       "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/plantas-aguentam-sol-forte-dia-todo-varanda-7-corpo1-r1.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "ent-214a92fdbb83",
+      "title": "Hipócrates, médico e pensador grego: “A vida é breve, a arte é longa”. O que a frase quer dizer de verdade",
+      "subtitle": "A frase “A vida é breve, a arte é longa” aparece em cartazes, legendas e citações sobre o tempo que temos. Ela é atribuída a Hipócrates , médico da Grécia antiga, mas a fala de…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/hipocrates-medico-pensador-grego-vida-breve-arte-longa/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/hipocrates-medico-pensador-grego-vida-breve-arte-longa-corpo1-r1.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -495,18 +531,6 @@
       "age_days": 2
     },
     {
-      "id": "ent-3eaed492d189",
-      "title": "Dois copos de vidro grudados um dentro do outro: o truque da água fria e morna que solta sem quebrar",
-      "subtitle": "Dois copos de vidro presos um no outro podem soltar sem quebrar quando cada um muda de temperatura em sentido oposto. A ideia é esquentar o copo de fora e esfriar o de dentro,…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/dois-copos-vidro-grudados-dentro-outro-truque-agua/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/dois-copos-vidro-grudados-dentro-outro-truque-agua-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
       "id": "ent-f80ec613ef78",
       "title": "Lerma, na Espanha: a vila com praça de quase 7 mil m², palácio ducal onde se pode dormir e um dos cordeiros assados mais famosos do país",
       "subtitle": "Lerma, na província de Burgos, em Castela e Leão, reúne três motivos para uma parada: uma praça monumental de quase 7 mil m², um palácio ducal que hoje recebe hóspedes e o…",
@@ -519,26 +543,26 @@
       "age_days": 2
     },
     {
-      "id": "ent-f5f81c76d23d",
-      "title": "Lírio-da-paz com as pontas das folhas queimadas: o erro de rega mais comum",
-      "subtitle": "As pontas marrons no lírio-da-paz costumam ser atribuídas à rega, mas o problema pode estar em outro lugar. Um erro frequente é regar mais quando a planta já sofre com sal…",
+      "id": "ent-3eaed492d189",
+      "title": "Dois copos de vidro grudados um dentro do outro: o truque da água fria e morna que solta sem quebrar",
+      "subtitle": "Dois copos de vidro presos um no outro podem soltar sem quebrar quando cada um muda de temperatura em sentido oposto. A ideia é esquentar o copo de fora e esfriar o de dentro,…",
       "state": "Nacional",
       "category": "Teatro & Cultura",
       "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/lirio-paz-pontas-folhas-queimadas-erro-rega-jardineiros/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/lirio-paz-pontas-folhas-queimadas-erro-rega-jardineiros-corpo1-r1.jpg",
+      "source_url": "https://catracalivre.com.br/noticias/dois-copos-vidro-grudados-dentro-outro-truque-agua/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/dois-copos-vidro-grudados-dentro-outro-truque-agua-corpo1-r1.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
     {
-      "id": "ent-d841c1395c60",
-      "title": "‘Cara de pidão’ dos cães: cientistas investigam se o olhar que derrete os donos é natural ou aprendido",
-      "subtitle": "Os cães têm um músculo acima dos olhos que os lobos não têm, e pesquisas associam essa diferença à convivência com as pessoas. Ainda não se sabe, porém, se o filhote já nasce com…",
+      "id": "ent-0d28a288d56f",
+      "title": "O que Daniel Radcliffe pensa sobre voltar a viver Harry Potter no teatro? Ator responde",
+      "subtitle": "Após os colegas Tom Felton e Rupert Grint voltarem aos papéis de Draco Malfoy e Rony Weasley , respectivamente, na peça Harry Potter e a Criança Amaldiçoada , que dá continuidade…",
       "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/cara-pidao-caes-cientistas-investigam-olhar-derrete-donos/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/cara-pidao-caes-cientistas-investigam-olhar-derrete-donos-corpo1-r1.jpg",
+      "category": "Teatro & Dança",
+      "source_name": "Rolling Stone Brasil",
+      "source_url": "https://rollingstone.com.br/cinema/o-que-daniel-radcliffe-pensa-sobre-voltar-a-viver-harry-potter-no-teatro-ator-responde/",
+      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/O-que-Daniel-Radcliffe-pensa-sobre-voltar-a-viver-Harry-Potter-em-Harry-Potter-e-a-Crianca-Amaldicoada-Ator-responde-DivulgacaoWarner-Bros.-Pictures.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -567,14 +591,26 @@
       "age_days": 2
     },
     {
-      "id": "ent-0d28a288d56f",
-      "title": "O que Daniel Radcliffe pensa sobre voltar a viver Harry Potter no teatro? Ator responde",
-      "subtitle": "Após os colegas Tom Felton e Rupert Grint voltarem aos papéis de Draco Malfoy e Rony Weasley , respectivamente, na peça Harry Potter e a Criança Amaldiçoada , que dá continuidade…",
+      "id": "ent-f5f81c76d23d",
+      "title": "Lírio-da-paz com as pontas das folhas queimadas: o erro de rega mais comum",
+      "subtitle": "As pontas marrons no lírio-da-paz costumam ser atribuídas à rega, mas o problema pode estar em outro lugar. Um erro frequente é regar mais quando a planta já sofre com sal…",
       "state": "Nacional",
-      "category": "Teatro & Dança",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/cinema/o-que-daniel-radcliffe-pensa-sobre-voltar-a-viver-harry-potter-no-teatro-ator-responde/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/O-que-Daniel-Radcliffe-pensa-sobre-voltar-a-viver-Harry-Potter-em-Harry-Potter-e-a-Crianca-Amaldicoada-Ator-responde-DivulgacaoWarner-Bros.-Pictures.jpg",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/lirio-paz-pontas-folhas-queimadas-erro-rega-jardineiros/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/lirio-paz-pontas-folhas-queimadas-erro-rega-jardineiros-corpo1-r1.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "ent-d841c1395c60",
+      "title": "‘Cara de pidão’ dos cães: cientistas investigam se o olhar que derrete os donos é natural ou aprendido",
+      "subtitle": "Os cães têm um músculo acima dos olhos que os lobos não têm, e pesquisas associam essa diferença à convivência com as pessoas. Ainda não se sabe, porém, se o filhote já nasce com…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/cara-pidao-caes-cientistas-investigam-olhar-derrete-donos/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/cara-pidao-caes-cientistas-investigam-olhar-derrete-donos-corpo1-r1.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -591,18 +627,6 @@
       "age_days": 2
     },
     {
-      "id": "ent-513c3c777d3e",
-      "title": "Laguna, em Santa Catarina: a cidade onde os botos ajudam os pescadores a jogar a rede",
-      "subtitle": "Em Laguna, no sul de Santa Catarina, parte da pesca de tainha depende de um parceiro que não usa rede nem barco: o boto-da-tainha , que conduz os cardumes para perto dos…",
-      "state": "Santa Catarina",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/laguna-santa-catarina-cidade-onde-botos-ajudam-pescadores/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/laguna-santa-catarina-cidade-onde-botos-ajudam-pescadores-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
       "id": "ent-7bcd3fe89b88",
       "title": "Última temporada de ‘Emily em Paris’, com Lily Collins, estreia na Netflix",
       "subtitle": "Uma das séries de maior audiência da Netflix, Emily em Paris , protagonizada por Lily Collins ( MaXXXine ), chegou ao fim. Os episódios da sexta e última temporada da produção já…",
@@ -611,30 +635,6 @@
       "source_name": "Rolling Stone Brasil",
       "source_url": "https://rollingstone.com.br/entretenimento/ultima-temporada-de-emily-em-paris-com-lily-collins-estreia-na-netflix/",
       "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/Ultima-temporada-de-Emily-em-Paris-com-Lily-Collins-estreia-na-Netflix-Divulgacao.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-0c5e96726421",
-      "title": "Alecrim em vaso que seca de repente: o erro de rega que mata a planta e como evitar",
-      "subtitle": "Quando o alecrim em vaso começa a secar, a reação natural é regar mais. Só que o alecrim costuma morrer por excesso de rega , e a terra encharcada pode esconder o problema.…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/noticias/alecrim-vaso-seca-repente-erro-rega-mata-planta/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/alecrim-vaso-seca-repente-erro-rega-mata-planta-corpo1-r1.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 2
-    },
-    {
-      "id": "ent-4fc99f65cd0b",
-      "title": "Para a costela no forno não ficar seca, não use óleo; coloque uma tigela de água junto",
-      "subtitle": "A costela ressecada no forno quase sempre perde a água antes de o colágeno ter tempo de virar maciez. A tigela de água colocada junto à assadeira cria vapor, que retarda essa…",
-      "state": "Nacional",
-      "category": "Teatro & Cultura",
-      "source_name": "Catraca Livre",
-      "source_url": "https://catracalivre.com.br/gastronomia/acougueiros-ensinam-costela-forno-nao-ficar-seca-nao/",
-      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/acougueiros-ensinam-costela-forno-nao-ficar-seca-nao-corpo1-r1.jpg",
       "published_at": "2026-12-24",
       "age_days": 2
     },
@@ -663,6 +663,42 @@
       "age_days": 2
     },
     {
+      "id": "ent-513c3c777d3e",
+      "title": "Laguna, em Santa Catarina: a cidade onde os botos ajudam os pescadores a jogar a rede",
+      "subtitle": "Em Laguna, no sul de Santa Catarina, parte da pesca de tainha depende de um parceiro que não usa rede nem barco: o boto-da-tainha , que conduz os cardumes para perto dos…",
+      "state": "Santa Catarina",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/laguna-santa-catarina-cidade-onde-botos-ajudam-pescadores/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/laguna-santa-catarina-cidade-onde-botos-ajudam-pescadores-corpo1-r1.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "ent-0c5e96726421",
+      "title": "Alecrim em vaso que seca de repente: o erro de rega que mata a planta e como evitar",
+      "subtitle": "Quando o alecrim em vaso começa a secar, a reação natural é regar mais. Só que o alecrim costuma morrer por excesso de rega , e a terra encharcada pode esconder o problema.…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/noticias/alecrim-vaso-seca-repente-erro-rega-mata-planta/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/alecrim-vaso-seca-repente-erro-rega-mata-planta-corpo1-r1.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
+      "id": "ent-4fc99f65cd0b",
+      "title": "Para a costela no forno não ficar seca, não use óleo; coloque uma tigela de água junto",
+      "subtitle": "A costela ressecada no forno quase sempre perde a água antes de o colágeno ter tempo de virar maciez. A tigela de água colocada junto à assadeira cria vapor, que retarda essa…",
+      "state": "Nacional",
+      "category": "Teatro & Cultura",
+      "source_name": "Catraca Livre",
+      "source_url": "https://catracalivre.com.br/gastronomia/acougueiros-ensinam-costela-forno-nao-ficar-seca-nao/",
+      "image_url": "https://catracalivre.com.br/wp-content/uploads/2026/12/acougueiros-ensinam-costela-forno-nao-ficar-seca-nao-corpo1-r1.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 2
+    },
+    {
       "id": "ent-8d179c61a80a",
       "title": "Sesc 80 anos: presente amargo",
       "subtitle": "Sesc 80 anos: presente amargo Em “comemoração” aos seus oitentas anos, o Sesc acaba de ganhar um presente amargo: uma medida que poderá retirar quase R$ 600 milhões dos recursos…",
@@ -683,42 +719,6 @@
       "source_name": "Agência Brasil Cultura",
       "source_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/radialista-mara-regia-entra-para-galeria-do-museu-da-imagem-e-do-som",
       "image_url": "",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "ent-3b2ecba23e5c",
-      "title": "‘Verity’, adaptação do suspense de Colleen Hoover, estreia no streaming",
-      "subtitle": "Verity , adaptação do best-seller de Colleen Hoover ( É Assim que Acaba ), já está disponível nos serviços de streaming. Mas onde assistir à novidade? Descubra a seguir: Qual é a…",
-      "state": "Nacional",
-      "category": "Shows & Música",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/cinema/verity-colleen-hoover-estreia-streaming-prime-video/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/Verity-adaptacao-do-suspense-de-Colleen-Hoover-estreia-no-streaming-Divulgacao.jpg",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "ent-feb503b2257c",
-      "title": "Que horas estreia o 6º episódio da quarta temporada de ‘Yellowjackets’?",
-      "subtitle": "A quarta temporada de Yellowjackets , série de suspense estrelada por Melanie Lynskey ( Castle Rock ) e Christina Ricci ( A Família Addams ), ganha novos episódios semanalmente.…",
-      "state": "Nacional",
-      "category": "Shows & Música",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/entretenimento/que-horas-estreia-o-6o-episodio-da-quarta-temporada-de-yellowjackets/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/12/Que-horas-estreia-o-6o-episodio-da-quarta-temporada-de-Yellowjackets-Divulgacao.jpg",
-      "published_at": "2026-12-23",
-      "age_days": 3
-    },
-    {
-      "id": "ent-029d2d546912",
-      "title": "Saída de bandas do Spotify expõe debate sobre pagamento por reprodução e visibilidade",
-      "subtitle": "No último ano, o Spotify faturou cerca de US$ 15 bilhões, com lucro operacional de aproximadamente US$ 2 bilhões, segundo o relatório anual da plataforma. O serviço declarou ter…",
-      "state": "Nacional",
-      "category": "Orquestra & Clássica",
-      "source_name": "Rolling Stone Brasil",
-      "source_url": "https://rollingstone.com.br/musica/saida-de-bandas-do-spotify-expoe-debate-sobre-pagamento-por-reproducao-e-visibilidade/",
-      "image_url": "https://rollingstone.com.br/wp-content/uploads/2026/10/plataformas-de-audio-GettyImages-1048258424-Stockcam.png",
       "published_at": "2026-12-23",
       "age_days": 3
     }
