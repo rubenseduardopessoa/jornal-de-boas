@@ -1,8 +1,8 @@
 # 📈 Auditoria de Crescimento & SEO — Jornal De Boas
 
-- **Data:** 26/12/2026 16:03
-- **URLs públicas indexáveis:** 84 páginas
-- **Base ativa agora:** 44 notícias · 120 concursos (89 editais abertos, 42 acima de R$ 20 mil) · 80 promoções · 60 eventos culturais
+- **Data:** 27/12/2026 16:49
+- **URLs públicas indexáveis:** 85 páginas
+- **Base ativa agora:** 30 notícias · 120 concursos (89 editais abertos, 42 acima de R$ 20 mil) · 80 promoções · 60 eventos culturais
 - **Problemas técnicos encontrados:** 0
 
 ### Saúde técnica
