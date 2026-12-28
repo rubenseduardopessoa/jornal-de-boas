@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-27T21:59:14",
-    "active_documents": 32,
-    "high_impact_count": 22,
-    "standard_count": 10,
+    "generated_at": "2026-12-28T02:07:10",
+    "active_documents": 22,
+    "high_impact_count": 16,
+    "standard_count": 6,
     "update_mode": "full_refresh"
   },
   "articles": [
@@ -26,7 +26,7 @@
       "image_fallback": "https://imagens.ebc.com.br/akOnRDZgkY2L-IiVE_N7PQ2pKLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/08/0d7a0884.jpg.jpg?itok=hceRIURY",
       "image_alt": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
@@ -65,7 +65,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/7tV_JtUVKGqCKacnK6hmXoEXjc0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/M/PLNwaBRyutP4lZzCNn3A/thegerontechnologist2026.webp",
       "image_alt": "Projeções para o futuro da gerontecnologia",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Projeções para o futuro da gerontecnologia",
@@ -104,7 +104,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/3d19/live/ee7c2700-f980-11f1-857b-116d6e26972c.jpg",
       "image_alt": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
@@ -125,45 +125,6 @@
       "slug": "a-historia-de-1-5-bilhao-de-pessoas-como-e-o-maior-museu-do-mundo-qu-768731"
     },
     {
-      "id": "live-6fa9cfe9ff2b",
-      "title": "Como os cientistas medem os 'recordes de calor'?",
-      "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
-      "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "G1 Meio Ambiente",
-      "source_url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/como-os-cientistas-medem-os-recordes-de-calor.ghtml",
-      "published_at": "2026-12-26",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
-      "image_fallback": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
-      "image_alt": "Como os cientistas medem os 'recordes de calor'?",
-      "retention_days": 10,
-      "age_days": 1,
-      "translations": {
-        "pt": {
-          "title": "Como os cientistas medem os 'recordes de calor'?",
-          "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
-          "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?"
-        },
-        "en": {
-          "title": "How do scientists measure 'heat records'?",
-          "subtitle": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean?",
-          "summary": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean? How do scientists know when a temperature breaks a historical mark? Why are cities often hotter than rural areas? And does humidity really make the heat feel more intense?"
-        },
-        "es": {
-          "title": "¿Cómo miden los científicos los 'registros de calor'?",
-          "subtitle": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”?",
-          "summary": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”? ¿Cómo saben los científicos cuándo una temperatura supera una marca histórica? ¿Por qué las ciudades suelen ser más calurosas que las zonas rurales? ¿Y realmente la humedad hace que el calor se sienta más intenso?"
-        }
-      },
-      "slug": "como-os-cientistas-medem-os-recordes-de-calor-e9ff2b"
-    },
-    {
       "id": "live-b0657ae5eb38",
       "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
       "subtitle": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva…",
@@ -182,7 +143,7 @@
       "image_fallback": "https://imagens.ebc.com.br/eXr5NBeS2ki0ZJ99snVtR8BXK3M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendio-idosos-sc-25dez2026.jpg?itok=5UN-X_py",
       "image_alt": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
@@ -221,7 +182,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/990caf9a-010c-11f2-af0c-dda51d11c6f2/w:1024/p:16x9/2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg",
       "image_alt": "Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha",
@@ -242,6 +203,45 @@
       "slug": "coreia-do-norte-inaugura-estacao-de-esqui-com-presenca-de-kim-jong-u-3ca9fc"
     },
     {
+      "id": "live-6fa9cfe9ff2b",
+      "title": "Como os cientistas medem os 'recordes de calor'?",
+      "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
+      "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "G1 Meio Ambiente",
+      "source_url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/como-os-cientistas-medem-os-recordes-de-calor.ghtml",
+      "published_at": "2026-12-26",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
+      "image_fallback": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
+      "image_alt": "Como os cientistas medem os 'recordes de calor'?",
+      "retention_days": 10,
+      "age_days": 2,
+      "translations": {
+        "pt": {
+          "title": "Como os cientistas medem os 'recordes de calor'?",
+          "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
+          "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?"
+        },
+        "en": {
+          "title": "How do scientists measure 'heat records'?",
+          "subtitle": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean?",
+          "summary": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean? How do scientists know when a temperature breaks a historical mark? Why are cities often hotter than rural areas? And does humidity really make the heat feel more intense?"
+        },
+        "es": {
+          "title": "¿Cómo miden los científicos los 'registros de calor'?",
+          "subtitle": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”?",
+          "summary": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”? ¿Cómo saben los científicos cuándo una temperatura supera una marca histórica? ¿Por qué las ciudades suelen ser más calurosas que las zonas rurales? ¿Y realmente la humedad hace que el calor se sienta más intenso?"
+        }
+      },
+      "slug": "como-os-cientistas-medem-os-recordes-de-calor-e9ff2b"
+    },
+    {
       "id": "live-ae05c2f95c5a",
       "title": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
       "subtitle": "Em meio à guerra tarifária promovida pelos Estados Unidos, uma nova disputa se anuncia.",
@@ -260,7 +260,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/4a298968-0114-11f2-be92-c96e65c7c051/w:1024/p:16x9/AP26232607269564.jpg",
       "image_alt": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
@@ -299,7 +299,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/8b9f/live/ac48f450-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
       "image_alt": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
@@ -320,45 +320,6 @@
       "slug": "como-a-menopausa-expulsa-mulheres-de-seus-empregos-no-auge-da-carrei-830042"
     },
     {
-      "id": "live-6b53b2144dcb",
-      "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
-      "subtitle": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos…",
-      "summary": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos A biodiversidade brasileira concentra recursos genéticos de grande interesse científico e econômico. Um exemplo é o recente sequenciamento do genoma do açaí, por pesquisadores da Universidade Federal do Pará (UFPA) e da Embrapa publicado na revista Genome em junho deste ano.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Clima & Natureza",
-      "impact_level": "high",
-      "source_name": "G1 Meio Ambiente",
-      "source_url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-riscos-para-a-amazonia.ghtml",
-      "published_at": "2026-12-25",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
-      "image_fallback": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
-      "image_alt": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
-      "retention_days": 10,
-      "age_days": 2,
-      "translations": {
-        "pt": {
-          "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
-          "subtitle": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos…",
-          "summary": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos A biodiversidade brasileira concentra recursos genéticos de grande interesse científico e econômico. Um exemplo é o recente sequenciamento do genoma do açaí, por pesquisadores da Universidade Federal do Pará (UFPA) e da Embrapa publicado na revista Genome em junho deste ano."
-        },
-        "en": {
-          "title": "From açaí to cupuaçu: advances in biotechnology bring opportunities and risks to the Amazon",
-          "subtitle": "Recent sequencing of the açaí genome reinforces debate about who gets the profits after compounds of interest in plants and other organisms start to be produced in the laboratory Sergio Monti/Unlimphotos…",
-          "summary": "Recent sequencing of the açaí genome reinforces the debate about who gets the profits after compounds of interest in plants and other organisms start to be produced in the laboratory Sergio Monti/Unlimphotos Brazilian biodiversity concentrates genetic resources of great scientific and economic interest. One example is the recent sequencing of the açaí genome, by researchers from the Federal University of Pará (UFPA) and Embrapa published in Genome magazine in June this year."
-        },
-        "es": {
-          "title": "Del açaí al cupuaçu: los avances de la biotecnología traen oportunidades y riesgos para la Amazonía",
-          "subtitle": "La reciente secuenciación del genoma del açaí refuerza el debate sobre quién obtiene las ganancias después de que se comiencen a producir en el laboratorio compuestos de interés en plantas y otros organismos Sergio Monti/Unlimphotos…",
-          "summary": "La reciente secuenciación del genoma del açaí refuerza el debate sobre quién se queda con las ganancias después de que se comiencen a producir en laboratorio compuestos de interés en plantas y otros organismos Sergio Monti/Unlimphotos La biodiversidad brasileña concentra recursos genéticos de gran interés científico y económico. Un ejemplo es la reciente secuenciación del genoma del açaí, realizada por investigadores de la Universidad Federal de Pará (UFPA) y de Embrapa, publicada en la revista Genoma en junio de este año."
-        }
-      },
-      "slug": "do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-risc-144dcb"
-    },
-    {
       "id": "live-55572a086711",
       "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
       "subtitle": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos…",
@@ -377,7 +338,7 @@
       "image_fallback": "https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r",
       "image_alt": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
@@ -416,7 +377,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/418bfc9c-0082-11f2-8a21-93f4f5b28d02/w:1024/p:16x9/AP26358693838695.jpg",
       "image_alt": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
@@ -437,6 +398,45 @@
       "slug": "padre-de-gaza-celebra-natal-e-afirma-que-a-paz-entre-palestinos-e-is-6495bb"
     },
     {
+      "id": "live-6b53b2144dcb",
+      "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
+      "subtitle": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos…",
+      "summary": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos A biodiversidade brasileira concentra recursos genéticos de grande interesse científico e econômico. Um exemplo é o recente sequenciamento do genoma do açaí, por pesquisadores da Universidade Federal do Pará (UFPA) e da Embrapa publicado na revista Genome em junho deste ano.",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Clima & Natureza",
+      "impact_level": "high",
+      "source_name": "G1 Meio Ambiente",
+      "source_url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-riscos-para-a-amazonia.ghtml",
+      "published_at": "2026-12-25",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
+      "image_fallback": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
+      "image_alt": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
+      "retention_days": 10,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
+          "subtitle": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos…",
+          "summary": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos A biodiversidade brasileira concentra recursos genéticos de grande interesse científico e econômico. Um exemplo é o recente sequenciamento do genoma do açaí, por pesquisadores da Universidade Federal do Pará (UFPA) e da Embrapa publicado na revista Genome em junho deste ano."
+        },
+        "en": {
+          "title": "From açaí to cupuaçu: advances in biotechnology bring opportunities and risks to the Amazon",
+          "subtitle": "Recent sequencing of the açaí genome reinforces debate about who gets the profits after compounds of interest in plants and other organisms start to be produced in the laboratory Sergio Monti/Unlimphotos…",
+          "summary": "Recent sequencing of the açaí genome reinforces the debate about who gets the profits after compounds of interest in plants and other organisms start to be produced in the laboratory Sergio Monti/Unlimphotos Brazilian biodiversity concentrates genetic resources of great scientific and economic interest. One example is the recent sequencing of the açaí genome, by researchers from the Federal University of Pará (UFPA) and Embrapa published in Genome magazine in June this year."
+        },
+        "es": {
+          "title": "Del açaí al cupuaçu: los avances de la biotecnología traen oportunidades y riesgos para la Amazonía",
+          "subtitle": "La reciente secuenciación del genoma del açaí refuerza el debate sobre quién obtiene las ganancias después de que se comiencen a producir en el laboratorio compuestos de interés en plantas y otros organismos Sergio Monti/Unlimphotos…",
+          "summary": "La reciente secuenciación del genoma del açaí refuerza el debate sobre quién se queda con las ganancias después de que se comiencen a producir en laboratorio compuestos de interés en plantas y otros organismos Sergio Monti/Unlimphotos La biodiversidad brasileña concentra recursos genéticos de gran interés científico y económico. Un ejemplo es la reciente secuenciación del genoma del açaí, realizada por investigadores de la Universidad Federal de Pará (UFPA) y de Embrapa, publicada en la revista Genoma en junio de este año."
+        }
+      },
+      "slug": "do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-risc-144dcb"
+    },
+    {
       "id": "live-ffc5116d9908",
       "title": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
       "subtitle": "Longe do tradicional cenário natalino dos filmes americanos, Nova York celebra um Natal marcado por temperaturas excepcionalmente elevadas e chuvas recordes.",
@@ -455,7 +455,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/3dfd49a6-0040-11f2-b68e-dda51d11c6f2/w:1024/p:16x9/AP26358752116764.jpg",
       "image_alt": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
@@ -476,84 +476,6 @@
       "slug": "sob-influencia-do-el-nino-nova-york-registra-natal-de-calor-atipico-6d9908"
     },
     {
-      "id": "live-678f81bc44e4",
-      "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
-      "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
-      "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-      "image_alt": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
-      "retention_days": 10,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
-          "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
-          "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço."
-        },
-        "en": {
-          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-          "subtitle": "Explore Hubble Science Hubble Space Telescope NASA’s Hubble Telescope… Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space?",
-          "summary": "Article Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.\nThe finding, published Thursday in Nature Astronomy , illustrates the extreme environments that planets can be exposed to in their early lives. It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.\nThe planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers). Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth. When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method , astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.\nA team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020. Hubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study. Ultraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas.\n“When I analyzed that data, I realized that there was something interesting happening, but we didn’t know exactly what it was. So, we applied for more Hubble time to observe more transits. And with more observations came more questions. We spent a few years trying to make heads or tails of what we were observing,” said dos Santos.\nThe puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second). The team expected to see gas flowing outward under the influence of the star’s winds, not inward.\nThey also detected signs of hydrogen gas both preceding and following the planet. After comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s magnetic field lines and funneled toward the star. Much like Earth’s magnetic field, stars like DS Tuc A have both a north and south magnetic pole. But because the star is made of plasma, and is young and active, its magnetic field gets more complicated. Some of its magnetic field lines loop from one pole to the other, some make smaller loops on its surface, and other lines curve outward into space."
-        },
-        "es": {
-          "title": "Los puntos del telescopio Hubble de la NASA albergan la atmósfera del planeta despojando de estrellas",
-          "subtitle": "Explore la ciencia del Hubble Telescopio espacial Hubble El telescopio Hubble de la NASA... Inicio del Hubble Descripción general Acerca del Hubble La historia del Hubble Cronología del Hubble ¿Por qué tener un telescopio en el espacio?",
-          "summary": "Artículo Los planetas jóvenes fuera de nuestro sistema solar, llamados exoplanetas, pueden estar sujetos a graves tensiones bajo la influencia de su estrella anfitriona, especialmente si se encuentran en órbitas cercanas. Los poderosos vientos y la fuerte radiación de la estrella activa pueden despojar a la atmósfera del planeta y expulsarlo al espacio. Los astrónomos que utilizan el Telescopio Espacial Hubble de la NASA han encontrado un planeta cuya atmósfera no sólo está siendo eliminada, sino que también está siendo canalizada hacia la estrella por el campo magnético de ésta. Esto representa un ejemplo nunca antes visto de sifón magnético, un tipo de fenómeno conocido como interacción magnética estrella-planeta.\nEl hallazgo, publicado el jueves en Nature Astronomy, ilustra los entornos extremos a los que pueden estar expuestos los planetas en sus primeras vidas. También demuestra el papel que pueden desempeñar los campos magnéticos estelares en la configuración de la evolución temprana de algunos sistemas planetarios.\nEl planeta, DS Tucanae Ab, es un mundo cálido del tamaño de Neptuno que orbita su estrella cada ocho días a una distancia de menos de 13 millones de kilómetros (8 millones de millas). Su estrella anfitriona, DS Tuc A, es una estrella joven similar al Sol ubicada a sólo unos 140 años luz de la Tierra. Cuando el TESS (Transiting Exoplanet Survey Satellite) de la NASA descubrió DS Tuc Ab en 2019 mediante el método de tránsito, los astrónomos reconocieron que sería un objetivo perfecto para buscar señales de escape atmosférico debido a su órbita cercana alrededor de una estrella activa.\nUn equipo dirigido por el autor principal Leonardo dos Santos, astrónomo asociado del Instituto de Ciencias del Telescopio Espacial, observó por primera vez DS Tuc Ab con el Hubble en 2020. La capacidad del Hubble para observar la luz ultravioleta y obtener espectros de alta resolución fue fundamental para el estudio. La luz ultravioleta permitió al equipo estudiar la atmósfera superior del planeta y determinar el movimiento de cualquier gas de hidrógeno que se escapara.\n\"Cuando analicé esos datos, me di cuenta de que estaba sucediendo algo interesante, pero no sabíamos exactamente qué era. Así que solicitamos más tiempo del Hubble para observar más tránsitos. Y con más observaciones surgieron más preguntas. Pasamos algunos años tratando de entender lo que estábamos observando\", dijo dos Santos.\nEl enigma fue que las observaciones mostraron gas hidrógeno fluyendo hacia la estrella a altas velocidades, entre 60 y 250 millas por segundo (100 a 400 kilómetros por segundo). El equipo esperaba ver gas fluyendo hacia afuera bajo la influencia de los vientos de la estrella, no hacia adentro.\nTambién detectaron señales de gas hidrógeno precediendo y siguiendo al planeta. Después de comparar los datos con los modelos creados por el coautor Andrés Presa de la Universidad de Leiden, Países Bajos, el equipo concluyó que la mejor manera de explicar las observaciones era si la atmósfera que escapaba del planeta estaba siendo atrapada por las líneas del campo magnético de la estrella y canalizada hacia la estrella. Al igual que el campo magnético de la Tierra, las estrellas como DS Tuc A tienen un polo magnético norte y sur. Pero como la estrella está hecha de plasma y es joven y activa, su campo magnético se vuelve más complicado. Algunas de sus líneas de campo magnético van de un polo al otro, algunas forman bucles más pequeños en su superficie y otras líneas se curvan hacia el espacio."
-        }
-      },
-      "slug": "o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4"
-    },
-    {
-      "id": "live-e03f1e44cbb3",
-      "title": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-      "subtitle": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos.",
-      "summary": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos. Siga o canal do g1 no WhatsApp Em entrevista coletiva, o porta-voz da diplomacia chinesa, Guo Jiakun, afirmou que a proposta, que foi aprovada pelo Congresso americano há três dias e ainda depende da sanção do presidente Donald Trump, \"prejudica gravemente\" as relações bilaterais entre os dois países.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "high",
-      "source_name": "G1 Tecnologia",
-      "source_url": "https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
-      "image_fallback": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
-      "image_alt": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-      "retention_days": 10,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-          "subtitle": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos.",
-          "summary": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos. Siga o canal do g1 no WhatsApp Em entrevista coletiva, o porta-voz da diplomacia chinesa, Guo Jiakun, afirmou que a proposta, que foi aprovada pelo Congresso americano há três dias e ainda depende da sanção do presidente Donald Trump, \"prejudica gravemente\" as relações bilaterais entre os dois países."
-        },
-        "en": {
-          "title": "China says it will 'respond firmly' if US law restricting chip exports comes into force",
-          "subtitle": "US Congress restricts chip exports China said on Thursday (24) that it \"will respond firmly\" if a law restricting chip exports comes into force in the United States.",
-          "summary": "US Congress restricts chip exports China said on Thursday (24) that it \"will respond firmly\" if a law restricting chip exports comes into force in the United States. Follow the g1 channel on WhatsApp At a press conference, Chinese diplomacy spokesman Guo Jiakun stated that the proposal, which was approved by the American Congress three days ago and still depends on President Donald Trump's sanction, \"serious harms\" bilateral relations between the two countries."
-        },
-        "es": {
-          "title": "China dice que \"responderá con firmeza\" si la ley estadounidense que restringe las exportaciones de chips entra en vigor",
-          "subtitle": "El Congreso de Estados Unidos restringe las exportaciones de chips China dijo el jueves (24) que \"responderá con firmeza\" si una ley que restrinja las exportaciones de chips entra en vigor en Estados Unidos.",
-          "summary": "El Congreso de Estados Unidos restringe las exportaciones de chips China dijo el jueves (24) que \"responderá con firmeza\" si una ley que restrinja las exportaciones de chips entra en vigor en Estados Unidos. Siga el canal g1 en WhatsApp En rueda de prensa, el portavoz de la diplomacia china, Guo Jiakun, afirmó que la propuesta, que fue aprobada por el Congreso estadounidense hace tres días y aún depende de la sanción del presidente Donald Trump, \"perjudica gravemente\" las relaciones bilaterales entre ambos países."
-        }
-      },
-      "slug": "china-diz-que-respondera-com-firmeza-caso-lei-dos-eua-que-restringe-44cbb3"
-    },
-    {
       "id": "live-83fe40556dde",
       "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
       "subtitle": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia.",
@@ -572,7 +494,7 @@
       "image_fallback": "https://imagens.ebc.com.br/gK-3Up6ArdYV9yWSeWUYTk9VFcA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_drive_thru_universidade_estadual_do_rio_de_janeiro_uerj_tnrgo_abr_2502214601_0.jpg?itok=yYha-OqU",
       "image_alt": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
@@ -593,6 +515,84 @@
       "slug": "cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde"
     },
     {
+      "id": "live-e03f1e44cbb3",
+      "title": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
+      "subtitle": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos.",
+      "summary": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos. Siga o canal do g1 no WhatsApp Em entrevista coletiva, o porta-voz da diplomacia chinesa, Guo Jiakun, afirmou que a proposta, que foi aprovada pelo Congresso americano há três dias e ainda depende da sanção do presidente Donald Trump, \"prejudica gravemente\" as relações bilaterais entre os dois países.",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Diplomacia & Comércio Exterior",
+      "impact_level": "high",
+      "source_name": "G1 Tecnologia",
+      "source_url": "https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml",
+      "published_at": "2026-12-24",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
+      "image_fallback": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
+      "image_alt": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
+      "retention_days": 10,
+      "age_days": 4,
+      "translations": {
+        "pt": {
+          "title": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
+          "subtitle": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos.",
+          "summary": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos. Siga o canal do g1 no WhatsApp Em entrevista coletiva, o porta-voz da diplomacia chinesa, Guo Jiakun, afirmou que a proposta, que foi aprovada pelo Congresso americano há três dias e ainda depende da sanção do presidente Donald Trump, \"prejudica gravemente\" as relações bilaterais entre os dois países."
+        },
+        "en": {
+          "title": "China says it will 'respond firmly' if US law restricting chip exports comes into force",
+          "subtitle": "US Congress restricts chip exports China said on Thursday (24) that it \"will respond firmly\" if a law restricting chip exports comes into force in the United States.",
+          "summary": "US Congress restricts chip exports China said on Thursday (24) that it \"will respond firmly\" if a law restricting chip exports comes into force in the United States. Follow the g1 channel on WhatsApp At a press conference, Chinese diplomacy spokesman Guo Jiakun stated that the proposal, which was approved by the American Congress three days ago and still depends on President Donald Trump's sanction, \"serious harms\" bilateral relations between the two countries."
+        },
+        "es": {
+          "title": "China dice que \"responderá con firmeza\" si la ley estadounidense que restringe las exportaciones de chips entra en vigor",
+          "subtitle": "El Congreso de Estados Unidos restringe las exportaciones de chips China dijo el jueves (24) que \"responderá con firmeza\" si una ley que restrinja las exportaciones de chips entra en vigor en Estados Unidos.",
+          "summary": "El Congreso de Estados Unidos restringe las exportaciones de chips China dijo el jueves (24) que \"responderá con firmeza\" si una ley que restrinja las exportaciones de chips entra en vigor en Estados Unidos. Siga el canal g1 en WhatsApp En rueda de prensa, el portavoz de la diplomacia china, Guo Jiakun, afirmó que la propuesta, que fue aprobada por el Congreso estadounidense hace tres días y aún depende de la sanción del presidente Donald Trump, \"perjudica gravemente\" las relaciones bilaterales entre ambos países."
+        }
+      },
+      "slug": "china-diz-que-respondera-com-firmeza-caso-lei-dos-eua-que-restringe-44cbb3"
+    },
+    {
+      "id": "live-678f81bc44e4",
+      "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
+      "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
+      "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço.",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "published_at": "2026-12-24",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
+      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
+      "image_alt": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
+      "retention_days": 10,
+      "age_days": 4,
+      "translations": {
+        "pt": {
+          "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
+          "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
+          "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço."
+        },
+        "en": {
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "subtitle": "Explore Hubble Science Hubble Space Telescope NASA’s Hubble Telescope… Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space?",
+          "summary": "Article Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.\nThe finding, published Thursday in Nature Astronomy , illustrates the extreme environments that planets can be exposed to in their early lives. It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.\nThe planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers). Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth. When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method , astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.\nA team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020. Hubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study. Ultraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas.\n“When I analyzed that data, I realized that there was something interesting happening, but we didn’t know exactly what it was. So, we applied for more Hubble time to observe more transits. And with more observations came more questions. We spent a few years trying to make heads or tails of what we were observing,” said dos Santos.\nThe puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second). The team expected to see gas flowing outward under the influence of the star’s winds, not inward.\nThey also detected signs of hydrogen gas both preceding and following the planet. After comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s magnetic field lines and funneled toward the star. Much like Earth’s magnetic field, stars like DS Tuc A have both a north and south magnetic pole. But because the star is made of plasma, and is young and active, its magnetic field gets more complicated. Some of its magnetic field lines loop from one pole to the other, some make smaller loops on its surface, and other lines curve outward into space."
+        },
+        "es": {
+          "title": "Los puntos del telescopio Hubble de la NASA albergan la atmósfera del planeta despojando de estrellas",
+          "subtitle": "Explore la ciencia del Hubble Telescopio espacial Hubble El telescopio Hubble de la NASA... Inicio del Hubble Descripción general Acerca del Hubble La historia del Hubble Cronología del Hubble ¿Por qué tener un telescopio en el espacio?",
+          "summary": "Artículo Los planetas jóvenes fuera de nuestro sistema solar, llamados exoplanetas, pueden estar sujetos a graves tensiones bajo la influencia de su estrella anfitriona, especialmente si se encuentran en órbitas cercanas. Los poderosos vientos y la fuerte radiación de la estrella activa pueden despojar a la atmósfera del planeta y expulsarlo al espacio. Los astrónomos que utilizan el Telescopio Espacial Hubble de la NASA han encontrado un planeta cuya atmósfera no sólo está siendo eliminada, sino que también está siendo canalizada hacia la estrella por el campo magnético de ésta. Esto representa un ejemplo nunca antes visto de sifón magnético, un tipo de fenómeno conocido como interacción magnética estrella-planeta.\nEl hallazgo, publicado el jueves en Nature Astronomy, ilustra los entornos extremos a los que pueden estar expuestos los planetas en sus primeras vidas. También demuestra el papel que pueden desempeñar los campos magnéticos estelares en la configuración de la evolución temprana de algunos sistemas planetarios.\nEl planeta, DS Tucanae Ab, es un mundo cálido del tamaño de Neptuno que orbita su estrella cada ocho días a una distancia de menos de 13 millones de kilómetros (8 millones de millas). Su estrella anfitriona, DS Tuc A, es una estrella joven similar al Sol ubicada a sólo unos 140 años luz de la Tierra. Cuando el TESS (Transiting Exoplanet Survey Satellite) de la NASA descubrió DS Tuc Ab en 2019 mediante el método de tránsito, los astrónomos reconocieron que sería un objetivo perfecto para buscar señales de escape atmosférico debido a su órbita cercana alrededor de una estrella activa.\nUn equipo dirigido por el autor principal Leonardo dos Santos, astrónomo asociado del Instituto de Ciencias del Telescopio Espacial, observó por primera vez DS Tuc Ab con el Hubble en 2020. La capacidad del Hubble para observar la luz ultravioleta y obtener espectros de alta resolución fue fundamental para el estudio. La luz ultravioleta permitió al equipo estudiar la atmósfera superior del planeta y determinar el movimiento de cualquier gas de hidrógeno que se escapara.\n\"Cuando analicé esos datos, me di cuenta de que estaba sucediendo algo interesante, pero no sabíamos exactamente qué era. Así que solicitamos más tiempo del Hubble para observar más tránsitos. Y con más observaciones surgieron más preguntas. Pasamos algunos años tratando de entender lo que estábamos observando\", dijo dos Santos.\nEl enigma fue que las observaciones mostraron gas hidrógeno fluyendo hacia la estrella a altas velocidades, entre 60 y 250 millas por segundo (100 a 400 kilómetros por segundo). El equipo esperaba ver gas fluyendo hacia afuera bajo la influencia de los vientos de la estrella, no hacia adentro.\nTambién detectaron señales de gas hidrógeno precediendo y siguiendo al planeta. Después de comparar los datos con los modelos creados por el coautor Andrés Presa de la Universidad de Leiden, Países Bajos, el equipo concluyó que la mejor manera de explicar las observaciones era si la atmósfera que escapaba del planeta estaba siendo atrapada por las líneas del campo magnético de la estrella y canalizada hacia la estrella. Al igual que el campo magnético de la Tierra, las estrellas como DS Tuc A tienen un polo magnético norte y sur. Pero como la estrella está hecha de plasma y es joven y activa, su campo magnético se vuelve más complicado. Algunas de sus líneas de campo magnético van de un polo al otro, algunas forman bucles más pequeños en su superficie y otras líneas se curvan hacia el espacio."
+        }
+      },
+      "slug": "o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4"
+    },
+    {
       "id": "live-5bce1f801884",
       "title": "Belém celebra o Natal com esperança de paz após vários anos de guerra",
       "subtitle": "A cidade de Belém celebra o Natal nesta quinta-feira (24) com a esperança de paz e um futuro melhor, após anos de guerra no Oriente Médio.",
@@ -611,7 +611,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/57d27498-ff94-11f1-887f-93f4f5b28d02/w:1024/p:16x9/AP26357596835947.jpg",
       "image_alt": "Belém celebra o Natal com esperança de paz após vários anos de guerra",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Belém celebra o Natal com esperança de paz após vários anos de guerra",
@@ -650,7 +650,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/b2c52336-0ff1-11ea-8a6a-005056a99247/w:1024/p:16x9/energia_eol_600.jpg",
       "image_alt": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
@@ -689,7 +689,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/eb0bda1a-ff03-11f1-befa-216aed18483f/w:1024/p:16x9/2026-12-22T094249Z-1408985864-RC2CCPAC0BN7-RTRMADP-3-CHRISTMAS-SEASON-ZAPORIZHZHIA-TREE.jpg",
       "image_alt": "Frágil trégua de Natal entra em vigor na Ucrânia e Zelensky propõe prolongar cessar-fogo até janeiro",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Frágil trégua de Natal entra em vigor na Ucrânia e Zelensky propõe prolongar cessar-fogo até janeiro",
@@ -728,7 +728,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/e6b4d7d2-ff76-11f1-b6b3-dda51d11c6f2/w:1024/p:16x9/AP26355352819037.jpg",
       "image_alt": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
@@ -767,7 +767,7 @@
       "image_fallback": "https://imagens.ebc.com.br/EIoZVkgtFXz7BCzo-dxBtuR458M=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017561_0.jpg?itok=yMMrOrvs",
       "image_alt": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
       "retention_days": 5,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
@@ -806,7 +806,7 @@
       "image_fallback": "https://imagens.ebc.com.br/ILh1LR1L6cESbnOKYOU4kOdKPzk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-recordar-tv-clara-nunes-divulgacao-tv-brasil.jpg?itok=HbRgge0q",
       "image_alt": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
@@ -845,7 +845,7 @@
       "image_fallback": "https://imagens.ebc.com.br/2bmw9p_eUK2jmZh1o5ybvs39Jck=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/natal-sp_rvrsa_2012215403.jpg?itok=8jACNj2o",
       "image_alt": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
       "retention_days": 5,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
@@ -864,396 +864,6 @@
         }
       },
       "slug": "natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-crist-225fe6"
-    },
-    {
-      "id": "live-cb9107afe341",
-      "title": "Lei destina R$ 15,2 milhões a investimentos em três estatais",
-      "subtitle": "Três empresas estatais terão R$ 15,2 milhões adicionais para investimentos em tecnologia da informação, infraestrutura de transporte de gás natural e adequação de imóveis.",
-      "summary": "Três empresas estatais terão R$ 15,2 milhões adicionais para investimentos em tecnologia da informação, infraestrutura de transporte de gás natural e adequação de imóveis. A Lei 15.595 , que abre crédito suplementar ao Orçamento de Investimento da União, foi sancionada pelo presidente Luiz Inácio Lula da Silva e publicada nesta quarta-feira (23) em edição extra do Diário Oficial da União .\nA Transportadora Brasileira Gasoduto Bolívia-Brasil (TBG) receberá a maior parcela dos recursos: R$ 9,36 milhões para a expansão do trecho sul do Gasoduto Bolívia-Brasil. O dinheiro virá de recursos inicialmente destinados à manutenção da infraestrutura de transporte de gás natural.\nA BB Ativos S.A. terá R$ 5,3 milhões para investimentos em tecnologia da informação, financiados com receitas próprias da empresa.\nJá a Companhia Docas do Ceará (CDC) receberá R$ 600 mil para a manutenção e adequação de imóveis. Os recursos estavam inicialmente previstos para melhorias nas instalações de atracação de embarcações, movimentação e armazenamento de cargas do Porto de Fortaleza.\nA lei é originada do Projeto de Lei do Congresso (PLN) 34/2026 , aprovada pelos parlamentares em 17 de dezembro .\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Gás natural Orçamento Tecnologia da informação",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Agência Senado",
-      "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais",
-      "published_at": "2026-12-23",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais/conteudo141-9116657.jpg",
-      "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/23/lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais/conteudo141-9116657.jpg",
-      "image_alt": "Lei destina R$ 15,2 milhões a investimentos em três estatais",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Lei destina R$ 15,2 milhões a investimentos em três estatais",
-          "subtitle": "Três empresas estatais terão R$ 15,2 milhões adicionais para investimentos em tecnologia da informação, infraestrutura de transporte de gás natural e adequação de imóveis.",
-          "summary": "Três empresas estatais terão R$ 15,2 milhões adicionais para investimentos em tecnologia da informação, infraestrutura de transporte de gás natural e adequação de imóveis. A Lei 15.595 , que abre crédito suplementar ao Orçamento de Investimento da União, foi sancionada pelo presidente Luiz Inácio Lula da Silva e publicada nesta quarta-feira (23) em edição extra do Diário Oficial da União .\nA Transportadora Brasileira Gasoduto Bolívia-Brasil (TBG) receberá a maior parcela dos recursos: R$ 9,36 milhões para a expansão do trecho sul do Gasoduto Bolívia-Brasil. O dinheiro virá de recursos inicialmente destinados à manutenção da infraestrutura de transporte de gás natural.\nA BB Ativos S.A. terá R$ 5,3 milhões para investimentos em tecnologia da informação, financiados com receitas próprias da empresa.\nJá a Companhia Docas do Ceará (CDC) receberá R$ 600 mil para a manutenção e adequação de imóveis. Os recursos estavam inicialmente previstos para melhorias nas instalações de atracação de embarcações, movimentação e armazenamento de cargas do Porto de Fortaleza.\nA lei é originada do Projeto de Lei do Congresso (PLN) 34/2026 , aprovada pelos parlamentares em 17 de dezembro .\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Gás natural Orçamento Tecnologia da informação"
-        },
-        "en": {
-          "title": "Law allocates R$ 15.2 million to investments in three state-owned companies",
-          "subtitle": "Three state-owned companies will have an additional R$15.2 million for investments in information technology, natural gas transport infrastructure and property adaptation.",
-          "summary": "Three state-owned companies will have an additional R$15.2 million for investments in information technology, natural gas transport infrastructure and property adaptation. Law 15,595, which opens additional credit to the Union's Investment Budget, was sanctioned by President Luiz Inácio Lula da Silva and published this Wednesday (23) in an extra edition of the Official Gazette of the Union.\nTransportadora Brasileira Gasoduto Bolivia-Brasil (TBG) will receive the largest portion of the resources: R$9.36 million for the expansion of the southern section of the Bolivia-Brazil Gas Pipeline. The money will come from resources initially allocated to maintaining the natural gas transport infrastructure.\nBB Ativos S.A. will have R$5.3 million for investments in information technology, financed with the company's own revenues.\nCompanhia Docas do Ceará (CDC) will receive R$600,000 for the maintenance and adaptation of properties. The resources were initially planned for improvements to the facilities for docking vessels, handling and storing cargo at the Port of Fortaleza.\nThe law originates from Congressional Bill (PLN) 34/2026, approved by parliamentarians on December 17th.\nSenado Agency (Reproduction authorized upon citation from Senado Agency)\nMORE NEWS ABOUT: Natural gas Budget Information technology"
-        },
-        "es": {
-          "title": "Ley destina R$ 15,2 millones para inversiones en tres empresas estatales",
-          "subtitle": "Tres empresas estatales dispondrán de R$ 15,2 millones adicionales para inversiones en tecnología de la información, infraestructura de transporte de gas natural y adecuación de propiedades.",
-          "summary": "Tres empresas estatales dispondrán de R$ 15,2 millones adicionales para inversiones en tecnología de la información, infraestructura de transporte de gas natural y adecuación de propiedades. La Ley 15.595, que abre un crédito adicional al Presupuesto de Inversiones de la Unión, fue sancionada por el presidente Luiz Inácio Lula da Silva y publicada este miércoles (23) en una edición extra del Diario Oficial de la Unión.\nLa Transportadora Brasileira Gasoduto Bolivia-Brasil (TBG) recibirá la mayor parte de los recursos: R$ 9,36 millones para la ampliación del tramo sur del Gasoducto Bolivia-Brasil. El dinero provendrá de recursos destinados inicialmente al mantenimiento de la infraestructura de transporte de gas natural.\nBB Ativos S.A. dispondrá de R$ 5,3 millones para inversiones en tecnología de la información, financiadas con ingresos propios de la empresa.\nLa Companhia Docas do Ceará (CDC) recibirá R$ 600 mil para el mantenimiento y adecuación de las propiedades. Los recursos fueron inicialmente previstos para mejoras en las instalaciones de atraque de embarcaciones, manipulación y almacenamiento de carga en el Puerto de Fortaleza.\nLa ley tiene su origen en el Proyecto de Ley del Congreso (PLN) 34/2026, aprobado por los parlamentarios el 17 de diciembre.\nAgencia del Senado (Reproducción autorizada previa cita de la Agencia del Senado)\nMÁS NOTICIAS SOBRE: Gas natural Presupuesto Tecnologías de la información"
-        }
-      },
-      "slug": "lei-destina-r-15-2-milhoes-a-investimentos-em-tres-estatais-afe341"
-    },
-    {
-      "id": "live-6e4e6ea9182a",
-      "title": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I",
-      "subtitle": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I renata.moehlecke Qua, 23/12/2026 - 10:58…",
-      "summary": "A Fiocruz e a Universidade de Aveiro (UA), de Portugal, renovam o Acordo de Cooperação em Ciência, Tecnologia e Inovação (CT&I). A assinatura virtual do Termo Aditivo ocorreu nesta segunda-feira (21/12) e formalizou a prorrogação da parceria por mais um ano, garantindo a continuidade da cooperação entre as instituições.\nA renovação representa a continuidade do diálogo e da articulação institucional entre Brasil e Portugal, mantendo um ambiente favorável ao intercâmbio de conhecimentos e à identificação de oportunidades de colaboração nas áreas de ciência, tecnologia e inovação. A cerimônia contou com a participação da diretora do Instituto de Tecnologia em Fármacos (Farmanguinhos/Fiocruz), Silvia Santos; do coordenador das ações de Farmanguinhos/Fiocruz em Portugal, Jorge Magalhães; de representantes da Assistência Técnica Processual e do Núcleo de Inovação Tecnológica (NIT) de Farmanguinhos/Fiocruz, Juliana Rolim e Carla Silveira; da responsável pela representação da Fiocruz em Portugal, Camile Sachetti; e do Reitor da Universidade de Aveiro, Artur Silva.\nCamile Sachetti destacou a importância das experiências inovadoras e acadêmica das instituições. “Fico encantada com a transdisciplinaridade da UA na saúde, integrando química, engenharia mecânica e biotecnologia, e parabenizo-os pela liderança em patentes e pelo sucesso das suas spin-offs . Tenho certeza de que a universidade está com o parceiro certo. Farmanguinhos é um pilar do nosso complexo industrial da saúde e vital para o [Sistema Único de Saúde] SUS, garantindo medicamentos essenciais a milhões de brasileiros. Unimos aqui uma potência acadêmica e inovadora a uma instituição que transforma ciência em política pública. Que este termo aditivo seja mais um passo concreto para levarmos soluções reais aos nossos sistemas de saúde”, afirmou.\nSilvia Santos comenta sobre os cursos já realizados em parceria e reafirma o compromisso com novas possibilidades em ciência, tecnologia e inovação. “Este aditivo é um motivo de muita gratidão, porque reconhecemos a tradição, a qualidade do serviço e da interação com a Universidade de Aveiro. Nós inovamos, em 2021, quando fizemos um Simpósio Internacional e, em 2025, com um curso de formação em empreendedorismo. Vemos concretude no que temos desenhado e reconhecemos a importância da contribuição de Aveiro para o nosso crescimento, nosso amadurecimento e toda essa parte de investigação, do doutoramento e da pesquisa, do desenvolvimento e da produção em fármacos, para novas entregas de uma ciência que transforma vidas”, disse.\nA parceria também reforça a importância da cooperação internacional para aproximar pesquisadores, compartilhar experiências e estimular iniciativas conjuntas que contribuam para o desenvolvimento científico e tecnológico, inclusive em plantas medicinais dentro do universo da biodiversidade em saúde. Artur Silva relatou as novas possibilidades que podem surgir com a continuação da parceria. “Este aditivo é uma continuação de algo que está sendo construído e eu espero que no futuro consigamos continuar este percurso que já temos e ampliá-lo para outras áreas. Devido à nossa intermultitransdisciplinaridade, temos muitas possibilidade",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Rio de Janeiro",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Agência Fiocruz",
-      "source_url": "https://agencia.fiocruz.br/fiocruz-e-universidade-de-aveiro-renovam-cooperacao-em-cti",
-      "published_at": "2026-12-23",
-      "read_time_min": 2,
-      "verified": 1,
-      "image_url": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/universidadeaveiro.jpeg",
-      "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/universidadeaveiro.jpeg",
-      "image_alt": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I",
-          "subtitle": "Fiocruz e Universidade de Aveiro renovam cooperação em CT&I renata.moehlecke Qua, 23/12/2026 - 10:58…",
-          "summary": "A Fiocruz e a Universidade de Aveiro (UA), de Portugal, renovam o Acordo de Cooperação em Ciência, Tecnologia e Inovação (CT&I). A assinatura virtual do Termo Aditivo ocorreu nesta segunda-feira (21/12) e formalizou a prorrogação da parceria por mais um ano, garantindo a continuidade da cooperação entre as instituições.\nA renovação representa a continuidade do diálogo e da articulação institucional entre Brasil e Portugal, mantendo um ambiente favorável ao intercâmbio de conhecimentos e à identificação de oportunidades de colaboração nas áreas de ciência, tecnologia e inovação. A cerimônia contou com a participação da diretora do Instituto de Tecnologia em Fármacos (Farmanguinhos/Fiocruz), Silvia Santos; do coordenador das ações de Farmanguinhos/Fiocruz em Portugal, Jorge Magalhães; de representantes da Assistência Técnica Processual e do Núcleo de Inovação Tecnológica (NIT) de Farmanguinhos/Fiocruz, Juliana Rolim e Carla Silveira; da responsável pela representação da Fiocruz em Portugal, Camile Sachetti; e do Reitor da Universidade de Aveiro, Artur Silva.\nCamile Sachetti destacou a importância das experiências inovadoras e acadêmica das instituições. “Fico encantada com a transdisciplinaridade da UA na saúde, integrando química, engenharia mecânica e biotecnologia, e parabenizo-os pela liderança em patentes e pelo sucesso das suas spin-offs . Tenho certeza de que a universidade está com o parceiro certo. Farmanguinhos é um pilar do nosso complexo industrial da saúde e vital para o [Sistema Único de Saúde] SUS, garantindo medicamentos essenciais a milhões de brasileiros. Unimos aqui uma potência acadêmica e inovadora a uma instituição que transforma ciência em política pública. Que este termo aditivo seja mais um passo concreto para levarmos soluções reais aos nossos sistemas de saúde”, afirmou.\nSilvia Santos comenta sobre os cursos já realizados em parceria e reafirma o compromisso com novas possibilidades em ciência, tecnologia e inovação. “Este aditivo é um motivo de muita gratidão, porque reconhecemos a tradição, a qualidade do serviço e da interação com a Universidade de Aveiro. Nós inovamos, em 2021, quando fizemos um Simpósio Internacional e, em 2025, com um curso de formação em empreendedorismo. Vemos concretude no que temos desenhado e reconhecemos a importância da contribuição de Aveiro para o nosso crescimento, nosso amadurecimento e toda essa parte de investigação, do doutoramento e da pesquisa, do desenvolvimento e da produção em fármacos, para novas entregas de uma ciência que transforma vidas”, disse.\nA parceria também reforça a importância da cooperação internacional para aproximar pesquisadores, compartilhar experiências e estimular iniciativas conjuntas que contribuam para o desenvolvimento científico e tecnológico, inclusive em plantas medicinais dentro do universo da biodiversidade em saúde. Artur Silva relatou as novas possibilidades que podem surgir com a continuação da parceria. “Este aditivo é uma continuação de algo que está sendo construído e eu espero que no futuro consigamos continuar este percurso que já temos e ampliá-lo para outras áreas. Devido à nossa intermultitransdisciplinaridade, temos muitas possibilidade"
-        },
-        "en": {
-          "title": "Fiocruz and University of Aveiro renew cooperation in ST&I",
-          "subtitle": "Fiocruz and University of Aveiro renew cooperation in CT&I renata.moehlecke Wed, 23/12/2026 - 10:58…",
-          "summary": "Fiocruz and the University of Aveiro (UA), from Portugal, renew the Cooperation Agreement in Science, Technology and Innovation (CT&I). The virtual signing of the Addendum took place this Monday (21/12) and formalized the extension of the partnership for another year, ensuring the continuity of cooperation between the institutions.\nThe renewal represents the continuity of dialogue and institutional articulation between Brazil and Portugal, maintaining a favorable environment for the exchange of knowledge and the identification of collaboration opportunities in the areas of science, technology and innovation. The ceremony was attended by the director of the Institute of Pharmaceutical Technology (Farmanguinhos/Fiocruz), Silvia Santos; the coordinator of Farmanguinhos/Fiocruz actions in Portugal, Jorge Magalhães; representatives of Procedural Technical Assistance and the Technological Innovation Center (NIT) of Farmanguinhos/Fiocruz, Juliana Rolim and Carla Silveira; the person responsible for representing Fiocruz in Portugal, Camile Sachetti; and the Rector of the University of Aveiro, Artur Silva.\nCamile Sachetti highlighted the importance of the institutions' innovative and academic experiences. \"I am delighted with UA's transdisciplinarity in health, integrating chemistry, mechanical engineering and biotechnology, and I congratulate them for their leadership in patents and the success of their spin-offs. I am sure that the university has the right partner. Farmanguinhos is a pillar of our health industrial complex and vital for the [Sistema Único de Saúde] SUS, guaranteeing essential medicines for millions of Brazilians. We unite here an academic and innovative powerhouse with an institution that transforms science into public policy. May this additive term be another concrete step towards bringing real solutions to our health systems”, he stated.\nSilvia Santos comments on the courses already held in partnership and reaffirms the commitment to new possibilities in science, technology and innovation. \"This addition is a reason for great gratitude, because we recognize the tradition, quality of service and interaction with the University of Aveiro. We innovated, in 2021, when we held an International Symposium and, in 2025, with a training course in entrepreneurship. We see concreteness in what we have designed and recognize the importance of Aveiro's contribution to our growth, our maturation and all this research, doctoral and research, development and production in pharmaceuticals, for new deliveries of a science that transforms lives”, he said.\nThe partnership also reinforces the importance of international cooperation to bring researchers together, share experiences and stimulate joint initiatives that contribute to scientific and technological development, including in medicinal plants within the universe of biodiversity in health. Artur Silva reported on the new possibilities that could arise with the continuation of the partnership. \"This addition is a continuation of something that is being built and I hope that in the future we will be able to continue this path that we already have and expand it to other areas. Due to our intermultitransdisciplinarity, we have many possibilities"
-        },
-        "es": {
-          "title": "Fiocruz y Universidad de Aveiro renuevan cooperación en CT&I",
-          "subtitle": "Fiocruz y la Universidad de Aveiro renuevan cooperación en CT&I renata.moehlecke miércoles, 23/12/2026 - 10:58…",
-          "summary": "Fiocruz y la Universidad de Aveiro (UA), de Portugal, renuevan el Acuerdo de Cooperación en Ciencia, Tecnología e Innovación (CT&I). La firma virtual de la Adenda tuvo lugar este lunes (21/12) y formalizó la extensión de la asociación por un año más, asegurando la continuidad de la cooperación entre las instituciones.\nLa renovación representa la continuidad del diálogo y la articulación institucional entre Brasil y Portugal, manteniendo un ambiente favorable para el intercambio de conocimientos y la identificación de oportunidades de colaboración en las áreas de ciencia, tecnología e innovación. A la ceremonia asistieron la directora del Instituto de Tecnología Farmacéutica (Farmanguinhos/Fiocruz), Silvia Santos; el coordinador de acciones de Farmanguinhos/Fiocruz en Portugal, Jorge Magalhães; representantes de Asistencia Técnica Procesal y del Centro de Innovación Tecnológica (NIT) de Farmanguinhos/Fiocruz, Juliana Rolim y Carla Silveira; la responsable de representar a Fiocruz en Portugal, Camile Sachetti; y el rector de la Universidad de Aveiro, Artur Silva.\nCamile Sachetti destacó la importancia de las experiencias innovadoras y académicas de las instituciones. \"Estoy encantado con la transdisciplinariedad en salud de la UA, integrando química, ingeniería mecánica y biotecnología, y los felicito por su liderazgo en patentes y el éxito de sus spin-offs. Estoy seguro de que la universidad tiene el socio adecuado. Farmanguinhos es un pilar de nuestro complejo industrial de salud y vital para el [Sistema Único de Saúde] SUS, garantizando medicamentos esenciales para millones de brasileños. Unimos aquí una potencia académica e innovadora con una institución que transforma la ciencia Que este término aditivo sea un paso más concreto para traer soluciones reales a nuestros sistemas de salud”, afirmó.\nSilvia Santos comenta los cursos ya realizados en alianza y reafirma el compromiso con nuevas posibilidades en ciencia, tecnología e innovación. \"Esta incorporación es motivo de gran gratitud, porque reconocemos la tradición, la calidad del servicio y la interacción con la Universidad de Aveiro. Innovamos, en 2021, cuando realizamos un Simposio Internacional y, en 2025, con un curso de formación en emprendimiento. Vemos concreción en lo que hemos diseñado y reconocemos la importancia de la contribución de Aveiro a nuestro crecimiento, a nuestra maduración y a toda esta investigación, doctorado e investigación, desarrollo y producción en productos farmacéuticos, para nuevas entregas de una ciencia. que transforma vidas”, afirmó.\nLa asociación también refuerza la importancia de la cooperación internacional para reunir a investigadores, compartir experiencias y estimular iniciativas conjuntas que contribuyan al desarrollo científico y tecnológico, incluso en plantas medicinales dentro del universo de la biodiversidad en salud. Artur Silva informó sobre las nuevas posibilidades que podrían surgir con la continuación de la colaboración. \"Esta incorporación es una continuación de algo que se está construyendo y espero que en el futuro podamos continuar este camino que ya tenemos y expandirlo a otras áreas. Debido a nuestra intermultitransdisciplinariedad, tenemos muchas posibilidades."
-        }
-      },
-      "slug": "fiocruz-e-universidade-de-aveiro-renovam-cooperacao-em-ct-i-a9182a"
-    },
-    {
-      "id": "live-3697408abb7c",
-      "title": "Drones lunares MoonFall da NASA tomando forma no JPL",
-      "subtitle": "5 min de leitura Preparativos para as próximas simulações de Moonwalk em andamento (e subaquáticas) Os três drones propulsores que compõem a missão MoonFall da NASA exploram a superfície lunar no conceito deste artista.",
-      "summary": "Artigo Inspirado nos voos pioneiros feitos pelos céus do Planeta Vermelho pelo helicóptero Ingenuity Mars da NASA, uma missão para enviar um grupo de drones voadores à região do Pólo Sul da Lua está avançando no Laboratório de Propulsão a Jato da agência, no sul da Califórnia. A missão, MoonFall, faz parte da Fase 1 da Base Lunar, o primeiro posto avançado lunar da humanidade.\nDesde que a NASA anunciou o MoonFall em março de 2026, uma equipe de cerca de 140 engenheiros e especialistas do JPL trabalhou para refinar o conceito da missão e o design do drone, construir protótipos, testar sistemas em ambientes reais e simulados e planejar a construção de hardware. Atualmente, eles estão testando software de voo em campo usando um drone comercial. Daqui a cerca de um ano, o primeiro drone MoonFall estará completo e pronto para testes ambientais para garantir que possa suportar os rigores do lançamento e da aterrissagem.\n\"Tem sido um turbilhão. Passamos de algo que era apenas um conceito em fevereiro, para o projeto preliminar e para a construção de hardware em tão pouco tempo\", disse Ray Baker, gerente de projeto da missão MoonFall no JPL. “Agora estamos entrando em um período crítico e estamos animados para começar a cortar metal.”\nAté ao final de 2028, um trio de drones de três pernas – cada um com cerca de 6,6 pés (2 metros) de diâmetro e 3,8 pés (1,2 metros) de altura – voará para a Lua (um quarto drone permanecerá na Terra como reserva). A missão será lançada da Estação da Força Espacial de Cabo Canaveral, na Flórida, a bordo de um foguete Blue Origin New Glenn. Uma versão personalizada da espaçonave Elytra Dark da Firefly Aerospace se separará do foguete e transportará os drones da órbita da Terra até a Lua, e então os implantará cerca de 22 milhas (35 quilômetros) acima da superfície lunar. Cada drone de 550 libras (250 quilogramas) empregará seis pequenos motores de foguete para pousar de forma autônoma em locais separados e estrategicamente importantes.\nEntão, durante as horas do dia de um único dia lunar (cerca de 14 dias terrestres), os drones farão até quatro saltos parabólicos, com cada drone visando cobrir cerca de 5 quilômetros (3,1 milhas) no total. (O seu alcance total dependerá da quantidade de combustível que gastam na sua descida inicial à superfície.) O objetivo é demonstrar a viabilidade dos drones MoonFall para futuras explorações e empreendimentos científicos, ao mesmo tempo que transmite imagens nunca antes vistas e outros dados científicos de volta à Terra.\n“Eles sobrevoarão e examinarão o terreno que não podemos acessar com astronautas ou rovers – fazendo reconhecimento para a Base Lunar”, disse Autumn Lui, vice-gerente de projeto da missão no JPL. “Nós os chamamos de drones porque eles desempenharão uma função semelhante aos drones terrestres, mas na verdade são pequenas espaçonaves por si só.”\nEmbora o planejamento da rota seja concluído antes do lançamento da missão, os drones contarão com software e algoritmos como os que o Ingenuity utilizou para decolar e pousar de forma autônoma, usando suas câmeras de navegação e prevenção de perigos, bem como outros sensores para fazer ajustes no vôo e identificar locais de pouso seguros.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
-      "published_at": "2026-12-23",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-      "image_fallback": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26786-moonfall-artwork-scouting.jpg?w=2048",
-      "image_alt": "Drones lunares MoonFall da NASA tomando forma no JPL",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Drones lunares MoonFall da NASA tomando forma no JPL",
-          "subtitle": "5 min de leitura Preparativos para as próximas simulações de Moonwalk em andamento (e subaquáticas) Os três drones propulsores que compõem a missão MoonFall da NASA exploram a superfície lunar no conceito deste artista.",
-          "summary": "Artigo Inspirado nos voos pioneiros feitos pelos céus do Planeta Vermelho pelo helicóptero Ingenuity Mars da NASA, uma missão para enviar um grupo de drones voadores à região do Pólo Sul da Lua está avançando no Laboratório de Propulsão a Jato da agência, no sul da Califórnia. A missão, MoonFall, faz parte da Fase 1 da Base Lunar, o primeiro posto avançado lunar da humanidade.\nDesde que a NASA anunciou o MoonFall em março de 2026, uma equipe de cerca de 140 engenheiros e especialistas do JPL trabalhou para refinar o conceito da missão e o design do drone, construir protótipos, testar sistemas em ambientes reais e simulados e planejar a construção de hardware. Atualmente, eles estão testando software de voo em campo usando um drone comercial. Daqui a cerca de um ano, o primeiro drone MoonFall estará completo e pronto para testes ambientais para garantir que possa suportar os rigores do lançamento e da aterrissagem.\n\"Tem sido um turbilhão. Passamos de algo que era apenas um conceito em fevereiro, para o projeto preliminar e para a construção de hardware em tão pouco tempo\", disse Ray Baker, gerente de projeto da missão MoonFall no JPL. “Agora estamos entrando em um período crítico e estamos animados para começar a cortar metal.”\nAté ao final de 2028, um trio de drones de três pernas – cada um com cerca de 6,6 pés (2 metros) de diâmetro e 3,8 pés (1,2 metros) de altura – voará para a Lua (um quarto drone permanecerá na Terra como reserva). A missão será lançada da Estação da Força Espacial de Cabo Canaveral, na Flórida, a bordo de um foguete Blue Origin New Glenn. Uma versão personalizada da espaçonave Elytra Dark da Firefly Aerospace se separará do foguete e transportará os drones da órbita da Terra até a Lua, e então os implantará cerca de 22 milhas (35 quilômetros) acima da superfície lunar. Cada drone de 550 libras (250 quilogramas) empregará seis pequenos motores de foguete para pousar de forma autônoma em locais separados e estrategicamente importantes.\nEntão, durante as horas do dia de um único dia lunar (cerca de 14 dias terrestres), os drones farão até quatro saltos parabólicos, com cada drone visando cobrir cerca de 5 quilômetros (3,1 milhas) no total. (O seu alcance total dependerá da quantidade de combustível que gastam na sua descida inicial à superfície.) O objetivo é demonstrar a viabilidade dos drones MoonFall para futuras explorações e empreendimentos científicos, ao mesmo tempo que transmite imagens nunca antes vistas e outros dados científicos de volta à Terra.\n“Eles sobrevoarão e examinarão o terreno que não podemos acessar com astronautas ou rovers – fazendo reconhecimento para a Base Lunar”, disse Autumn Lui, vice-gerente de projeto da missão no JPL. “Nós os chamamos de drones porque eles desempenharão uma função semelhante aos drones terrestres, mas na verdade são pequenas espaçonaves por si só.”\nEmbora o planejamento da rota seja concluído antes do lançamento da missão, os drones contarão com software e algoritmos como os que o Ingenuity utilizou para decolar e pousar de forma autônoma, usando suas câmeras de navegação e prevenção de perigos, bem como outros sensores para fazer ajustes no vôo e identificar locais de pouso seguros."
-        },
-        "en": {
-          "title": "NASA’s MoonFall Lunar Drones Taking Shape at JPL",
-          "subtitle": "5 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) The three propulsive drones that make up NASA’s MoonFall mission scout the lunar surface in this artist’s concept.",
-          "summary": "Article Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern California. The mission, MoonFall, is part of Phase 1 of Moon Base, humanity’s first lunar outpost.\nSince NASA announced MoonFall in March 2026, a team of about 140 JPL engineers and specialists has worked to refine the mission concept and drone design, construct prototypes, test systems in real and simulated environments, and plan the build-out of hardware. They’re currently field-testing flight software using a commercial drone. About a year from now, the first MoonFall drone will be complete and ready for environmental testing to ensure it can withstand the rigors of launch and landing.\n“It’s been a whirlwind. We went from something that was barely a concept back in February to preliminary design to building hardware in such a short amount of time,” said Ray Baker, project manager for the MoonFall mission at JPL. “Now we’re entering a critical period, and we’re pumped to begin cutting metal.”\nBy the end of 2028, a trio of three-legged drones — each about 6.6 feet (2 meters) in diameter and 3.8 feet (1.2 meters) tall — will fly to the Moon (a fourth drone will stay on Earth as a spare). The mission will launch from Cape Canaveral Space Force Station in Florida aboard a Blue Origin New Glenn rocket. A customized version of Firefly Aerospace’s Elytra Dark spacecraft will separate from the rocket and transport the drones from Earth orbit to the Moon, then deploy them about 22 miles (35 kilometers) above the lunar surface. Each 550-pound (250-kilogram) drone will employ six small rocket engines to autonomously land in separate, strategically important locations.\nThen, during the daylight hours of a single lunar day (about 14 Earth days), the drones will make up to four parabolic hops, with each drone aiming to cover about 3.1 miles (5 kilometers) in total. (Their total range will depend on the amount of fuel they expend on their initial descent to the surface.) The goal is to demonstrate the viability of MoonFall drones for future exploration and science endeavors while also transmitting never-before-seen images and other science data back to Earth.\n“They’ll fly over and survey the terrain we can’t access with astronauts or rovers — doing reconnaissance for the Moon Base ,” said Autumn Lui, deputy project manager for the mission at JPL. “We’re calling them drones because they’ll perform a similar function to terrestrial drones, but really these are small spacecraft in their own right.”\nWhile route planning will be completed before the mission launches, the drones will rely on software and algorithms like those Ingenuity relied on to take off and land autonomously, using their navigation and hazard-avoidance cameras as well as other sensors to make adjustments in flight and pinpoint safe landing spots."
-        },
-        "es": {
-          "title": "Los drones lunares MoonFall de la NASA toman forma en el JPL",
-          "subtitle": "Lectura de 5 minutos Preparativos para las próximas simulaciones de paseo lunar en marcha (y bajo el agua) Los tres drones propulsores que componen la misión MoonFall de la NASA exploran la superficie lunar en el concepto de este artista.",
-          "summary": "Artículo Inspirándose en los vuelos pioneros realizados a través de los cielos del Planeta Rojo por el helicóptero Ingenuity Mars de la NASA, una misión para enviar un grupo de drones voladores a la región del Polo Sur de la Luna avanza en el Laboratorio de Propulsión a Chorro de la agencia en el sur de California. La misión, MoonFall, es parte de la Fase 1 de Moon Base, el primer puesto de avanzada lunar de la humanidad.\nDesde que la NASA anunció MoonFall en marzo de 2026, un equipo de unos 140 ingenieros y especialistas del JPL ha trabajado para perfeccionar el concepto de la misión y el diseño de los drones, construir prototipos, probar sistemas en entornos reales y simulados y planificar la construcción del hardware. Actualmente están probando software de vuelo utilizando un dron comercial. Dentro de aproximadamente un año, el primer dron MoonFall estará completo y listo para realizar pruebas ambientales para garantizar que pueda soportar los rigores del lanzamiento y el aterrizaje.\n\"Ha sido un torbellino. Pasamos de algo que apenas era un concepto en febrero al diseño preliminar y a la construcción de hardware en tan poco tiempo\", dijo Ray Baker, director de proyecto de la misión MoonFall en el JPL. \"Ahora estamos entrando en un período crítico y estamos motivados para comenzar a cortar metal\".\nA finales de 2028, un trío de drones de tres patas, cada uno de unos 2 metros (6,6 pies) de diámetro y 1,2 metros (3,8 pies) de altura, volará a la Luna (un cuarto dron permanecerá en la Tierra como repuesto). La misión se lanzará desde la Estación de la Fuerza Espacial de Cabo Cañaveral en Florida a bordo de un cohete Blue Origin New Glenn. Una versión personalizada de la nave espacial Elytra Dark de Firefly Aerospace se separará del cohete y transportará los drones desde la órbita terrestre a la Luna, luego los desplegará a unas 22 millas (35 kilómetros) sobre la superficie lunar. Cada dron de 250 kilogramos (550 libras) empleará seis pequeños motores de cohetes para aterrizar de forma autónoma en lugares separados y estratégicamente importantes.\nLuego, durante las horas de luz de un solo día lunar (aproximadamente 14 días terrestres), los drones realizarán hasta cuatro saltos parabólicos, y cada dron intentará cubrir aproximadamente 3,1 millas (5 kilómetros) en total. (Su alcance total dependerá de la cantidad de combustible que gasten en su descenso inicial a la superficie). El objetivo es demostrar la viabilidad de los drones MoonFall para futuros esfuerzos científicos y de exploración y, al mismo tiempo, transmitir imágenes nunca antes vistas y otros datos científicos a la Tierra.\n\"Volarán y examinarán el terreno al que no podemos acceder con astronautas o rovers, haciendo reconocimiento para la Base Lunar\", dijo Autumn Lui, subdirectora de proyecto de la misión en el JPL. \"Los llamamos drones porque realizarán una función similar a los drones terrestres, pero en realidad son pequeñas naves espaciales por derecho propio\".\nSi bien la planificación de la ruta se completará antes del lanzamiento de la misión, los drones dependerán de software y algoritmos como los que utilizó Ingenuity para despegar y aterrizar de forma autónoma, utilizando sus cámaras de navegación y prevención de peligros, así como otros sensores para realizar ajustes en vuelo y señalar puntos de aterrizaje seguros."
-        }
-      },
-      "slug": "drones-lunares-moonfall-da-nasa-tomando-forma-no-jpl-8abb7c"
-    },
-    {
-      "id": "live-8599d398195c",
-      "title": "O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa",
-      "subtitle": "3 min de leitura Preparativos para as próximas simulações de Moonwalk em andamento (e subaquáticas) O rover Curiosity Mars da NASA capturou esta selfie para comemorar a missão de se tornar a espaçonave em operação mais longa em outro mundo -…",
-      "summary": "Artigo Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em antecipação ao marco. Desde a aterragem na Cratera Gale em 2012, o rover operou durante 5.112 dias marcianos, ou sóis (um dia marciano tem 24 horas e 39 minutos), o que é um dia a mais do que o rover Opportunity da NASA operou em Marte.\nTirada em 11 e 17 de dezembro, nos 5.101º e 5.106º sóis da missão Curiosity, a selfie mostra o veículo espacial coberto de poeira em um vale apelidado de “Valle Grande”, com um monte apelidado de “Cordilheira” aparecendo atrás. O Curiosity perfurou recentemente uma amostra de rocha neste local, onde os cientistas notaram flocos do tamanho de grãos de arroz feitos de sedimentos cristalizados.\nDois anos após o pouso, o Curiosity começou a subir o sopé do Monte Sharp, que se eleva a 5 quilômetros do fundo da Cratera Gale. Visível no fundo distante da selfie, a borda norte da cratera aparece através de uma névoa empoeirada no horizonte. Em 26 de agosto de 2026, o Curiosity estabeleceu outro recorde quando sua subida atingiu 3.281 pés (1 quilômetro).\nSelfies Rover não são algo simples. As fotos do Curiosity são tiradas com o Mars Hand Lens Imager, ou MAHLI, uma câmera na extremidade do braço robótico de 2,5 metros de comprimento do rover. Pense nele como um bastão de selfie, embora exija dezenas de posições para capturar diferentes ângulos do rover, como mostra este vídeo feito por uma das câmeras em preto e branco no mastro, ou “cabeça” do Curiosity.\nA nova selfie consiste em 57 imagens iniciais – cada uma exigindo um movimento do braço – capturadas em 11 de dezembro pela MAHLI e costuradas na Terra. A Mast Camera do rover, ou Mastcam, tirou uma segunda série de imagens em 17 de dezembro para preencher o cenário no topo da selfie. A cor nas imagens foi ajustada para corresponder às condições de iluminação que o olho humano as veria na Terra.\nO braço depende de mecanismos de travagem para ajudar a controlar os seus movimentos e, nos últimos anos, os engenheiros do Laboratório de Propulsão a Jato da NASA, no sul da Califórnia, minimizaram o desgaste desses travões, reservando os movimentos do braço principalmente para atividades científicas. Já se passaram cinco anos desde que o rover tirou uma selfie.\nJoseph Carsten, o motorista do rover no JPL da NASA que coreografou os movimentos do braço para a primeira selfie do Curiosity em 2012, adaptou esse processo para reduzir o desgaste do braço do rover para esta última selfie, reduzindo a demanda nos freios a um valor semelhante a um dia de operações científicas normais.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "published_at": "2026-12-23",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
-      "image_fallback": "https://www.nasa.gov/wp-content/uploads/2026/12/1-pia26844-curiosity-selfie-.jpg?w=1638",
-      "image_alt": "O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "O Curiosity Mars Rover da NASA se torna a missão de superfície de operação mais longa",
-          "subtitle": "3 min de leitura Preparativos para as próximas simulações de Moonwalk em andamento (e subaquáticas) O rover Curiosity Mars da NASA capturou esta selfie para comemorar a missão de se tornar a espaçonave em operação mais longa em outro mundo -…",
-          "summary": "Artigo Na quarta-feira, o rover Curiosity da NASA quebrou o recorde de missão mais longa em operação na superfície marciana e tirou uma selfie em antecipação ao marco. Desde a aterragem na Cratera Gale em 2012, o rover operou durante 5.112 dias marcianos, ou sóis (um dia marciano tem 24 horas e 39 minutos), o que é um dia a mais do que o rover Opportunity da NASA operou em Marte.\nTirada em 11 e 17 de dezembro, nos 5.101º e 5.106º sóis da missão Curiosity, a selfie mostra o veículo espacial coberto de poeira em um vale apelidado de “Valle Grande”, com um monte apelidado de “Cordilheira” aparecendo atrás. O Curiosity perfurou recentemente uma amostra de rocha neste local, onde os cientistas notaram flocos do tamanho de grãos de arroz feitos de sedimentos cristalizados.\nDois anos após o pouso, o Curiosity começou a subir o sopé do Monte Sharp, que se eleva a 5 quilômetros do fundo da Cratera Gale. Visível no fundo distante da selfie, a borda norte da cratera aparece através de uma névoa empoeirada no horizonte. Em 26 de agosto de 2026, o Curiosity estabeleceu outro recorde quando sua subida atingiu 3.281 pés (1 quilômetro).\nSelfies Rover não são algo simples. As fotos do Curiosity são tiradas com o Mars Hand Lens Imager, ou MAHLI, uma câmera na extremidade do braço robótico de 2,5 metros de comprimento do rover. Pense nele como um bastão de selfie, embora exija dezenas de posições para capturar diferentes ângulos do rover, como mostra este vídeo feito por uma das câmeras em preto e branco no mastro, ou “cabeça” do Curiosity.\nA nova selfie consiste em 57 imagens iniciais – cada uma exigindo um movimento do braço – capturadas em 11 de dezembro pela MAHLI e costuradas na Terra. A Mast Camera do rover, ou Mastcam, tirou uma segunda série de imagens em 17 de dezembro para preencher o cenário no topo da selfie. A cor nas imagens foi ajustada para corresponder às condições de iluminação que o olho humano as veria na Terra.\nO braço depende de mecanismos de travagem para ajudar a controlar os seus movimentos e, nos últimos anos, os engenheiros do Laboratório de Propulsão a Jato da NASA, no sul da Califórnia, minimizaram o desgaste desses travões, reservando os movimentos do braço principalmente para atividades científicas. Já se passaram cinco anos desde que o rover tirou uma selfie.\nJoseph Carsten, o motorista do rover no JPL da NASA que coreografou os movimentos do braço para a primeira selfie do Curiosity em 2012, adaptou esse processo para reduzir o desgaste do braço do rover para esta última selfie, reduzindo a demanda nos freios a um valor semelhante a um dia de operações científicas normais."
-        },
-        "en": {
-          "title": "NASA’s Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-          "subtitle": "3 min read Preparations for Next Moonwalk Simulations Underway (and Underwater) NASA’s Curiosity Mars rover captured this selfie to celebrate the mission becoming the longest operating spacecraft on another world —…",
-          "summary": "Article On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or sols (a Martian day is 24 hours, 39 minutes), which is one more day than NASA’s Opportunity rover operated on Mars.\nSnapped on Dec. 11 and Dec. 17, the 5,101st and 5,106th sols of Curiosity’s mission, the selfie shows the dust-covered rover in a valley nicknamed “Valle Grande,” with a butte nicknamed “Cordillera” looming behind. Curiosity recently drilled a rock sample in this location, where scientists noticed rice-grain-size flakes made from crystallized sediment.\nTwo years after landing, Curiosity began ascending the foothills of Mount Sharp, which rises up 3 miles (5 kilometers) from the floor of Gale Crater. Visible in the selfie’s distant background, the crater’s northern rim peeks through a dusty haze on the horizon. On Aug. 26, 2026, Curiosity set another record when its ascent reached 3,281 feet (1 kilometer).\nRover selfies are no simple affair. Curiosity’s are taken with the Mars Hand Lens Imager, or MAHLI, a camera on the end of the rover’s 7-foot-long (2.5-meter-long) robotic arm. Think of it as a selfie stick, albeit one that requires dozens of positions to capture different angles of the rover, as shown in this video taken by one of the black-and-white cameras on Curiosity’s mast, or “head.”\nThe new selfie consists of an initial 57 images — each requiring an arm movement — captured on Dec. 11 by MAHLI and stitched together on Earth. The rover’s Mast Camera, or Mastcam, took a second series of images on Dec. 17 to fill in scenery at the top of the selfie. The color in the images was adjusted to match lighting conditions as the human eye would see them on Earth.\nThe arm relies on braking mechanisms to help control its movements, and in recent years, engineers at NASA’s Jet Propulsion Laboratory in Southern California have minimized wear on those brakes by reserving arm movements primarily for science activities. It’s been five years since the rover has taken a selfie .\nJoseph Carsten, the rover driver at NASA JPL who choreographed the arm motions for Curiosity’s very first selfie back in 2012, adapted that process to reduce wear on a rover arm for this latest selfie, reducing demand on the brakes to an amount similar to a day of normal science operations."
-        },
-        "es": {
-          "title": "El Curiosity Mars Rover de la NASA se convierte en la misión de superficie de mayor duración en funcionamiento",
-          "subtitle": "Lectura de 3 minutos Preparativos para las próximas simulaciones de paseo lunar en marcha (y bajo el agua) El rover Curiosity de la NASA en Marte capturó esta selfie para celebrar que la misión se convirtió en la nave espacial operativa más larga en otro mundo:...",
-          "summary": "Artículo El miércoles, el rover Curiosity de la NASA batió el récord de la misión operativa más larga en la superficie marciana y se tomó una selfie anticipando el hito. Desde que aterrizó en el cráter Gale en 2012, el rover ha operado durante 5.112 días marcianos, o soles (un día marciano dura 24 horas y 39 minutos), que es un día más de lo que operó el rover Opportunity de la NASA en Marte.\nTomada el 11 y 17 de diciembre, en los soles 5.101 y 5.106 de la misión de Curiosity, la selfie muestra al rover cubierto de polvo en un valle apodado \"Valle Grande\", con una loma apodada \"Cordillera\" asomando detrás. Curiosity recientemente perforó una muestra de roca en este lugar, donde los científicos notaron escamas del tamaño de granos de arroz hechas de sedimento cristalizado.\nDos años después de aterrizar, Curiosity comenzó a ascender las estribaciones del Monte Sharp, que se eleva a 5 kilómetros (3 millas) del suelo del cráter Gale. Visible en el fondo distante de la selfie, el borde norte del cráter se asoma a través de una neblina polvorienta en el horizonte. El 26 de agosto de 2026, Curiosity estableció otro récord cuando su ascenso alcanzó 1 kilómetro (3281 pies).\nLos selfies con vehículos móviles no son un asunto sencillo. Las imágenes del Curiosity se toman con el Mars Hand Lens Imager, o MAHLI, una cámara situada en el extremo del brazo robótico de 7 pies de largo (2,5 metros de largo) del rover. Piense en ello como un palo para selfies, aunque requiere docenas de posiciones para capturar diferentes ángulos del rover, como se muestra en este video tomado por una de las cámaras en blanco y negro en el mástil o “cabeza” del Curiosity.\nLa nueva selfie consta de 57 imágenes iniciales, cada una de las cuales requiere un movimiento del brazo, capturadas el 11 de diciembre por MAHLI y unidas en la Tierra. La Mast Camera del rover, o Mastcam, tomó una segunda serie de imágenes el 17 de diciembre para completar el paisaje en la parte superior de la selfie. El color de las imágenes se ajustó para que coincidiera con las condiciones de iluminación tal como las vería el ojo humano en la Tierra.\nEl brazo depende de mecanismos de frenado para ayudar a controlar sus movimientos y, en los últimos años, los ingenieros del Laboratorio de Propulsión a Chorro de la NASA en el sur de California han minimizado el desgaste de esos frenos reservando los movimientos del brazo principalmente para actividades científicas. Han pasado cinco años desde que el rover se tomó una selfie.\nJoseph Carsten, el conductor del rover del JPL de la NASA que coreografió los movimientos del brazo para la primera selfie de Curiosity en 2012, adaptó ese proceso para reducir el desgaste del brazo del rover para esta última selfie, reduciendo la demanda de los frenos a una cantidad similar a la de un día de operaciones científicas normales."
-        }
-      },
-      "slug": "o-curiosity-mars-rover-da-nasa-se-torna-a-missao-de-superficie-de-op-98195c"
-    },
-    {
-      "id": "live-dd2ad219747a",
-      "title": "A reciclagem entra de vez na agenda climática das empresas",
-      "subtitle": "Quando uma empresa anuncia que pretende atingir emissões líquidas zero, a discussão costuma girar em torno de energia renovável, eletrificação de frotas e eficiência industrial.",
-      "summary": "Quando uma empresa anuncia que pretende atingir emissões líquidas zero, a discussão costuma girar em torno de energia renovável, eletrificação de frotas e eficiência industrial. Mas existe outra oportunidade de descarbonização que começa muito mais perto de nós: nos materiais que descartamos todos os dias. Em dezembro de 2026, a Science Based Targets initiative (SBTi), referência internacional na definição de metas climáticas corporativas, publicou um guia explicativo da segunda versão de seu padrão Net-Zero .",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Energia Limpa",
-      "impact_level": "standard",
-      "source_name": "CicloVivo",
-      "source_url": "https://ciclovivo.com.br/colunistas/a-reciclagem-entra-de-vez-na-agenda-climatica-das-empresas/",
-      "published_at": "2026-12-23",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://ciclovivo.com.br/wp-content/uploads/2025/08/embalagem-multicamada-sig.webp",
-      "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2025/08/embalagem-multicamada-sig.webp",
-      "image_alt": "A reciclagem entra de vez na agenda climática das empresas",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "A reciclagem entra de vez na agenda climática das empresas",
-          "subtitle": "Quando uma empresa anuncia que pretende atingir emissões líquidas zero, a discussão costuma girar em torno de energia renovável, eletrificação de frotas e eficiência industrial.",
-          "summary": "Quando uma empresa anuncia que pretende atingir emissões líquidas zero, a discussão costuma girar em torno de energia renovável, eletrificação de frotas e eficiência industrial. Mas existe outra oportunidade de descarbonização que começa muito mais perto de nós: nos materiais que descartamos todos os dias. Em dezembro de 2026, a Science Based Targets initiative (SBTi), referência internacional na definição de metas climáticas corporativas, publicou um guia explicativo da segunda versão de seu padrão Net-Zero ."
-        },
-        "en": {
-          "title": "Recycling enters companies’ climate agenda once and for all",
-          "subtitle": "When a company announces that it intends to achieve net-zero emissions, the discussion often revolves around renewable energy, fleet electrification and industrial efficiency.",
-          "summary": "When a company announces that it intends to achieve net-zero emissions, the discussion often revolves around renewable energy, fleet electrification and industrial efficiency. But there is another opportunity for decarbonization that starts much closer to us: in the materials we discard every day. In December 2026, the Science Based Targets initiative (SBTi), an international reference in setting corporate climate goals, published an explanatory guide to the second version of its Net-Zero standard."
-        },
-        "es": {
-          "title": "El reciclaje entra de una vez por todas en la agenda climática de las empresas",
-          "subtitle": "Cuando una empresa anuncia que tiene la intención de lograr emisiones netas cero, la discusión a menudo gira en torno a las energías renovables, la electrificación de flotas y la eficiencia industrial.",
-          "summary": "Cuando una empresa anuncia que tiene la intención de lograr emisiones netas cero, la discusión a menudo gira en torno a las energías renovables, la electrificación de flotas y la eficiencia industrial. Pero hay otra oportunidad de descarbonización que comienza mucho más cerca de nosotros: en los materiales que desechamos todos los días. En diciembre de 2026, la iniciativa Science Based Targets (SBTi), referente internacional en la fijación de objetivos climáticos corporativos, publicó una guía explicativa de la segunda versión de su estándar Net-Zero."
-        }
-      },
-      "slug": "a-reciclagem-entra-de-vez-na-agenda-climatica-das-empresas-19747a"
-    },
-    {
-      "id": "live-b3201f6c8fec",
-      "title": "Ceia de Natal para todos os gostos",
-      "subtitle": "Natal é uma época de união e celebração, e nada melhor do que compartilhar refeições que respeitam tanto a saúde quanto o meio ambiente.",
-      "summary": "Natal é uma época de união e celebração, e nada melhor do que compartilhar refeições que respeitam tanto a saúde quanto o meio ambiente. Seja com receitas tradicionais repaginadas ou com novas delícias à base de plantas, cada prato traz o sabor da criatividade e a magia das festas. Pensando nisso, reunimos receitas especiais publicadas pelo CicloVivo, ao longo dos anos, para todas as etapas da refeição, desde os petiscos até as sobremesas.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Curas & Medicina",
-      "impact_level": "standard",
-      "source_name": "CicloVivo",
-      "source_url": "https://ciclovivo.com.br/vida-sustentavel/alimentacao/ceia-de-natal-para-todos-os-gostos/",
-      "published_at": "2026-12-23",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://ciclovivo.com.br/wp-content/uploads/2022/12/E-book-receitas-veganas-natal-ivan-di-simon-genv-1-1024x729.jpg",
-      "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2022/12/E-book-receitas-veganas-natal-ivan-di-simon-genv-1-1024x729.jpg",
-      "image_alt": "Ceia de Natal para todos os gostos",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Ceia de Natal para todos os gostos",
-          "subtitle": "Natal é uma época de união e celebração, e nada melhor do que compartilhar refeições que respeitam tanto a saúde quanto o meio ambiente.",
-          "summary": "Natal é uma época de união e celebração, e nada melhor do que compartilhar refeições que respeitam tanto a saúde quanto o meio ambiente. Seja com receitas tradicionais repaginadas ou com novas delícias à base de plantas, cada prato traz o sabor da criatividade e a magia das festas. Pensando nisso, reunimos receitas especiais publicadas pelo CicloVivo, ao longo dos anos, para todas as etapas da refeição, desde os petiscos até as sobremesas."
-        },
-        "en": {
-          "title": "Christmas dinner for all tastes",
-          "subtitle": "Christmas is a time of togetherness and celebration, and there is nothing better than sharing meals that respect both health and the environment.",
-          "summary": "Christmas is a time of togetherness and celebration, and there is nothing better than sharing meals that respect both health and the environment. Whether with revamped traditional recipes or new plant-based delights, each dish brings the flavor of creativity and the magic of the holidays. With this in mind, we have gathered special recipes published by CicloVivo, over the years, for all stages of the meal, from snacks to desserts."
-        },
-        "es": {
-          "title": "Cena navideña para todos los gustos",
-          "subtitle": "La Navidad es una época de unión y celebración, y no hay nada mejor que compartir comidas respetuosas tanto con la salud como con el medio ambiente.",
-          "summary": "La Navidad es una época de unión y celebración, y no hay nada mejor que compartir comidas respetuosas tanto con la salud como con el medio ambiente. Ya sea con recetas tradicionales renovadas o nuevas delicias a base de plantas, cada plato aporta el sabor de la creatividad y la magia de las fiestas. Pensando en esto, hemos recopilado recetas especiales publicadas por CicloVivo, a lo largo de los años, para todas las etapas de la comida, desde la merienda hasta los postres."
-        }
-      },
-      "slug": "ceia-de-natal-para-todos-os-gostos-6c8fec"
-    },
-    {
-      "id": "live-ed739686604f",
-      "title": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
-      "subtitle": "Mudanças importantes no cenário trabalhista brasileiro marcaram 2026. Medidas que durante décadas estiveram no centro das reivindicações de diferentes categorias profissionais foram aprovadas pelo Congresso Nacional…",
-      "summary": "Mudanças importantes no cenário trabalhista brasileiro marcaram 2026. Medidas que durante décadas estiveram no centro das reivindicações de diferentes categorias profissionais foram aprovadas pelo Congresso Nacional e começaram a se transformar em direitos. Entre os principais destaques estão o fim da escala 6x1, a ampliação gradual da licença-paternidade e a criação de novas oportunidades para os microempreendedores individuais (MEIs).\nAs mudanças não se limitam aos trabalhadores com carteira assinada. As medidas ampliam direitos relacionados à convivência familiar, à proteção social e às condições para o exercício de atividades por conta própria e a manutenção de pequenos negócios. Parte das novas regras, no entanto, terá efeitos somente a partir de 2027 ou 2028.\nA senadora Zenaide Maia (PSD-RN) celebrou as conquistas dos trabalhadores. Entre os avanços, ela citou a Emenda Constitucional 141, de 2026 , que estabeleceu dois dias de repouso semanal remunerado, e a Lei Complementar 238, de 2026 , que alterou as regras para os microempreendedores individuais. Entre as novidades para os MEIs estão o aumento gradual do limite de faturamento anual, a possibilidade de contratação de até dois empregados e a remissão de débitos com a União, observadas as condições legais.\n— A gente caminhou bem. Acabar com essa escala, na qual o trabalhador cumpria uma jornada de seis dias com apenas um para descansar, era uma obrigação porque sempre foi algo desumano. Estamos falando de uma conquista de homens e mulheres, mas principalmente das mães solo, que precisam e merecem mais tempo com seus filhos. Outra vitória, claro, a aprovação da lei complementar que vai estimular o micro e o pequeno empresário. É ele quem gera emprego e renda e tem um olhar diferenciado para o trabalhador do nosso país — salientou Zenaide em entrevista à Agência Senado .\nOutro avanço na área trabalhista foi a aprovação da Lei 15.371, de 2026 , que ampliou a licença-paternidade e instituiu o salário-paternidade no âmbito da Previdência Social. A legislação estabelece o aumento gradual do afastamento: serão 10 dias a partir de janeiro de 2027, 15 dias em 2028 e até 20 dias em 2029. A última etapa está condicionada ao cumprimento de metas fiscais. A mudança também contempla situações de adoção e guarda judicial para fins de adoção.\nEm entrevista à Agência Senado , o senador Izalci Lucas (PL-DF) considerou importantes as medidas aprovadas pelo Congresso em prol dos trabalhadores em 2026. Ele afirmou que as novas leis aumentam custos para as empresas, mas ressaltou a importância de cuidar da qualidade de vida dos trabalhadores.\n— Assim como as mães têm direito ao salário-maternidade e ao descanso, os pais também têm. Afinal, nós também participamos. Então, essa aprovação é totalmente justa para eles poderem acompanhar os primeiros dias de seus filhos. Mas o que o governo precisa agora é cuidar do transporte público. Se agimos com justiça por um lado, precisamos de justiça por outro. Não é justo um trabalhador gastar duas horas de trânsito para chegar ao serviço e outras duas horas para retornar à sua casa — avaliou o senador.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Política & Cidadania",
-      "impact_level": "high",
-      "source_name": "Agência Senado",
-      "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-brasileiros",
-      "published_at": "2026-12-23",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://www12.senado.leg.br/noticias/materias/2026/12/23/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-brasileiros/20261016_01656pg.jpg",
-      "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/23/2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-brasileiros/20261016_01656pg.jpg",
-      "image_alt": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "2026: um ano de avanços trabalhistas e novas oportunidades para os brasileiros",
-          "subtitle": "Mudanças importantes no cenário trabalhista brasileiro marcaram 2026. Medidas que durante décadas estiveram no centro das reivindicações de diferentes categorias profissionais foram aprovadas pelo Congresso Nacional…",
-          "summary": "Mudanças importantes no cenário trabalhista brasileiro marcaram 2026. Medidas que durante décadas estiveram no centro das reivindicações de diferentes categorias profissionais foram aprovadas pelo Congresso Nacional e começaram a se transformar em direitos. Entre os principais destaques estão o fim da escala 6x1, a ampliação gradual da licença-paternidade e a criação de novas oportunidades para os microempreendedores individuais (MEIs).\nAs mudanças não se limitam aos trabalhadores com carteira assinada. As medidas ampliam direitos relacionados à convivência familiar, à proteção social e às condições para o exercício de atividades por conta própria e a manutenção de pequenos negócios. Parte das novas regras, no entanto, terá efeitos somente a partir de 2027 ou 2028.\nA senadora Zenaide Maia (PSD-RN) celebrou as conquistas dos trabalhadores. Entre os avanços, ela citou a Emenda Constitucional 141, de 2026 , que estabeleceu dois dias de repouso semanal remunerado, e a Lei Complementar 238, de 2026 , que alterou as regras para os microempreendedores individuais. Entre as novidades para os MEIs estão o aumento gradual do limite de faturamento anual, a possibilidade de contratação de até dois empregados e a remissão de débitos com a União, observadas as condições legais.\n— A gente caminhou bem. Acabar com essa escala, na qual o trabalhador cumpria uma jornada de seis dias com apenas um para descansar, era uma obrigação porque sempre foi algo desumano. Estamos falando de uma conquista de homens e mulheres, mas principalmente das mães solo, que precisam e merecem mais tempo com seus filhos. Outra vitória, claro, a aprovação da lei complementar que vai estimular o micro e o pequeno empresário. É ele quem gera emprego e renda e tem um olhar diferenciado para o trabalhador do nosso país — salientou Zenaide em entrevista à Agência Senado .\nOutro avanço na área trabalhista foi a aprovação da Lei 15.371, de 2026 , que ampliou a licença-paternidade e instituiu o salário-paternidade no âmbito da Previdência Social. A legislação estabelece o aumento gradual do afastamento: serão 10 dias a partir de janeiro de 2027, 15 dias em 2028 e até 20 dias em 2029. A última etapa está condicionada ao cumprimento de metas fiscais. A mudança também contempla situações de adoção e guarda judicial para fins de adoção.\nEm entrevista à Agência Senado , o senador Izalci Lucas (PL-DF) considerou importantes as medidas aprovadas pelo Congresso em prol dos trabalhadores em 2026. Ele afirmou que as novas leis aumentam custos para as empresas, mas ressaltou a importância de cuidar da qualidade de vida dos trabalhadores.\n— Assim como as mães têm direito ao salário-maternidade e ao descanso, os pais também têm. Afinal, nós também participamos. Então, essa aprovação é totalmente justa para eles poderem acompanhar os primeiros dias de seus filhos. Mas o que o governo precisa agora é cuidar do transporte público. Se agimos com justiça por um lado, precisamos de justiça por outro. Não é justo um trabalhador gastar duas horas de trânsito para chegar ao serviço e outras duas horas para retornar à sua casa — avaliou o senador."
-        },
-        "en": {
-          "title": "2026: a year of labor advances and new opportunities for Brazilians",
-          "subtitle": "Important changes in the Brazilian labor scenario marked 2026. Measures that for decades were at the center of demands from different professional categories were approved by the National Congress…",
-          "summary": "Important changes in the Brazilian labor scenario marked 2026. Measures that for decades were at the center of the demands of different professional categories were approved by the National Congress and began to transform into rights. Among the main highlights are the end of the 6x1 scale, the gradual expansion of paternity leave and the creation of new opportunities for individual microentrepreneurs (MEIs).\nThe changes are not limited to workers with a formal contract. The measures expand rights related to family life, social protection and conditions for carrying out self-employment activities and maintaining small businesses. Part of the new rules, however, will only take effect from 2027 or 2028.\nSenator Zenaide Maia (PSD-RN) celebrated the workers' achievements. Among the advances, she cited Constitutional Amendment 141, of 2026, which established two days of paid weekly rest, and Complementary Law 238, of 2026, which changed the rules for individual micro-entrepreneurs. Among the new features for MEIs are the gradual increase in the annual revenue limit, the possibility of hiring up to two employees and the remission of debts with the Union, subject to legal conditions.\n— We walked well. Ending this schedule, in which workers worked a six-day shift with just one day to rest, was an obligation because it has always been inhumane. We are talking about an achievement for men and women, but especially for solo mothers, who need and deserve more time with their children. Another victory, of course, is the approval of the complementary law that will encourage micro and small entrepreneurs. He is the one who generates jobs and income and has a different perspective on workers in our country — highlighted Zenaide in an interview with Agência Senado.\nAnother advance in the labor area was the approval of Law 15,371, of 2026, which expanded paternity leave and established paternity pay within the scope of Social Security. The legislation establishes a gradual increase in leave: it will be 10 days from January 2027, 15 days in 2028 and up to 20 days in 2029. The last stage is subject to compliance with fiscal targets. The change also covers situations of adoption and legal custody for adoption purposes.\nIn an interview with Agência Senado, senator Izalci Lucas (PL-DF) considered the measures approved by Congress in favor of workers in 2026 to be important. He stated that the new laws increase costs for companies, but highlighted the importance of taking care of workers' quality of life.\n— Just as mothers have the right to maternity pay and rest, fathers do too. After all, we also participate. So, this approval is completely fair for them to be able to follow their children's first days. But what the government needs now is to take care of public transport. If we act with justice on the one hand, we need justice on the other. It is not fair for a worker to spend two hours in traffic to get to work and another two hours to return home – said the senator."
-        },
-        "es": {
-          "title": "2026: un año de avances laborales y nuevas oportunidades para los brasileños",
-          "subtitle": "Importantes cambios en el escenario laboral brasileño marcaron el año 2026. Medidas que durante décadas estuvieron en el centro de demandas de diferentes categorías profesionales fueron aprobadas por el Congreso Nacional…",
-          "summary": "Importantes cambios en el escenario laboral brasileño marcaron el año 2026. Medidas que durante décadas estuvieron en el centro de las demandas de diferentes categorías profesionales fueron aprobadas por el Congreso Nacional y comenzaron a transformarse en derechos. Entre los principales aspectos destacados se encuentran el fin de la escala 6x1, la ampliación gradual de las licencias de paternidad y la creación de nuevas oportunidades para microempresarios individuales (MEI).\nLos cambios no se limitan a los trabajadores con contrato formal. Las medidas amplían los derechos relacionados con la vida familiar, la protección social y las condiciones para realizar actividades de trabajo por cuenta propia y mantener pequeñas empresas. Sin embargo, parte de las nuevas normas no entrarán en vigor hasta 2027 o 2028.\nLa senadora Zenaide Maia (PSD-RN) celebró los logros de los trabajadores. Entre los avances citó la Enmienda Constitucional 141, de 2026, que estableció dos días de descanso semanal remunerado, y la Ley Complementaria 238, de 2026, que cambió las reglas para los microempresarios individuales. Entre las novedades para las MEI se encuentran el aumento gradual del límite de ingresos anuales, la posibilidad de contratar hasta dos empleados y la condonación de deudas con la Unión, sujeto a condiciones legales.\n— Caminamos bien. Poner fin a este horario, en el que los trabajadores trabajaban una jornada de seis días con sólo un día de descanso, era una obligación porque siempre ha sido inhumano. Estamos hablando de un logro para hombres y mujeres, pero especialmente para las madres solteras, que necesitan y merecen más tiempo con sus hijos. Otra victoria, por supuesto, es la aprobación de la ley complementaria que incentivará a los micro y pequeños empresarios. Él es quien genera empleo e ingresos y tiene una perspectiva diferente sobre los trabajadores de nuestro país – destacó Zenaide en una entrevista con Agência Senado.\nOtro avance en el área laboral fue la aprobación de la Ley 15.371, de 2026, que amplió la licencia de paternidad y estableció la remuneración por paternidad en el ámbito de la Seguridad Social. La legislación establece un aumento gradual de las licencias: será de 10 días a partir de enero de 2027, 15 días en 2028 y hasta 20 días en 2029. La última etapa está sujeta al cumplimiento de metas fiscales. El cambio abarca también las situaciones de adopción y custodia legal con fines de adopción.\nEn entrevista con Agência Senado, la senadora Izalci Lucas (PL-DF) consideró importantes las medidas aprobadas por el Congreso a favor de los trabajadores en 2026. Manifestó que las nuevas leyes aumentan los costos para las empresas, pero destacó la importancia de cuidar la calidad de vida de los trabajadores.\n— Así como las madres tienen derecho a la remuneración por maternidad y al descanso, los padres también lo tienen. Al fin y al cabo, nosotros también participamos. Entonces, esta aprobación es completamente justa para que puedan seguir los primeros días de sus hijos. Pero lo que el gobierno necesita ahora es ocuparse del transporte público. Si actuamos con justicia por un lado, necesitamos justicia por el otro. No es justo que un trabajador pase dos horas en el tráfico para llegar al trabajo y otras dos horas para regresar a casa – afirmó el senador."
-        }
-      },
-      "slug": "2026-um-ano-de-avancos-trabalhistas-e-novas-oportunidades-para-os-br-86604f"
-    },
-    {
-      "id": "live-bfd2d37049ec",
-      "title": "De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026",
-      "subtitle": "2026 foi um ano em que a economia global enfrentou novos choques a todo momento. Guerras e tensões no Oriente Médio empurraram os preços da energia para cima, as tarifas americanas remodelaram rotas comerciais…",
-      "summary": "Radar econômico De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026 Publicado em: 23/12/2026 - 17:52 Ouvir - 11:21 2026 foi um ano em que a economia global enfrentou novos choques a todo momento. Guerras e tensões no Oriente Médio empurraram os preços da energia para cima, as tarifas americanas remodelaram rotas comerciais, e a inteligência artificial deixou de ser uma promessa distante e acelerou a pressão sobre empregos. O Brasil foi, ao mesmo tempo, um país cortejado – por seu petróleo, seus minerais e alimentos – e que precisou diversificar seus parceiros, reduzir dependências e passar a levar a sério seu problema fiscal. O ano começou com uma polêmica quase absurda, mas que refletia as disputas geopolíticas do nosso tempo: quanto custaria para os Estados Unidos comprar a Groenlândia ?",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "standard",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/podcasts/radar-econ%C3%B4mico/20261223-de-ormuz-%C3%A0-intelig%C3%AAncia-artificial-os-choques-que-marcaram-a-economia-em-2026",
-      "published_at": "2026-12-23",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/cb8f16b8-9269-11f1-af22-005056bf30b7/w:1024/p:16x9/2026-08-03T003712Z-1015855536-RC2EQMAT9OFW-RTRMADP-3-UKRAINE-CRISIS-ITALY-TANKER.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/cb8f16b8-9269-11f1-af22-005056bf30b7/w:1024/p:16x9/2026-08-03T003712Z-1015855536-RC2EQMAT9OFW-RTRMADP-3-UKRAINE-CRISIS-ITALY-TANKER.jpg",
-      "image_alt": "De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026",
-          "subtitle": "2026 foi um ano em que a economia global enfrentou novos choques a todo momento. Guerras e tensões no Oriente Médio empurraram os preços da energia para cima, as tarifas americanas remodelaram rotas comerciais…",
-          "summary": "Radar econômico De Ormuz à inteligência artificial: os choques que marcaram a economia em 2026 Publicado em: 23/12/2026 - 17:52 Ouvir - 11:21 2026 foi um ano em que a economia global enfrentou novos choques a todo momento. Guerras e tensões no Oriente Médio empurraram os preços da energia para cima, as tarifas americanas remodelaram rotas comerciais, e a inteligência artificial deixou de ser uma promessa distante e acelerou a pressão sobre empregos. O Brasil foi, ao mesmo tempo, um país cortejado – por seu petróleo, seus minerais e alimentos – e que precisou diversificar seus parceiros, reduzir dependências e passar a levar a sério seu problema fiscal. O ano começou com uma polêmica quase absurda, mas que refletia as disputas geopolíticas do nosso tempo: quanto custaria para os Estados Unidos comprar a Groenlândia ?"
-        },
-        "en": {
-          "title": "From Hormuz to artificial intelligence: the shocks that marked the economy in 2026",
-          "subtitle": "From Hormuz to artificial intelligence: the shocks that marked the economy in 2026",
-          "summary": ""
-        },
-        "es": {
-          "title": "De Ormuz a la inteligencia artificial: los shocks que marcarán la economía en 2026",
-          "subtitle": "2026 fue un año en el que la economía global enfrentó nuevos shocks a cada paso. Las guerras y las tensiones en Oriente Medio han hecho subir los precios de la energía, los aranceles estadounidenses han remodelado las rutas comerciales...",
-          "summary": "Radar económico De Ormuz a la inteligencia artificial: los shocks que marcaron la economía en 2026 Publicado el: 23/12/2026 - 17:52 Escuche - 11:21 2026 fue un año en el que la economía global enfrentó nuevos shocks en todo momento. Las guerras y las tensiones en Medio Oriente han hecho subir los precios de la energía, los aranceles estadounidenses han remodelado las rutas comerciales y la inteligencia artificial ha pasado de ser una promesa lejana a una presión acelerada sobre los empleos. Brasil era, al mismo tiempo, un país cortejado –por su petróleo, minerales y alimentos– y que necesitaba diversificar sus socios, reducir las dependencias y empezar a tomar en serio su problema fiscal. El año comenzó con una polémica casi absurda, pero que reflejaba las disputas geopolíticas de nuestro tiempo: ¿cuánto le costaría a Estados Unidos comprar Groenlandia?"
-        }
-      },
-      "slug": "de-ormuz-a-inteligencia-artificial-os-choques-que-marcaram-a-economi-7049ec"
-    },
-    {
-      "id": "live-892ee1f74838",
-      "title": "NASA define lançamento de short stack do Artemis III e cobertura de teste de tanque",
-      "subtitle": "O estágio central do foguete SLS (Sistema de Lançamento Espacial) está integrado aos propulsores de foguetes sólidos do Artemis III em High Bay 3 do Vehicle Assembly Building no Kennedy Space Center da NASA, na Flórida, na segunda-feira, 20 de outubro.",
-      "summary": "AVISO DE MÍDIA M26-097 Sede da NASA A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS (Sistema de Lançamento Espacial) segue para a Plataforma de Lançamento 39B para passar por um teste de tanque no Centro Espacial Kennedy da agência, na Flórida.\nA agência tem como meta não antes das 6h EST de segunda-feira, 28 de dezembro, para iniciar a jornada de várias horas e aproximadamente 6,4 quilômetros de seu short stack SLS, que consiste no estágio central do foguete e propulsores de foguete sólidos sem o estágio superior.\nUma transmissão ao vivo do lançamento, juntamente com o teste de tanque e uma coletiva de imprensa subsequente, serão transmitidos por meio de uma variedade de plataformas. Saiba onde assistir em:\nO horário de lançamento e teste de tanque está sujeito a alterações, caso seja necessário tempo adicional para preparativos técnicos ou condições climáticas. Todos os horários são orientais.\n6h: transmissão ao vivo do lançamento, visualizações do short stack Artemis III da NASA Kennedy\nO transportador de esteira da NASA transportará o estágio central de 212 pés do foguete e os propulsores de foguetes sólidos, a cerca de 1 mph do Edifício de Montagem de Veículos até a Plataforma de Lançamento 39B, uma viagem que levará até 12 horas. Este é o segundo foguete SLS que viajará para a plataforma de lançamento este ano, após a bem-sucedida missão Artemis II em abril. Uma transmissão ao vivo 24 horas por dia, 7 dias por semana do foguete continuará enquanto o foguete transita para a plataforma de lançamento.\nA NASA fornecerá um feed separado capturando atividades de tanques e compartilhará atualizações do blog em tempo real. As equipes carregarão propelentes criogênicos nos tanques do estágio central de aproximadamente 733.000 galões para testar hardware de desconexão rápida recentemente redesenhado, fabricado e instalado que anteriormente apresentava vazamentos de hidrogênio durante as missões Artemis I e II.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "standard",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
-      "published_at": "2026-12-22",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-      "image_fallback": "https://images-assets.nasa.gov/image/KSC-20261026-PH-FMX01_0018/KSC-20261026-PH-FMX01_0018~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-      "image_alt": "NASA define lançamento de short stack do Artemis III e cobertura de teste de tanque",
-      "retention_days": 5,
-      "age_days": 5,
-      "translations": {
-        "pt": {
-          "title": "NASA define lançamento de short stack do Artemis III e cobertura de teste de tanque",
-          "subtitle": "O estágio central do foguete SLS (Sistema de Lançamento Espacial) está integrado aos propulsores de foguetes sólidos do Artemis III em High Bay 3 do Vehicle Assembly Building no Kennedy Space Center da NASA, na Flórida, na segunda-feira, 20 de outubro.",
-          "summary": "AVISO DE MÍDIA M26-097 Sede da NASA A NASA está se preparando para mais um passo em direção à missão Artemis III enquanto seu foguete SLS (Sistema de Lançamento Espacial) segue para a Plataforma de Lançamento 39B para passar por um teste de tanque no Centro Espacial Kennedy da agência, na Flórida.\nA agência tem como meta não antes das 6h EST de segunda-feira, 28 de dezembro, para iniciar a jornada de várias horas e aproximadamente 6,4 quilômetros de seu short stack SLS, que consiste no estágio central do foguete e propulsores de foguete sólidos sem o estágio superior.\nUma transmissão ao vivo do lançamento, juntamente com o teste de tanque e uma coletiva de imprensa subsequente, serão transmitidos por meio de uma variedade de plataformas. Saiba onde assistir em:\nO horário de lançamento e teste de tanque está sujeito a alterações, caso seja necessário tempo adicional para preparativos técnicos ou condições climáticas. Todos os horários são orientais.\n6h: transmissão ao vivo do lançamento, visualizações do short stack Artemis III da NASA Kennedy\nO transportador de esteira da NASA transportará o estágio central de 212 pés do foguete e os propulsores de foguetes sólidos, a cerca de 1 mph do Edifício de Montagem de Veículos até a Plataforma de Lançamento 39B, uma viagem que levará até 12 horas. Este é o segundo foguete SLS que viajará para a plataforma de lançamento este ano, após a bem-sucedida missão Artemis II em abril. Uma transmissão ao vivo 24 horas por dia, 7 dias por semana do foguete continuará enquanto o foguete transita para a plataforma de lançamento.\nA NASA fornecerá um feed separado capturando atividades de tanques e compartilhará atualizações do blog em tempo real. As equipes carregarão propelentes criogênicos nos tanques do estágio central de aproximadamente 733.000 galões para testar hardware de desconexão rápida recentemente redesenhado, fabricado e instalado que anteriormente apresentava vazamentos de hidrogênio durante as missões Artemis I e II."
-        },
-        "en": {
-          "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
-          "subtitle": "The SLS (Space Launch System) rocket core stage is integrated with the solid rocket boosters for Artemis III in High Bay 3 of the Vehicle Assembly Building at NASA’s Kennedy Space Center in Florida on Monday, Oct.",
-          "summary": "MEDIA ADVISORY M26-097 NASA Headquarters NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida.\nThe agency is targeting no earlier than 6 a.m. EST Monday, Dec. 28, to begin the multi-hour, approximately 4-mile trek of its SLS short stack, which consists of the rocket’s core stage and solid rocket boosters without the upper stage.\nA live feed of the rollout, along with the tanking test and a follow-on news conference will stream through a variety of platforms. Learn where to watch at:\nThe time of rollout and the tanking test is subject to change, if additional time is needed for technical preparations or weather. All times are Eastern.\n6 a.m.: Live feed of rollout, Artemis III short stack views from NASA Kennedy\nNASA’s crawler-transporter will carry the rocket’s 212-foot core stage and solid rocket boosters, at about 1 mph from the Vehicle Assembly Building to Launch Pad 39B, a journey that will take up to 12 hours. This is the second SLS rocket that will travel to the launch pad this year after the successful Artemis II mission in April. A 24/7 live feed of the rocket will continue while the rocket is transits to the launch pad.\nNASA will provide a separate feed capturing tanking activities and share real-time blog updates. Teams will load cryogenic propellants into the roughly 733,000-gallon core stage tanks to test newly redesigned, manufactured, and installed quick disconnect hardware that previously experienced hydrogen leaks during Artemis I and II missions."
-        },
-        "es": {
-          "title": "La NASA establece el lanzamiento de pila corta de Artemis III y la cobertura de pruebas de tanques",
-          "subtitle": "La etapa central del cohete SLS (Sistema de Lanzamiento Espacial) está integrada con los propulsores de cohetes sólidos para Artemis III en High Bay 3 del Edificio de Ensamblaje de Vehículos en el Centro Espacial Kennedy de la NASA en Florida el lunes 11 de octubre de 2019.",
-          "summary": "AVISO A LOS MEDIOS M26-097 Sede de la NASA La NASA se está preparando para dar otro paso hacia la misión Artemis III mientras su cohete SLS (Sistema de Lanzamiento Espacial) se dirige a la Plataforma de Lanzamiento 39B para someterse a una prueba de tanque en el Centro Espacial Kennedy de la agencia en Florida.\nLa agencia tiene como objetivo no antes de las 6 a.m. EST del lunes 28 de diciembre comenzar el viaje de varias horas y aproximadamente 4 millas de su pila corta SLS, que consiste en la etapa central del cohete y propulsores de cohetes sólidos sin la etapa superior.\nUna transmisión en vivo del lanzamiento, junto con la prueba de tanque y una conferencia de prensa de seguimiento se transmitirán a través de una variedad de plataformas. Aprenda dónde mirar en:\nEl momento del lanzamiento y la prueba de tanque está sujeto a cambios, si se necesita tiempo adicional para preparativos técnicos o condiciones climáticas. Todos los horarios son del este.\n6 a.m.: transmisión en vivo del lanzamiento, vistas de la pila corta de Artemis III desde el Kennedy de la NASA\nEl transportador de orugas de la NASA transportará la etapa central del cohete de 212 pies y los propulsores de cohetes sólidos, a aproximadamente 1 mph desde el edificio de ensamblaje de vehículos hasta la plataforma de lanzamiento 39B, un viaje que durará hasta 12 horas. Este es el segundo cohete SLS que viajará a la plataforma de lanzamiento este año después de la exitosa misión Artemis II en abril. La transmisión en vivo del cohete las 24 horas del día, los 7 días de la semana continuará mientras el cohete transita hacia la plataforma de lanzamiento.\nLa NASA proporcionará una fuente separada que capturará las actividades de los tanques y compartirá actualizaciones de blogs en tiempo real. Los equipos cargarán propulsores criogénicos en los tanques de la etapa central de aproximadamente 733,000 galones para probar hardware de desconexión rápida recientemente rediseñado, fabricado e instalado que anteriormente experimentó fugas de hidrógeno durante las misiones Artemis I y II."
-        }
-      },
-      "slug": "nasa-define-lancamento-de-short-stack-do-artemis-iii-e-cobertura-de-f74838"
-    },
-    {
-      "id": "live-7f39814c48d0",
-      "title": "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba",
-      "subtitle": "O astronauta da NASA e engenheiro de vôo da Expedição 75, Anil Menon, conduz uma caminhada espacial em 6 de agosto de 2026, para preparar a Estação Espacial Internacional para futuras atualizações em seu sistema de energia.",
-      "summary": "AVISO DE MÍDIA M26-098 Nota do editor da sede da NASA: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102 nos EUA.\nA NASA fornecerá cobertura de uma série de caminhadas espaciais nos EUA para restaurar a funcionalidade de um dos dois circuitos de resfriamento externos da Estação Espacial Internacional, que ajudam a regular as temperaturas, após um dos circuitos desligar inesperadamente em 21 de dezembro. A primeira caminhada espacial está programada para começar às 7h30 EST na quinta-feira, 24 de dezembro, com cobertura começando às 6h.\nA tripulação está segura e a estação permanece em uma configuração operacional estável com um segundo circuito de resfriamento, Loop A, operando normalmente. A restauração de ambos os loops para operações completas fornece redundância crítica para operações seguras. Durante as caminhadas espaciais, a tripulação substituirá uma bomba defeituosa na estrutura da estação por uma sobressalente já na estação espacial.\nA NASA transmitirá sua cobertura de caminhada espacial por meio de uma variedade de plataformas. Saiba onde assistir online:\nDurante a caminhada espacial de 24 de dezembro, conhecida como caminhada espacial 102 dos EUA, o astronauta da NASA Anil Menon e o astronauta da CSA (Agência Espacial Canadense) Joshua Kutryk sairão da eclusa de ar Quest da estação espacial para começar a trabalhar para substituir o módulo da bomba com defeito. Os caminhantes espaciais prepararão a bomba defeituosa para substituição, removendo conexões de fluido e cabos elétricos, bem como instalarão cabos de ligação. A tripulação então preparará o sobressalente para instalação na segunda caminhada espacial.\nMenon servirá como membro da tripulação da caminhada espacial 1 e usará um terno com listras vermelhas. Kutryk servirá como membro 2 da tripulação da caminhada espacial e usará um traje sem identificação. Esta caminhada no espaço será a sexta de Menon e a terceira de Kutryk.\nNo sábado, 26 de dezembro, a NASA agendará uma caminhada espacial subsequente, a caminhada espacial dos EUA 103, onde dois astronautas removerão o módulo da bomba com defeito e armazenarão temporariamente a unidade. A equipe então instalará o módulo sobressalente da bomba conectando parafusos e conectores elétricos. Se o tempo permitir, a tripulação também armazenará a bomba com defeito em seu local de armazenamento permanente na estação espacial.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
-      "published_at": "2026-12-22",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-      "image_fallback": "https://images-assets.nasa.gov/image/iss075e0011109/iss075e0011109~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-      "image_alt": "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba",
-      "retention_days": 10,
-      "age_days": 5,
-      "translations": {
-        "pt": {
-          "title": "NASA cobrirá caminhadas espaciais nos EUA para corrigir problema térmico e substituir módulo de bomba",
-          "subtitle": "O astronauta da NASA e engenheiro de vôo da Expedição 75, Anil Menon, conduz uma caminhada espacial em 6 de agosto de 2026, para preparar a Estação Espacial Internacional para futuras atualizações em seu sistema de energia.",
-          "summary": "AVISO DE MÍDIA M26-098 Nota do editor da sede da NASA: Este comunicado foi atualizado em 22 de dezembro de 2026, para refletir a cobertura mais recente e os horários de início da caminhada espacial 102 nos EUA.\nA NASA fornecerá cobertura de uma série de caminhadas espaciais nos EUA para restaurar a funcionalidade de um dos dois circuitos de resfriamento externos da Estação Espacial Internacional, que ajudam a regular as temperaturas, após um dos circuitos desligar inesperadamente em 21 de dezembro. A primeira caminhada espacial está programada para começar às 7h30 EST na quinta-feira, 24 de dezembro, com cobertura começando às 6h.\nA tripulação está segura e a estação permanece em uma configuração operacional estável com um segundo circuito de resfriamento, Loop A, operando normalmente. A restauração de ambos os loops para operações completas fornece redundância crítica para operações seguras. Durante as caminhadas espaciais, a tripulação substituirá uma bomba defeituosa na estrutura da estação por uma sobressalente já na estação espacial.\nA NASA transmitirá sua cobertura de caminhada espacial por meio de uma variedade de plataformas. Saiba onde assistir online:\nDurante a caminhada espacial de 24 de dezembro, conhecida como caminhada espacial 102 dos EUA, o astronauta da NASA Anil Menon e o astronauta da CSA (Agência Espacial Canadense) Joshua Kutryk sairão da eclusa de ar Quest da estação espacial para começar a trabalhar para substituir o módulo da bomba com defeito. Os caminhantes espaciais prepararão a bomba defeituosa para substituição, removendo conexões de fluido e cabos elétricos, bem como instalarão cabos de ligação. A tripulação então preparará o sobressalente para instalação na segunda caminhada espacial.\nMenon servirá como membro da tripulação da caminhada espacial 1 e usará um terno com listras vermelhas. Kutryk servirá como membro 2 da tripulação da caminhada espacial e usará um traje sem identificação. Esta caminhada no espaço será a sexta de Menon e a terceira de Kutryk.\nNo sábado, 26 de dezembro, a NASA agendará uma caminhada espacial subsequente, a caminhada espacial dos EUA 103, onde dois astronautas removerão o módulo da bomba com defeito e armazenarão temporariamente a unidade. A equipe então instalará o módulo sobressalente da bomba conectando parafusos e conectores elétricos. Se o tempo permitir, a tripulação também armazenará a bomba com defeito em seu local de armazenamento permanente na estação espacial."
-        },
-        "en": {
-          "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
-          "subtitle": "NASA astronaut and Expedition 75 flight engineer Anil Menon conducts a spacewalk on Aug. 6, 2026, to prepare the International Space Station for future upgrades to its power system.",
-          "summary": "MEDIA ADVISORY M26-098 NASA Headquarters Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.S. spacewalk 102 start times.\nNASA will provide coverage of a series of U.S. spacewalks to restore functionality to one of the International Space Station’s two external cooling loops, which help regulate temperatures, after one of the loops shutdown unexpectedly on Dec. 21. The first spacewalk is scheduled to begin at 7:30 a.m. EST on Thursday, Dec. 24, with coverage starting at 6 a.m.\nThe crew is safe, and the station remains in a stable operational configuration with a second cooling loop, Loop A, operating normally. Restoring both loops to full operations provide critical redundancy for safe operations. During the spacewalks, the crew will replace a faulty pump on the station’s truss with a spare already at the space station.\nNASA will stream its spacewalk coverage through a variety of platforms. Learn where to watch online:\nDuring the Dec. 24 spacewalk, known as U.S. spacewalk 102, NASA astronaut Anil Menon and CSA (Canadian Space Agency) astronaut Joshua Kutryk will exit the space station’s Quest airlock to begin work to replace the failed pump module. The spacewalkers will prepare the faulty pump for replacement by removing fluid connections and electrical cables, as well as install jumper cables. The crew then will prepare the spare for installation on the second spacewalk.\nMenon will serve as spacewalk crew member 1 and wear a suit with red stripes. Kutryk will serve as spacewalk crew member 2 and wear an unmarked suit. This spacewalk will be the sixth for Menon and the third for Kutryk.\nOn Saturday, Dec. 26, NASA will schedule a follow-on spacewalk, U.S. spacewalk 103, where two astronauts will remove the failed pump module and temporarily stow the unit. The crew then will install the spare pump module by hooking up bolts and electrical connectors. If time permits, the crew also will store the failed pump in its permanent storage location on the space station."
-        },
-        "es": {
-          "title": "La NASA cubrirá las caminatas espaciales en EE. UU. para solucionar un problema térmico y reemplazar el módulo de bomba",
-          "subtitle": "El astronauta de la NASA e ingeniero de vuelo de la Expedición 75, Anil Menon, realiza una caminata espacial el 6 de agosto de 2026 para preparar la Estación Espacial Internacional para futuras actualizaciones de su sistema de energía.",
-          "summary": "AVISO PARA LOS MEDIOS M26-098 Nota del editor de la sede de la NASA: este aviso se actualizó el 22 de diciembre de 2026 para reflejar la cobertura más reciente y las horas de inicio de la caminata espacial 102 en los EE. UU.\nLa NASA brindará cobertura de una serie de caminatas espaciales estadounidenses para restaurar la funcionalidad de uno de los dos circuitos de enfriamiento externos de la Estación Espacial Internacional, que ayudan a regular las temperaturas, después de que uno de los circuitos se cerró inesperadamente el 21 de diciembre. La primera caminata espacial está programada para comenzar a las 7:30 a. m. EST del jueves 24 de diciembre, con cobertura a partir de las 6 a. m.\nLa tripulación está a salvo y la estación permanece en una configuración operativa estable con un segundo circuito de enfriamiento, el Circuito A, funcionando normalmente. Restaurar ambos bucles a sus operaciones completas proporciona una redundancia crítica para operaciones seguras. Durante las caminatas espaciales, la tripulación reemplazará una bomba defectuosa en la estructura de la estación por una de repuesto que ya se encuentra en la estación espacial.\nLa NASA transmitirá la cobertura de su caminata espacial a través de una variedad de plataformas. Aprenda dónde mirar en línea:\nDurante la caminata espacial del 24 de diciembre, conocida como caminata espacial estadounidense 102, el astronauta de la NASA Anil Menon y el astronauta de la CSA (Agencia Espacial Canadiense) Joshua Kutryk saldrán de la esclusa de aire Quest de la estación espacial para comenzar a trabajar para reemplazar el módulo de bomba averiado. Los caminantes espaciales prepararán la bomba defectuosa para su reemplazo quitando las conexiones de fluidos y los cables eléctricos, además de instalar cables de puente. Luego, la tripulación preparará el repuesto para su instalación en la segunda caminata espacial.\nMenon será el miembro 1 de la tripulación de la caminata espacial y vestirá un traje con rayas rojas. Kutryk servirá como miembro 2 de la tripulación de la caminata espacial y usará un traje sin marcas. Esta caminata espacial será la sexta de Menon y la tercera de Kutryk.\nEl sábado 26 de diciembre, la NASA programará una caminata espacial de seguimiento, la caminata espacial estadounidense 103, donde dos astronautas retirarán el módulo de bomba averiado y guardarán temporalmente la unidad. Luego, el equipo instalará el módulo de bomba de repuesto conectando pernos y conectores eléctricos. Si el tiempo lo permite, la tripulación también almacenará la bomba averiada en su lugar de almacenamiento permanente en la estación espacial."
-        }
-      },
-      "slug": "nasa-cobrira-caminhadas-espaciais-nos-eua-para-corrigir-problema-ter-4c48d0"
     }
   ]
 }
