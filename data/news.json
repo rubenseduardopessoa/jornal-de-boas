@@ -1,12 +1,168 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T09:25:27",
-    "active_documents": 22,
+    "generated_at": "2026-12-28T20:08:51",
+    "active_documents": 26,
     "high_impact_count": 16,
-    "standard_count": 6,
+    "standard_count": 10,
     "update_mode": "full_refresh"
   },
   "articles": [
+    {
+      "id": "live-4deec883688b",
+      "title": "Mochilas solares ajudam crianças a lerem à noite",
+      "subtitle": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling .",
+      "summary": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling . Na Tanzânia, Innocent James fez isso com sacos de cimento usado coletados em canteiros de obras, dando vida a eles como mochilas solares. Depois de perceber que as crianças não liam os livros que ele emprestava de sua biblioteca itinerante por falta de eletricidade, ele decidiu buscar uma solução. Hoje, são cerca de 200.000 sacos de cimento reaproveitados por mês para produzir as mochilas.",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "CicloVivo",
+      "source_url": "https://ciclovivo.com.br/inovacao/inspiracao/mochilas-solares-ajudam-criancas-a-lerem-a-noite/",
+      "published_at": "2026-12-28",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
+      "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
+      "image_alt": "Mochilas solares ajudam crianças a lerem à noite",
+      "retention_days": 5,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Mochilas solares ajudam crianças a lerem à noite",
+          "subtitle": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling .",
+          "summary": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling . Na Tanzânia, Innocent James fez isso com sacos de cimento usado coletados em canteiros de obras, dando vida a eles como mochilas solares. Depois de perceber que as crianças não liam os livros que ele emprestava de sua biblioteca itinerante por falta de eletricidade, ele decidiu buscar uma solução. Hoje, são cerca de 200.000 sacos de cimento reaproveitados por mês para produzir as mochilas."
+        },
+        "en": {
+          "title": "Solar backpacks help children read at night",
+          "subtitle": "Transforming what would otherwise be waste into an innovative and sustainable solution is the heart of the upcycling concept.",
+          "summary": "Transforming what would otherwise be waste into an innovative and sustainable solution is the heart of the upcycling concept. In Tanzania, Innocent James did this with bags of used cement collected from construction sites, bringing them to life as solar backpacks. After realizing that children weren't reading the books he borrowed from his traveling library due to a lack of electricity, he decided to look for a solution. Today, around 200,000 bags of cement are reused per month to produce backpacks."
+        },
+        "es": {
+          "title": "Las mochilas solares ayudan a los niños a leer por la noche",
+          "subtitle": "Transformar lo que de otro modo serían residuos en una solución innovadora y sostenible es el corazón del concepto de upcycling.",
+          "summary": "Transformar lo que de otro modo serían residuos en una solución innovadora y sostenible es el corazón del concepto de upcycling. En Tanzania, Innocent James hizo esto con bolsas de cemento usado recolectadas en sitios de construcción, dándoles vida como mochilas solares. Después de darse cuenta de que los niños no leían los libros que tomaba prestados de su biblioteca ambulante debido a la falta de electricidad, decidió buscar una solución. Hoy en día, se reutilizan alrededor de 200.000 sacos de cemento al mes para producir mochilas."
+        }
+      },
+      "slug": "mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b"
+    },
+    {
+      "id": "live-97f642a117ab",
+      "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+      "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
+      "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva.",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Diplomacia & Comércio Exterior",
+      "impact_level": "standard",
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/mundo/20261228-eua-prejudicam-aliados-ao-dificultar-exporta%C3%A7%C3%A3o-de-chips-eletr%C3%B4nicos-diz-china",
+      "published_at": "2026-12-28",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
+      "image_alt": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+      "retention_days": 5,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+          "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
+          "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva."
+        },
+        "en": {
+          "title": "US harms allies by making it difficult to export electronic chips, says China",
+          "subtitle": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains.",
+          "summary": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains. The reaction comes after the President of the United States, Donald Trump, stated, this Sunday (27), that he will not sanction the bill that restricts the rules for exporting electronic chips. The new standards would further limit China's access to high-precision chip manufacturing equipment. \"To preserve its technological hegemony, the United States has not hesitated to undermine the sovereignty and development interests of other nations, including its own allies, and to compromise the stability of global production and supply chains,\" said Mao Ning, spokesperson for China's Ministry of Foreign Affairs, during a press conference."
+        },
+        "es": {
+          "title": "Estados Unidos perjudica a sus aliados al dificultar la exportación de chips electrónicos, dice China",
+          "subtitle": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales.",
+          "summary": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales. La reacción se produce después de que el presidente de Estados Unidos, Donald Trump, afirmara, este domingo (27), que no aprobará el proyecto de ley que restringe las reglas para la exportación de chips electrónicos. Los nuevos estándares limitarían aún más el acceso de China a equipos de fabricación de chips de alta precisión. \"Para preservar su hegemonía tecnológica, Estados Unidos no ha dudado en socavar la soberanía y los intereses de desarrollo de otras naciones, incluidos sus propios aliados, y comprometer la estabilidad de las cadenas de producción y suministro globales\", afirmó Mao Ning, portavoz del Ministerio de Asuntos Exteriores de China, durante una rueda de prensa."
+        }
+      },
+      "slug": "eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab"
+    },
+    {
+      "id": "live-28a6d1d1f70a",
+      "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+      "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
+      "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos.",
+      "region": "Europa",
+      "continent": "Europa",
+      "country": "Portugal",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/podcasts/reportagem/20261228-da-medicina-%C3%A0-psicologia-profissionais-brasileiros-conquistam-espa%C3%A7o-na-sa%C3%BAde-em-portugal",
+      "published_at": "2026-12-28",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
+      "image_alt": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+      "retention_days": 5,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+          "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
+          "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos."
+        },
+        "en": {
+          "title": "From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal",
+          "subtitle": "With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of health gain the trust of Portuguese patients…",
+          "summary": "Report From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal Published on: 28/12/2026 - 17:25 Listen - 04:50 With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of healthcare have gained the trust of Portuguese patients and expanded the exchange of knowledge and experiences between the two countries. When Brazilian doctor Rodrigo Ayoub arrived in Portugal, at the turn of the 2000s, there were few professionals with whom he was able to share the experience he brought from Brazil in the area of ​​orthomolecular medicine. More than two decades later, the scenario he finds is quite different. Today, in addition to caring for patients, he dedicates part of his time to training other health professionals and says that around 600 have already taken the course he has been teaching for ten years."
+        },
+        "es": {
+          "title": "De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal",
+          "subtitle": "Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, profesionales brasileños en medicina, nutrición, psicología y otras áreas de la salud se ganan la confianza de los pacientes portugueses…",
+          "summary": "Reportaje De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal Publicado el: 28/12/2026 - 17:25 Escuche - 04:50 Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, los profesionales brasileños de la medicina, la nutrición, la psicología y otras áreas de la salud se ganaron la confianza de los pacientes portugueses y ampliaron el intercambio de conocimientos y experiencias entre los dos países. Cuando el médico brasileño Rodrigo Ayoub llegó a Portugal, a principios de la década de 2000, eran pocos los profesionales con los que podía compartir la experiencia que trajo de Brasil en el área de la medicina ortomolecular. Más de dos décadas después, el escenario que encuentra es bastante diferente. Hoy, además de atender a los pacientes, dedica parte de su tiempo a formar a otros profesionales de la salud y dice que alrededor de 600 ya han realizado el curso que imparte desde hace diez años."
+        }
+      },
+      "slug": "da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a"
+    },
+    {
+      "id": "live-5ee4df6b4182",
+      "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+      "subtitle": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026.",
+      "summary": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026. Segundo o boletim Focus, divulgado nesta segunda-feira (28) pelo Banco Central (BC), a projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, passou de 5,20% para 5,21%. Há quatro semanas, a expectativa era de inflação de 5,17%.\nJá a previsão de crescimento do Produto Interno Bruto (PIB), a soma de todos os bens e serviços produzidos no país, caiu de 1,69% para 1,67%. Há quatro semanas, o mercado projetava expansão de 1,70%.\nO relatório é o último de 2026 e reúne as expectativas de instituições financeiras para os principais indicadores econômicos do país. Com a proximidade do encerramento do ano, as projeções tendem a se aproximar dos resultados efetivos, uma vez que grande parte das informações econômicas do período já é conhecida.\nPara o dólar, a estimativa apresentada no Focus permaneceu em R$ 5,68 ao final de 2026, mesmo valor da semana anterior – e acima dos R$ 5,60 projetados há quatro semanas.\nO relatório não apresenta, nesta edição, projeção para a taxa básica de juros (Selic) de 2026. Isso ocorre porque o Comitê de Política Monetária (Copom) já fez sua última reunião do ano, em 9 de dezembro, quando decidiu manter a taxa em 13,75% ao ano . Dessa forma, não há mais decisões sobre os juros básicos previstas para 2026.\nPara 2027, as expectativas do mercado para os quatro índices (IPCA, PIB, câmbio e Selic) permaneceram estáveis em relação à semana anterior.\nA previsão de inflação ficou em 5,38%, enquanto a estimativa de crescimento do PIB permaneceu em 0,60%. Para a Selic, a projeção continuou em 12,75% ao ano, e a cotação esperada para o dólar ficou em R$ 5,55.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "standard",
+      "source_name": "Agência Brasil Economia",
+      "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
+      "published_at": "2026-12-28",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://imagens.ebc.com.br/9D8vazF_dWNGnCvoFkL0035XQ-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7625_1.jpg?itok=v_yccTNK",
+      "image_fallback": "https://imagens.ebc.com.br/9D8vazF_dWNGnCvoFkL0035XQ-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7625_1.jpg?itok=v_yccTNK",
+      "image_alt": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+      "retention_days": 5,
+      "age_days": 0,
+      "translations": {
+        "pt": {
+          "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
+          "subtitle": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026.",
+          "summary": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026. Segundo o boletim Focus, divulgado nesta segunda-feira (28) pelo Banco Central (BC), a projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, passou de 5,20% para 5,21%. Há quatro semanas, a expectativa era de inflação de 5,17%.\nJá a previsão de crescimento do Produto Interno Bruto (PIB), a soma de todos os bens e serviços produzidos no país, caiu de 1,69% para 1,67%. Há quatro semanas, o mercado projetava expansão de 1,70%.\nO relatório é o último de 2026 e reúne as expectativas de instituições financeiras para os principais indicadores econômicos do país. Com a proximidade do encerramento do ano, as projeções tendem a se aproximar dos resultados efetivos, uma vez que grande parte das informações econômicas do período já é conhecida.\nPara o dólar, a estimativa apresentada no Focus permaneceu em R$ 5,68 ao final de 2026, mesmo valor da semana anterior – e acima dos R$ 5,60 projetados há quatro semanas.\nO relatório não apresenta, nesta edição, projeção para a taxa básica de juros (Selic) de 2026. Isso ocorre porque o Comitê de Política Monetária (Copom) já fez sua última reunião do ano, em 9 de dezembro, quando decidiu manter a taxa em 13,75% ao ano . Dessa forma, não há mais decisões sobre os juros básicos previstas para 2026.\nPara 2027, as expectativas do mercado para os quatro índices (IPCA, PIB, câmbio e Selic) permaneceram estáveis em relação à semana anterior.\nA previsão de inflação ficou em 5,38%, enquanto a estimativa de crescimento do PIB permaneceu em 0,60%. Para a Selic, a projeção continuou em 12,75% ao ano, e a cotação esperada para o dólar ficou em R$ 5,55."
+        },
+        "en": {
+          "title": "Market raises inflation forecast and reduces economic growth forecast",
+          "subtitle": "The financial market raised the inflation forecast and reduced the growth estimate for the Brazilian economy in 2026.",
+          "summary": "The financial market raised the inflation forecast and reduced the growth estimate for the Brazilian economy in 2026. According to the Focus bulletin, released this Monday (28) by the Central Bank (BC), the projection for the Broad National Consumer Price Index (IPCA), considered the country's official inflation, went from 5.20% to 5.21%. Four weeks ago, inflation was expected to be 5.17%.\nThe growth forecast for the Gross Domestic Product (GDP), the sum of all goods and services produced in the country, fell from 1.69% to 1.67%. Four weeks ago, the market projected expansion of 1.70%.\nThe report is the last for 2026 and brings together the expectations of financial institutions for the country's main economic indicators. As the end of the year approaches, projections tend to come closer to actual results, since much of the economic information for the period is already known.\nFor the dollar, the estimate presented in Focus remained at R$5.68 at the end of 2026, the same value as the previous week – and above the R$5.60 projected four weeks ago.\nThe report does not present, in this edition, a projection for the basic interest rate (Selic) for 2026. This is because the Monetary Policy Committee (Copom) has already held its last meeting of the year, on December 9, when it decided to maintain the rate at 13.75% per year. Therefore, there are no further decisions on basic interest rates scheduled for 2026.\nFor 2027, market expectations for the four indices (IPCA, GDP, exchange rate and Selic) remained stable in relation to the previous week.\nThe inflation forecast was 5.38%, while the GDP growth estimate remained at 0.60%. For Selic, the projection remained at 12.75% per year, and the expected exchange rate for the dollar was R$5.55."
+        },
+        "es": {
+          "title": "El mercado eleva la previsión de inflación y reduce la previsión de crecimiento económico",
+          "subtitle": "El mercado financiero elevó la previsión de inflación y redujo la estimación de crecimiento de la economía brasileña en 2026.",
+          "summary": "El mercado financiero elevó la previsión de inflación y redujo la estimación de crecimiento de la economía brasileña en 2026. Según el boletín Focus, difundido este lunes (28) por el Banco Central (BC), la proyección del Índice Nacional Amplio de Precios al Consumidor (IPCA), considerado la inflación oficial del país, pasó del 5,20% al 5,21%. Hace cuatro semanas, se esperaba que la inflación fuera del 5,17%.\nLa previsión de crecimiento del Producto Interior Bruto (PIB), suma de todos los bienes y servicios producidos en el país, bajó del 1,69% al 1,67%. Hace cuatro semanas, el mercado proyectaba una expansión del 1,70%.\nEl informe es el último para 2026 y reúne las expectativas de las instituciones financieras sobre los principales indicadores económicos del país. A medida que se acerca el final del año, las proyecciones tienden a acercarse a los resultados reales, ya que gran parte de la información económica del período ya se conoce.\nPara el dólar, la estimación presentada en Focus se mantuvo en R$ 5,68 al final de 2026, el mismo valor que la semana anterior – y por encima de los R$ 5,60 proyectados hace cuatro semanas.\nEl informe no presenta, en esta edición, una proyección de la tasa de interés básica (Selic) para 2026. Esto se debe a que el Comité de Política Monetaria (Copom) ya celebró su última reunión del año, el 9 de diciembre, cuando decidió mantener la tasa en el 13,75% anual. Por lo tanto, no hay más decisiones sobre los tipos de interés básicos previstas para 2026.\nPara 2027, las expectativas del mercado para los cuatro índices (IPCA, PIB, tipo de cambio y Selic) se mantuvieron estables con relación a la semana anterior.\nLa previsión de inflación era del 5,38%, mientras que la estimación de crecimiento del PIB se mantuvo en el 0,60%. Para la Selic, la proyección se mantuvo en el 12,75% anual y el tipo de cambio esperado para el dólar era de R$ 5,55."
+        }
+      },
+      "slug": "mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescimento-economic-6b4182"
+    },
     {
       "id": "live-24c0869914c0",
       "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
@@ -125,6 +281,45 @@
       "slug": "a-historia-de-1-5-bilhao-de-pessoas-como-e-o-maior-museu-do-mundo-qu-768731"
     },
     {
+      "id": "live-6fa9cfe9ff2b",
+      "title": "Como os cientistas medem os 'recordes de calor'?",
+      "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
+      "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "G1 Meio Ambiente",
+      "source_url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/como-os-cientistas-medem-os-recordes-de-calor.ghtml",
+      "published_at": "2026-12-26",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
+      "image_fallback": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
+      "image_alt": "Como os cientistas medem os 'recordes de calor'?",
+      "retention_days": 10,
+      "age_days": 2,
+      "translations": {
+        "pt": {
+          "title": "Como os cientistas medem os 'recordes de calor'?",
+          "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
+          "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?"
+        },
+        "en": {
+          "title": "How do scientists measure 'heat records'?",
+          "subtitle": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean?",
+          "summary": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean? How do scientists know when a temperature breaks a historical mark? Why are cities often hotter than rural areas? And does humidity really make the heat feel more intense?"
+        },
+        "es": {
+          "title": "¿Cómo miden los científicos los 'registros de calor'?",
+          "subtitle": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”?",
+          "summary": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”? ¿Cómo saben los científicos cuándo una temperatura supera una marca histórica? ¿Por qué las ciudades suelen ser más calurosas que las zonas rurales? ¿Y realmente la humedad hace que el calor se sienta más intenso?"
+        }
+      },
+      "slug": "como-os-cientistas-medem-os-recordes-de-calor-e9ff2b"
+    },
+    {
       "id": "live-b0657ae5eb38",
       "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
       "subtitle": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva…",
@@ -201,45 +396,6 @@
         }
       },
       "slug": "coreia-do-norte-inaugura-estacao-de-esqui-com-presenca-de-kim-jong-u-3ca9fc"
-    },
-    {
-      "id": "live-6fa9cfe9ff2b",
-      "title": "Como os cientistas medem os 'recordes de calor'?",
-      "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
-      "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "G1 Meio Ambiente",
-      "source_url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/como-os-cientistas-medem-os-recordes-de-calor.ghtml",
-      "published_at": "2026-12-26",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
-      "image_fallback": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
-      "image_alt": "Como os cientistas medem os 'recordes de calor'?",
-      "retention_days": 10,
-      "age_days": 2,
-      "translations": {
-        "pt": {
-          "title": "Como os cientistas medem os 'recordes de calor'?",
-          "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
-          "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?"
-        },
-        "en": {
-          "title": "How do scientists measure 'heat records'?",
-          "subtitle": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean?",
-          "summary": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean? How do scientists know when a temperature breaks a historical mark? Why are cities often hotter than rural areas? And does humidity really make the heat feel more intense?"
-        },
-        "es": {
-          "title": "¿Cómo miden los científicos los 'registros de calor'?",
-          "subtitle": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”?",
-          "summary": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”? ¿Cómo saben los científicos cuándo una temperatura supera una marca histórica? ¿Por qué las ciudades suelen ser más calurosas que las zonas rurales? ¿Y realmente la humedad hace que el calor se sienta más intenso?"
-        }
-      },
-      "slug": "como-os-cientistas-medem-os-recordes-de-calor-e9ff2b"
     },
     {
       "id": "live-ae05c2f95c5a",
@@ -359,45 +515,6 @@
       "slug": "em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-086711"
     },
     {
-      "id": "live-1cfac46495bb",
-      "title": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
-      "subtitle": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população.",
-      "summary": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população. Em entrevista à RFI, o padre argentino Gabriel Romanelli, responsável pela paróquia da Sagrada Família, na Cidade de Gaza, afirmou que a situação humanitária continua dramática, mas destacou que a paz entre palestinos e israelenses é possível. Antes do início da guerra, há três anos, a comunidade cristã de Gaza tinha cerca de mil integrantes, em uma população de pouco mais de dois milhões de habitantes. Atualmente, esse número caiu para aproximadamente 500. Apesar das dificuldades, os cristãos conseguiram celebrar o Natal neste ano. Segundo o padre Gabriel Romanelli, as comemorações começaram há alguns dias, com a visita do patriarca latino de Jerusalém.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/mundo/20261225-padre-de-gaza-celebra-natal-e-afirma-que-a-paz-entre-palestinos-e-israelenses-%C3%A9-poss%C3%ADvel",
-      "published_at": "2026-12-25",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/418bfc9c-0082-11f2-8a21-93f4f5b28d02/w:1024/p:16x9/AP26358693838695.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/418bfc9c-0082-11f2-8a21-93f4f5b28d02/w:1024/p:16x9/AP26358693838695.jpg",
-      "image_alt": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
-      "retention_days": 10,
-      "age_days": 3,
-      "translations": {
-        "pt": {
-          "title": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
-          "subtitle": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população.",
-          "summary": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população. Em entrevista à RFI, o padre argentino Gabriel Romanelli, responsável pela paróquia da Sagrada Família, na Cidade de Gaza, afirmou que a situação humanitária continua dramática, mas destacou que a paz entre palestinos e israelenses é possível. Antes do início da guerra, há três anos, a comunidade cristã de Gaza tinha cerca de mil integrantes, em uma população de pouco mais de dois milhões de habitantes. Atualmente, esse número caiu para aproximadamente 500. Apesar das dificuldades, os cristãos conseguiram celebrar o Natal neste ano. Segundo o padre Gabriel Romanelli, as comemorações começaram há alguns dias, com a visita do patriarca latino de Jerusalém."
-        },
-        "en": {
-          "title": "Gaza priest celebrates Christmas and says that 'peace between Palestinians and Israelis is possible'",
-          "subtitle": "In Palestinian territory, where bombings continue despite the reduction in the intensity of attacks, the small Christian community tries to preserve religious traditions and help the population.",
-          "summary": "In Palestinian territory, where bombings continue despite the reduction in the intensity of attacks, the small Christian community tries to preserve religious traditions and help the population. In an interview with RFI, Argentine priest Gabriel Romanelli, responsible for the Holy Family parish in Gaza City, stated that the humanitarian situation remains dramatic, but highlighted that peace between Palestinians and Israelis is possible. Before the war began three years ago, the Christian community in Gaza had around a thousand members, in a population of just over two million inhabitants. Currently, that number has dropped to approximately 500. Despite the difficulties, Christians managed to celebrate Christmas this year. According to Father Gabriel Romanelli, the celebrations began a few days ago, with the visit of the Latin Patriarch of Jerusalem."
-        },
-        "es": {
-          "title": "Sacerdote de Gaza celebra la Navidad y dice que 'la paz entre palestinos e israelíes es posible'",
-          "subtitle": "En territorio palestino, donde los bombardeos continúan a pesar de la reducción de la intensidad de los ataques, la pequeña comunidad cristiana intenta preservar las tradiciones religiosas y ayudar a la población.",
-          "summary": "En territorio palestino, donde los bombardeos continúan a pesar de la reducción de la intensidad de los ataques, la pequeña comunidad cristiana intenta preservar las tradiciones religiosas y ayudar a la población. En entrevista con RFI, el sacerdote argentino Gabriel Romanelli, responsable de la parroquia Sagrada Familia en la ciudad de Gaza, afirmó que la situación humanitaria sigue siendo dramática, pero destacó que la paz entre palestinos e israelíes es posible. Antes de que comenzara la guerra, hace tres años, la comunidad cristiana de Gaza contaba con alrededor de mil miembros, en una población de poco más de dos millones de habitantes. Actualmente, ese número se ha reducido a aproximadamente 500. A pesar de las dificultades, los cristianos lograron celebrar la Navidad este año. Según el padre Gabriel Romanelli, las celebraciones comenzaron hace unos días, con la visita del Patriarca Latino de Jerusalén."
-        }
-      },
-      "slug": "padre-de-gaza-celebra-natal-e-afirma-que-a-paz-entre-palestinos-e-is-6495bb"
-    },
-    {
       "id": "live-6b53b2144dcb",
       "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
       "subtitle": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos…",
@@ -437,6 +554,45 @@
       "slug": "do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-risc-144dcb"
     },
     {
+      "id": "live-1cfac46495bb",
+      "title": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
+      "subtitle": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população.",
+      "summary": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população. Em entrevista à RFI, o padre argentino Gabriel Romanelli, responsável pela paróquia da Sagrada Família, na Cidade de Gaza, afirmou que a situação humanitária continua dramática, mas destacou que a paz entre palestinos e israelenses é possível. Antes do início da guerra, há três anos, a comunidade cristã de Gaza tinha cerca de mil integrantes, em uma população de pouco mais de dois milhões de habitantes. Atualmente, esse número caiu para aproximadamente 500. Apesar das dificuldades, os cristãos conseguiram celebrar o Natal neste ano. Segundo o padre Gabriel Romanelli, as comemorações começaram há alguns dias, com a visita do patriarca latino de Jerusalém.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Diplomacia & Comércio Exterior",
+      "impact_level": "high",
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/mundo/20261225-padre-de-gaza-celebra-natal-e-afirma-que-a-paz-entre-palestinos-e-israelenses-%C3%A9-poss%C3%ADvel",
+      "published_at": "2026-12-25",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://s.rfi.fr/media/display/418bfc9c-0082-11f2-8a21-93f4f5b28d02/w:1024/p:16x9/AP26358693838695.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/418bfc9c-0082-11f2-8a21-93f4f5b28d02/w:1024/p:16x9/AP26358693838695.jpg",
+      "image_alt": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
+      "retention_days": 10,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
+          "subtitle": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população.",
+          "summary": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população. Em entrevista à RFI, o padre argentino Gabriel Romanelli, responsável pela paróquia da Sagrada Família, na Cidade de Gaza, afirmou que a situação humanitária continua dramática, mas destacou que a paz entre palestinos e israelenses é possível. Antes do início da guerra, há três anos, a comunidade cristã de Gaza tinha cerca de mil integrantes, em uma população de pouco mais de dois milhões de habitantes. Atualmente, esse número caiu para aproximadamente 500. Apesar das dificuldades, os cristãos conseguiram celebrar o Natal neste ano. Segundo o padre Gabriel Romanelli, as comemorações começaram há alguns dias, com a visita do patriarca latino de Jerusalém."
+        },
+        "en": {
+          "title": "Gaza priest celebrates Christmas and says that 'peace between Palestinians and Israelis is possible'",
+          "subtitle": "In Palestinian territory, where bombings continue despite the reduction in the intensity of attacks, the small Christian community tries to preserve religious traditions and help the population.",
+          "summary": "In Palestinian territory, where bombings continue despite the reduction in the intensity of attacks, the small Christian community tries to preserve religious traditions and help the population. In an interview with RFI, Argentine priest Gabriel Romanelli, responsible for the Holy Family parish in Gaza City, stated that the humanitarian situation remains dramatic, but highlighted that peace between Palestinians and Israelis is possible. Before the war began three years ago, the Christian community in Gaza had around a thousand members, in a population of just over two million inhabitants. Currently, that number has dropped to approximately 500. Despite the difficulties, Christians managed to celebrate Christmas this year. According to Father Gabriel Romanelli, the celebrations began a few days ago, with the visit of the Latin Patriarch of Jerusalem."
+        },
+        "es": {
+          "title": "Sacerdote de Gaza celebra la Navidad y dice que 'la paz entre palestinos e israelíes es posible'",
+          "subtitle": "En territorio palestino, donde los bombardeos continúan a pesar de la reducción de la intensidad de los ataques, la pequeña comunidad cristiana intenta preservar las tradiciones religiosas y ayudar a la población.",
+          "summary": "En territorio palestino, donde los bombardeos continúan a pesar de la reducción de la intensidad de los ataques, la pequeña comunidad cristiana intenta preservar las tradiciones religiosas y ayudar a la población. En entrevista con RFI, el sacerdote argentino Gabriel Romanelli, responsable de la parroquia Sagrada Familia en la ciudad de Gaza, afirmó que la situación humanitaria sigue siendo dramática, pero destacó que la paz entre palestinos e israelíes es posible. Antes de que comenzara la guerra, hace tres años, la comunidad cristiana de Gaza contaba con alrededor de mil miembros, en una población de poco más de dos millones de habitantes. Actualmente, ese número se ha reducido a aproximadamente 500. A pesar de las dificultades, los cristianos lograron celebrar la Navidad este año. Según el padre Gabriel Romanelli, las celebraciones comenzaron hace unos días, con la visita del Patriarca Latino de Jerusalén."
+        }
+      },
+      "slug": "padre-de-gaza-celebra-natal-e-afirma-que-a-paz-entre-palestinos-e-is-6495bb"
+    },
+    {
       "id": "live-ffc5116d9908",
       "title": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
       "subtitle": "Longe do tradicional cenário natalino dos filmes americanos, Nova York celebra um Natal marcado por temperaturas excepcionalmente elevadas e chuvas recordes.",
@@ -474,6 +630,45 @@
         }
       },
       "slug": "sob-influencia-do-el-nino-nova-york-registra-natal-de-calor-atipico-6d9908"
+    },
+    {
+      "id": "live-678f81bc44e4",
+      "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
+      "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
+      "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço.",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "NASA",
+      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "published_at": "2026-12-24",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
+      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
+      "image_alt": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
+      "retention_days": 10,
+      "age_days": 4,
+      "translations": {
+        "pt": {
+          "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
+          "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
+          "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço."
+        },
+        "en": {
+          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+          "subtitle": "Explore Hubble Science Hubble Space Telescope NASA’s Hubble Telescope… Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space?",
+          "summary": "Article Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.\nThe finding, published Thursday in Nature Astronomy , illustrates the extreme environments that planets can be exposed to in their early lives. It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.\nThe planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers). Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth. When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method , astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.\nA team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020. Hubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study. Ultraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas.\n“When I analyzed that data, I realized that there was something interesting happening, but we didn’t know exactly what it was. So, we applied for more Hubble time to observe more transits. And with more observations came more questions. We spent a few years trying to make heads or tails of what we were observing,” said dos Santos.\nThe puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second). The team expected to see gas flowing outward under the influence of the star’s winds, not inward.\nThey also detected signs of hydrogen gas both preceding and following the planet. After comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s magnetic field lines and funneled toward the star. Much like Earth’s magnetic field, stars like DS Tuc A have both a north and south magnetic pole. But because the star is made of plasma, and is young and active, its magnetic field gets more complicated. Some of its magnetic field lines loop from one pole to the other, some make smaller loops on its surface, and other lines curve outward into space."
+        },
+        "es": {
+          "title": "Los puntos del telescopio Hubble de la NASA albergan la atmósfera del planeta despojando de estrellas",
+          "subtitle": "Explore la ciencia del Hubble Telescopio espacial Hubble El telescopio Hubble de la NASA... Inicio del Hubble Descripción general Acerca del Hubble La historia del Hubble Cronología del Hubble ¿Por qué tener un telescopio en el espacio?",
+          "summary": "Artículo Los planetas jóvenes fuera de nuestro sistema solar, llamados exoplanetas, pueden estar sujetos a graves tensiones bajo la influencia de su estrella anfitriona, especialmente si se encuentran en órbitas cercanas. Los poderosos vientos y la fuerte radiación de la estrella activa pueden despojar a la atmósfera del planeta y expulsarlo al espacio. Los astrónomos que utilizan el Telescopio Espacial Hubble de la NASA han encontrado un planeta cuya atmósfera no sólo está siendo eliminada, sino que también está siendo canalizada hacia la estrella por el campo magnético de ésta. Esto representa un ejemplo nunca antes visto de sifón magnético, un tipo de fenómeno conocido como interacción magnética estrella-planeta.\nEl hallazgo, publicado el jueves en Nature Astronomy, ilustra los entornos extremos a los que pueden estar expuestos los planetas en sus primeras vidas. También demuestra el papel que pueden desempeñar los campos magnéticos estelares en la configuración de la evolución temprana de algunos sistemas planetarios.\nEl planeta, DS Tucanae Ab, es un mundo cálido del tamaño de Neptuno que orbita su estrella cada ocho días a una distancia de menos de 13 millones de kilómetros (8 millones de millas). Su estrella anfitriona, DS Tuc A, es una estrella joven similar al Sol ubicada a sólo unos 140 años luz de la Tierra. Cuando el TESS (Transiting Exoplanet Survey Satellite) de la NASA descubrió DS Tuc Ab en 2019 mediante el método de tránsito, los astrónomos reconocieron que sería un objetivo perfecto para buscar señales de escape atmosférico debido a su órbita cercana alrededor de una estrella activa.\nUn equipo dirigido por el autor principal Leonardo dos Santos, astrónomo asociado del Instituto de Ciencias del Telescopio Espacial, observó por primera vez DS Tuc Ab con el Hubble en 2020. La capacidad del Hubble para observar la luz ultravioleta y obtener espectros de alta resolución fue fundamental para el estudio. La luz ultravioleta permitió al equipo estudiar la atmósfera superior del planeta y determinar el movimiento de cualquier gas de hidrógeno que se escapara.\n\"Cuando analicé esos datos, me di cuenta de que estaba sucediendo algo interesante, pero no sabíamos exactamente qué era. Así que solicitamos más tiempo del Hubble para observar más tránsitos. Y con más observaciones surgieron más preguntas. Pasamos algunos años tratando de entender lo que estábamos observando\", dijo dos Santos.\nEl enigma fue que las observaciones mostraron gas hidrógeno fluyendo hacia la estrella a altas velocidades, entre 60 y 250 millas por segundo (100 a 400 kilómetros por segundo). El equipo esperaba ver gas fluyendo hacia afuera bajo la influencia de los vientos de la estrella, no hacia adentro.\nTambién detectaron señales de gas hidrógeno precediendo y siguiendo al planeta. Después de comparar los datos con los modelos creados por el coautor Andrés Presa de la Universidad de Leiden, Países Bajos, el equipo concluyó que la mejor manera de explicar las observaciones era si la atmósfera que escapaba del planeta estaba siendo atrapada por las líneas del campo magnético de la estrella y canalizada hacia la estrella. Al igual que el campo magnético de la Tierra, las estrellas como DS Tuc A tienen un polo magnético norte y sur. Pero como la estrella está hecha de plasma y es joven y activa, su campo magnético se vuelve más complicado. Algunas de sus líneas de campo magnético van de un polo al otro, algunas forman bucles más pequeños en su superficie y otras líneas se curvan hacia el espacio."
+        }
+      },
+      "slug": "o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4"
     },
     {
       "id": "live-83fe40556dde",
@@ -554,43 +749,43 @@
       "slug": "china-diz-que-respondera-com-firmeza-caso-lei-dos-eua-que-restringe-44cbb3"
     },
     {
-      "id": "live-678f81bc44e4",
-      "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
-      "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
-      "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
+      "id": "live-0144ac922b95",
+      "title": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
+      "subtitle": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão.",
+      "summary": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão. A energia renovável produzida será destinada à Transpetro, subsidiária da estatal brasileira responsável pelo transporte e armazenamento de petróleo, derivados e biocombustíveis.\nO projeto terá capacidade instalada de 167,4 megawatts (MW) e deverá entrar em operação em 2029. As duas empresas terão participações iguais no empreendimento, com 50% cada uma, e dividirão os aportes necessários à construção da usina. O valor final dependerá do financiamento obtido para o projeto.\nSegundo o comunicado divulgado pela Petrobras na quarta-feira (23), a estatal também pagará R$ 82 milhões à EDF Power Solutions pelo desenvolvimento do projeto até a fase atual. O valor ainda poderá sofrer ajustes previstos no contrato.",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Bahia",
+      "category": "Energia Limpa",
       "impact_level": "high",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/economia/20261224-petrobras-fecha-parceria-e%C3%B3lica-com-edf-que-busca-recursos-para-expans%C3%A3o-nuclear-francesa",
       "published_at": "2026-12-24",
-      "read_time_min": 6,
+      "read_time_min": 3,
       "verified": 1,
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-      "image_alt": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
+      "image_url": "https://s.rfi.fr/media/display/b2c52336-0ff1-11ea-8a6a-005056a99247/w:1024/p:16x9/energia_eol_600.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/b2c52336-0ff1-11ea-8a6a-005056a99247/w:1024/p:16x9/energia_eol_600.jpg",
+      "image_alt": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
       "retention_days": 10,
       "age_days": 4,
       "translations": {
         "pt": {
-          "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
-          "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
-          "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço."
+          "title": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
+          "subtitle": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão.",
+          "summary": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão. A energia renovável produzida será destinada à Transpetro, subsidiária da estatal brasileira responsável pelo transporte e armazenamento de petróleo, derivados e biocombustíveis.\nO projeto terá capacidade instalada de 167,4 megawatts (MW) e deverá entrar em operação em 2029. As duas empresas terão participações iguais no empreendimento, com 50% cada uma, e dividirão os aportes necessários à construção da usina. O valor final dependerá do financiamento obtido para o projeto.\nSegundo o comunicado divulgado pela Petrobras na quarta-feira (23), a estatal também pagará R$ 82 milhões à EDF Power Solutions pelo desenvolvimento do projeto até a fase atual. O valor ainda poderá sofrer ajustes previstos no contrato."
         },
         "en": {
-          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-          "subtitle": "Explore Hubble Science Hubble Space Telescope NASA’s Hubble Telescope… Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space?",
-          "summary": "Article Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.\nThe finding, published Thursday in Nature Astronomy , illustrates the extreme environments that planets can be exposed to in their early lives. It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.\nThe planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers). Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth. When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method , astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.\nA team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020. Hubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study. Ultraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas.\n“When I analyzed that data, I realized that there was something interesting happening, but we didn’t know exactly what it was. So, we applied for more Hubble time to observe more transits. And with more observations came more questions. We spent a few years trying to make heads or tails of what we were observing,” said dos Santos.\nThe puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second). The team expected to see gas flowing outward under the influence of the star’s winds, not inward.\nThey also detected signs of hydrogen gas both preceding and following the planet. After comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s magnetic field lines and funneled toward the star. Much like Earth’s magnetic field, stars like DS Tuc A have both a north and south magnetic pole. But because the star is made of plasma, and is young and active, its magnetic field gets more complicated. Some of its magnetic field lines loop from one pole to the other, some make smaller loops on its surface, and other lines curve outward into space."
+          "title": "Petrobras closes wind partnership with EDF, which seeks resources for French nuclear expansion",
+          "subtitle": "Petrobras and French company EDF Power Solutions reached an agreement to build a wind farm in Bahia, with an estimated investment of R$1.2 billion.",
+          "summary": "Petrobras and French company EDF Power Solutions reached an agreement to build a wind farm in Bahia, with an estimated investment of R$1.2 billion. The renewable energy produced will be destined for Transpetro, a subsidiary of the Brazilian state-owned company responsible for transporting and storing oil, derivatives and biofuels.\nThe project will have an installed capacity of 167.4 megawatts (MW) and is expected to come into operation in 2029. The two companies will have equal shares in the project, with 50% each, and will share the contributions necessary for the construction of the plant. The final value will depend on the financing obtained for the project.\nAccording to the statement released by Petrobras on Wednesday (23), the state-owned company will also pay R$82 million to EDF Power Solutions for the development of the project to the current phase. The value may still undergo adjustments provided for in the contract."
         },
         "es": {
-          "title": "Los puntos del telescopio Hubble de la NASA albergan la atmósfera del planeta despojando de estrellas",
-          "subtitle": "Explore la ciencia del Hubble Telescopio espacial Hubble El telescopio Hubble de la NASA... Inicio del Hubble Descripción general Acerca del Hubble La historia del Hubble Cronología del Hubble ¿Por qué tener un telescopio en el espacio?",
-          "summary": "Artículo Los planetas jóvenes fuera de nuestro sistema solar, llamados exoplanetas, pueden estar sujetos a graves tensiones bajo la influencia de su estrella anfitriona, especialmente si se encuentran en órbitas cercanas. Los poderosos vientos y la fuerte radiación de la estrella activa pueden despojar a la atmósfera del planeta y expulsarlo al espacio. Los astrónomos que utilizan el Telescopio Espacial Hubble de la NASA han encontrado un planeta cuya atmósfera no sólo está siendo eliminada, sino que también está siendo canalizada hacia la estrella por el campo magnético de ésta. Esto representa un ejemplo nunca antes visto de sifón magnético, un tipo de fenómeno conocido como interacción magnética estrella-planeta.\nEl hallazgo, publicado el jueves en Nature Astronomy, ilustra los entornos extremos a los que pueden estar expuestos los planetas en sus primeras vidas. También demuestra el papel que pueden desempeñar los campos magnéticos estelares en la configuración de la evolución temprana de algunos sistemas planetarios.\nEl planeta, DS Tucanae Ab, es un mundo cálido del tamaño de Neptuno que orbita su estrella cada ocho días a una distancia de menos de 13 millones de kilómetros (8 millones de millas). Su estrella anfitriona, DS Tuc A, es una estrella joven similar al Sol ubicada a sólo unos 140 años luz de la Tierra. Cuando el TESS (Transiting Exoplanet Survey Satellite) de la NASA descubrió DS Tuc Ab en 2019 mediante el método de tránsito, los astrónomos reconocieron que sería un objetivo perfecto para buscar señales de escape atmosférico debido a su órbita cercana alrededor de una estrella activa.\nUn equipo dirigido por el autor principal Leonardo dos Santos, astrónomo asociado del Instituto de Ciencias del Telescopio Espacial, observó por primera vez DS Tuc Ab con el Hubble en 2020. La capacidad del Hubble para observar la luz ultravioleta y obtener espectros de alta resolución fue fundamental para el estudio. La luz ultravioleta permitió al equipo estudiar la atmósfera superior del planeta y determinar el movimiento de cualquier gas de hidrógeno que se escapara.\n\"Cuando analicé esos datos, me di cuenta de que estaba sucediendo algo interesante, pero no sabíamos exactamente qué era. Así que solicitamos más tiempo del Hubble para observar más tránsitos. Y con más observaciones surgieron más preguntas. Pasamos algunos años tratando de entender lo que estábamos observando\", dijo dos Santos.\nEl enigma fue que las observaciones mostraron gas hidrógeno fluyendo hacia la estrella a altas velocidades, entre 60 y 250 millas por segundo (100 a 400 kilómetros por segundo). El equipo esperaba ver gas fluyendo hacia afuera bajo la influencia de los vientos de la estrella, no hacia adentro.\nTambién detectaron señales de gas hidrógeno precediendo y siguiendo al planeta. Después de comparar los datos con los modelos creados por el coautor Andrés Presa de la Universidad de Leiden, Países Bajos, el equipo concluyó que la mejor manera de explicar las observaciones era si la atmósfera que escapaba del planeta estaba siendo atrapada por las líneas del campo magnético de la estrella y canalizada hacia la estrella. Al igual que el campo magnético de la Tierra, las estrellas como DS Tuc A tienen un polo magnético norte y sur. Pero como la estrella está hecha de plasma y es joven y activa, su campo magnético se vuelve más complicado. Algunas de sus líneas de campo magnético van de un polo al otro, algunas forman bucles más pequeños en su superficie y otras líneas se curvan hacia el espacio."
+          "title": "Petrobras cierra alianza eólica con EDF, que busca recursos para la expansión nuclear francesa",
+          "subtitle": "Petrobras y la francesa EDF Power Solutions llegaron a un acuerdo para construir un parque eólico en Bahía, con una inversión estimada de R$ 1,2 mil millones.",
+          "summary": "Petrobras y la francesa EDF Power Solutions llegaron a un acuerdo para construir un parque eólico en Bahía, con una inversión estimada de R$ 1,2 mil millones. La energía renovable producida tendrá como destino Transpetro, filial de la empresa estatal brasileña encargada del transporte y almacenamiento de petróleo, derivados y biocombustibles.\nEl proyecto tendrá una capacidad instalada de 167,4 megavatios (MW) y se espera que entre en funcionamiento en 2029. Las dos empresas tendrán partes iguales en el proyecto, con un 50% cada una, y compartirán los aportes necesarios para la construcción de la planta. El valor final dependerá de la financiación obtenida para el proyecto.\nSegún un comunicado difundido por Petrobras el miércoles (23), la empresa estatal también pagará 82 millones de reales a EDF Power Solutions para el desarrollo del proyecto hasta la fase actual. El valor aún podrá sufrir los ajustes previstos en el contrato."
         }
       },
-      "slug": "o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4"
+      "slug": "petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95"
     },
     {
       "id": "live-5bce1f801884",
@@ -632,43 +827,43 @@
       "slug": "belem-celebra-o-natal-com-esperanca-de-paz-apos-varios-anos-de-guerr-801884"
     },
     {
-      "id": "live-0144ac922b95",
-      "title": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
-      "subtitle": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão.",
-      "summary": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão. A energia renovável produzida será destinada à Transpetro, subsidiária da estatal brasileira responsável pelo transporte e armazenamento de petróleo, derivados e biocombustíveis.\nO projeto terá capacidade instalada de 167,4 megawatts (MW) e deverá entrar em operação em 2029. As duas empresas terão participações iguais no empreendimento, com 50% cada uma, e dividirão os aportes necessários à construção da usina. O valor final dependerá do financiamento obtido para o projeto.\nSegundo o comunicado divulgado pela Petrobras na quarta-feira (23), a estatal também pagará R$ 82 milhões à EDF Power Solutions pelo desenvolvimento do projeto até a fase atual. O valor ainda poderá sofrer ajustes previstos no contrato.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Bahia",
-      "category": "Energia Limpa",
+      "id": "live-a3f891266e9b",
+      "title": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
+      "subtitle": "Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica.",
+      "summary": "Linha Direta Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança Publicado em: 24/12/2026 - 12:26\nOuvir - 05:47 Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica. No Vaticano, as tradicionais cerimônias reúnem fiéis do mundo inteiro em torno da mensagem de esperança do nascimento de Cristo, em um momento em que o pontífice volta a chamar a atenção para os conflitos e as crises humanitárias que desafiam o mundo.\nNa noite desta quinta-feira (24), Leão XIV celebrará a Missa do Galo às 22h na Basílica de São Pedro, 18h no horário de Brasília. Como no ano passado, o pontífice também retomará a tradição de presidir a Missa de Natal em 25 de dezembro na Basílica Vaticana. A cerimônia ocorrerá às 10h, pelo horário local.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Diplomacia & Comércio Exterior",
       "impact_level": "high",
       "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/economia/20261224-petrobras-fecha-parceria-e%C3%B3lica-com-edf-que-busca-recursos-para-expans%C3%A3o-nuclear-francesa",
+      "source_url": "https://www.rfi.fr/br/podcasts/linha-direta/20261224-le%C3%A3o-xiv-celebra-segundo-natal-como-papa-com-apelo-%C3%A0-paz-e-%C3%A0-esperan%C3%A7a",
       "published_at": "2026-12-24",
       "read_time_min": 3,
       "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/b2c52336-0ff1-11ea-8a6a-005056a99247/w:1024/p:16x9/energia_eol_600.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/b2c52336-0ff1-11ea-8a6a-005056a99247/w:1024/p:16x9/energia_eol_600.jpg",
-      "image_alt": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
+      "image_url": "https://s.rfi.fr/media/display/e6b4d7d2-ff76-11f1-b6b3-dda51d11c6f2/w:1024/p:16x9/AP26355352819037.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/e6b4d7d2-ff76-11f1-b6b3-dda51d11c6f2/w:1024/p:16x9/AP26355352819037.jpg",
+      "image_alt": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
       "retention_days": 10,
       "age_days": 4,
       "translations": {
         "pt": {
-          "title": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
-          "subtitle": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão.",
-          "summary": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão. A energia renovável produzida será destinada à Transpetro, subsidiária da estatal brasileira responsável pelo transporte e armazenamento de petróleo, derivados e biocombustíveis.\nO projeto terá capacidade instalada de 167,4 megawatts (MW) e deverá entrar em operação em 2029. As duas empresas terão participações iguais no empreendimento, com 50% cada uma, e dividirão os aportes necessários à construção da usina. O valor final dependerá do financiamento obtido para o projeto.\nSegundo o comunicado divulgado pela Petrobras na quarta-feira (23), a estatal também pagará R$ 82 milhões à EDF Power Solutions pelo desenvolvimento do projeto até a fase atual. O valor ainda poderá sofrer ajustes previstos no contrato."
+          "title": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
+          "subtitle": "Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica.",
+          "summary": "Linha Direta Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança Publicado em: 24/12/2026 - 12:26\nOuvir - 05:47 Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica. No Vaticano, as tradicionais cerimônias reúnem fiéis do mundo inteiro em torno da mensagem de esperança do nascimento de Cristo, em um momento em que o pontífice volta a chamar a atenção para os conflitos e as crises humanitárias que desafiam o mundo.\nNa noite desta quinta-feira (24), Leão XIV celebrará a Missa do Galo às 22h na Basílica de São Pedro, 18h no horário de Brasília. Como no ano passado, o pontífice também retomará a tradição de presidir a Missa de Natal em 25 de dezembro na Basílica Vaticana. A cerimônia ocorrerá às 10h, pelo horário local."
         },
         "en": {
-          "title": "Petrobras closes wind partnership with EDF, which seeks resources for French nuclear expansion",
-          "subtitle": "Petrobras and French company EDF Power Solutions reached an agreement to build a wind farm in Bahia, with an estimated investment of R$1.2 billion.",
-          "summary": "Petrobras and French company EDF Power Solutions reached an agreement to build a wind farm in Bahia, with an estimated investment of R$1.2 billion. The renewable energy produced will be destined for Transpetro, a subsidiary of the Brazilian state-owned company responsible for transporting and storing oil, derivatives and biofuels.\nThe project will have an installed capacity of 167.4 megawatts (MW) and is expected to come into operation in 2029. The two companies will have equal shares in the project, with 50% each, and will share the contributions necessary for the construction of the plant. The final value will depend on the financing obtained for the project.\nAccording to the statement released by Petrobras on Wednesday (23), the state-owned company will also pay R$82 million to EDF Power Solutions for the development of the project to the current phase. The value may still undergo adjustments provided for in the contract."
+          "title": "Leo XIV celebrates second Christmas as pope with appeal for peace and hope",
+          "subtitle": "In a Christmas marked by calls for peace, solidarity and dialogue, Pope Leo XIV celebrates the second Christmas party at the head of the Catholic Church.",
+          "summary": "Hotline Leo XIV celebrates second Christmas as pope with appeal for peace and hope Published on: 12/24/2026 - 12:26\nListen - 05:47 In a Christmas marked by calls for peace, solidarity and dialogue, Pope Leo XIV celebrates the second Christmas party at the head of the Catholic Church. At the Vatican, traditional ceremonies bring together faithful from all over the world around the message of hope of the birth of Christ, at a time when the pontiff once again draws attention to the conflicts and humanitarian crises that challenge the world.\nOn the night of this Thursday (24), Leo XIV will celebrate Midnight Mass at 10pm in St. Peter's Basilica, 6pm Brasília time. As last year, the pontiff will also resume the tradition of presiding over Christmas Mass on December 25 in the Vatican Basilica. The ceremony will take place at 10 am local time."
         },
         "es": {
-          "title": "Petrobras cierra alianza eólica con EDF, que busca recursos para la expansión nuclear francesa",
-          "subtitle": "Petrobras y la francesa EDF Power Solutions llegaron a un acuerdo para construir un parque eólico en Bahía, con una inversión estimada de R$ 1,2 mil millones.",
-          "summary": "Petrobras y la francesa EDF Power Solutions llegaron a un acuerdo para construir un parque eólico en Bahía, con una inversión estimada de R$ 1,2 mil millones. La energía renovable producida tendrá como destino Transpetro, filial de la empresa estatal brasileña encargada del transporte y almacenamiento de petróleo, derivados y biocombustibles.\nEl proyecto tendrá una capacidad instalada de 167,4 megavatios (MW) y se espera que entre en funcionamiento en 2029. Las dos empresas tendrán partes iguales en el proyecto, con un 50% cada una, y compartirán los aportes necesarios para la construcción de la planta. El valor final dependerá de la financiación obtenida para el proyecto.\nSegún un comunicado difundido por Petrobras el miércoles (23), la empresa estatal también pagará 82 millones de reales a EDF Power Solutions para el desarrollo del proyecto hasta la fase actual. El valor aún podrá sufrir los ajustes previstos en el contrato."
+          "title": "León XIV celebra la segunda Navidad como Papa con un llamamiento a la paz y la esperanza",
+          "subtitle": "En una Navidad marcada por llamados a la paz, la solidaridad y el diálogo, el Papa León XIV celebra la segunda fiesta navideña al frente de la Iglesia Católica.",
+          "summary": "Hotline León XIV celebra la segunda Navidad como Papa con un llamamiento a la paz y la esperanza Publicado el: 24/12/2026 - 12:26\nEscuche - 05:47 En una Navidad marcada por llamados a la paz, la solidaridad y el diálogo, el Papa León XIV celebra la segunda fiesta de Navidad al frente de la Iglesia Católica. En el Vaticano, ceremonias tradicionales reúnen a fieles de todo el mundo en torno al mensaje de esperanza del nacimiento de Cristo, en momentos en que el pontífice vuelve a llamar la atención sobre los conflictos y crisis humanitarias que desafían al mundo.\nLa noche de este jueves (24), León XIV celebrará la Misa de Gallo a las 22 horas en la Basílica de San Pedro, a las 18 horas, hora de Brasilia. Como el año pasado, el pontífice también retomará la tradición de presidir la misa de Navidad el 25 de diciembre en la Basílica Vaticana. La ceremonia tendrá lugar a las 10 am hora local."
         }
       },
-      "slug": "petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95"
+      "slug": "leao-xiv-celebra-segundo-natal-como-papa-com-apelo-a-paz-e-a-esperan-266e9b"
     },
     {
       "id": "live-2fa4d9a33cf4",
@@ -708,45 +903,6 @@
         }
       },
       "slug": "fragil-tregua-de-natal-entra-em-vigor-na-ucrania-e-zelensky-propoe-p-a33cf4"
-    },
-    {
-      "id": "live-a3f891266e9b",
-      "title": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
-      "subtitle": "Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica.",
-      "summary": "Linha Direta Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança Publicado em: 24/12/2026 - 12:26\nOuvir - 05:47 Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica. No Vaticano, as tradicionais cerimônias reúnem fiéis do mundo inteiro em torno da mensagem de esperança do nascimento de Cristo, em um momento em que o pontífice volta a chamar a atenção para os conflitos e as crises humanitárias que desafiam o mundo.\nNa noite desta quinta-feira (24), Leão XIV celebrará a Missa do Galo às 22h na Basílica de São Pedro, 18h no horário de Brasília. Como no ano passado, o pontífice também retomará a tradição de presidir a Missa de Natal em 25 de dezembro na Basílica Vaticana. A cerimônia ocorrerá às 10h, pelo horário local.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/podcasts/linha-direta/20261224-le%C3%A3o-xiv-celebra-segundo-natal-como-papa-com-apelo-%C3%A0-paz-e-%C3%A0-esperan%C3%A7a",
-      "published_at": "2026-12-24",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/e6b4d7d2-ff76-11f1-b6b3-dda51d11c6f2/w:1024/p:16x9/AP26355352819037.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/e6b4d7d2-ff76-11f1-b6b3-dda51d11c6f2/w:1024/p:16x9/AP26355352819037.jpg",
-      "image_alt": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
-          "subtitle": "Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica.",
-          "summary": "Linha Direta Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança Publicado em: 24/12/2026 - 12:26\nOuvir - 05:47 Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica. No Vaticano, as tradicionais cerimônias reúnem fiéis do mundo inteiro em torno da mensagem de esperança do nascimento de Cristo, em um momento em que o pontífice volta a chamar a atenção para os conflitos e as crises humanitárias que desafiam o mundo.\nNa noite desta quinta-feira (24), Leão XIV celebrará a Missa do Galo às 22h na Basílica de São Pedro, 18h no horário de Brasília. Como no ano passado, o pontífice também retomará a tradição de presidir a Missa de Natal em 25 de dezembro na Basílica Vaticana. A cerimônia ocorrerá às 10h, pelo horário local."
-        },
-        "en": {
-          "title": "Leo XIV celebrates second Christmas as pope with appeal for peace and hope",
-          "subtitle": "In a Christmas marked by calls for peace, solidarity and dialogue, Pope Leo XIV celebrates the second Christmas party at the head of the Catholic Church.",
-          "summary": "Hotline Leo XIV celebrates second Christmas as pope with appeal for peace and hope Published on: 12/24/2026 - 12:26\nListen - 05:47 In a Christmas marked by calls for peace, solidarity and dialogue, Pope Leo XIV celebrates the second Christmas party at the head of the Catholic Church. At the Vatican, traditional ceremonies bring together faithful from all over the world around the message of hope of the birth of Christ, at a time when the pontiff once again draws attention to the conflicts and humanitarian crises that challenge the world.\nOn the night of this Thursday (24), Leo XIV will celebrate Midnight Mass at 10pm in St. Peter's Basilica, 6pm Brasília time. As last year, the pontiff will also resume the tradition of presiding over Christmas Mass on December 25 in the Vatican Basilica. The ceremony will take place at 10 am local time."
-        },
-        "es": {
-          "title": "León XIV celebra la segunda Navidad como Papa con un llamamiento a la paz y la esperanza",
-          "subtitle": "En una Navidad marcada por llamados a la paz, la solidaridad y el diálogo, el Papa León XIV celebra la segunda fiesta navideña al frente de la Iglesia Católica.",
-          "summary": "Hotline León XIV celebra la segunda Navidad como Papa con un llamamiento a la paz y la esperanza Publicado el: 24/12/2026 - 12:26\nEscuche - 05:47 En una Navidad marcada por llamados a la paz, la solidaridad y el diálogo, el Papa León XIV celebra la segunda fiesta de Navidad al frente de la Iglesia Católica. En el Vaticano, ceremonias tradicionales reúnen a fieles de todo el mundo en torno al mensaje de esperanza del nacimiento de Cristo, en momentos en que el pontífice vuelve a llamar la atención sobre los conflictos y crisis humanitarias que desafían al mundo.\nLa noche de este jueves (24), León XIV celebrará la Misa de Gallo a las 22 horas en la Basílica de San Pedro, a las 18 horas, hora de Brasilia. Como el año pasado, el pontífice también retomará la tradición de presidir la misa de Navidad el 25 de diciembre en la Basílica Vaticana. La ceremonia tendrá lugar a las 10 am hora local."
-        }
-      },
-      "slug": "leao-xiv-celebra-segundo-natal-como-papa-com-apelo-a-paz-e-a-esperan-266e9b"
     },
     {
       "id": "live-533e8c26e0b2",
