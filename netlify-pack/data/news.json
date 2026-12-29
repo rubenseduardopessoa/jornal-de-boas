@@ -1,128 +1,89 @@
 {
   "meta": {
-    "generated_at": "2026-12-28T20:08:51",
-    "active_documents": 26,
-    "high_impact_count": 16,
+    "generated_at": "2026-12-29T03:01:57",
+    "active_documents": 18,
+    "high_impact_count": 8,
     "standard_count": 10,
     "update_mode": "full_refresh"
   },
   "articles": [
     {
-      "id": "live-4deec883688b",
-      "title": "Mochilas solares ajudam crianças a lerem à noite",
-      "subtitle": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling .",
-      "summary": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling . Na Tanzânia, Innocent James fez isso com sacos de cimento usado coletados em canteiros de obras, dando vida a eles como mochilas solares. Depois de perceber que as crianças não liam os livros que ele emprestava de sua biblioteca itinerante por falta de eletricidade, ele decidiu buscar uma solução. Hoje, são cerca de 200.000 sacos de cimento reaproveitados por mês para produzir as mochilas.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Curas & Medicina",
-      "impact_level": "standard",
-      "source_name": "CicloVivo",
-      "source_url": "https://ciclovivo.com.br/inovacao/inspiracao/mochilas-solares-ajudam-criancas-a-lerem-a-noite/",
-      "published_at": "2026-12-28",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
-      "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
-      "image_alt": "Mochilas solares ajudam crianças a lerem à noite",
-      "retention_days": 5,
-      "age_days": 0,
-      "translations": {
-        "pt": {
-          "title": "Mochilas solares ajudam crianças a lerem à noite",
-          "subtitle": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling .",
-          "summary": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling . Na Tanzânia, Innocent James fez isso com sacos de cimento usado coletados em canteiros de obras, dando vida a eles como mochilas solares. Depois de perceber que as crianças não liam os livros que ele emprestava de sua biblioteca itinerante por falta de eletricidade, ele decidiu buscar uma solução. Hoje, são cerca de 200.000 sacos de cimento reaproveitados por mês para produzir as mochilas."
-        },
-        "en": {
-          "title": "Solar backpacks help children read at night",
-          "subtitle": "Transforming what would otherwise be waste into an innovative and sustainable solution is the heart of the upcycling concept.",
-          "summary": "Transforming what would otherwise be waste into an innovative and sustainable solution is the heart of the upcycling concept. In Tanzania, Innocent James did this with bags of used cement collected from construction sites, bringing them to life as solar backpacks. After realizing that children weren't reading the books he borrowed from his traveling library due to a lack of electricity, he decided to look for a solution. Today, around 200,000 bags of cement are reused per month to produce backpacks."
-        },
-        "es": {
-          "title": "Las mochilas solares ayudan a los niños a leer por la noche",
-          "subtitle": "Transformar lo que de otro modo serían residuos en una solución innovadora y sostenible es el corazón del concepto de upcycling.",
-          "summary": "Transformar lo que de otro modo serían residuos en una solución innovadora y sostenible es el corazón del concepto de upcycling. En Tanzania, Innocent James hizo esto con bolsas de cemento usado recolectadas en sitios de construcción, dándoles vida como mochilas solares. Después de darse cuenta de que los niños no leían los libros que tomaba prestados de su biblioteca ambulante debido a la falta de electricidad, decidió buscar una solución. Hoy en día, se reutilizan alrededor de 200.000 sacos de cemento al mes para producir mochilas."
-        }
-      },
-      "slug": "mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b"
-    },
-    {
-      "id": "live-97f642a117ab",
-      "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
-      "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
-      "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva.",
+      "id": "live-3341f4384976",
+      "title": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
+      "subtitle": "Cubano-americanos foram às ruas de Miami com bandeiras, buzinas e gritos de comemoração após a ofensiva americana contra a ilha.",
+      "summary": "Cubano-americanos foram às ruas de Little Havana , em Miami , nesta segunda-feira (28/12), para comemorar o ataque dos Estados Unidos a Cuba. Com bandeiras, buzinas e panelas, um grupo se reuniu em frente ao restaurante Versailles, ponto de encontro tradicional da comunidade cubana. Entre os gritos, ouvia-se \"Cuba libre\". \"São 68 anos de uma mesma ditadura. Emigrei aos 21 anos. Minha mãe morreu em Cuba e não pude vêla, porque o regime não me deixou entrar no país\", disse um das pessoas que celebrava.",
       "region": "América do Norte",
       "continent": "América do Norte",
       "country": "Estados Unidos",
-      "category": "Diplomacia & Comércio Exterior",
+      "category": "Ciência & Tecnologia",
       "impact_level": "standard",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/mundo/20261228-eua-prejudicam-aliados-ao-dificultar-exporta%C3%A7%C3%A3o-de-chips-eletr%C3%B4nicos-diz-china",
-      "published_at": "2026-12-28",
-      "read_time_min": 3,
+      "source_name": "BBC News Brasil",
+      "source_url": "https://www.bbc.com/portuguese/watch/cwz0034jd70go?at_medium=RSS&at_campaign=rss",
+      "published_at": "2026-12-29",
+      "read_time_min": 2,
       "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
-      "image_alt": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+      "image_url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/3a76/live/c6cef2e0-0313-11f2-b055-89a4f9124f01.jpg",
+      "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/3a76/live/c6cef2e0-0313-11f2-b055-89a4f9124f01.jpg",
+      "image_alt": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
       "retention_days": 5,
       "age_days": 0,
       "translations": {
         "pt": {
-          "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
-          "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
-          "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva."
+          "title": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
+          "subtitle": "Cubano-americanos foram às ruas de Miami com bandeiras, buzinas e gritos de comemoração após a ofensiva americana contra a ilha.",
+          "summary": "Cubano-americanos foram às ruas de Little Havana , em Miami , nesta segunda-feira (28/12), para comemorar o ataque dos Estados Unidos a Cuba. Com bandeiras, buzinas e panelas, um grupo se reuniu em frente ao restaurante Versailles, ponto de encontro tradicional da comunidade cubana. Entre os gritos, ouvia-se \"Cuba libre\". \"São 68 anos de uma mesma ditadura. Emigrei aos 21 anos. Minha mãe morreu em Cuba e não pude vêla, porque o regime não me deixou entrar no país\", disse um das pessoas que celebrava."
         },
         "en": {
-          "title": "US harms allies by making it difficult to export electronic chips, says China",
-          "subtitle": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains.",
-          "summary": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains. The reaction comes after the President of the United States, Donald Trump, stated, this Sunday (27), that he will not sanction the bill that restricts the rules for exporting electronic chips. The new standards would further limit China's access to high-precision chip manufacturing equipment. \"To preserve its technological hegemony, the United States has not hesitated to undermine the sovereignty and development interests of other nations, including its own allies, and to compromise the stability of global production and supply chains,\" said Mao Ning, spokesperson for China's Ministry of Foreign Affairs, during a press conference."
+          "title": "'It's 68 years of the same dictatorship': Cuban-Americans celebrate in Miami after US attack on Cuba",
+          "subtitle": "Cuban-Americans took to the streets of Miami with flags, horns and shouts of celebration after the American offensive against the island.",
+          "summary": "Cuban-Americans took to the streets of Little Havana, in Miami, this Monday (12/28), to celebrate the United States attack on Cuba. With flags, horns and pans, a group gathered in front of the Versailles restaurant, a traditional meeting point for the Cuban community. Among the screams, \"Cuba libre\" could be heard. \"It's been 68 years of the same dictatorship. I emigrated when I was 21. My mother died in Cuba and I couldn't see her, because the regime didn't let me enter the country,\" said one of the people celebrating."
         },
         "es": {
-          "title": "Estados Unidos perjudica a sus aliados al dificultar la exportación de chips electrónicos, dice China",
-          "subtitle": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales.",
-          "summary": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales. La reacción se produce después de que el presidente de Estados Unidos, Donald Trump, afirmara, este domingo (27), que no aprobará el proyecto de ley que restringe las reglas para la exportación de chips electrónicos. Los nuevos estándares limitarían aún más el acceso de China a equipos de fabricación de chips de alta precisión. \"Para preservar su hegemonía tecnológica, Estados Unidos no ha dudado en socavar la soberanía y los intereses de desarrollo de otras naciones, incluidos sus propios aliados, y comprometer la estabilidad de las cadenas de producción y suministro globales\", afirmó Mao Ning, portavoz del Ministerio de Asuntos Exteriores de China, durante una rueda de prensa."
+          "title": "'Son 68 años de la misma dictadura': cubanoamericanos celebran en Miami tras ataque de EE.UU. a Cuba",
+          "subtitle": "Los cubanoamericanos salieron a las calles de Miami con banderas, bocinas y gritos de celebración tras la ofensiva estadounidense contra la isla.",
+          "summary": "Los cubanoamericanos salieron a las calles de la Pequeña Habana, en Miami, este lunes (28/12), para celebrar el ataque de Estados Unidos a Cuba. Con banderas, cuernos y sartenes, un grupo se reunió frente al restaurante Versailles, tradicional punto de encuentro de la comunidad cubana. Entre los gritos se escuchó \"Cuba libre\". \"Son 68 años de la misma dictadura. Emigré cuando tenía 21 años. Mi madre murió en Cuba y no pude verla, porque el régimen no me dejó entrar al país\", dijo una de las personas que celebraban."
         }
       },
-      "slug": "eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab"
+      "slug": "sao-68-anos-da-mesma-ditadura-cubanos-americanos-celebram-em-miami-a-384976"
     },
     {
-      "id": "live-28a6d1d1f70a",
-      "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
-      "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
-      "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos.",
-      "region": "Europa",
-      "continent": "Europa",
-      "country": "Portugal",
-      "category": "Curas & Medicina",
+      "id": "live-b235b7da7953",
+      "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+      "subtitle": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor.",
+      "summary": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor. As instituições financeiras deverão informar claramente os custos e as condições do crédito, evitar estímulos à contratação por impulso e assegurar que o cliente saiba que está assumindo uma dívida.\nAs medidas foram anunciadas nesta segunda-feira (28) pelo Banco Central (BC) e deverão ser implementadas a partir de 1º de julho de 2027. As mudanças também abrangem cobranças que permitem pagamento por Pix ou boleto e o uso do Pix Automático em contas-salário.\nUma das principais novidades é que as instituições financeiras só poderão apresentar ofertas de empréstimo durante um pagamento por Pix se o cliente tiver autorizado previamente o recebimento dessas propostas. Mesmo após a autorização, será necessário esperar pelo menos 24 horas para apresentar a primeira oferta.\nAtualmente, algumas instituições já permitem contratar empréstimos no momento de fazer um Pix. Nesses casos, quem recebe a transferência tem acesso imediato ao valor integral do pagamento, enquanto o cliente assume uma dívida com a instituição financeira.\nPelas novas regras, os aplicativos deverão deixar claro que o consumidor está contratando um empréstimo, e não apenas escolhendo outra forma de pagamento.\nAntes da contratação, deverão ser informados o valor do crédito, as parcelas, as condições de pagamento, o custo total da operação em reais e o custo efetivo total (CET), que inclui juros, tarifas e outros encargos .\nAs instituições também não poderão induzir o consumidor a contratar crédito em vez de utilizar o dinheiro disponível na conta.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Política & Cidadania",
       "impact_level": "standard",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/podcasts/reportagem/20261228-da-medicina-%C3%A0-psicologia-profissionais-brasileiros-conquistam-espa%C3%A7o-na-sa%C3%BAde-em-portugal",
+      "source_name": "Agência Brasil Economia",
+      "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix",
       "published_at": "2026-12-28",
-      "read_time_min": 3,
+      "read_time_min": 6,
       "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
-      "image_alt": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+      "image_url": "https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv",
+      "image_fallback": "https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv",
+      "image_alt": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
-          "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
-          "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
-          "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos."
+          "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
+          "subtitle": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor.",
+          "summary": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor. As instituições financeiras deverão informar claramente os custos e as condições do crédito, evitar estímulos à contratação por impulso e assegurar que o cliente saiba que está assumindo uma dívida.\nAs medidas foram anunciadas nesta segunda-feira (28) pelo Banco Central (BC) e deverão ser implementadas a partir de 1º de julho de 2027. As mudanças também abrangem cobranças que permitem pagamento por Pix ou boleto e o uso do Pix Automático em contas-salário.\nUma das principais novidades é que as instituições financeiras só poderão apresentar ofertas de empréstimo durante um pagamento por Pix se o cliente tiver autorizado previamente o recebimento dessas propostas. Mesmo após a autorização, será necessário esperar pelo menos 24 horas para apresentar a primeira oferta.\nAtualmente, algumas instituições já permitem contratar empréstimos no momento de fazer um Pix. Nesses casos, quem recebe a transferência tem acesso imediato ao valor integral do pagamento, enquanto o cliente assume uma dívida com a instituição financeira.\nPelas novas regras, os aplicativos deverão deixar claro que o consumidor está contratando um empréstimo, e não apenas escolhendo outra forma de pagamento.\nAntes da contratação, deverão ser informados o valor do crédito, as parcelas, as condições de pagamento, o custo total da operação em reais e o custo efetivo total (CET), que inclui juros, tarifas e outros encargos .\nAs instituições também não poderão induzir o consumidor a contratar crédito em vez de utilizar o dinheiro disponível na conta."
         },
         "en": {
-          "title": "From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal",
-          "subtitle": "With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of health gain the trust of Portuguese patients…",
-          "summary": "Report From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal Published on: 28/12/2026 - 17:25 Listen - 04:50 With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of healthcare have gained the trust of Portuguese patients and expanded the exchange of knowledge and experiences between the two countries. When Brazilian doctor Rodrigo Ayoub arrived in Portugal, at the turn of the 2000s, there were few professionals with whom he was able to share the experience he brought from Brazil in the area of ​​orthomolecular medicine. More than two decades later, the scenario he finds is quite different. Today, in addition to caring for patients, he dedicates part of his time to training other health professionals and says that around 600 have already taken the course he has been teaching for ten years."
+          "title": "Central Bank expands consumer protection in loans through Pix",
+          "subtitle": "The offer of loans during payments via Pix will have new rules to increase transparency, security and consumer protection.",
+          "summary": "The offer of loans during payments via Pix will have new rules to increase transparency, security and consumer protection. Financial institutions must clearly inform the costs and conditions of credit, avoid encouraging impulse contracts and ensure that the customer knows that they are taking on a debt.\nThe measures were announced this Monday (28) by the Central Bank (BC) and should be implemented from July 1, 2027. The changes also cover charges that allow payment by Pix or bank slip and the use of Pix Automatic in salary accounts.\nOne of the main new features is that financial institutions will only be able to present loan offers during a Pix payment if the customer has previously authorized the receipt of these proposals. Even after authorization, you will need to wait at least 24 hours to submit the first offer.\nCurrently, some institutions already allow you to take out loans when making a Pix. In these cases, whoever receives the transfer has immediate access to the full payment amount, while the customer assumes a debt with the financial institution.\nUnder the new rules, applications must make it clear that the consumer is taking out a loan, and not just choosing another payment method.\nBefore contracting, the value of the credit, the installments, payment conditions, the total cost of the operation in reais and the total effective cost (CET), which includes interest, fees and other charges, must be informed.\nInstitutions will also not be able to induce consumers to take out credit instead of using the money available in the account."
         },
         "es": {
-          "title": "De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal",
-          "subtitle": "Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, profesionales brasileños en medicina, nutrición, psicología y otras áreas de la salud se ganan la confianza de los pacientes portugueses…",
-          "summary": "Reportaje De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal Publicado el: 28/12/2026 - 17:25 Escuche - 04:50 Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, los profesionales brasileños de la medicina, la nutrición, la psicología y otras áreas de la salud se ganaron la confianza de los pacientes portugueses y ampliaron el intercambio de conocimientos y experiencias entre los dos países. Cuando el médico brasileño Rodrigo Ayoub llegó a Portugal, a principios de la década de 2000, eran pocos los profesionales con los que podía compartir la experiencia que trajo de Brasil en el área de la medicina ortomolecular. Más de dos décadas después, el escenario que encuentra es bastante diferente. Hoy, además de atender a los pacientes, dedica parte de su tiempo a formar a otros profesionales de la salud y dice que alrededor de 600 ya han realizado el curso que imparte desde hace diez años."
+          "title": "Banco Central amplía protección al consumidor en créditos a través de Pix",
+          "subtitle": "La oferta de préstamos durante los pagos vía Pix tendrá nuevas reglas para aumentar la transparencia, la seguridad y la protección del consumidor.",
+          "summary": "La oferta de préstamos durante los pagos vía Pix tendrá nuevas reglas para aumentar la transparencia, la seguridad y la protección del consumidor. Las entidades financieras deben informar claramente los costes y condiciones del crédito, evitar fomentar contratos por impulso y asegurarse de que el cliente sepa que está endeudándose.\nLas medidas fueron anunciadas este lunes (28) por el Banco Central (BC) y deberían implementarse a partir del 1 de julio de 2027. Los cambios también abarcan los cargos que permiten el pago mediante Pix o comprobante bancario y el uso de Pix Automático en las cuentas de nómina.\nUna de las principales novedades es que las entidades financieras sólo podrán presentar ofertas de préstamo durante un pago de Pix si el cliente ha autorizado previamente la recepción de estas propuestas. Incluso después de la autorización, deberá esperar al menos 24 horas para enviar la primera oferta.\nActualmente, algunas instituciones ya permiten solicitar préstamos al realizar un Pix. En estos casos, quien recibe la transferencia tiene acceso inmediato al monto total del pago, mientras que el cliente asume una deuda con la entidad financiera.\nSegún las nuevas reglas, las solicitudes deben dejar claro que el consumidor está solicitando un préstamo y no simplemente eligiendo otro método de pago.\nAntes de contratar, se debe informar el valor del crédito, las cuotas, las condiciones de pago, el costo total de la operación en reales y el costo efectivo total (CET), que incluye intereses, comisiones y otros cargos.\nLas instituciones tampoco podrán inducir a los consumidores a solicitar crédito en lugar de utilizar el dinero disponible en la cuenta."
         }
       },
-      "slug": "da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a"
+      "slug": "banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953"
     },
     {
       "id": "live-5ee4df6b4182",
@@ -143,7 +104,7 @@
       "image_fallback": "https://imagens.ebc.com.br/9D8vazF_dWNGnCvoFkL0035XQ-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7625_1.jpg?itok=v_yccTNK",
       "image_alt": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
@@ -164,6 +125,123 @@
       "slug": "mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescimento-economic-6b4182"
     },
     {
+      "id": "live-28a6d1d1f70a",
+      "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+      "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
+      "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos.",
+      "region": "Europa",
+      "continent": "Europa",
+      "country": "Portugal",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/podcasts/reportagem/20261228-da-medicina-%C3%A0-psicologia-profissionais-brasileiros-conquistam-espa%C3%A7o-na-sa%C3%BAde-em-portugal",
+      "published_at": "2026-12-28",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
+      "image_alt": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+      "retention_days": 5,
+      "age_days": 1,
+      "translations": {
+        "pt": {
+          "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+          "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
+          "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos."
+        },
+        "en": {
+          "title": "From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal",
+          "subtitle": "With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of health gain the trust of Portuguese patients…",
+          "summary": "Report From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal Published on: 28/12/2026 - 17:25 Listen - 04:50 With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of healthcare have gained the trust of Portuguese patients and expanded the exchange of knowledge and experiences between the two countries. When Brazilian doctor Rodrigo Ayoub arrived in Portugal, at the turn of the 2000s, there were few professionals with whom he was able to share the experience he brought from Brazil in the area of ​​orthomolecular medicine. More than two decades later, the scenario he finds is quite different. Today, in addition to caring for patients, he dedicates part of his time to training other health professionals and says that around 600 have already taken the course he has been teaching for ten years."
+        },
+        "es": {
+          "title": "De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal",
+          "subtitle": "Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, profesionales brasileños en medicina, nutrición, psicología y otras áreas de la salud se ganan la confianza de los pacientes portugueses…",
+          "summary": "Reportaje De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal Publicado el: 28/12/2026 - 17:25 Escuche - 04:50 Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, los profesionales brasileños de la medicina, la nutrición, la psicología y otras áreas de la salud se ganaron la confianza de los pacientes portugueses y ampliaron el intercambio de conocimientos y experiencias entre los dos países. Cuando el médico brasileño Rodrigo Ayoub llegó a Portugal, a principios de la década de 2000, eran pocos los profesionales con los que podía compartir la experiencia que trajo de Brasil en el área de la medicina ortomolecular. Más de dos décadas después, el escenario que encuentra es bastante diferente. Hoy, además de atender a los pacientes, dedica parte de su tiempo a formar a otros profesionales de la salud y dice que alrededor de 600 ya han realizado el curso que imparte desde hace diez años."
+        }
+      },
+      "slug": "da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a"
+    },
+    {
+      "id": "live-97f642a117ab",
+      "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+      "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
+      "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva.",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Diplomacia & Comércio Exterior",
+      "impact_level": "standard",
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/mundo/20261228-eua-prejudicam-aliados-ao-dificultar-exporta%C3%A7%C3%A3o-de-chips-eletr%C3%B4nicos-diz-china",
+      "published_at": "2026-12-28",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
+      "image_alt": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+      "retention_days": 5,
+      "age_days": 1,
+      "translations": {
+        "pt": {
+          "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+          "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
+          "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva."
+        },
+        "en": {
+          "title": "US harms allies by making it difficult to export electronic chips, says China",
+          "subtitle": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains.",
+          "summary": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains. The reaction comes after the President of the United States, Donald Trump, stated, this Sunday (27), that he will not sanction the bill that restricts the rules for exporting electronic chips. The new standards would further limit China's access to high-precision chip manufacturing equipment. \"To preserve its technological hegemony, the United States has not hesitated to undermine the sovereignty and development interests of other nations, including its own allies, and to compromise the stability of global production and supply chains,\" said Mao Ning, spokesperson for China's Ministry of Foreign Affairs, during a press conference."
+        },
+        "es": {
+          "title": "Estados Unidos perjudica a sus aliados al dificultar la exportación de chips electrónicos, dice China",
+          "subtitle": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales.",
+          "summary": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales. La reacción se produce después de que el presidente de Estados Unidos, Donald Trump, afirmara, este domingo (27), que no aprobará el proyecto de ley que restringe las reglas para la exportación de chips electrónicos. Los nuevos estándares limitarían aún más el acceso de China a equipos de fabricación de chips de alta precisión. \"Para preservar su hegemonía tecnológica, Estados Unidos no ha dudado en socavar la soberanía y los intereses de desarrollo de otras naciones, incluidos sus propios aliados, y comprometer la estabilidad de las cadenas de producción y suministro globales\", afirmó Mao Ning, portavoz del Ministerio de Asuntos Exteriores de China, durante una rueda de prensa."
+        }
+      },
+      "slug": "eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab"
+    },
+    {
+      "id": "live-4deec883688b",
+      "title": "Mochilas solares ajudam crianças a lerem à noite",
+      "subtitle": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling .",
+      "summary": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling . Na Tanzânia, Innocent James fez isso com sacos de cimento usado coletados em canteiros de obras, dando vida a eles como mochilas solares. Depois de perceber que as crianças não liam os livros que ele emprestava de sua biblioteca itinerante por falta de eletricidade, ele decidiu buscar uma solução. Hoje, são cerca de 200.000 sacos de cimento reaproveitados por mês para produzir as mochilas.",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "CicloVivo",
+      "source_url": "https://ciclovivo.com.br/inovacao/inspiracao/mochilas-solares-ajudam-criancas-a-lerem-a-noite/",
+      "published_at": "2026-12-28",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
+      "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
+      "image_alt": "Mochilas solares ajudam crianças a lerem à noite",
+      "retention_days": 5,
+      "age_days": 1,
+      "translations": {
+        "pt": {
+          "title": "Mochilas solares ajudam crianças a lerem à noite",
+          "subtitle": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling .",
+          "summary": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling . Na Tanzânia, Innocent James fez isso com sacos de cimento usado coletados em canteiros de obras, dando vida a eles como mochilas solares. Depois de perceber que as crianças não liam os livros que ele emprestava de sua biblioteca itinerante por falta de eletricidade, ele decidiu buscar uma solução. Hoje, são cerca de 200.000 sacos de cimento reaproveitados por mês para produzir as mochilas."
+        },
+        "en": {
+          "title": "Solar backpacks help children read at night",
+          "subtitle": "Transforming what would otherwise be waste into an innovative and sustainable solution is the heart of the upcycling concept.",
+          "summary": "Transforming what would otherwise be waste into an innovative and sustainable solution is the heart of the upcycling concept. In Tanzania, Innocent James did this with bags of used cement collected from construction sites, bringing them to life as solar backpacks. After realizing that children weren't reading the books he borrowed from his traveling library due to a lack of electricity, he decided to look for a solution. Today, around 200,000 bags of cement are reused per month to produce backpacks."
+        },
+        "es": {
+          "title": "Las mochilas solares ayudan a los niños a leer por la noche",
+          "subtitle": "Transformar lo que de otro modo serían residuos en una solución innovadora y sostenible es el corazón del concepto de upcycling.",
+          "summary": "Transformar lo que de otro modo serían residuos en una solución innovadora y sostenible es el corazón del concepto de upcycling. En Tanzania, Innocent James hizo esto con bolsas de cemento usado recolectadas en sitios de construcción, dándoles vida como mochilas solares. Después de darse cuenta de que los niños no leían los libros que tomaba prestados de su biblioteca ambulante debido a la falta de electricidad, decidió buscar una solución. Hoy en día, se reutilizan alrededor de 200.000 sacos de cemento al mes para producir mochilas."
+        }
+      },
+      "slug": "mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b"
+    },
+    {
       "id": "live-24c0869914c0",
       "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
       "subtitle": "Um artigo publicado por um grupo de pesquisadores brasileiros defende que a ciência indígena seja reconhecida como um campo de conhecimento autônomo em relação à ciência ocidental.",
@@ -182,7 +260,7 @@
       "image_fallback": "https://imagens.ebc.com.br/akOnRDZgkY2L-IiVE_N7PQ2pKLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/08/0d7a0884.jpg.jpg?itok=hceRIURY",
       "image_alt": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
@@ -221,7 +299,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/7tV_JtUVKGqCKacnK6hmXoEXjc0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/M/PLNwaBRyutP4lZzCNn3A/thegerontechnologist2026.webp",
       "image_alt": "Projeções para o futuro da gerontecnologia",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Projeções para o futuro da gerontecnologia",
@@ -260,7 +338,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/3d19/live/ee7c2700-f980-11f1-857b-116d6e26972c.jpg",
       "image_alt": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
@@ -299,7 +377,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
       "image_alt": "Como os cientistas medem os 'recordes de calor'?",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Como os cientistas medem os 'recordes de calor'?",
@@ -338,7 +416,7 @@
       "image_fallback": "https://imagens.ebc.com.br/eXr5NBeS2ki0ZJ99snVtR8BXK3M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendio-idosos-sc-25dez2026.jpg?itok=5UN-X_py",
       "image_alt": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
@@ -377,7 +455,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/990caf9a-010c-11f2-af0c-dda51d11c6f2/w:1024/p:16x9/2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg",
       "image_alt": "Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha",
@@ -416,7 +494,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/4a298968-0114-11f2-be92-c96e65c7c051/w:1024/p:16x9/AP26232607269564.jpg",
       "image_alt": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
@@ -455,7 +533,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/8b9f/live/ac48f450-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
       "image_alt": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
@@ -494,7 +572,7 @@
       "image_fallback": "https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r",
       "image_alt": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
@@ -533,7 +611,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
       "image_alt": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
@@ -572,7 +650,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/418bfc9c-0082-11f2-8a21-93f4f5b28d02/w:1024/p:16x9/AP26358693838695.jpg",
       "image_alt": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
@@ -611,7 +689,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/3dfd49a6-0040-11f2-b68e-dda51d11c6f2/w:1024/p:16x9/AP26358752116764.jpg",
       "image_alt": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
@@ -630,396 +708,6 @@
         }
       },
       "slug": "sob-influencia-do-el-nino-nova-york-registra-natal-de-calor-atipico-6d9908"
-    },
-    {
-      "id": "live-678f81bc44e4",
-      "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
-      "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
-      "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "NASA",
-      "source_url": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-      "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/missions/hubble/releases/2026/12/STScI-01M84XT7P39CEM95KFQCGVY1CT.jpg?w=2048&h=2048&fit=clip",
-      "image_alt": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping",
-          "subtitle": "Explore a Ciência do Hubble Telescópio Espacial Hubble Telescópio Hubble da NASA… Hubble Home Visão geral Sobre o Hubble A história do Hubble Linha do tempo do Hubble Por que ter um telescópio no espaço?",
-          "summary": "Artigo Os planetas jovens fora do nosso sistema solar, chamados exoplanetas, podem estar sujeitos a tensões severas sob a influência da sua estrela hospedeira, especialmente se estiverem em órbitas próximas. Os ventos poderosos e a forte radiação da estrela ativa podem destruir a atmosfera do planeta, soprando-a para o espaço. Os astrónomos, utilizando o Telescópio Espacial Hubble da NASA, encontraram um planeta cuja atmosfera não só está a ser removida, mas também a ser canalizada em direcção à estrela pelo campo magnético da estrela. Isto representa um exemplo nunca antes visto de sifonagem magnética, um tipo de fenômeno conhecido como interação magnética estrela-planeta.\nA descoberta, publicada quinta-feira na Nature Astronomy, ilustra os ambientes extremos aos quais os planetas podem ser expostos nas suas primeiras vidas. Também demonstra o papel que os campos magnéticos estelares podem desempenhar na formação da evolução inicial de alguns sistemas planetários.\nO planeta, DS Tucanae Ab, é um mundo quente, do tamanho de Neptuno, que orbita a sua estrela a cada oito dias a uma distância de menos de 13 milhões de quilómetros. A sua estrela hospedeira, DS Tuc A, é uma estrela jovem, semelhante ao Sol, localizada a apenas cerca de 140 anos-luz da Terra. Quando o TESS (Transiting Exoplanet Survey Satellite) da NASA descobriu o DS Tuc Ab em 2019 através do método de trânsito, os astrônomos reconheceram que seria um alvo perfeito para procurar sinais de fuga atmosférica devido à sua órbita próxima em torno de uma estrela ativa.\nUma equipe liderada pelo autor principal Leonardo dos Santos, astrônomo associado do Space Telescope Science Institute, observou pela primeira vez o DS Tuc Ab com o Hubble em 2020. A capacidade do Hubble de observar a luz ultravioleta e obter espectros de alta resolução foi fundamental para o estudo. A luz ultravioleta permitiu à equipe estudar a atmosfera superior do planeta e determinar o movimento de qualquer gás hidrogênio que escapasse.\n\"Quando analisei esses dados, percebi que havia algo interessante acontecendo, mas não sabíamos exatamente o que era. Então, solicitamos mais tempo do Hubble para observar mais trânsitos. E com mais observações surgiram mais perguntas. Passamos alguns anos tentando entender o que estávamos observando\", disse dos Santos.\nO enigma foi que as observações mostraram gás hidrogénio fluindo em direcção à estrela a altas velocidades, entre 100 e 400 quilómetros por segundo. A equipe esperava ver o gás fluindo para fora sob a influência dos ventos da estrela, e não para dentro.\nEles também detectaram sinais de gás hidrogênio precedendo e seguindo o planeta. Depois de comparar os dados com modelos criados pelo coautor Andres Presa da Universidade de Leiden, na Holanda, a equipa concluiu que a melhor forma de explicar as observações seria se a atmosfera que escapava do planeta estava a ser capturada pelas linhas do campo magnético da estrela e canalizada em direção à estrela. Muito parecido com o campo magnético da Terra, estrelas como DS Tuc A têm um pólo magnético norte e um pólo sul. Mas como a estrela é feita de plasma e é jovem e ativa, o seu campo magnético torna-se mais complicado. Algumas de suas linhas de campo magnético circulam de um pólo a outro, algumas fazem voltas menores em sua superfície e outras linhas curvam-se para fora em direção ao espaço."
-        },
-        "en": {
-          "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-          "subtitle": "Explore Hubble Science Hubble Space Telescope NASA’s Hubble Telescope… Hubble Home Overview About Hubble The History of Hubble Hubble Timeline Why Have a Telescope in Space?",
-          "summary": "Article Young planets outside our solar system, called exoplanets, can be subjected to severe stresses under the influence of their host star, particularly if they are in close orbits. The active star’s powerful winds and strong radiation can strip the planet’s atmosphere, blowing it away into space. Astronomers using NASA’s Hubble Space Telescope have found a planet whose atmosphere is not only being removed, but also is being funneled toward the star by the star’s magnetic field. This represents a never-before-seen example of magnetic siphoning, a type of phenomenon known as magnetic star-planet interaction.\nThe finding, published Thursday in Nature Astronomy , illustrates the extreme environments that planets can be exposed to in their early lives. It also demonstrates the role that stellar magnetic fields can play in shaping the early evolution of some planetary systems.\nThe planet, DS Tucanae A b, is a warm, Neptune-sized world that orbits its star every eight days at a distance of less than 8 million miles (13 million kilometers). Its host star, DS Tuc A, is a young, Sun-like star located only about 140 light-years from Earth. When NASA’s TESS (Transiting Exoplanet Survey Satellite) discovered DS Tuc A b in 2019 through the transit method , astronomers recognized that it would be a perfect target to look for signs of atmospheric escape due to its close orbit around an active star.\nA team led by lead author Leonardo dos Santos, associate astronomer at the Space Telescope Science Institute, first observed DS Tuc A b with Hubble in 2020. Hubble’s ability to observe ultraviolet light and obtain high-resolution spectra were critical to the study. Ultraviolet light allowed the team to study the planet’s upper atmosphere and determine the motion of any escaping hydrogen gas.\n“When I analyzed that data, I realized that there was something interesting happening, but we didn’t know exactly what it was. So, we applied for more Hubble time to observe more transits. And with more observations came more questions. We spent a few years trying to make heads or tails of what we were observing,” said dos Santos.\nThe puzzle was that the observations showed hydrogen gas streaming toward the star at high speeds, between 60 and 250 miles per second (100 to 400 kilometers per second). The team expected to see gas flowing outward under the influence of the star’s winds, not inward.\nThey also detected signs of hydrogen gas both preceding and following the planet. After comparing the data to models created by co-author Andres Presa of Leiden University, Netherlands, the team concluded that the best way to explain the observations was if the planet’s escaping atmosphere was being trapped by the star’s magnetic field lines and funneled toward the star. Much like Earth’s magnetic field, stars like DS Tuc A have both a north and south magnetic pole. But because the star is made of plasma, and is young and active, its magnetic field gets more complicated. Some of its magnetic field lines loop from one pole to the other, some make smaller loops on its surface, and other lines curve outward into space."
-        },
-        "es": {
-          "title": "Los puntos del telescopio Hubble de la NASA albergan la atmósfera del planeta despojando de estrellas",
-          "subtitle": "Explore la ciencia del Hubble Telescopio espacial Hubble El telescopio Hubble de la NASA... Inicio del Hubble Descripción general Acerca del Hubble La historia del Hubble Cronología del Hubble ¿Por qué tener un telescopio en el espacio?",
-          "summary": "Artículo Los planetas jóvenes fuera de nuestro sistema solar, llamados exoplanetas, pueden estar sujetos a graves tensiones bajo la influencia de su estrella anfitriona, especialmente si se encuentran en órbitas cercanas. Los poderosos vientos y la fuerte radiación de la estrella activa pueden despojar a la atmósfera del planeta y expulsarlo al espacio. Los astrónomos que utilizan el Telescopio Espacial Hubble de la NASA han encontrado un planeta cuya atmósfera no sólo está siendo eliminada, sino que también está siendo canalizada hacia la estrella por el campo magnético de ésta. Esto representa un ejemplo nunca antes visto de sifón magnético, un tipo de fenómeno conocido como interacción magnética estrella-planeta.\nEl hallazgo, publicado el jueves en Nature Astronomy, ilustra los entornos extremos a los que pueden estar expuestos los planetas en sus primeras vidas. También demuestra el papel que pueden desempeñar los campos magnéticos estelares en la configuración de la evolución temprana de algunos sistemas planetarios.\nEl planeta, DS Tucanae Ab, es un mundo cálido del tamaño de Neptuno que orbita su estrella cada ocho días a una distancia de menos de 13 millones de kilómetros (8 millones de millas). Su estrella anfitriona, DS Tuc A, es una estrella joven similar al Sol ubicada a sólo unos 140 años luz de la Tierra. Cuando el TESS (Transiting Exoplanet Survey Satellite) de la NASA descubrió DS Tuc Ab en 2019 mediante el método de tránsito, los astrónomos reconocieron que sería un objetivo perfecto para buscar señales de escape atmosférico debido a su órbita cercana alrededor de una estrella activa.\nUn equipo dirigido por el autor principal Leonardo dos Santos, astrónomo asociado del Instituto de Ciencias del Telescopio Espacial, observó por primera vez DS Tuc Ab con el Hubble en 2020. La capacidad del Hubble para observar la luz ultravioleta y obtener espectros de alta resolución fue fundamental para el estudio. La luz ultravioleta permitió al equipo estudiar la atmósfera superior del planeta y determinar el movimiento de cualquier gas de hidrógeno que se escapara.\n\"Cuando analicé esos datos, me di cuenta de que estaba sucediendo algo interesante, pero no sabíamos exactamente qué era. Así que solicitamos más tiempo del Hubble para observar más tránsitos. Y con más observaciones surgieron más preguntas. Pasamos algunos años tratando de entender lo que estábamos observando\", dijo dos Santos.\nEl enigma fue que las observaciones mostraron gas hidrógeno fluyendo hacia la estrella a altas velocidades, entre 60 y 250 millas por segundo (100 a 400 kilómetros por segundo). El equipo esperaba ver gas fluyendo hacia afuera bajo la influencia de los vientos de la estrella, no hacia adentro.\nTambién detectaron señales de gas hidrógeno precediendo y siguiendo al planeta. Después de comparar los datos con los modelos creados por el coautor Andrés Presa de la Universidad de Leiden, Países Bajos, el equipo concluyó que la mejor manera de explicar las observaciones era si la atmósfera que escapaba del planeta estaba siendo atrapada por las líneas del campo magnético de la estrella y canalizada hacia la estrella. Al igual que el campo magnético de la Tierra, las estrellas como DS Tuc A tienen un polo magnético norte y sur. Pero como la estrella está hecha de plasma y es joven y activa, su campo magnético se vuelve más complicado. Algunas de sus líneas de campo magnético van de un polo al otro, algunas forman bucles más pequeños en su superficie y otras líneas se curvan hacia el espacio."
-        }
-      },
-      "slug": "o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4"
-    },
-    {
-      "id": "live-83fe40556dde",
-      "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-      "subtitle": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia.",
-      "summary": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença.\nA autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram encontros e aglomerações, o que favoreceria a disseminação do coronavírus Sars-Cov-2, que provoca a doença.\nNa semana de 13 a 19 de dezembro, houve uma tendência de aumento dos casos de síndrome gripal por covid-19 em 23 unidades da federação. Somente neste ano, foram 412,3 mil casos.\nEntre os casos mais graves, que evoluem para Síndrome Respiratória Aguda Grave (SRAG), lideram os estados do Espírito Santo, de Mato Grosso do Sul, Minas Gerais, do Paraná, de Santa Catarina e do Rio de Janeiro. A covid-19 respondeu por 42,1% dos casos de SRAG com resultado positivo para vírus respiratórios e por 65,8% das mortes provocadas por SRAG no país, nas últimas quatro semanas.\nDe acordo com o Ministério da Saúde, as crianças menores de 2 anos têm a maior incidência de casos graves, e os idosos, a maior mortalidade.\nAlém dos idosos, as gestantes e crianças com menos de 2 anos, são públicos prioritários para a imunização contra o Sars-Cov-2.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Curas & Medicina",
-      "impact_level": "high",
-      "source_name": "Agência Brasil Saúde",
-      "source_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasada",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/gK-3Up6ArdYV9yWSeWUYTk9VFcA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_drive_thru_universidade_estadual_do_rio_de_janeiro_uerj_tnrgo_abr_2502214601_0.jpg?itok=yYha-OqU",
-      "image_fallback": "https://imagens.ebc.com.br/gK-3Up6ArdYV9yWSeWUYTk9VFcA=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/vacinacao_drive_thru_universidade_estadual_do_rio_de_janeiro_uerj_tnrgo_abr_2502214601_0.jpg?itok=yYha-OqU",
-      "image_alt": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada",
-          "subtitle": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia.",
-          "summary": "O Ministério da Saúde informou, nesta quinta-feira (24), que 95% dos idosos e gestantes não estão com a vacinação contra a covid-19 em dia. Além disso, 90% das crianças com menos de 2 anos de idade não receberam nenhuma dose do imunizante. Segundo a pasta, esses são alguns dos públicos vulneráveis para o agravamento da doença.\nA autoridade sanitária alerta que as festas de fim de ano e as viagens de férias geram encontros e aglomerações, o que favoreceria a disseminação do coronavírus Sars-Cov-2, que provoca a doença.\nNa semana de 13 a 19 de dezembro, houve uma tendência de aumento dos casos de síndrome gripal por covid-19 em 23 unidades da federação. Somente neste ano, foram 412,3 mil casos.\nEntre os casos mais graves, que evoluem para Síndrome Respiratória Aguda Grave (SRAG), lideram os estados do Espírito Santo, de Mato Grosso do Sul, Minas Gerais, do Paraná, de Santa Catarina e do Rio de Janeiro. A covid-19 respondeu por 42,1% dos casos de SRAG com resultado positivo para vírus respiratórios e por 65,8% das mortes provocadas por SRAG no país, nas últimas quatro semanas.\nDe acordo com o Ministério da Saúde, as crianças menores de 2 anos têm a maior incidência de casos graves, e os idosos, a maior mortalidade.\nAlém dos idosos, as gestantes e crianças com menos de 2 anos, são públicos prioritários para a imunização contra o Sars-Cov-2."
-        },
-        "en": {
-          "title": "Around 95% of elderly people and pregnant women are late for the Covid vaccine",
-          "subtitle": "The Ministry of Health reported, this Thursday (24), that 95% of elderly people and pregnant women are not up to date with their vaccination against Covid-19.",
-          "summary": "The Ministry of Health reported, this Thursday (24), that 95% of elderly people and pregnant women are not up to date with their vaccination against Covid-19. Furthermore, 90% of children under 2 years of age did not receive any dose of the vaccine. According to the ministry, these are some of the people vulnerable to the worsening of the disease.\nThe health authority warns that end-of-year parties and holiday trips generate gatherings and crowds, which would favor the spread of the Sars-Cov-2 coronavirus, which causes the disease.\nIn the week of December 13th to 19th, there was a tendency for an increase in cases of flu syndrome caused by Covid-19 in 23 units of the federation. This year alone, there were 412.3 thousand cases.\nAmong the most serious cases, which evolve into Severe Acute Respiratory Syndrome (SARS), the states of Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná, Santa Catarina and Rio de Janeiro are leading. Covid-19 accounted for 42.1% of SARS cases testing positive for respiratory viruses and for 65.8% of deaths caused by SARS in the country in the last four weeks.\nAccording to the Ministry of Health, children under 2 years of age have the highest incidence of serious cases, and the elderly have the highest mortality.\nIn addition to the elderly, pregnant women and children under 2 years of age are priority groups for immunization against Sars-Cov-2."
-        },
-        "es": {
-          "title": "Alrededor del 95% de las personas mayores y las mujeres embarazadas llegan tarde a la vacuna Covid",
-          "subtitle": "El Ministerio de Salud informó, este jueves (24), que el 95% de las personas mayores y de las mujeres embarazadas no están al día con su vacunación contra el Covid-19.",
-          "summary": "El Ministerio de Salud informó, este jueves (24), que el 95% de las personas mayores y de las mujeres embarazadas no están al día con su vacunación contra el Covid-19. Además, el 90% de los niños menores de 2 años no recibieron ninguna dosis de la vacuna. Según el ministerio, estas son algunas de las personas vulnerables al empeoramiento de la enfermedad.\nLa autoridad sanitaria advierte que las fiestas de fin de año y los viajes vacacionales generan aglomeraciones y aglomeraciones, lo que favorecería la propagación del coronavirus Sars-Cov-2, causante de la enfermedad.\nEn la semana del 13 al 19 de diciembre se registró una tendencia al aumento de casos de síndrome gripal provocado por Covid-19 en 23 unidades de la federación. Sólo este año hubo 412,3 mil casos.\nEntre los casos más graves, que evolucionan hacia el Síndrome Respiratorio Agudo Severo (SARS), encabezan los estados de Espírito Santo, Mato Grosso do Sul, Minas Gerais, Paraná, Santa Catarina y Río de Janeiro. La Covid-19 representó el 42,1% de los casos de SARS que dieron positivo a virus respiratorios y el 65,8% de las muertes causadas por el SARS en el país en las últimas cuatro semanas.\nSegún el Ministerio de Salud, los niños menores de 2 años tienen la mayor incidencia de casos graves y los ancianos tienen la mayor mortalidad.\nAdemás de los ancianos, las mujeres embarazadas y los niños menores de 2 años son grupos prioritarios para la inmunización contra el Sars-Cov-2."
-        }
-      },
-      "slug": "cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde"
-    },
-    {
-      "id": "live-e03f1e44cbb3",
-      "title": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-      "subtitle": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos.",
-      "summary": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos. Siga o canal do g1 no WhatsApp Em entrevista coletiva, o porta-voz da diplomacia chinesa, Guo Jiakun, afirmou que a proposta, que foi aprovada pelo Congresso americano há três dias e ainda depende da sanção do presidente Donald Trump, \"prejudica gravemente\" as relações bilaterais entre os dois países.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "high",
-      "source_name": "G1 Tecnologia",
-      "source_url": "https://g1.globo.com/mundo/noticia/2026/12/24/china-firmeza-lei-eua-restringe-exportacoes-chips.ghtml",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
-      "image_fallback": "https://s2-g1.glbimg.com/A0o_oHWYVEySBctf3GTLNeHAVRE=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/6/H/cPA3cyQqyPX4ekaB1VGg/ap26336635089840.jpg",
-      "image_alt": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor",
-          "subtitle": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos.",
-          "summary": "Congresso americano restringe exportações de chips A China afirmou nesta quinta-feira (24) que \"responderá com firmeza\" caso uma lei que restringe as exportações de chips entre em vigor nos Estados Unidos. Siga o canal do g1 no WhatsApp Em entrevista coletiva, o porta-voz da diplomacia chinesa, Guo Jiakun, afirmou que a proposta, que foi aprovada pelo Congresso americano há três dias e ainda depende da sanção do presidente Donald Trump, \"prejudica gravemente\" as relações bilaterais entre os dois países."
-        },
-        "en": {
-          "title": "China says it will 'respond firmly' if US law restricting chip exports comes into force",
-          "subtitle": "US Congress restricts chip exports China said on Thursday (24) that it \"will respond firmly\" if a law restricting chip exports comes into force in the United States.",
-          "summary": "US Congress restricts chip exports China said on Thursday (24) that it \"will respond firmly\" if a law restricting chip exports comes into force in the United States. Follow the g1 channel on WhatsApp At a press conference, Chinese diplomacy spokesman Guo Jiakun stated that the proposal, which was approved by the American Congress three days ago and still depends on President Donald Trump's sanction, \"serious harms\" bilateral relations between the two countries."
-        },
-        "es": {
-          "title": "China dice que \"responderá con firmeza\" si la ley estadounidense que restringe las exportaciones de chips entra en vigor",
-          "subtitle": "El Congreso de Estados Unidos restringe las exportaciones de chips China dijo el jueves (24) que \"responderá con firmeza\" si una ley que restrinja las exportaciones de chips entra en vigor en Estados Unidos.",
-          "summary": "El Congreso de Estados Unidos restringe las exportaciones de chips China dijo el jueves (24) que \"responderá con firmeza\" si una ley que restrinja las exportaciones de chips entra en vigor en Estados Unidos. Siga el canal g1 en WhatsApp En rueda de prensa, el portavoz de la diplomacia china, Guo Jiakun, afirmó que la propuesta, que fue aprobada por el Congreso estadounidense hace tres días y aún depende de la sanción del presidente Donald Trump, \"perjudica gravemente\" las relaciones bilaterales entre ambos países."
-        }
-      },
-      "slug": "china-diz-que-respondera-com-firmeza-caso-lei-dos-eua-que-restringe-44cbb3"
-    },
-    {
-      "id": "live-0144ac922b95",
-      "title": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
-      "subtitle": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão.",
-      "summary": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão. A energia renovável produzida será destinada à Transpetro, subsidiária da estatal brasileira responsável pelo transporte e armazenamento de petróleo, derivados e biocombustíveis.\nO projeto terá capacidade instalada de 167,4 megawatts (MW) e deverá entrar em operação em 2029. As duas empresas terão participações iguais no empreendimento, com 50% cada uma, e dividirão os aportes necessários à construção da usina. O valor final dependerá do financiamento obtido para o projeto.\nSegundo o comunicado divulgado pela Petrobras na quarta-feira (23), a estatal também pagará R$ 82 milhões à EDF Power Solutions pelo desenvolvimento do projeto até a fase atual. O valor ainda poderá sofrer ajustes previstos no contrato.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Bahia",
-      "category": "Energia Limpa",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/economia/20261224-petrobras-fecha-parceria-e%C3%B3lica-com-edf-que-busca-recursos-para-expans%C3%A3o-nuclear-francesa",
-      "published_at": "2026-12-24",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/b2c52336-0ff1-11ea-8a6a-005056a99247/w:1024/p:16x9/energia_eol_600.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/b2c52336-0ff1-11ea-8a6a-005056a99247/w:1024/p:16x9/energia_eol_600.jpg",
-      "image_alt": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa",
-          "subtitle": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão.",
-          "summary": "A Petrobras e a francesa EDF Power Solutions fecharam um acordo para construir um parque eólico na Bahia, com investimento estimado em R$ 1,2 bilhão. A energia renovável produzida será destinada à Transpetro, subsidiária da estatal brasileira responsável pelo transporte e armazenamento de petróleo, derivados e biocombustíveis.\nO projeto terá capacidade instalada de 167,4 megawatts (MW) e deverá entrar em operação em 2029. As duas empresas terão participações iguais no empreendimento, com 50% cada uma, e dividirão os aportes necessários à construção da usina. O valor final dependerá do financiamento obtido para o projeto.\nSegundo o comunicado divulgado pela Petrobras na quarta-feira (23), a estatal também pagará R$ 82 milhões à EDF Power Solutions pelo desenvolvimento do projeto até a fase atual. O valor ainda poderá sofrer ajustes previstos no contrato."
-        },
-        "en": {
-          "title": "Petrobras closes wind partnership with EDF, which seeks resources for French nuclear expansion",
-          "subtitle": "Petrobras and French company EDF Power Solutions reached an agreement to build a wind farm in Bahia, with an estimated investment of R$1.2 billion.",
-          "summary": "Petrobras and French company EDF Power Solutions reached an agreement to build a wind farm in Bahia, with an estimated investment of R$1.2 billion. The renewable energy produced will be destined for Transpetro, a subsidiary of the Brazilian state-owned company responsible for transporting and storing oil, derivatives and biofuels.\nThe project will have an installed capacity of 167.4 megawatts (MW) and is expected to come into operation in 2029. The two companies will have equal shares in the project, with 50% each, and will share the contributions necessary for the construction of the plant. The final value will depend on the financing obtained for the project.\nAccording to the statement released by Petrobras on Wednesday (23), the state-owned company will also pay R$82 million to EDF Power Solutions for the development of the project to the current phase. The value may still undergo adjustments provided for in the contract."
-        },
-        "es": {
-          "title": "Petrobras cierra alianza eólica con EDF, que busca recursos para la expansión nuclear francesa",
-          "subtitle": "Petrobras y la francesa EDF Power Solutions llegaron a un acuerdo para construir un parque eólico en Bahía, con una inversión estimada de R$ 1,2 mil millones.",
-          "summary": "Petrobras y la francesa EDF Power Solutions llegaron a un acuerdo para construir un parque eólico en Bahía, con una inversión estimada de R$ 1,2 mil millones. La energía renovable producida tendrá como destino Transpetro, filial de la empresa estatal brasileña encargada del transporte y almacenamiento de petróleo, derivados y biocombustibles.\nEl proyecto tendrá una capacidad instalada de 167,4 megavatios (MW) y se espera que entre en funcionamiento en 2029. Las dos empresas tendrán partes iguales en el proyecto, con un 50% cada una, y compartirán los aportes necesarios para la construcción de la planta. El valor final dependerá de la financiación obtenida para el proyecto.\nSegún un comunicado difundido por Petrobras el miércoles (23), la empresa estatal también pagará 82 millones de reales a EDF Power Solutions para el desarrollo del proyecto hasta la fase actual. El valor aún podrá sufrir los ajustes previstos en el contrato."
-        }
-      },
-      "slug": "petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95"
-    },
-    {
-      "id": "live-5bce1f801884",
-      "title": "Belém celebra o Natal com esperança de paz após vários anos de guerra",
-      "subtitle": "A cidade de Belém celebra o Natal nesta quinta-feira (24) com a esperança de paz e um futuro melhor, após anos de guerra no Oriente Médio.",
-      "summary": "A cidade de Belém celebra o Natal nesta quinta-feira (24) com a esperança de paz e um futuro melhor, após anos de guerra no Oriente Médio. O conflito na região desencoraja as viagens à cidade reverenciada pelos cristãos como o local do nascimento de Jesus Cristo.\nA celebração de Natal em Belém começou na manhã desta quinta-feira. Escoteiros da comunidade cristã palestina marcharam ao som de tambores e cânticos natalinos na cidade da Cisjordânia ocupada. Durante a manhã, centenas de pessoas visitaram a Basílica da Natividade, construída no local onde Jesus teria nascido.\nA maioria dos visitantes era de moradores locais ou palestinos de outras áreas da Cisjordânia ou de Israel. Os turistas internacionais não eram muito numerosos.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Pará",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/mundo/20261224-bel%C3%A9m-celebra-o-natal-com-esperan%C3%A7a-de-paz-ap%C3%B3s-v%C3%A1rios-anos-de-guerra",
-      "published_at": "2026-12-24",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/57d27498-ff94-11f1-887f-93f4f5b28d02/w:1024/p:16x9/AP26357596835947.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/57d27498-ff94-11f1-887f-93f4f5b28d02/w:1024/p:16x9/AP26357596835947.jpg",
-      "image_alt": "Belém celebra o Natal com esperança de paz após vários anos de guerra",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Belém celebra o Natal com esperança de paz após vários anos de guerra",
-          "subtitle": "A cidade de Belém celebra o Natal nesta quinta-feira (24) com a esperança de paz e um futuro melhor, após anos de guerra no Oriente Médio.",
-          "summary": "A cidade de Belém celebra o Natal nesta quinta-feira (24) com a esperança de paz e um futuro melhor, após anos de guerra no Oriente Médio. O conflito na região desencoraja as viagens à cidade reverenciada pelos cristãos como o local do nascimento de Jesus Cristo.\nA celebração de Natal em Belém começou na manhã desta quinta-feira. Escoteiros da comunidade cristã palestina marcharam ao som de tambores e cânticos natalinos na cidade da Cisjordânia ocupada. Durante a manhã, centenas de pessoas visitaram a Basílica da Natividade, construída no local onde Jesus teria nascido.\nA maioria dos visitantes era de moradores locais ou palestinos de outras áreas da Cisjordânia ou de Israel. Os turistas internacionais não eram muito numerosos."
-        },
-        "en": {
-          "title": "Belém celebrates Christmas with hope for peace after several years of war",
-          "subtitle": "The city of Belém celebrates Christmas this Thursday (24) with the hope of peace and a better future, after years of war in the Middle East.",
-          "summary": "The city of Belém celebrates Christmas this Thursday (24) with the hope of peace and a better future, after years of war in the Middle East. Conflict in the region discourages travel to the city revered by Christians as the birthplace of Jesus Christ.\nThe Christmas celebration in Belém began this Thursday morning. Scouts from the Palestinian Christian community marched to the beat of drums and Christmas carols in the occupied West Bank city. During the morning, hundreds of people visited the Basilica of the Nativity, built on the site where Jesus was said to have been born.\nMost visitors were local residents or Palestinians from other areas of the West Bank or Israel. International tourists were not very numerous."
-        },
-        "es": {
-          "title": "Belém celebra la Navidad con la esperanza de la paz tras varios años de guerra",
-          "subtitle": "La ciudad de Belém celebra la Navidad este jueves (24) con la esperanza de paz y de un futuro mejor, después de años de guerra en Medio Oriente.",
-          "summary": "La ciudad de Belém celebra la Navidad este jueves (24) con la esperanza de paz y de un futuro mejor, después de años de guerra en Medio Oriente. El conflicto en la región desalienta los viajes a la ciudad venerada por los cristianos como el lugar de nacimiento de Jesucristo.\nLa celebración navideña en Belém comenzó este jueves por la mañana. Scouts de la comunidad cristiana palestina marcharon al ritmo de tambores y villancicos en la ciudad ocupada de Cisjordania. Durante la mañana, cientos de personas visitaron la Basílica de la Natividad, construida en el lugar donde se dice que nació Jesús.\nLa mayoría de los visitantes eran residentes locales o palestinos de otras zonas de Cisjordania o Israel. Los turistas internacionales no eran muy numerosos."
-        }
-      },
-      "slug": "belem-celebra-o-natal-com-esperanca-de-paz-apos-varios-anos-de-guerr-801884"
-    },
-    {
-      "id": "live-a3f891266e9b",
-      "title": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
-      "subtitle": "Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica.",
-      "summary": "Linha Direta Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança Publicado em: 24/12/2026 - 12:26\nOuvir - 05:47 Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica. No Vaticano, as tradicionais cerimônias reúnem fiéis do mundo inteiro em torno da mensagem de esperança do nascimento de Cristo, em um momento em que o pontífice volta a chamar a atenção para os conflitos e as crises humanitárias que desafiam o mundo.\nNa noite desta quinta-feira (24), Leão XIV celebrará a Missa do Galo às 22h na Basílica de São Pedro, 18h no horário de Brasília. Como no ano passado, o pontífice também retomará a tradição de presidir a Missa de Natal em 25 de dezembro na Basílica Vaticana. A cerimônia ocorrerá às 10h, pelo horário local.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/podcasts/linha-direta/20261224-le%C3%A3o-xiv-celebra-segundo-natal-como-papa-com-apelo-%C3%A0-paz-e-%C3%A0-esperan%C3%A7a",
-      "published_at": "2026-12-24",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/e6b4d7d2-ff76-11f1-b6b3-dda51d11c6f2/w:1024/p:16x9/AP26355352819037.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/e6b4d7d2-ff76-11f1-b6b3-dda51d11c6f2/w:1024/p:16x9/AP26355352819037.jpg",
-      "image_alt": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança",
-          "subtitle": "Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica.",
-          "summary": "Linha Direta Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança Publicado em: 24/12/2026 - 12:26\nOuvir - 05:47 Em um Natal marcado por apelos à paz, à solidariedade e ao diálogo, o papa Leão XIV celebra a segunda festa natalina à frente da Igreja Católica. No Vaticano, as tradicionais cerimônias reúnem fiéis do mundo inteiro em torno da mensagem de esperança do nascimento de Cristo, em um momento em que o pontífice volta a chamar a atenção para os conflitos e as crises humanitárias que desafiam o mundo.\nNa noite desta quinta-feira (24), Leão XIV celebrará a Missa do Galo às 22h na Basílica de São Pedro, 18h no horário de Brasília. Como no ano passado, o pontífice também retomará a tradição de presidir a Missa de Natal em 25 de dezembro na Basílica Vaticana. A cerimônia ocorrerá às 10h, pelo horário local."
-        },
-        "en": {
-          "title": "Leo XIV celebrates second Christmas as pope with appeal for peace and hope",
-          "subtitle": "In a Christmas marked by calls for peace, solidarity and dialogue, Pope Leo XIV celebrates the second Christmas party at the head of the Catholic Church.",
-          "summary": "Hotline Leo XIV celebrates second Christmas as pope with appeal for peace and hope Published on: 12/24/2026 - 12:26\nListen - 05:47 In a Christmas marked by calls for peace, solidarity and dialogue, Pope Leo XIV celebrates the second Christmas party at the head of the Catholic Church. At the Vatican, traditional ceremonies bring together faithful from all over the world around the message of hope of the birth of Christ, at a time when the pontiff once again draws attention to the conflicts and humanitarian crises that challenge the world.\nOn the night of this Thursday (24), Leo XIV will celebrate Midnight Mass at 10pm in St. Peter's Basilica, 6pm Brasília time. As last year, the pontiff will also resume the tradition of presiding over Christmas Mass on December 25 in the Vatican Basilica. The ceremony will take place at 10 am local time."
-        },
-        "es": {
-          "title": "León XIV celebra la segunda Navidad como Papa con un llamamiento a la paz y la esperanza",
-          "subtitle": "En una Navidad marcada por llamados a la paz, la solidaridad y el diálogo, el Papa León XIV celebra la segunda fiesta navideña al frente de la Iglesia Católica.",
-          "summary": "Hotline León XIV celebra la segunda Navidad como Papa con un llamamiento a la paz y la esperanza Publicado el: 24/12/2026 - 12:26\nEscuche - 05:47 En una Navidad marcada por llamados a la paz, la solidaridad y el diálogo, el Papa León XIV celebra la segunda fiesta de Navidad al frente de la Iglesia Católica. En el Vaticano, ceremonias tradicionales reúnen a fieles de todo el mundo en torno al mensaje de esperanza del nacimiento de Cristo, en momentos en que el pontífice vuelve a llamar la atención sobre los conflictos y crisis humanitarias que desafían al mundo.\nLa noche de este jueves (24), León XIV celebrará la Misa de Gallo a las 22 horas en la Basílica de San Pedro, a las 18 horas, hora de Brasilia. Como el año pasado, el pontífice también retomará la tradición de presidir la misa de Navidad el 25 de diciembre en la Basílica Vaticana. La ceremonia tendrá lugar a las 10 am hora local."
-        }
-      },
-      "slug": "leao-xiv-celebra-segundo-natal-como-papa-com-apelo-a-paz-e-a-esperan-266e9b"
-    },
-    {
-      "id": "live-2fa4d9a33cf4",
-      "title": "Frágil trégua de Natal entra em vigor na Ucrânia e Zelensky propõe prolongar cessar-fogo até janeiro",
-      "subtitle": "Uma frágil trégua de Natal entre a Rússia e Ucrânia entrou em vigor na noite de quarta-feira (23, 18h pelo horário de Brasília), após bombardeios russos que deixaram pelo menos 12 mortos e provocaram cortes de energia…",
-      "summary": "Uma frágil trégua de Natal entre a Rússia e Ucrânia entrou em vigor na noite de quarta-feira (23, 18h pelo horário de Brasília), após bombardeios russos que deixaram pelo menos 12 mortos e provocaram cortes de energia elétrica. O cessar-fogo, negociado com a mediação dos Estados Unidos, deve durar até sexta-feira (25), mas há poucas expectativas de que seja respeitado. O presidente ucraniano, Volodymyr Zelensky, propôs nesta quinta-feira (24) prolongar a trégua até 7 de janeiro.\nPublicado em: 24/12/2026 - 10:37 Modificado em: 24/12/2026 - 11:38\nEsta é a primeira de três tréguas de 48 horas previstas para as próximas duas semanas, quase cinco anos após o início da invasão russa da Ucrânia. Tanto em Kiev quanto em Moscou, a população tem poucas expectativas de que a suspensão das hostilidades seja respeitada sem incidentes.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Distrito Federal",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/europa/20261224-fr%C3%A1gil-tr%C3%A9gua-de-natal-entra-em-vigor-na-ucr%C3%A2nia-e-zelensky-prop%C3%B5e-prolongar-cessar-fogo-at%C3%A9-janeiro",
-      "published_at": "2026-12-24",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/eb0bda1a-ff03-11f1-befa-216aed18483f/w:1024/p:16x9/2026-12-22T094249Z-1408985864-RC2CCPAC0BN7-RTRMADP-3-CHRISTMAS-SEASON-ZAPORIZHZHIA-TREE.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/eb0bda1a-ff03-11f1-befa-216aed18483f/w:1024/p:16x9/2026-12-22T094249Z-1408985864-RC2CCPAC0BN7-RTRMADP-3-CHRISTMAS-SEASON-ZAPORIZHZHIA-TREE.jpg",
-      "image_alt": "Frágil trégua de Natal entra em vigor na Ucrânia e Zelensky propõe prolongar cessar-fogo até janeiro",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Frágil trégua de Natal entra em vigor na Ucrânia e Zelensky propõe prolongar cessar-fogo até janeiro",
-          "subtitle": "Uma frágil trégua de Natal entre a Rússia e Ucrânia entrou em vigor na noite de quarta-feira (23, 18h pelo horário de Brasília), após bombardeios russos que deixaram pelo menos 12 mortos e provocaram cortes de energia…",
-          "summary": "Uma frágil trégua de Natal entre a Rússia e Ucrânia entrou em vigor na noite de quarta-feira (23, 18h pelo horário de Brasília), após bombardeios russos que deixaram pelo menos 12 mortos e provocaram cortes de energia elétrica. O cessar-fogo, negociado com a mediação dos Estados Unidos, deve durar até sexta-feira (25), mas há poucas expectativas de que seja respeitado. O presidente ucraniano, Volodymyr Zelensky, propôs nesta quinta-feira (24) prolongar a trégua até 7 de janeiro.\nPublicado em: 24/12/2026 - 10:37 Modificado em: 24/12/2026 - 11:38\nEsta é a primeira de três tréguas de 48 horas previstas para as próximas duas semanas, quase cinco anos após o início da invasão russa da Ucrânia. Tanto em Kiev quanto em Moscou, a população tem poucas expectativas de que a suspensão das hostilidades seja respeitada sem incidentes."
-        },
-        "en": {
-          "title": "Fragile Christmas truce comes into force in Ukraine and Zelensky proposes extending ceasefire until January",
-          "subtitle": "A fragile Christmas truce between Russia and Ukraine came into force on Wednesday night (23, 18h Brasília time), after Russian bombings that left at least 12 people dead and caused power cuts...",
-          "summary": "A fragile Christmas truce between Russia and Ukraine came into force on Wednesday night (23, 18h Brasília time), after Russian bombings that left at least 12 dead and caused electricity cuts. The ceasefire, negotiated with mediation from the United States, is expected to last until Friday (25), but there is little expectation that it will be respected. Ukrainian President Volodymyr Zelensky proposed this Thursday (24) to extend the truce until January 7th.\nPublished on: 24/12/2026 - 10:37 Modified on: 24/12/2026 - 11:38\nThis is the first of three 48-hour truces planned for the next two weeks, almost five years after the start of Russia's invasion of Ukraine. In both Kiev and Moscow, the population has little expectation that the suspension of hostilities will be respected without incident."
-        },
-        "es": {
-          "title": "Entra en vigor en Ucrania la frágil tregua navideña y Zelensky propone ampliar el alto el fuego hasta enero",
-          "subtitle": "Una frágil tregua navideña entre Rusia y Ucrania entró en vigor la noche del miércoles (23, 18h hora de Brasilia), después de los bombardeos rusos que dejaron al menos 12 muertos y provocaron cortes de energía...",
-          "summary": "Una frágil tregua navideña entre Rusia y Ucrania entró en vigor la noche del miércoles (23, 18, hora de Brasilia), después de los bombardeos rusos que dejaron al menos 12 muertos y provocaron cortes de electricidad. Se espera que el alto el fuego, negociado con la mediación de Estados Unidos, dure hasta el viernes (25), pero hay pocas expectativas de que sea respetado. El presidente ucraniano, Volodymyr Zelensky, propuso este jueves (24) prorrogar la tregua hasta el 7 de enero.\nPublicado el: 24/12/2026 - 10:37 Modificado el: 24/12/2026 - 11:38\nEsta es la primera de tres treguas de 48 horas previstas para las próximas dos semanas, casi cinco años después del inicio de la invasión rusa de Ucrania. Tanto en Kiev como en Moscú, la población tiene pocas expectativas de que la suspensión de las hostilidades se respete sin incidentes."
-        }
-      },
-      "slug": "fragil-tregua-de-natal-entra-em-vigor-na-ucrania-e-zelensky-propoe-p-a33cf4"
-    },
-    {
-      "id": "live-533e8c26e0b2",
-      "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
-      "subtitle": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24).",
-      "summary": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24).\nEm uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebidas.\n“Debaixo dessa lona, o calor dobra. Evita o sol, mas fica muito abafado. Vem um calor do asfalto, e o ar não circula muito”, descreve ele à Agência Brasil .\nOutro sofrimento, conta, é ter que percorrer a pé mais de meia hora para buscar e levar a mercadoria até o depósito.\nPara ele, o calor extremo não é licença para ter um dia de folga. “Mesmo com o calor, tenho que levar o pão de cada dia para casa”, diz.\nSe Selmir conseguiu improvisar uma sombra, essa não foi a solução para Evelyn Raquel da Silva. Depois do trabalho e na tentativa de comprar um presente de última hora, teve que enfrentar uma caminhada sob sol forte na Avenida Presidente Vargas, uma das principais da região.\n“Está insuportável”, diz, repetidamente, enquanto usa um leque para tentar atenuar a sensação de abafamento.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Rio de Janeiro",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "standard",
-      "source_name": "Agência Brasil",
-      "source_url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2026-12/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/EIoZVkgtFXz7BCzo-dxBtuR458M=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017561_0.jpg?itok=yMMrOrvs",
-      "image_fallback": "https://imagens.ebc.com.br/EIoZVkgtFXz7BCzo-dxBtuR458M=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/1000017561_0.jpg?itok=yMMrOrvs",
-      "image_alt": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Ondas de calor são desastres silenciosos, alerta pesquisadora",
-          "subtitle": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24).",
-          "summary": "Longe da praia, o vendedor ambulante Selmir Cerqueira sente no corpo os efeitos da onda de calor extremo que atinge o Rio de Janeiro e parte do país nesta véspera de Natal (24).\nEm uma das esquinas do centro da cidade, ele improvisa uma lona para ter sombra ao lado da barraquinha na qual vende alguns alimentos e bebidas.\n“Debaixo dessa lona, o calor dobra. Evita o sol, mas fica muito abafado. Vem um calor do asfalto, e o ar não circula muito”, descreve ele à Agência Brasil .\nOutro sofrimento, conta, é ter que percorrer a pé mais de meia hora para buscar e levar a mercadoria até o depósito.\nPara ele, o calor extremo não é licença para ter um dia de folga. “Mesmo com o calor, tenho que levar o pão de cada dia para casa”, diz.\nSe Selmir conseguiu improvisar uma sombra, essa não foi a solução para Evelyn Raquel da Silva. Depois do trabalho e na tentativa de comprar um presente de última hora, teve que enfrentar uma caminhada sob sol forte na Avenida Presidente Vargas, uma das principais da região.\n“Está insuportável”, diz, repetidamente, enquanto usa um leque para tentar atenuar a sensação de abafamento."
-        },
-        "en": {
-          "title": "Heat waves are silent disasters, researcher warns",
-          "subtitle": "Far from the beach, street vendor Selmir Cerqueira feels the effects of the extreme heat wave that hits Rio de Janeiro and part of the country this Christmas Eve (24).",
-          "summary": "Far from the beach, street vendor Selmir Cerqueira feels the effects of the extreme heat wave that hits Rio de Janeiro and part of the country this Christmas Eve (24).\nOn one of the corners in the city center, he improvises a tarpaulin to provide shade next to the stall where he sells some food and drinks.\n\"Under this tarpaulin, the heat doubles. It avoids the sun, but it gets very stuffy. Heat comes from the asphalt, and the air doesn't circulate much\", he describes to Agência Brasil.\nAnother hardship, he says, is having to walk more than half an hour to pick up and take the merchandise to the warehouse.\nFor him, extreme heat is not a license to have a day off. “Even with the heat, I have to take my daily bread home,” he says.\nIf Selmir managed to improvise a shadow, that was not the solution for Evelyn Raquel da Silva. After work and in an attempt to buy a last-minute gift, he had to take a walk in the hot sun on Avenida Presidente Vargas, one of the main ones in the region.\n“It’s unbearable,” he says, repeatedly, while using a fan to try to alleviate the feeling of suffocation."
-        },
-        "es": {
-          "title": "Las olas de calor son desastres silenciosos, advierte un investigador",
-          "subtitle": "Lejos de la playa, el vendedor ambulante Selmir Cerqueira siente los efectos de la ola de calor extremo que azota a Río de Janeiro y parte del país en esta Nochebuena (24).",
-          "summary": "Lejos de la playa, el vendedor ambulante Selmir Cerqueira siente los efectos de la ola de calor extremo que azota a Río de Janeiro y parte del país en esta Nochebuena (24).\nEn una de las esquinas del centro de la ciudad, improvisa una lona para dar sombra junto al puesto donde vende algo de comida y bebida.\n\"Bajo esta lona, ​​el calor se duplica. Evita el sol, pero hace mucho calor. El calor proviene del asfalto y el aire no circula mucho\", describe a Agência Brasil.\nOtra dificultad, dice, es tener que caminar más de media hora para recoger y llevar la mercancía al almacén.\nPara él, el calor extremo no es una licencia para tener un día libre. “Aun con el calor, tengo que llevarme el pan de cada día a casa”, afirma.\nSi Selmir logró improvisar una sombra, esa no fue la solución para Evelyn Raquel da Silva. Después del trabajo y en un intento por comprar un regalo de último momento, tuvo que dar un paseo bajo el ardiente sol por la Avenida Presidente Vargas, una de las principales de la región.\n“Es insoportable”, dice, repetidamente, mientras utiliza un ventilador para intentar aliviar la sensación de asfixia."
-        }
-      },
-      "slug": "ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora-26e0b2"
-    },
-    {
-      "id": "live-827073168240",
-      "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
-      "subtitle": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro .",
-      "summary": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro . Gravado em 1979 e preservado no acervo da TV Brasil , o especial vai ao ar nesta quinta-feira (24), às 22h30, na emissora pública.\nVestida de branco, entre os estúdios da TVE e os jardins do Parque da Cidade, Clara Nunes entoa o repertório do disco Esperança , além de outros sucessos. O programa tem interpretações memoráveis de canções como Guerreira , Meu canto é o que eu tenho pra dar , Canto das três raças , A deusa dos orixás , Conto de areia e Você passa eu acho graça .\nA produção traz ainda uma história emocionante sobre a origem do título do álbum Esperança . Entre o repertório de samba, referências à religiosidade afro-brasileira, falas dirigidas às crianças e saudações natalinas, a edição preserva a estrutura e a linguagem televisiva dos anos 1970, para mostrar como o programa construía seu encontro com o público.\nO programa Recordar TV leva ao telespectador conteúdos que representam momentos importantes da memória da televisão brasileira a partir de material preservado pelo canal público com os registros feitos na época da TVE do Rio de Janeiro .\nShows e grandes entrevistas musicais são revisitados em nova roupagem pela produção. O objetivo é tornar esses vídeos mantidos no acervo atraentes ao grande público e alvo da curiosidade daqueles que se interessam pelo panorama das mídias como um dos expoentes da cultura nacional.\nApresentada pela jornalista Marília Arrigoni, a atração propõe uma aproximação renovada com o arquivo ao valorizar gravações históricas de produções musicais. A sequência de edições privilegia a expressiva memória musical diversa, rara e exclusiva gravada pela emissora desde os anos 1970.\nA temporada resgata apresentações de personalidades preservadas no acervo da Empresa Brasil de Comunicação ( EBC ) que faz a gestão da TV Brasil . O projeto reconhece nas próximas edições a obra de nomes como Luiz Gonzaga, Gal Costa, Baden Powell, Elis Regina, João Bosco, Elis Regina, Arlindo Cruz, Nara Leão, Elza Soares e Belchior, artistas que ajudaram a construir a história da música brasileira.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Rio de Janeiro",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Agência Brasil",
-      "source_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/ILh1LR1L6cESbnOKYOU4kOdKPzk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-recordar-tv-clara-nunes-divulgacao-tv-brasil.jpg?itok=HbRgge0q",
-      "image_fallback": "https://imagens.ebc.com.br/ILh1LR1L6cESbnOKYOU4kOdKPzk=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/23/tv-brasil-recordar-tv-clara-nunes-divulgacao-tv-brasil.jpg?itok=HbRgge0q",
-      "image_alt": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Recordar TV especial de Natal celebra Clara Nunes na TV Brasil",
-          "subtitle": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro .",
-          "summary": "Na noite de Natal, o Recordar TV ganha a voz e a presença luminosa de Clara Nunes, em uma edição do clássico programa É preciso cantar, da extinta TVE do Rio de Janeiro . Gravado em 1979 e preservado no acervo da TV Brasil , o especial vai ao ar nesta quinta-feira (24), às 22h30, na emissora pública.\nVestida de branco, entre os estúdios da TVE e os jardins do Parque da Cidade, Clara Nunes entoa o repertório do disco Esperança , além de outros sucessos. O programa tem interpretações memoráveis de canções como Guerreira , Meu canto é o que eu tenho pra dar , Canto das três raças , A deusa dos orixás , Conto de areia e Você passa eu acho graça .\nA produção traz ainda uma história emocionante sobre a origem do título do álbum Esperança . Entre o repertório de samba, referências à religiosidade afro-brasileira, falas dirigidas às crianças e saudações natalinas, a edição preserva a estrutura e a linguagem televisiva dos anos 1970, para mostrar como o programa construía seu encontro com o público.\nO programa Recordar TV leva ao telespectador conteúdos que representam momentos importantes da memória da televisão brasileira a partir de material preservado pelo canal público com os registros feitos na época da TVE do Rio de Janeiro .\nShows e grandes entrevistas musicais são revisitados em nova roupagem pela produção. O objetivo é tornar esses vídeos mantidos no acervo atraentes ao grande público e alvo da curiosidade daqueles que se interessam pelo panorama das mídias como um dos expoentes da cultura nacional.\nApresentada pela jornalista Marília Arrigoni, a atração propõe uma aproximação renovada com o arquivo ao valorizar gravações históricas de produções musicais. A sequência de edições privilegia a expressiva memória musical diversa, rara e exclusiva gravada pela emissora desde os anos 1970.\nA temporada resgata apresentações de personalidades preservadas no acervo da Empresa Brasil de Comunicação ( EBC ) que faz a gestão da TV Brasil . O projeto reconhece nas próximas edições a obra de nomes como Luiz Gonzaga, Gal Costa, Baden Powell, Elis Regina, João Bosco, Elis Regina, Arlindo Cruz, Nara Leão, Elza Soares e Belchior, artistas que ajudaram a construir a história da música brasileira."
-        },
-        "en": {
-          "title": "Remember TV Christmas special celebrates Clara Nunes on TV Brasil",
-          "subtitle": "On Christmas night, Recordar TV gains the voice and luminous presence of Clara Nunes, in an edition of the classic program It's necessary to sing, from the now extinct TVE in Rio de Janeiro.",
-          "summary": "On Christmas night, Recordar TV gains the voice and luminous presence of Clara Nunes, in an edition of the classic program It's necessary to sing, from the now extinct TVE in Rio de Janeiro. Recorded in 1979 and preserved in the TV Brasil collection, the special will air this Thursday (24), at 10:30 pm, on the public broadcaster.\nDressed in white, between the TVE studios and the Parque da Cidade gardens, Clara Nunes sings the repertoire from the album Esperança, as well as other hits. The program has memorable interpretations of songs such as Guerreira, My song is what I have to give, Song of the three races, A goddess of the orixás, Tale of sand and You pass, I think it's funny.\nThe production also brings an emotional story about the origin of the album title Esperança. Between the samba repertoire, references to Afro-Brazilian religiosity, speeches aimed at children and Christmas greetings, the edition preserves the structure and television language of the 1970s, to show how the program constructed its encounter with the public.\nThe Recordar TV program brings to the viewer content that represents important moments in the memory of Brazilian television based on material preserved by the public channel with records made at the time of TVE in Rio de Janeiro.\nShows and great musical interviews are revisited in a new guise by the production team. The objective is to make these videos kept in the collection attractive to the general public and the target of curiosity for those who are interested in the media panorama as one of the exponents of national culture.\nPresented by journalist Marília Arrigoni, the attraction proposes a renewed approach to the archive by valuing historical recordings of musical productions. The sequence of editions privileges the expressive diverse, rare and exclusive musical memory recorded by the broadcaster since the 1970s.\nThe season brings together presentations by personalities preserved in the collection of Empresa Brasil de Comunicação (EBC), which manages TV Brasil. In future editions, the project recognizes the work of names such as Luiz Gonzaga, Gal Costa, Baden Powell, Elis Regina, João Bosco, Elis Regina, Arlindo Cruz, Nara Leão, Elza Soares and Belchior, artists who helped build the history of Brazilian music."
-        },
-        "es": {
-          "title": "Recuerda que el especial de Navidad de TV celebra a Clara Nunes en TV Brasil",
-          "subtitle": "La noche de Navidad, Recordar TV gana la voz y luminosa presencia de Clara Nunes, en una edición del clásico programa Hay que cantar, de la ya extinta TVE de Río de Janeiro.",
-          "summary": "La noche de Navidad, Recordar TV gana la voz y luminosa presencia de Clara Nunes, en una edición del clásico programa Hay que cantar, de la ya extinta TVE de Río de Janeiro. Grabado en 1979 y conservado en la colección de TV Brasil, el especial saldrá al aire este jueves (24), a las 22h30, en la cadena pública.\nVestida de blanco, entre los estudios de TVE y los jardines del Parque da Cidade, Clara Nunes canta el repertorio del disco Esperança, además de otros éxitos. El programa cuenta con memorables interpretaciones de canciones como Guerreira, Mi canción es lo que tengo para dar, Canción de las tres razas, Una diosa de los orixás, Cuento de arena y Pasas, me parece gracioso.\nLa producción también trae una emotiva historia sobre el origen del título del álbum Esperança. Entre el repertorio de samba, referencias a la religiosidad afrobrasileña, discursos dirigidos a los niños y felicitaciones navideñas, la edición conserva la estructura y el lenguaje televisivo de los años 1970, para mostrar cómo el programa construye su encuentro con el público.\nEl programa Recordar TV acerca al espectador contenidos que representan momentos importantes en la memoria de la televisión brasileña a partir de material conservado por el canal público con registros realizados en la época de TVE en Río de Janeiro.\nEl equipo de producción revisita espectáculos y excelentes entrevistas musicales con una nueva apariencia. El objetivo es hacer que estos vídeos conservados en la colección sean atractivos para el público en general y blanco de curiosidad para quienes estén interesados ​​en el panorama mediático como uno de los exponentes de la cultura nacional.\nPresentada por la periodista Marília Arrigoni, la atracción propone un acercamiento renovado al archivo valorando grabaciones históricas de producciones musicales. La secuencia de ediciones privilegia la expresiva memoria musical diversa, rara y exclusiva registrada por la emisora ​​desde los años 1970.\nLa temporada reúne presentaciones de personalidades preservadas en el acervo de la Empresa Brasil de Comunicação (EBC), que administra TV Brasil. En futuras ediciones, el proyecto reconoce el trabajo de nombres como Luiz Gonzaga, Gal Costa, Baden Powell, Elis Regina, João Bosco, Elis Regina, Arlindo Cruz, Nara Leão, Elza Soares y Belchior, artistas que ayudaron a construir la historia de la música brasileña."
-        }
-      },
-      "slug": "recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil-168240"
-    },
-    {
-      "id": "live-3d7a1c225fe6",
-      "title": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
-      "subtitle": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes, ceia.",
-      "summary": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes, ceia. Mas nem todo mundo vive o espírito natalino da mesma forma.\nNa Igreja Católica, a comemoração é permeada por rituais. Frei Flávio, reitor e pároco da Basílica Santuário São Francisco de Assis, em Brasília, diz que a data é, junto com a Páscoa, a mais importante celebração da Igreja.\nA preparação começa quatro semanas antes, período chamado de Advento e que celebra “o Jesus que um dia esteve no mundo e que voltará”.\nNa semana anterior ao dia 25, há missas especiais com exaltação aos títulos de Jesus. No dia 24 os católicos participam da Missa do Galo, que tradicionalmente vai até a meia noite, quando os fiéis comemoram a chegada do Natal.\n“Mas em muitas cidades encerramos a missa antes, porque as pessoas querem festejar”, diz Frei Flávio ao emendar:\n“E está tudo bem, porque a Igreja quer que as pessoas comemorem mesmo a data, se reúnam com suas famílias e celebrem o amor e a paz”, diz.\nJá nas igrejas protestantes, os rituais litúrgicos e mais tradicionais dão lugar a manifestações artísticas, como corais e encenações sobre o nascimento de Jesus.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Clima & Natureza",
-      "impact_level": "standard",
-      "source_name": "Agência Brasil",
-      "source_url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-12/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-cristo",
-      "published_at": "2026-12-24",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/2bmw9p_eUK2jmZh1o5ybvs39Jck=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/natal-sp_rvrsa_2012215403.jpg?itok=8jACNj2o",
-      "image_fallback": "https://imagens.ebc.com.br/2bmw9p_eUK2jmZh1o5ybvs39Jck=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/natal-sp_rvrsa_2012215403.jpg?itok=8jACNj2o",
-      "image_alt": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Natal: saiba como diferentes religiões celebram o nascimento de Cristo",
-          "subtitle": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes, ceia.",
-          "summary": "No dia 25 de dezembro, cristãos de todo o mundo celebram o Natal, data que marca o nascimento de Jesus Cristo. Aqui no Brasil e em muitos países, o dia é rodeada por simbolismos: árvore, presépio, presentes, ceia. Mas nem todo mundo vive o espírito natalino da mesma forma.\nNa Igreja Católica, a comemoração é permeada por rituais. Frei Flávio, reitor e pároco da Basílica Santuário São Francisco de Assis, em Brasília, diz que a data é, junto com a Páscoa, a mais importante celebração da Igreja.\nA preparação começa quatro semanas antes, período chamado de Advento e que celebra “o Jesus que um dia esteve no mundo e que voltará”.\nNa semana anterior ao dia 25, há missas especiais com exaltação aos títulos de Jesus. No dia 24 os católicos participam da Missa do Galo, que tradicionalmente vai até a meia noite, quando os fiéis comemoram a chegada do Natal.\n“Mas em muitas cidades encerramos a missa antes, porque as pessoas querem festejar”, diz Frei Flávio ao emendar:\n“E está tudo bem, porque a Igreja quer que as pessoas comemorem mesmo a data, se reúnam com suas famílias e celebrem o amor e a paz”, diz.\nJá nas igrejas protestantes, os rituais litúrgicos e mais tradicionais dão lugar a manifestações artísticas, como corais e encenações sobre o nascimento de Jesus."
-        },
-        "en": {
-          "title": "Christmas: learn how different religions celebrate the birth of Christ",
-          "subtitle": "On December 25th, Christians around the world celebrate Christmas, the date that marks the birth of Jesus Christ. Here in Brazil and in many countries, the day is surrounded by symbolism: tree, nativity scene, gifts, supper.",
-          "summary": "On December 25th, Christians around the world celebrate Christmas, the date that marks the birth of Jesus Christ. Here in Brazil and in many countries, the day is surrounded by symbolism: tree, nativity scene, gifts, supper. But not everyone experiences the Christmas spirit in the same way.\nIn the Catholic Church, commemoration is permeated by rituals. Frei Flávio, rector and parish priest of the Basilica Santuário São Francisco de Assis, in Brasília, says that the date is, along with Easter, the most important celebration of the Church.\nPreparation begins four weeks before, a period called Advent and which celebrates “the Jesus who was once in the world and who will return”.\nIn the week before the 25th, there are special masses extolling Jesus' titles. On the 24th, Catholics participate in Midnight Mass, which traditionally lasts until midnight, when the faithful celebrate the arrival of Christmas.\n“But in many cities we end mass early, because people want to celebrate”, says Frei Flávio when adding:\n“And that’s okay, because the Church wants people to really celebrate the date, get together with their families and celebrate love and peace,” he says.\nIn Protestant churches, liturgical and more traditional rituals give way to artistic manifestations, such as choirs and performances about the birth of Jesus."
-        },
-        "es": {
-          "title": "Navidad: aprende cómo las diferentes religiones celebran el nacimiento de Cristo",
-          "subtitle": "El 25 de diciembre los cristianos de todo el mundo celebran la Navidad, fecha que marca el nacimiento de Jesucristo. Aquí en Brasil y en muchos países, el día está rodeado de simbolismos: árbol, belén, regalos, cena.",
-          "summary": "El 25 de diciembre los cristianos de todo el mundo celebran la Navidad, fecha que marca el nacimiento de Jesucristo. Aquí en Brasil y en muchos países, el día está rodeado de simbolismos: árbol, belén, regalos, cena. Pero no todo el mundo vive el espíritu navideño de la misma forma.\nEn la Iglesia católica, la conmemoración está impregnada de rituales. Frei Flávio, rector y párroco de la Basílica Santuário São Francisco de Assis, en Brasilia, dice que la fecha es, junto con la Pascua, la celebración más importante de la Iglesia.\nLa preparación comienza cuatro semanas antes, un período llamado Adviento y que celebra “al Jesús que una vez estuvo en el mundo y que regresará”.\nLa semana anterior al día 25, hay misas especiales que ensalzan los títulos de Jesús. El día 24, los católicos participan en la Misa de Gallo, que tradicionalmente dura hasta la medianoche, cuando los fieles celebran la llegada de la Navidad.\n“Pero en muchas ciudades terminamos las misas temprano, porque la gente quiere celebrar”, dice Fray Flávio y añade:\n“Y eso está bien, porque la Iglesia quiere que la gente realmente celebre la fecha, se reúna con sus familias y celebre el amor y la paz”, dice.\nEn las iglesias protestantes, los rituales litúrgicos y más tradicionales dan paso a manifestaciones artísticas, como coros y representaciones sobre el nacimiento de Jesús."
-        }
-      },
-      "slug": "natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-crist-225fe6"
     }
   ]
 }

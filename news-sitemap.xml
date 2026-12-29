@@ -2,25 +2,36 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/sao-68-anos-da-mesma-ditadura-cubanos-americanos-celebram-em-miami-a-384976.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Mochilas solares ajudam crianças a lerem à noite</news:title>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China</news:title>
+      <news:title>Banco Central amplia proteção ao consumidor em empréstimos pelo Pix</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescimento-economic-6b4182.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
+      <news:title>Mercado eleva previsão de inflação e reduz a de crescimento econômico</news:title>
     </news:news>
   </url>
   <url>
@@ -35,14 +46,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescimento-economic-6b4182.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Mercado eleva previsão de inflação e reduz a de crescimento econômico</news:title>
+      <news:title>EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
+      <news:title>Mochilas solares ajudam crianças a lerem à noite</news:title>
     </news:news>
   </url>
   <url>
@@ -175,116 +197,6 @@
       </news:publication>
       <news:publication_date>2026-12-25T12:00:00-03:00</news:publication_date>
       <news:title>Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/o-telescopio-hubble-da-nasa-detecta-a-atmosfera-do-planeta-star-stri-bc44e4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>O telescópio Hubble da NASA detecta a atmosfera do planeta Star Stripping</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/cerca-de-95-dos-idosos-e-gestantes-estao-com-vacina-da-covid-atrasad-556dde.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>Cerca de 95% dos idosos e gestantes estão com vacina da covid atrasada</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/china-diz-que-respondera-com-firmeza-caso-lei-dos-eua-que-restringe-44cbb3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>China diz que 'responderá com firmeza' caso lei dos EUA que restringe exportações de chips entre em vigor</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/petrobras-fecha-parceria-eolica-com-edf-que-busca-recursos-para-expa-922b95.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>Petrobras fecha parceria eólica com EDF, que busca recursos para expansão nuclear francesa</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/belem-celebra-o-natal-com-esperanca-de-paz-apos-varios-anos-de-guerr-801884.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>Belém celebra o Natal com esperança de paz após vários anos de guerra</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/leao-xiv-celebra-segundo-natal-como-papa-com-apelo-a-paz-e-a-esperan-266e9b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>Leão XIV celebra segundo Natal como papa com apelo à paz e à esperança</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/fragil-tregua-de-natal-entra-em-vigor-na-ucrania-e-zelensky-propoe-p-a33cf4.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>Frágil trégua de Natal entra em vigor na Ucrânia e Zelensky propõe prolongar cessar-fogo até janeiro</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/ondas-de-calor-sao-desastres-silenciosos-alerta-pesquisadora-26e0b2.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>Ondas de calor são desastres silenciosos, alerta pesquisadora</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/recordar-tv-especial-de-natal-celebra-clara-nunes-na-tv-brasil-168240.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>Recordar TV especial de Natal celebra Clara Nunes na TV Brasil</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/natal-saiba-como-diferentes-religioes-celebram-o-nascimento-de-crist-225fe6.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T12:00:00-03:00</news:publication_date>
-      <news:title>Natal: saiba como diferentes religiões celebram o nascimento de Cristo</news:title>
     </news:news>
   </url>
 </urlset>
