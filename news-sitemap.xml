@@ -2,6 +2,50 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-50-4e14bc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/pesquisadoras-da-fiocruz-recebem-a-gra-cruz-da-ordem-nacional-do-mer-b8bb2d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/janeiro-deve-ter-temperaturas-acima-da-media-em-boa-parte-do-pais-ul-f59d17.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/sensor-flexivel-revela-veias-e-ondas-de-pulso-usando-apenas-luz-natu-1ac6a0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>Sensor flexível revela veias e ondas de pulso usando apenas luz natural</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/sao-68-anos-da-mesma-ditadura-cubanos-americanos-celebram-em-miami-a-384976.html</loc>
     <news:news>
       <news:publication>
