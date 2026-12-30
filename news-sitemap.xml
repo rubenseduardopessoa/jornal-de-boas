@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade-78a5e7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Lula telefona para presidente de Cuba e presta solidariedade</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/apesar-dos-apelos-por-boicote-serie-de-harry-potter-bate-recorde-de-d18822.html</loc>
     <news:news>
       <news:publication>
