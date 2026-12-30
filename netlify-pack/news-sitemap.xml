@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/fiocruz-estabelece-parceria-para-construcao-de-nova-politica-farmace-d409e0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030-1c2c2f.html</loc>
     <news:news>
       <news:publication>
@@ -13,14 +35,36 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba-594cb1.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>TV Brasil celebra 2027 com shows exclusivos do Trem do Samba</news:title>
+      <news:title>Sancionada prioridade habitacional para famílias de jovens com câncer</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo-bfa3e7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Brasil perde 12 mil empregos em novembro; saldo do ano é positivo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
     </news:news>
   </url>
   <url>
@@ -46,14 +90,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/janeiro-deve-ter-temperaturas-acima-da-media-em-boa-parte-do-pais-ul-f59d17.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/calor-extremo-saude-publica-orientacoes-para-proteger-idosos-3ec76d.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
-      <news:title>Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes</news:title>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Calor extremo: Saúde publica orientações para proteger idosos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/tv-brasil-celebra-2027-com-shows-exclusivos-do-trem-do-samba-594cb1.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>TV Brasil celebra 2027 com shows exclusivos do Trem do Samba</news:title>
     </news:news>
   </url>
   <url>
@@ -68,17 +123,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-50-4e14bc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
-      <news:title>Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/apesar-dos-apelos-por-boicote-serie-de-harry-potter-bate-recorde-de-d18822.html</loc>
     <news:news>
       <news:publication>
@@ -90,6 +134,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/janeiro-deve-ter-temperaturas-acima-da-media-em-boa-parte-do-pais-ul-f59d17.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/sensor-flexivel-revela-veias-e-ondas-de-pulso-usando-apenas-luz-natu-1ac6a0.html</loc>
     <news:news>
       <news:publication>
@@ -98,6 +153,17 @@
       </news:publication>
       <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
       <news:title>Sensor flexível revela veias e ondas de pulso usando apenas luz natural</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-50-4e14bc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil</news:title>
     </news:news>
   </url>
   <url>
@@ -145,17 +211,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescimento-economic-6b4182.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Mercado eleva previsão de inflação e reduz a de crescimento econômico</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</loc>
     <news:news>
       <news:publication>
@@ -164,6 +219,17 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
       <news:title>Banco Central amplia proteção ao consumidor em empréstimos pelo Pix</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescimento-economic-6b4182.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
+      <news:title>Mercado eleva previsão de inflação e reduz a de crescimento econômico</news:title>
     </news:news>
   </url>
   <url>
