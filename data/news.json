@@ -1,12 +1,51 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T18:42:33",
-    "active_documents": 22,
-    "high_impact_count": 12,
-    "standard_count": 10,
+    "generated_at": "2026-12-30T00:19:00",
+    "active_documents": 20,
+    "high_impact_count": 9,
+    "standard_count": 11,
     "update_mode": "full_refresh"
   },
   "articles": [
+    {
+      "id": "live-9f8a69d18822",
+      "title": "Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia",
+      "subtitle": "A aguardada série de televisão sobre Harry Potter estreou no Natal com um desempenho histórico para a HBO Max.",
+      "summary": "A aguardada série de televisão sobre Harry Potter estreou no Natal com um desempenho histórico para a HBO Max. Segundo os números divulgados nesta terça-feira (29), a produção registrou o maior lançamento da história da plataforma, considerando também a audiência do canal HBO na televisão a cabo americana. A nova adaptação das aventuras do jovem aprendiz de bruxo superou amplamente o recorde anterior, estabelecido em 2022 por \"A Casa do Dragão\", série derivada de \"Game of Thrones\" que havia atraído 28,8 milhões de espectadores no mesmo período. Também ficaram para trás \"The Last of Us\", com 21,6 milhões, e \"A Knight of the Seven Kingdoms\", com 11,1 milhões. Os números combinam os dados do streaming com as medições do instituto Nielsen para o canal HBO na televisão a cabo americana. \"A recepção dessa história em todo o mundo superou nossas expectativas mais ambiciosas.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/cultura/20261229-apesar-dos-apelos-por-boicote-s%C3%A9rie-de-harry-potter-bate-recorde-de-audi%C3%AAncia-na-estreia",
+      "published_at": "2026-12-29",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://s.rfi.fr/media/display/32b44804-fc91-11f1-9453-c96e65c7c051/w:1024/p:16x9/arabella-stanton-dominic-mclaughlin-alastair-stout.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/32b44804-fc91-11f1-9453-c96e65c7c051/w:1024/p:16x9/arabella-stanton-dominic-mclaughlin-alastair-stout.jpg",
+      "image_alt": "Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia",
+      "retention_days": 10,
+      "age_days": 1,
+      "translations": {
+        "pt": {
+          "title": "Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia",
+          "subtitle": "A aguardada série de televisão sobre Harry Potter estreou no Natal com um desempenho histórico para a HBO Max.",
+          "summary": "A aguardada série de televisão sobre Harry Potter estreou no Natal com um desempenho histórico para a HBO Max. Segundo os números divulgados nesta terça-feira (29), a produção registrou o maior lançamento da história da plataforma, considerando também a audiência do canal HBO na televisão a cabo americana. A nova adaptação das aventuras do jovem aprendiz de bruxo superou amplamente o recorde anterior, estabelecido em 2022 por \"A Casa do Dragão\", série derivada de \"Game of Thrones\" que havia atraído 28,8 milhões de espectadores no mesmo período. Também ficaram para trás \"The Last of Us\", com 21,6 milhões, e \"A Knight of the Seven Kingdoms\", com 11,1 milhões. Os números combinam os dados do streaming com as medições do instituto Nielsen para o canal HBO na televisão a cabo americana. \"A recepção dessa história em todo o mundo superou nossas expectativas mais ambiciosas."
+        },
+        "en": {
+          "title": "Despite calls for boycott, Harry Potter series breaks audience record at premiere",
+          "subtitle": "The highly anticipated Harry Potter television series premiered on Christmas with a historic performance for HBO Max.",
+          "summary": "The long-awaited television series about Harry Potter premiered at Christmas with a historic performance for HBO Max. According to figures released this Tuesday (29), the production recorded the biggest launch in the platform's history, also considering the HBO channel's audience on American cable television. The new adaptation of the adventures of the young wizard's apprentice vastly surpassed the previous record, set in 2022 by \"House of the Dragon\", a series derived from \"Game of Thrones\" which had attracted 28.8 million viewers in the same period. Also behind were \"The Last of Us\", with 21.6 million, and \"A Knight of the Seven Kingdoms\", with 11.1 million. The numbers combine streaming data with measurements from the Nielsen institute for the HBO channel on American cable television. \"The reception of this story around the world has exceeded our wildest expectations."
+        },
+        "es": {
+          "title": "A pesar de los llamados al boicot, la serie de Harry Potter bate récord de audiencia en su estreno",
+          "subtitle": "La muy esperada serie de televisión de Harry Potter se estrenó en Navidad con una actuación histórica para HBO Max.",
+          "summary": "La esperada serie de televisión sobre Harry Potter se estrenó en Navidad con una actuación histórica para HBO Max. Según cifras publicadas este martes (29), la producción registró el mayor lanzamiento en la historia de la plataforma, considerando también la audiencia del canal HBO en la televisión por cable estadounidense. La nueva adaptación de las aventuras del joven aprendiz de mago superó ampliamente el récord anterior, establecido en 2022 por \"La Casa del Dragón\", serie derivada de \"Juego de Tronos\" que había atraído a 28,8 millones de espectadores en el mismo periodo. Por detrás también quedaron \"The Last of Us\", con 21,6 millones, y \"Un caballero de los siete reinos\", con 11,1 millones. Las cifras combinan datos de streaming con mediciones del instituto Nielsen para el canal HBO de la televisión por cable estadounidense. \"La recepción de esta historia en todo el mundo ha superado nuestras expectativas más locas."
+        }
+      },
+      "slug": "apesar-dos-apelos-por-boicote-serie-de-harry-potter-bate-recorde-de-d18822"
+    },
     {
       "id": "live-8ca0854e14bc",
       "title": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
@@ -26,7 +65,7 @@
       "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil/pretinha-futebol-feminino.jpg",
       "image_alt": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
@@ -65,7 +104,7 @@
       "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/ordem.jpg",
       "image_alt": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico",
@@ -104,7 +143,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/ks3lRyj5cc3GNviJShtqCm8CJeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/x/1qeuo7QC2HrwN2F0WAGA/1000017567-0.jpg",
       "image_alt": "Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes",
@@ -143,7 +182,7 @@
       "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/flexible-sensor-reveal.jpg",
       "image_alt": "Sensor flexível revela veias e ondas de pulso usando apenas luz natural",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Sensor flexível revela veias e ondas de pulso usando apenas luz natural",
@@ -164,6 +203,45 @@
       "slug": "sensor-flexivel-revela-veias-e-ondas-de-pulso-usando-apenas-luz-natu-1ac6a0"
     },
     {
+      "id": "live-887b4f5b3057",
+      "title": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+      "subtitle": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio.",
+      "summary": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio. A afirmação foi feita nesta terça-feira (29) pelo secretário do Tesouro Nacional, Daniel Cardoso Leal.\n“Se você tirar todas as medidas de contenção do preço dos combustíveis, teria, sim, um superávit primário positivo este ano”, disse ele durante entrevista coletiva sobre os resultados das contas públicas de novembro.\nSegundo o secretário, o governo fez esforços para cumprir o objetivo de entregar superávit até o fim do mandato, mas precisou enfrentar dificuldades imprevistas. \"Não é uma quebra de promessa feita pelo governo\", acrescentou.\nDe janeiro a novembro, o Governo Central acumulou déficit primário de R$ 47 bilhões. Em 12 meses, o resultado negativo chegou a R$ 23,8 bilhões, equivalente a 0,18% do Produto Interno Bruto (PIB). O resultado primário representa a diferença entre receitas e despesas, sem considerar os juros da dívida pública.\nDesde março, o governo adotou subsídios e desonerações tributárias para conter a alta dos combustíveis provocada pelo conflito no Oriente Médio. As medidas foram ampliadas e prorrogadas ao longo do ano, abrangendo diesel, gasolina e etanol.\nSegundo o Tesouro, os pagamentos de subvenções aos combustíveis chegaram a R$ 52,1 bilhões até 27 de dezembro, equivalentes a 89% da dotação orçamentária atualizada de R$ 58,4 bilhões. O diesel respondeu por 93% dos pagamentos.\nSobre a continuidade das medidas, Leal afirmou que o governo avalia periodicamente a necessidade de renová-las. \"É necessário, em algum momento, pensar numa retirada desses subsídios ou subvenções aos combustíveis\", disse.",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Diplomacia & Comércio Exterior",
+      "impact_level": "standard",
+      "source_name": "Agência Brasil Economia",
+      "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro",
+      "published_at": "2026-12-29",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://imagens.ebc.com.br/tYA6pa18TEKRkQn3aiy2ba-dRVQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/df_img_3815.jpg?itok=_DAtjm2d",
+      "image_fallback": "https://imagens.ebc.com.br/tYA6pa18TEKRkQn3aiy2ba-dRVQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/df_img_3815.jpg?itok=_DAtjm2d",
+      "image_alt": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+      "retention_days": 5,
+      "age_days": 1,
+      "translations": {
+        "pt": {
+          "title": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
+          "subtitle": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio.",
+          "summary": "O governo federal teria alcançado superávit primário em 2026 se não fossem as medidas adotadas para conter a alta dos combustíveis provocada pela guerra no Oriente Médio. A afirmação foi feita nesta terça-feira (29) pelo secretário do Tesouro Nacional, Daniel Cardoso Leal.\n“Se você tirar todas as medidas de contenção do preço dos combustíveis, teria, sim, um superávit primário positivo este ano”, disse ele durante entrevista coletiva sobre os resultados das contas públicas de novembro.\nSegundo o secretário, o governo fez esforços para cumprir o objetivo de entregar superávit até o fim do mandato, mas precisou enfrentar dificuldades imprevistas. \"Não é uma quebra de promessa feita pelo governo\", acrescentou.\nDe janeiro a novembro, o Governo Central acumulou déficit primário de R$ 47 bilhões. Em 12 meses, o resultado negativo chegou a R$ 23,8 bilhões, equivalente a 0,18% do Produto Interno Bruto (PIB). O resultado primário representa a diferença entre receitas e despesas, sem considerar os juros da dívida pública.\nDesde março, o governo adotou subsídios e desonerações tributárias para conter a alta dos combustíveis provocada pelo conflito no Oriente Médio. As medidas foram ampliadas e prorrogadas ao longo do ano, abrangendo diesel, gasolina e etanol.\nSegundo o Tesouro, os pagamentos de subvenções aos combustíveis chegaram a R$ 52,1 bilhões até 27 de dezembro, equivalentes a 89% da dotação orçamentária atualizada de R$ 58,4 bilhões. O diesel respondeu por 93% dos pagamentos.\nSobre a continuidade das medidas, Leal afirmou que o governo avalia periodicamente a necessidade de renová-las. \"É necessário, em algum momento, pensar numa retirada desses subsídios ou subvenções aos combustíveis\", disse."
+        },
+        "en": {
+          "title": "Fuel subsidies prevented surplus in 2026, says Treasury",
+          "subtitle": "The federal government would have achieved a primary surplus in 2026 if it were not for the measures adopted to contain the rise in fuel prices caused by the war in the Middle East.",
+          "summary": "The federal government would have achieved a primary surplus in 2026 if it were not for the measures adopted to contain the rise in fuel prices caused by the war in the Middle East. The statement was made this Tuesday (29) by the Secretary of the National Treasury, Daniel Cardoso Leal.\n“If you remove all measures to contain fuel prices, you would indeed have a positive primary surplus this year,” he said during a press conference on the results of November’s public accounts.\nAccording to the secretary, the government made efforts to meet the objective of delivering a surplus by the end of the mandate, but had to face unforeseen difficulties. \"It is not a breach of promise made by the government,\" he added.\nFrom January to November, the Central Government accumulated a primary deficit of R$47 billion. In 12 months, the negative result reached R$23.8 billion, equivalent to 0.18% of the Gross Domestic Product (GDP). The primary result represents the difference between revenues and expenses, without considering interest on public debt.\nSince March, the government has adopted subsidies and tax relief to contain the rise in fuel prices caused by the conflict in the Middle East. The measures were expanded and extended throughout the year, covering diesel, gasoline and ethanol.\nAccording to the Treasury, fuel subsidy payments reached R$52.1 billion by December 27, equivalent to 89% of the updated budget allocation of R$58.4 billion. Diesel accounted for 93% of payments.\nRegarding the continuity of the measures, Leal stated that the government periodically assesses the need to renew them. \"It is necessary, at some point, to think about removing these fuel subsidies or subsidies,\" he said."
+        },
+        "es": {
+          "title": "Los subsidios al combustible impidieron el superávit en 2026, dice el Tesoro",
+          "subtitle": "El gobierno federal habría alcanzado un superávit primario en 2026 si no fuera por las medidas adoptadas para contener el aumento de los precios de los combustibles provocado por la guerra en Oriente Medio.",
+          "summary": "El gobierno federal habría alcanzado un superávit primario en 2026 si no fuera por las medidas adoptadas para contener el aumento de los precios de los combustibles provocado por la guerra en Oriente Medio. La declaración fue hecha este martes (29) por el secretario del Tesoro Nacional, Daniel Cardoso Leal.\n\"Si se eliminan todas las medidas para contener los precios de los combustibles, se tendría efectivamente un superávit primario positivo este año\", afirmó durante una rueda de prensa sobre los resultados de las cuentas públicas de noviembre.\nSegún el secretario, el gobierno hizo esfuerzos para cumplir el objetivo de lograr un superávit al final del mandato, pero tuvo que afrontar dificultades imprevistas. \"No se trata de un incumplimiento de la promesa hecha por el Gobierno\", añadió.\nDe enero a noviembre, el Gobierno Central acumuló un déficit primario de R$ 47 mil millones. En 12 meses, el resultado negativo alcanzó R$ 23,8 mil millones, equivalente al 0,18% del Producto Interno Bruto (PIB). El resultado primario representa la diferencia entre ingresos y gastos, sin considerar los intereses de la deuda pública.\nDesde marzo, el gobierno ha adoptado subsidios y desgravaciones fiscales para contener el aumento de los precios del combustible provocado por el conflicto en Oriente Medio. Las medidas se ampliaron y extendieron a lo largo del año, abarcando diésel, gasolina y etanol.\nSegún el Tesoro, los pagos de subsidios a los combustibles alcanzaron R$ 52,1 mil millones hasta el 27 de diciembre, equivalente al 89% de la asignación presupuestaria actualizada de R$ 58,4 mil millones. El diésel representó el 93% de los pagos.\nRespecto a la continuidad de las medidas, Leal afirmó que el gobierno evalúa periódicamente la necesidad de renovarlas. \"Es necesario, en algún momento, pensar en eliminar estos subsidios o subsidios al combustible\", afirmó."
+        }
+      },
+      "slug": "subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro-5b3057"
+    },
+    {
       "id": "live-3341f4384976",
       "title": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
       "subtitle": "Cubano-americanos foram às ruas de Miami com bandeiras, buzinas e gritos de comemoração após a ofensiva americana contra a ilha.",
@@ -182,7 +260,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/3a76/live/c6cef2e0-0313-11f2-b055-89a4f9124f01.jpg",
       "image_alt": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
@@ -221,7 +299,7 @@
       "image_fallback": "https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv",
       "image_alt": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
@@ -260,7 +338,7 @@
       "image_fallback": "https://imagens.ebc.com.br/9D8vazF_dWNGnCvoFkL0035XQ-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7625_1.jpg?itok=v_yccTNK",
       "image_alt": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
@@ -299,7 +377,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
       "image_alt": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
@@ -320,45 +398,6 @@
       "slug": "da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a"
     },
     {
-      "id": "live-97f642a117ab",
-      "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
-      "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
-      "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "standard",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/mundo/20261228-eua-prejudicam-aliados-ao-dificultar-exporta%C3%A7%C3%A3o-de-chips-eletr%C3%B4nicos-diz-china",
-      "published_at": "2026-12-28",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
-      "image_alt": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
-      "retention_days": 5,
-      "age_days": 1,
-      "translations": {
-        "pt": {
-          "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
-          "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
-          "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva."
-        },
-        "en": {
-          "title": "US harms allies by making it difficult to export electronic chips, says China",
-          "subtitle": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains.",
-          "summary": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains. The reaction comes after the President of the United States, Donald Trump, stated, this Sunday (27), that he will not sanction the bill that restricts the rules for exporting electronic chips. The new standards would further limit China's access to high-precision chip manufacturing equipment. \"To preserve its technological hegemony, the United States has not hesitated to undermine the sovereignty and development interests of other nations, including its own allies, and to compromise the stability of global production and supply chains,\" said Mao Ning, spokesperson for China's Ministry of Foreign Affairs, during a press conference."
-        },
-        "es": {
-          "title": "Estados Unidos perjudica a sus aliados al dificultar la exportación de chips electrónicos, dice China",
-          "subtitle": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales.",
-          "summary": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales. La reacción se produce después de que el presidente de Estados Unidos, Donald Trump, afirmara, este domingo (27), que no aprobará el proyecto de ley que restringe las reglas para la exportación de chips electrónicos. Los nuevos estándares limitarían aún más el acceso de China a equipos de fabricación de chips de alta precisión. \"Para preservar su hegemonía tecnológica, Estados Unidos no ha dudado en socavar la soberanía y los intereses de desarrollo de otras naciones, incluidos sus propios aliados, y comprometer la estabilidad de las cadenas de producción y suministro globales\", afirmó Mao Ning, portavoz del Ministerio de Asuntos Exteriores de China, durante una rueda de prensa."
-        }
-      },
-      "slug": "eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab"
-    },
-    {
       "id": "live-4deec883688b",
       "title": "Mochilas solares ajudam crianças a lerem à noite",
       "subtitle": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling .",
@@ -377,7 +416,7 @@
       "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
       "image_alt": "Mochilas solares ajudam crianças a lerem à noite",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Mochilas solares ajudam crianças a lerem à noite",
@@ -398,6 +437,45 @@
       "slug": "mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b"
     },
     {
+      "id": "live-97f642a117ab",
+      "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+      "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
+      "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva.",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Diplomacia & Comércio Exterior",
+      "impact_level": "standard",
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/mundo/20261228-eua-prejudicam-aliados-ao-dificultar-exporta%C3%A7%C3%A3o-de-chips-eletr%C3%B4nicos-diz-china",
+      "published_at": "2026-12-28",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
+      "image_alt": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+      "retention_days": 5,
+      "age_days": 2,
+      "translations": {
+        "pt": {
+          "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
+          "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
+          "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva."
+        },
+        "en": {
+          "title": "US harms allies by making it difficult to export electronic chips, says China",
+          "subtitle": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains.",
+          "summary": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains. The reaction comes after the President of the United States, Donald Trump, stated, this Sunday (27), that he will not sanction the bill that restricts the rules for exporting electronic chips. The new standards would further limit China's access to high-precision chip manufacturing equipment. \"To preserve its technological hegemony, the United States has not hesitated to undermine the sovereignty and development interests of other nations, including its own allies, and to compromise the stability of global production and supply chains,\" said Mao Ning, spokesperson for China's Ministry of Foreign Affairs, during a press conference."
+        },
+        "es": {
+          "title": "Estados Unidos perjudica a sus aliados al dificultar la exportación de chips electrónicos, dice China",
+          "subtitle": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales.",
+          "summary": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales. La reacción se produce después de que el presidente de Estados Unidos, Donald Trump, afirmara, este domingo (27), que no aprobará el proyecto de ley que restringe las reglas para la exportación de chips electrónicos. Los nuevos estándares limitarían aún más el acceso de China a equipos de fabricación de chips de alta precisión. \"Para preservar su hegemonía tecnológica, Estados Unidos no ha dudado en socavar la soberanía y los intereses de desarrollo de otras naciones, incluidos sus propios aliados, y comprometer la estabilidad de las cadenas de producción y suministro globales\", afirmó Mao Ning, portavoz del Ministerio de Asuntos Exteriores de China, durante una rueda de prensa."
+        }
+      },
+      "slug": "eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab"
+    },
+    {
       "id": "live-24c0869914c0",
       "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
       "subtitle": "Um artigo publicado por um grupo de pesquisadores brasileiros defende que a ciência indígena seja reconhecida como um campo de conhecimento autônomo em relação à ciência ocidental.",
@@ -416,7 +494,7 @@
       "image_fallback": "https://imagens.ebc.com.br/akOnRDZgkY2L-IiVE_N7PQ2pKLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/08/0d7a0884.jpg.jpg?itok=hceRIURY",
       "image_alt": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
@@ -455,7 +533,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/7tV_JtUVKGqCKacnK6hmXoEXjc0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/M/PLNwaBRyutP4lZzCNn3A/thegerontechnologist2026.webp",
       "image_alt": "Projeções para o futuro da gerontecnologia",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Projeções para o futuro da gerontecnologia",
@@ -494,7 +572,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/3d19/live/ee7c2700-f980-11f1-857b-116d6e26972c.jpg",
       "image_alt": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
@@ -533,7 +611,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
       "image_alt": "Como os cientistas medem os 'recordes de calor'?",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Como os cientistas medem os 'recordes de calor'?",
@@ -572,7 +650,7 @@
       "image_fallback": "https://imagens.ebc.com.br/eXr5NBeS2ki0ZJ99snVtR8BXK3M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendio-idosos-sc-25dez2026.jpg?itok=5UN-X_py",
       "image_alt": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
@@ -611,7 +689,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/990caf9a-010c-11f2-af0c-dda51d11c6f2/w:1024/p:16x9/2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg",
       "image_alt": "Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha",
@@ -650,7 +728,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/4a298968-0114-11f2-be92-c96e65c7c051/w:1024/p:16x9/AP26232607269564.jpg",
       "image_alt": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
       "retention_days": 5,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
@@ -689,7 +767,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/8b9f/live/ac48f450-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
       "image_alt": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
       "retention_days": 5,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
@@ -708,162 +786,6 @@
         }
       },
       "slug": "como-a-menopausa-expulsa-mulheres-de-seus-empregos-no-auge-da-carrei-830042"
-    },
-    {
-      "id": "live-55572a086711",
-      "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-      "subtitle": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos…",
-      "summary": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez.\nNo discurso, o presidente destacou que o governo enfrentou crises internacionais, guerras e tarifaços, mas conseguiu manter o país de pé. Entre as conquistas históricas de 2026, Lula ressaltou o fim da jornada de 6 dias de trabalho e 1 de descanso e a proibição das apostas on-line (bets), afirmando que o Brasil foi o primeiro país do mundo a adotar a medida.\n\"Este ano que chega ao fim será lembrado por uma conquista histórica: o fim da desumana jornada seis por um. Impossível não se emocionar ao ver as imagens de trabalhadoras e trabalhadores nas ruas comemorando a aprovação da escala cinco por dois.\"\nNo campo econômico e trabalhista, o presidente apontou a menor taxa de desemprego da história, a geração de mais de 10 milhões de vagas de trabalho e a saída de 4,3 milhões de beneficiários do Bolsa Família por conta da melhora de renda. Ele também mencionou o reajuste do salário mínimo acima da inflação.\n\"O salário mínimo voltou a ser reajustado acima da inflação, garantindo ganho real também para as aposentadorias, pensões e BPC. Enquanto eu for presidente, nenhum trabalhador na ativa ou aposentado perderá um único direito que seja. Eu sei o quanto custou cada direito conquistado e sei o que significa viver sem esse direito.\"\nAo abordar os desafios para o próximo mandato, Lula reconheceu que o custo de vida ainda é alto, mas lembrou medidas adotadas para aliviar o orçamento das famílias, como o imposto de renda zero para quem ganha até R$ 5 mil, luz elétrica e gás de cozinha gratuitos para quem mais precisa e medicamentos de graça no programa Farmácia Popular. Para o próximo ano, ele anunciou que os alimentos ficarão mais baratos com o fim do imposto sobre a cesta básica.\nNa área da saúde, o presidente admitiu que o tempo de espera no Sistema Único de Saúde (SUS) ainda é maior do que deveria, mas destacou que o programa Agora Tem Especialistas bateu recordes em exames, consultas e cirurgias.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Agência Brasil Política",
-      "source_url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-12/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-fim-das-bets",
-      "published_at": "2026-12-25",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r",
-      "image_fallback": "https://imagens.ebc.com.br/6ebtL1Wdl0kscWj-OMGd2bwqpgI=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/24/lulapronunciamento.jpg?itok=HmatpT1r",
-      "image_alt": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Em pronunciamento, Lula celebra fim da escala 6x1 e das bets",
-          "subtitle": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos…",
-          "summary": "Em pronunciamento em rede nacional de rádio e televisão nesta noite de Natal (24), o presidente Luiz Inácio Lula da Silva fez um balanço do seu mandato e apresentou os desafios e as prioridades para os próximos anos, após agradecer ao povo brasileiro pela honra de presidir o país pela quarta vez.\nNo discurso, o presidente destacou que o governo enfrentou crises internacionais, guerras e tarifaços, mas conseguiu manter o país de pé. Entre as conquistas históricas de 2026, Lula ressaltou o fim da jornada de 6 dias de trabalho e 1 de descanso e a proibição das apostas on-line (bets), afirmando que o Brasil foi o primeiro país do mundo a adotar a medida.\n\"Este ano que chega ao fim será lembrado por uma conquista histórica: o fim da desumana jornada seis por um. Impossível não se emocionar ao ver as imagens de trabalhadoras e trabalhadores nas ruas comemorando a aprovação da escala cinco por dois.\"\nNo campo econômico e trabalhista, o presidente apontou a menor taxa de desemprego da história, a geração de mais de 10 milhões de vagas de trabalho e a saída de 4,3 milhões de beneficiários do Bolsa Família por conta da melhora de renda. Ele também mencionou o reajuste do salário mínimo acima da inflação.\n\"O salário mínimo voltou a ser reajustado acima da inflação, garantindo ganho real também para as aposentadorias, pensões e BPC. Enquanto eu for presidente, nenhum trabalhador na ativa ou aposentado perderá um único direito que seja. Eu sei o quanto custou cada direito conquistado e sei o que significa viver sem esse direito.\"\nAo abordar os desafios para o próximo mandato, Lula reconheceu que o custo de vida ainda é alto, mas lembrou medidas adotadas para aliviar o orçamento das famílias, como o imposto de renda zero para quem ganha até R$ 5 mil, luz elétrica e gás de cozinha gratuitos para quem mais precisa e medicamentos de graça no programa Farmácia Popular. Para o próximo ano, ele anunciou que os alimentos ficarão mais baratos com o fim do imposto sobre a cesta básica.\nNa área da saúde, o presidente admitiu que o tempo de espera no Sistema Único de Saúde (SUS) ainda é maior do que deveria, mas destacou que o programa Agora Tem Especialistas bateu recordes em exames, consultas e cirurgias."
-        },
-        "en": {
-          "title": "In a speech, Lula celebrates the end of the 6x1 scale and bets",
-          "subtitle": "In a speech on national radio and television this Christmas night (24), President Luiz Inácio Lula da Silva took stock of his mandate and presented the challenges and priorities for the coming years...",
-          "summary": "In a speech on national radio and television this Christmas Eve (24), President Luiz Inácio Lula da Silva took stock of his mandate and presented the challenges and priorities for the coming years, after thanking the Brazilian people for the honor of presiding over the country for the fourth time.\nIn his speech, the president highlighted that the government faced international crises, wars and tariffs, but managed to keep the country standing. Among the historic achievements of 2026, Lula highlighted the end of the 6-day working day and 1 rest day and the ban on online betting (bets), stating that Brazil was the first country in the world to adopt the measure.\n\"This year, which is coming to an end, will be remembered for a historic achievement: the end of the inhumane six-to-one journey. It is impossible not to be moved when seeing the images of workers on the streets celebrating the approval of the five-to-two scale.\"\nIn the economic and labor field, the president pointed to the lowest unemployment rate in history, the creation of more than 10 million job vacancies and the departure of 4.3 million Bolsa Família beneficiaries due to improved income. He also mentioned the adjustment of the minimum wage above inflation.\n\"The minimum wage was readjusted again above inflation, guaranteeing real gains also for pensions, pensions and BPC. As long as I am president, no active or retired worker will lose a single right. I know how much each right won cost and I know what it means to live without that right.\"\nWhen addressing the challenges for the next term, Lula acknowledged that the cost of living is still high, but recalled measures adopted to alleviate family budgets, such as zero income tax for those earning up to R$5,000, free electricity and cooking gas for those who need it most and free medicines in the Farmácia Popular program. For next year, he announced that food will become cheaper with the end of the tax on the basic food basket.\nIn the area of ​​health, the president admitted that the waiting time in the Unified Health System (SUS) is still longer than it should be, but highlighted that the Agora Tem Especialistas program broke records in exams, consultations and surgeries."
-        },
-        "es": {
-          "title": "En un discurso, Lula celebra el fin de la escala 6x1 y apuesta",
-          "subtitle": "En un discurso en la radio y televisión nacional esta noche de Navidad (24), el Presidente Luiz Inácio Lula da Silva hizo balance de su mandato y presentó los desafíos y prioridades para los próximos años...",
-          "summary": "En un discurso en la radio y la televisión nacional esta Nochebuena (24), el presidente Luiz Inácio Lula da Silva hizo balance de su mandato y presentó los desafíos y prioridades para los próximos años, después de agradecer al pueblo brasileño el honor de presidir el país por cuarta vez.\nEn su discurso, el presidente destacó que el gobierno enfrentó crisis internacionales, guerras y aranceles, pero logró mantener al país en pie. Entre los logros históricos de 2026, Lula destacó el fin de la jornada laboral de 6 días y 1 día de descanso y la prohibición de las apuestas online (bets), afirmando que Brasil fue el primer país del mundo en adoptar la medida.\n\"Este año, que llega a su fin, será recordado por un logro histórico: el fin del inhumano camino del seis a uno. Es imposible no conmoverse al ver las imágenes de los trabajadores en las calles celebrando la aprobación de la escala del cinco a dos.\"\nEn el ámbito económico y laboral, el presidente destacó la tasa de desempleo más baja de la historia, la creación de más de 10 millones de puestos de trabajo vacantes y la salida de 4,3 millones de beneficiarios del Bolsa Familia por la mejora de sus ingresos. También mencionó el ajuste del salario mínimo por encima de la inflación.\n\"El salario mínimo fue reajustado nuevamente por encima de la inflación, garantizando ganancias reales también para las pensiones, pensiones y BPC. Mientras yo sea presidente, ningún trabajador activo o jubilado perderá un solo derecho. Sé cuánto costó cada derecho ganado y sé lo que significa vivir sin ese derecho\".\nAl abordar los desafíos para el próximo mandato, Lula reconoció que el costo de vida sigue siendo alto, pero recordó las medidas adoptadas para aliviar los presupuestos familiares, como cero impuesto a la renta para quienes ganan hasta R$ 5.000, electricidad y gas gratuito para quienes más lo necesitan y medicamentos gratuitos en el programa Farmácia Popular. Para el próximo año, anunció que los alimentos se abaratarán con el fin del impuesto a la canasta básica alimentaria.\nEn el área de salud, el presidente admitió que el tiempo de espera en el Sistema Único de Salud (SUS) es aún mayor de lo que debería ser, pero destacó que el programa Ágora Tem Especialistas batió récords en exámenes, consultas y cirugías."
-        }
-      },
-      "slug": "em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-086711"
-    },
-    {
-      "id": "live-6b53b2144dcb",
-      "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
-      "subtitle": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos…",
-      "summary": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos A biodiversidade brasileira concentra recursos genéticos de grande interesse científico e econômico. Um exemplo é o recente sequenciamento do genoma do açaí, por pesquisadores da Universidade Federal do Pará (UFPA) e da Embrapa publicado na revista Genome em junho deste ano.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Clima & Natureza",
-      "impact_level": "high",
-      "source_name": "G1 Meio Ambiente",
-      "source_url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/25/do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-riscos-para-a-amazonia.ghtml",
-      "published_at": "2026-12-25",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
-      "image_fallback": "https://s2-g1.glbimg.com/ybZlz5EkNk62AcUt79hJqTpD4wM=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/x/q/CFt3WlSguxUyApb6wtFA/acai.jpeg",
-      "image_alt": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia",
-          "subtitle": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos…",
-          "summary": "Recente sequenciamento do genoma do açaí reforça debate sobre quem fica com os lucros depois que compostos de interesse em plantas e outros organismos passam a ser produzidos em laboratório Sergio Monti/Unlimphotos A biodiversidade brasileira concentra recursos genéticos de grande interesse científico e econômico. Um exemplo é o recente sequenciamento do genoma do açaí, por pesquisadores da Universidade Federal do Pará (UFPA) e da Embrapa publicado na revista Genome em junho deste ano."
-        },
-        "en": {
-          "title": "From açaí to cupuaçu: advances in biotechnology bring opportunities and risks to the Amazon",
-          "subtitle": "Recent sequencing of the açaí genome reinforces debate about who gets the profits after compounds of interest in plants and other organisms start to be produced in the laboratory Sergio Monti/Unlimphotos…",
-          "summary": "Recent sequencing of the açaí genome reinforces the debate about who gets the profits after compounds of interest in plants and other organisms start to be produced in the laboratory Sergio Monti/Unlimphotos Brazilian biodiversity concentrates genetic resources of great scientific and economic interest. One example is the recent sequencing of the açaí genome, by researchers from the Federal University of Pará (UFPA) and Embrapa published in Genome magazine in June this year."
-        },
-        "es": {
-          "title": "Del açaí al cupuaçu: los avances de la biotecnología traen oportunidades y riesgos para la Amazonía",
-          "subtitle": "La reciente secuenciación del genoma del açaí refuerza el debate sobre quién obtiene las ganancias después de que se comiencen a producir en el laboratorio compuestos de interés en plantas y otros organismos Sergio Monti/Unlimphotos…",
-          "summary": "La reciente secuenciación del genoma del açaí refuerza el debate sobre quién se queda con las ganancias después de que se comiencen a producir en laboratorio compuestos de interés en plantas y otros organismos Sergio Monti/Unlimphotos La biodiversidad brasileña concentra recursos genéticos de gran interés científico y económico. Un ejemplo es la reciente secuenciación del genoma del açaí, realizada por investigadores de la Universidad Federal de Pará (UFPA) y de Embrapa, publicada en la revista Genoma en junio de este año."
-        }
-      },
-      "slug": "do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-risc-144dcb"
-    },
-    {
-      "id": "live-1cfac46495bb",
-      "title": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
-      "subtitle": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população.",
-      "summary": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população. Em entrevista à RFI, o padre argentino Gabriel Romanelli, responsável pela paróquia da Sagrada Família, na Cidade de Gaza, afirmou que a situação humanitária continua dramática, mas destacou que a paz entre palestinos e israelenses é possível. Antes do início da guerra, há três anos, a comunidade cristã de Gaza tinha cerca de mil integrantes, em uma população de pouco mais de dois milhões de habitantes. Atualmente, esse número caiu para aproximadamente 500. Apesar das dificuldades, os cristãos conseguiram celebrar o Natal neste ano. Segundo o padre Gabriel Romanelli, as comemorações começaram há alguns dias, com a visita do patriarca latino de Jerusalém.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/mundo/20261225-padre-de-gaza-celebra-natal-e-afirma-que-a-paz-entre-palestinos-e-israelenses-%C3%A9-poss%C3%ADvel",
-      "published_at": "2026-12-25",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/418bfc9c-0082-11f2-8a21-93f4f5b28d02/w:1024/p:16x9/AP26358693838695.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/418bfc9c-0082-11f2-8a21-93f4f5b28d02/w:1024/p:16x9/AP26358693838695.jpg",
-      "image_alt": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'",
-          "subtitle": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população.",
-          "summary": "No território palestino, onde os bombardeios continuam apesar da redução da intensidade dos ataques, a pequena comunidade cristã tenta preservar as tradições religiosas e ajudar a população. Em entrevista à RFI, o padre argentino Gabriel Romanelli, responsável pela paróquia da Sagrada Família, na Cidade de Gaza, afirmou que a situação humanitária continua dramática, mas destacou que a paz entre palestinos e israelenses é possível. Antes do início da guerra, há três anos, a comunidade cristã de Gaza tinha cerca de mil integrantes, em uma população de pouco mais de dois milhões de habitantes. Atualmente, esse número caiu para aproximadamente 500. Apesar das dificuldades, os cristãos conseguiram celebrar o Natal neste ano. Segundo o padre Gabriel Romanelli, as comemorações começaram há alguns dias, com a visita do patriarca latino de Jerusalém."
-        },
-        "en": {
-          "title": "Gaza priest celebrates Christmas and says that 'peace between Palestinians and Israelis is possible'",
-          "subtitle": "In Palestinian territory, where bombings continue despite the reduction in the intensity of attacks, the small Christian community tries to preserve religious traditions and help the population.",
-          "summary": "In Palestinian territory, where bombings continue despite the reduction in the intensity of attacks, the small Christian community tries to preserve religious traditions and help the population. In an interview with RFI, Argentine priest Gabriel Romanelli, responsible for the Holy Family parish in Gaza City, stated that the humanitarian situation remains dramatic, but highlighted that peace between Palestinians and Israelis is possible. Before the war began three years ago, the Christian community in Gaza had around a thousand members, in a population of just over two million inhabitants. Currently, that number has dropped to approximately 500. Despite the difficulties, Christians managed to celebrate Christmas this year. According to Father Gabriel Romanelli, the celebrations began a few days ago, with the visit of the Latin Patriarch of Jerusalem."
-        },
-        "es": {
-          "title": "Sacerdote de Gaza celebra la Navidad y dice que 'la paz entre palestinos e israelíes es posible'",
-          "subtitle": "En territorio palestino, donde los bombardeos continúan a pesar de la reducción de la intensidad de los ataques, la pequeña comunidad cristiana intenta preservar las tradiciones religiosas y ayudar a la población.",
-          "summary": "En territorio palestino, donde los bombardeos continúan a pesar de la reducción de la intensidad de los ataques, la pequeña comunidad cristiana intenta preservar las tradiciones religiosas y ayudar a la población. En entrevista con RFI, el sacerdote argentino Gabriel Romanelli, responsable de la parroquia Sagrada Familia en la ciudad de Gaza, afirmó que la situación humanitaria sigue siendo dramática, pero destacó que la paz entre palestinos e israelíes es posible. Antes de que comenzara la guerra, hace tres años, la comunidad cristiana de Gaza contaba con alrededor de mil miembros, en una población de poco más de dos millones de habitantes. Actualmente, ese número se ha reducido a aproximadamente 500. A pesar de las dificultades, los cristianos lograron celebrar la Navidad este año. Según el padre Gabriel Romanelli, las celebraciones comenzaron hace unos días, con la visita del Patriarca Latino de Jerusalén."
-        }
-      },
-      "slug": "padre-de-gaza-celebra-natal-e-afirma-que-a-paz-entre-palestinos-e-is-6495bb"
-    },
-    {
-      "id": "live-ffc5116d9908",
-      "title": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
-      "subtitle": "Longe do tradicional cenário natalino dos filmes americanos, Nova York celebra um Natal marcado por temperaturas excepcionalmente elevadas e chuvas recordes.",
-      "summary": "Linha Direta Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes Publicado em: 25/12/2026 - 10:41\nOuvir - 06:39 Longe do tradicional cenário natalino dos filmes americanos, Nova York celebra um Natal marcado por temperaturas excepcionalmente elevadas e chuvas recordes. Uma forte tempestade compromete os planos de milhões de americanos que pretendiam viajar para celebrar a data em família. Apesar do mau tempo, turistas lotam a metrópole nesta temporada de festas de fim de ano.\nSob a influência do fenômeno El Niño, os nova-iorquinos foram obrigados a abrir mão neste ano do chamado White Christmas, o Natal com as ruas cobertas de neve, imortalizado pelo cinema americano.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/podcasts/linha-direta/20261225-sob-influ%C3%AAncia-do-el-ni%C3%B1o-nova-york-registra-natal-de-calor-at%C3%ADpico-e-chuvas-recordes",
-      "published_at": "2026-12-25",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/3dfd49a6-0040-11f2-b68e-dda51d11c6f2/w:1024/p:16x9/AP26358752116764.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/3dfd49a6-0040-11f2-b68e-dda51d11c6f2/w:1024/p:16x9/AP26358752116764.jpg",
-      "image_alt": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes",
-          "subtitle": "Longe do tradicional cenário natalino dos filmes americanos, Nova York celebra um Natal marcado por temperaturas excepcionalmente elevadas e chuvas recordes.",
-          "summary": "Linha Direta Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes Publicado em: 25/12/2026 - 10:41\nOuvir - 06:39 Longe do tradicional cenário natalino dos filmes americanos, Nova York celebra um Natal marcado por temperaturas excepcionalmente elevadas e chuvas recordes. Uma forte tempestade compromete os planos de milhões de americanos que pretendiam viajar para celebrar a data em família. Apesar do mau tempo, turistas lotam a metrópole nesta temporada de festas de fim de ano.\nSob a influência do fenômeno El Niño, os nova-iorquinos foram obrigados a abrir mão neste ano do chamado White Christmas, o Natal com as ruas cobertas de neve, imortalizado pelo cinema americano."
-        },
-        "en": {
-          "title": "Under the influence of El Niño, New York records atypically hot Christmas and record rainfall",
-          "subtitle": "Far from the traditional Christmas setting of American films, New York celebrates a Christmas marked by exceptionally high temperatures and record rainfall.",
-          "summary": "Direct Line Under the influence of El Niño, New York records a Christmas of atypical heat and record rainfall Published on: 12/25/2026 - 10:41\nListen - 06:39 Far from the traditional Christmas setting of American films, New York celebrates a Christmas marked by exceptionally high temperatures and record rainfall. A strong storm jeopardizes the plans of millions of Americans who intended to travel to celebrate the holiday with their family. Despite the bad weather, tourists flock to the metropolis this year-end holiday season.\nUnder the influence of the El Niño phenomenon, New Yorkers were forced to give up this year the so-called White Christmas, the Christmas with the streets covered in snow, immortalized by American cinema."
-        },
-        "es": {
-          "title": "Bajo la influencia de El Niño, Nueva York registra unas Navidades atípicamente calurosas y precipitaciones récord",
-          "subtitle": "Lejos del tradicional escenario navideño de las películas americanas, Nueva York celebra una Navidad marcada por temperaturas excepcionalmente altas y precipitaciones récord.",
-          "summary": "Línea Directa Bajo la influencia de El Niño, Nueva York registra una Navidad de calor atípico y precipitaciones récord Publicado: 25/12/2026 - 10:41\nEscuche - 06:39 Lejos del tradicional escenario navideño de las películas americanas, Nueva York celebra una Navidad marcada por temperaturas excepcionalmente altas y precipitaciones récord. Una fuerte tormenta pone en peligro los planes de millones de estadounidenses que pretendían viajar para celebrar la festividad con su familia. A pesar del mal tiempo, los turistas acuden en masa a la metrópoli en estas fiestas de fin de año.\nBajo la influencia del fenómeno de El Niño, los neoyorquinos se vieron obligados a renunciar este año a la llamada Navidad Blanca, la Navidad con las calles cubiertas de nieve, inmortalizada por el cine estadounidense."
-        }
-      },
-      "slug": "sob-influencia-do-el-nino-nova-york-registra-natal-de-calor-atipico-6d9908"
     }
   ]
 }

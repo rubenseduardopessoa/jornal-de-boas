@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/apesar-dos-apelos-por-boicote-serie-de-harry-potter-bate-recorde-de-d18822.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-50-4e14bc.html</loc>
     <news:news>
       <news:publication>
@@ -43,6 +54,17 @@
       </news:publication>
       <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
       <news:title>Sensor flexível revela veias e ondas de pulso usando apenas luz natural</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/subsidios-aos-combustiveis-impediram-superavit-em-2026-diz-tesouro-5b3057.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro</news:title>
     </news:news>
   </url>
   <url>
@@ -90,17 +112,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b.html</loc>
     <news:news>
       <news:publication>
@@ -109,6 +120,17 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
       <news:title>Mochilas solares ajudam crianças a lerem à noite</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
+      <news:title>EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China</news:title>
     </news:news>
   </url>
   <url>
@@ -197,50 +219,6 @@
       </news:publication>
       <news:publication_date>2026-12-26T12:00:00-03:00</news:publication_date>
       <news:title>Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/em-pronunciamento-lula-celebra-fim-da-escala-6x1-e-das-bets-086711.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:00:00-03:00</news:publication_date>
-      <news:title>Em pronunciamento, Lula celebra fim da escala 6x1 e das bets</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/do-acai-ao-cupuacu-avanco-da-biotecnologia-traz-oportunidades-e-risc-144dcb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:00:00-03:00</news:publication_date>
-      <news:title>Do açaí ao cupuaçu: avanço da biotecnologia traz oportunidades e riscos para a Amazônia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/padre-de-gaza-celebra-natal-e-afirma-que-a-paz-entre-palestinos-e-is-6495bb.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:00:00-03:00</news:publication_date>
-      <news:title>Padre de Gaza celebra Natal e afirma que a 'paz entre palestinos e israelenses é possível'</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/sob-influencia-do-el-nino-nova-york-registra-natal-de-calor-atipico-6d9908.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-25T12:00:00-03:00</news:publication_date>
-      <news:title>Sob influência do El Niño, Nova York registra Natal de calor atípico e chuvas recordes</news:title>
     </news:news>
   </url>
 </urlset>
