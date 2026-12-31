@@ -13,17 +13,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/fiocruz-estabelece-parceria-para-construcao-de-nova-politica-farmace-d409e0.html</loc>
     <news:news>
       <news:publication>
@@ -68,6 +57,28 @@
     </news:news>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/calor-extremo-saude-publica-orientacoes-para-proteger-idosos-3ec76d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Calor extremo: Saúde publica orientações para proteger idosos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/detergente-ecologico-e-criado-com-fibra-de-madeira-e-milho-4681cc.html</loc>
     <news:news>
       <news:publication>
@@ -87,17 +98,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
       <news:title>Lula telefona para presidente de Cuba e presta solidariedade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/calor-extremo-saude-publica-orientacoes-para-proteger-idosos-3ec76d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Calor extremo: Saúde publica orientações para proteger idosos</news:title>
     </news:news>
   </url>
   <url>
@@ -123,17 +123,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/apesar-dos-apelos-por-boicote-serie-de-harry-potter-bate-recorde-de-d18822.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
-      <news:title>Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/janeiro-deve-ter-temperaturas-acima-da-media-em-boa-parte-do-pais-ul-f59d17.html</loc>
     <news:news>
       <news:publication>
@@ -153,6 +142,17 @@
       </news:publication>
       <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
       <news:title>Sensor flexível revela veias e ondas de pulso usando apenas luz natural</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/apesar-dos-apelos-por-boicote-serie-de-harry-potter-bate-recorde-de-d18822.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T12:00:00-03:00</news:publication_date>
+      <news:title>Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia</news:title>
     </news:news>
   </url>
   <url>
