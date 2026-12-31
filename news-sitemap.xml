@@ -13,6 +13,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/fiocruz-estabelece-parceria-para-construcao-de-nova-politica-farmace-d409e0.html</loc>
     <news:news>
       <news:publication>
@@ -54,17 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
       <news:title>Brasil perde 12 mil empregos em novembro; saldo do ano é positivo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
     </news:news>
   </url>
   <url>
@@ -200,17 +200,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</loc>
     <news:news>
       <news:publication>
@@ -219,6 +208,17 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
       <news:title>Banco Central amplia proteção ao consumidor em empréstimos pelo Pix</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
+      <news:title>Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal</news:title>
     </news:news>
   </url>
   <url>
@@ -274,61 +274,6 @@
       </news:publication>
       <news:publication_date>2026-12-27T12:00:00-03:00</news:publication_date>
       <news:title>A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/como-os-cientistas-medem-os-recordes-de-calor-e9ff2b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:00:00-03:00</news:publication_date>
-      <news:title>Como os cientistas medem os 'recordes de calor'?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/vizinho-de-casa-de-repouso-salvou-cinco-idosos-em-porto-belo-e5eb38.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:00:00-03:00</news:publication_date>
-      <news:title>Vizinho de casa de repouso salvou cinco idosos em Porto Belo</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/coreia-do-norte-inaugura-estacao-de-esqui-com-presenca-de-kim-jong-u-3ca9fc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:00:00-03:00</news:publication_date>
-      <news:title>Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/eua-liberam-exportacao-de-produtos-com-denominacao-de-origem-protegi-f95c5a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:00:00-03:00</news:publication_date>
-      <news:title>EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/como-a-menopausa-expulsa-mulheres-de-seus-empregos-no-auge-da-carrei-830042.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-26T12:00:00-03:00</news:publication_date>
-      <news:title>Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'</news:title>
     </news:news>
   </url>
 </urlset>

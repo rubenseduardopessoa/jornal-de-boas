@@ -5,13 +5,20 @@
     <link>https://jornaldeboas.com.br/</link>
     <description>Notícias que fazem bem: ciência, curas, inovação tecnológica, paz e natureza.</description>
     <language>pt-BR</language>
-    <lastBuildDate>Wed, 30 Dec 2026 20:43:52 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 01:41:18 +0000</lastBuildDate>
     <item>
       <title>Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA</title>
       <link>https://jornaldeboas.com.br/noticia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960.html</link>
       <description>O short stack Artemis III SLS (Space Launch System) da NASA é visto no Complexo de Lançamento 39B após o lançamento do Vehicle Assembly Building, segunda-feira, 28 de dezembro de 2026, no Kennedy Space Center da NASA, na Flórida.</description>
       <category>Ciência &amp; Tecnologia</category>
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960.html</guid>
+    </item>
+    <item>
+      <title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</title>
+      <link>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</link>
+      <description>Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).</description>
+      <category>Diplomacia &amp; Comércio Exterior</category>
+      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</guid>
     </item>
     <item>
       <title>Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau</title>
@@ -40,13 +47,6 @@
       <description>O Brasil fechou 12.751 postos de trabalho com carteira assinada em novembro, primeiro resultado negativo de 2026 . Apesar da queda, o país acumula a criação de 1,25 milhão de empregos formais entre janeiro e novembro.</description>
       <category>Política &amp; Cidadania</category>
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo-bfa3e7.html</guid>
-    </item>
-    <item>
-      <title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</title>
-      <link>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</link>
-      <description>Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).</description>
-      <category>Diplomacia &amp; Comércio Exterior</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</guid>
     </item>
     <item>
       <title>Detergente ecológico é criado com fibra de madeira e milho</title>
@@ -133,18 +133,18 @@
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b.html</guid>
     </item>
     <item>
-      <title>Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal</title>
-      <link>https://jornaldeboas.com.br/noticia/da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a.html</link>
-      <description>Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…</description>
-      <category>Curas &amp; Medicina</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a.html</guid>
-    </item>
-    <item>
       <title>Banco Central amplia proteção ao consumidor em empréstimos pelo Pix</title>
       <link>https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</link>
       <description>A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor.</description>
       <category>Política &amp; Cidadania</category>
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</guid>
+    </item>
+    <item>
+      <title>Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal</title>
+      <link>https://jornaldeboas.com.br/noticia/da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a.html</link>
+      <description>Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…</description>
+      <category>Curas &amp; Medicina</category>
+      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a.html</guid>
     </item>
     <item>
       <title>Mercado eleva previsão de inflação e reduz a de crescimento econômico</title>
@@ -180,41 +180,6 @@
       <description>Em 2027, será inaugurada a primeira fase de um ambicioso museu da civilização indiana. O arquiteto responsável pelo projeto revela como irá contar os 5 mil anos de história do país.</description>
       <category>Ciência &amp; Tecnologia</category>
       <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/a-historia-de-1-5-bilhao-de-pessoas-como-e-o-maior-museu-do-mundo-qu-768731.html</guid>
-    </item>
-    <item>
-      <title>Como os cientistas medem os 'recordes de calor'?</title>
-      <link>https://jornaldeboas.com.br/noticia/como-os-cientistas-medem-os-recordes-de-calor-e9ff2b.html</link>
-      <description>Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como "calor recorde"?</description>
-      <category>Ciência &amp; Tecnologia</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/como-os-cientistas-medem-os-recordes-de-calor-e9ff2b.html</guid>
-    </item>
-    <item>
-      <title>Vizinho de casa de repouso salvou cinco idosos em Porto Belo</title>
-      <link>https://jornaldeboas.com.br/noticia/vizinho-de-casa-de-repouso-salvou-cinco-idosos-em-porto-belo-e5eb38.html</link>
-      <description>Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva…</description>
-      <category>Ciência &amp; Tecnologia</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/vizinho-de-casa-de-repouso-salvou-cinco-idosos-em-porto-belo-e5eb38.html</guid>
-    </item>
-    <item>
-      <title>Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha</title>
-      <link>https://jornaldeboas.com.br/noticia/coreia-do-norte-inaugura-estacao-de-esqui-com-presenca-de-kim-jong-u-3ca9fc.html</link>
-      <description>O líder norte-coreano Kim Jong Un inaugurou uma nova estação de esqui na cidade de Samjiyon, perto da fronteira com a China.</description>
-      <category>Ciência &amp; Tecnologia</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/coreia-do-norte-inaugura-estacao-de-esqui-com-presenca-de-kim-jong-u-3ca9fc.html</guid>
-    </item>
-    <item>
-      <title>EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert</title>
-      <link>https://jornaldeboas.com.br/noticia/eua-liberam-exportacao-de-produtos-com-denominacao-de-origem-protegi-f95c5a.html</link>
-      <description>Em meio à guerra tarifária promovida pelos Estados Unidos, uma nova disputa se anuncia.</description>
-      <category>Diplomacia &amp; Comércio Exterior</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/eua-liberam-exportacao-de-produtos-com-denominacao-de-origem-protegi-f95c5a.html</guid>
-    </item>
-    <item>
-      <title>Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'</title>
-      <link>https://jornaldeboas.com.br/noticia/como-a-menopausa-expulsa-mulheres-de-seus-empregos-no-auge-da-carrei-830042.html</link>
-      <description>"Não é na gravidez que as mulheres deixam de trabalhar, mas na menopausa", segundo uma profissional. E ignorar esta fase da vida das mulheres traz altos custos financeiros que poderiam ser evitados.</description>
-      <category>Política &amp; Cidadania</category>
-      <guid isPermaLink="true">https://jornaldeboas.com.br/noticia/como-a-menopausa-expulsa-mulheres-de-seus-empregos-no-auge-da-carrei-830042.html</guid>
     </item>
   </channel>
 </rss>

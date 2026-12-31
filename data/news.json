@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2026-12-30T20:43:43",
-    "active_documents": 30,
-    "high_impact_count": 15,
-    "standard_count": 15,
+    "generated_at": "2026-12-31T01:41:09",
+    "active_documents": 25,
+    "high_impact_count": 12,
+    "standard_count": 13,
     "update_mode": "full_refresh"
   },
   "articles": [
@@ -26,7 +26,7 @@
       "image_fallback": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
       "image_alt": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
@@ -47,6 +47,45 @@
       "slug": "explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960"
     },
     {
+      "id": "live-e5749fcbf130",
+      "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+      "subtitle": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).",
+      "summary": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).\nA legislação exige dos exportadores a comprovação de que os produtos não tenham origem em áreas florestais desmatadas a partir de 1º de janeiro de 2021, independentemente se o desmatamento foi legal ou ilegal no país de origem.\nAs regras passam a valer para grandes e médias empresas a partir de hoje. As pequenas e micro companhias terão até 30 de junho de 2027 para se adaptar.\nO bloco europeu justificou a criação da nova regra para “reduzir a contribuição da UE para o desmatamento e a degradação florestal, a perda de biodiversidade e as emissões de gases de efeito estufa”.\nA Confederação Nacional de Agricultura (CNA) do Brasil, que reúne empresários do setor, tem criticado as novas regras como “unilaterais” e “protecionistas”, destacando que a EUDR não leva em consideração a legislação brasileira.\nUm estudo do Instituto de Pesquisa Econômica Aplicada (Ipea) avaliou que a nova Lei da UE pode ter implicações “significativas” em relação as exportações do Brasil para UE.\n“O Cerrado e a Amazônia têm maior potencial de perda de exportações, com impactos mais pronunciados para a soja no Cerrado e para a carne bovina na Amazônia”, concluiu o Ipea.",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Diplomacia & Comércio Exterior",
+      "impact_level": "high",
+      "source_name": "Agência Brasil Economia",
+      "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
+      "published_at": "2026-12-30",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://imagens.ebc.com.br/Sj6HAnwBCfHtufvFv5rOITWhJ1s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/gado_0.jpg?itok=v7SEe1SJ",
+      "image_fallback": "https://imagens.ebc.com.br/Sj6HAnwBCfHtufvFv5rOITWhJ1s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/gado_0.jpg?itok=v7SEe1SJ",
+      "image_alt": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+      "retention_days": 10,
+      "age_days": 1,
+      "translations": {
+        "pt": {
+          "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
+          "subtitle": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).",
+          "summary": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).\nA legislação exige dos exportadores a comprovação de que os produtos não tenham origem em áreas florestais desmatadas a partir de 1º de janeiro de 2021, independentemente se o desmatamento foi legal ou ilegal no país de origem.\nAs regras passam a valer para grandes e médias empresas a partir de hoje. As pequenas e micro companhias terão até 30 de junho de 2027 para se adaptar.\nO bloco europeu justificou a criação da nova regra para “reduzir a contribuição da UE para o desmatamento e a degradação florestal, a perda de biodiversidade e as emissões de gases de efeito estufa”.\nA Confederação Nacional de Agricultura (CNA) do Brasil, que reúne empresários do setor, tem criticado as novas regras como “unilaterais” e “protecionistas”, destacando que a EUDR não leva em consideração a legislação brasileira.\nUm estudo do Instituto de Pesquisa Econômica Aplicada (Ipea) avaliou que a nova Lei da UE pode ter implicações “significativas” em relação as exportações do Brasil para UE.\n“O Cerrado e a Amazônia têm maior potencial de perda de exportações, com impactos mais pronunciados para a soja no Cerrado e para a carne bovina na Amazônia”, concluiu o Ipea."
+        },
+        "en": {
+          "title": "European Union Anti-Deforestation Law comes into force and affects Brazil",
+          "subtitle": "The rules of the European Union Anti-Deforestation Law (EUDR) came into force this Wednesday (30).",
+          "summary": "The rules of the European Union Anti-Deforestation Law (EUDR) came into force this Wednesday (30).\nThe legislation requires exporters to prove that the products do not originate in forest areas deforested as of January 1, 2021, regardless of whether the deforestation was legal or illegal in the country of origin.\nThe rules come into effect for large and medium-sized companies from today. Small and micro companies will have until June 30, 2027 to adapt.\nThe European bloc justified the creation of the new rule to “reduce the EU's contribution to deforestation and forest degradation, loss of biodiversity and greenhouse gas emissions”.\nThe National Confederation of Agriculture (CNA) of Brazil, which brings together businesspeople in the sector, has criticized the new rules as “unilateral” and “protectionist”, highlighting that the EUDR does not take Brazilian legislation into account.\nA study by the Institute for Applied Economic Research (Ipea) assessed that the new EU Law could have “significant” implications in relation to exports from Brazil to the EU.\n“The Cerrado and the Amazon have greater potential for loss of exports, with more pronounced impacts for soy in the Cerrado and for beef in the Amazon”, concluded Ipea."
+        },
+        "es": {
+          "title": "Entra en vigor Ley Antideforestación de la Unión Europea y afecta a Brasil",
+          "subtitle": "Las normas de la Ley Antideforestación de la Unión Europea (EUDR) entraron en vigor este miércoles (30).",
+          "summary": "Las normas de la Ley Antideforestación de la Unión Europea (EUDR) entraron en vigor este miércoles (30).\nLa legislación exige a los exportadores demostrar que los productos no provienen de áreas forestales deforestadas a partir del 1 de enero de 2021, independientemente de si la deforestación fue legal o ilegal en el país de origen.\nLas normas entran en vigor a partir de hoy para las grandes y medianas empresas. Las pequeñas y micro empresas tendrán hasta el 30 de junio de 2027 para adaptarse.\nEl bloque europeo justificó la creación de la nueva norma para “reducir la contribución de la UE a la deforestación y degradación forestal, la pérdida de biodiversidad y las emisiones de gases de efecto invernadero”.\nLa Confederación Nacional de Agricultura (CNA) de Brasil, que agrupa a empresarios del sector, criticó las nuevas normas por considerarlas “unilaterales” y “proteccionistas”, destacando que el EUDR no tiene en cuenta la legislación brasileña.\nUn estudio del Instituto de Investigaciones Económicas Aplicadas (Ipea) evaluó que la nueva Ley de la UE podría tener implicaciones “significativas” en relación con las exportaciones de Brasil a la UE.\n“El Cerrado y la Amazonía tienen mayor potencial de pérdida de exportaciones, con impactos más pronunciados para la soja en el Cerrado y para la carne vacuna en la Amazonia”, concluyó el Ipea."
+        }
+      },
+      "slug": "lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130"
+    },
+    {
       "id": "live-eaed5ad409e0",
       "title": "Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau",
       "subtitle": "Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau ricardo.valverde Qua, 30/12/2026 - 11:29…",
@@ -65,7 +104,7 @@
       "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/guine.jpeg",
       "image_alt": "Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau",
@@ -104,7 +143,7 @@
       "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030/bndes_20151127_00255.jpg",
       "image_alt": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
@@ -143,7 +182,7 @@
       "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer/casa_popular_01___20160128_00136.jpg",
       "image_alt": "Sancionada prioridade habitacional para famílias de jovens com câncer",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Sancionada prioridade habitacional para famílias de jovens com câncer",
@@ -182,7 +221,7 @@
       "image_fallback": "https://imagens.ebc.com.br/lh9iAX_rF_gnxfuUATm0TDdT3-w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/construcao_civil_2306219887_0.jpg?itok=aI_YPIHb",
       "image_alt": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
@@ -203,45 +242,6 @@
       "slug": "brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo-bfa3e7"
     },
     {
-      "id": "live-e5749fcbf130",
-      "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
-      "subtitle": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).",
-      "summary": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).\nA legislação exige dos exportadores a comprovação de que os produtos não tenham origem em áreas florestais desmatadas a partir de 1º de janeiro de 2021, independentemente se o desmatamento foi legal ou ilegal no país de origem.\nAs regras passam a valer para grandes e médias empresas a partir de hoje. As pequenas e micro companhias terão até 30 de junho de 2027 para se adaptar.\nO bloco europeu justificou a criação da nova regra para “reduzir a contribuição da UE para o desmatamento e a degradação florestal, a perda de biodiversidade e as emissões de gases de efeito estufa”.\nA Confederação Nacional de Agricultura (CNA) do Brasil, que reúne empresários do setor, tem criticado as novas regras como “unilaterais” e “protecionistas”, destacando que a EUDR não leva em consideração a legislação brasileira.\nUm estudo do Instituto de Pesquisa Econômica Aplicada (Ipea) avaliou que a nova Lei da UE pode ter implicações “significativas” em relação as exportações do Brasil para UE.\n“O Cerrado e a Amazônia têm maior potencial de perda de exportações, com impactos mais pronunciados para a soja no Cerrado e para a carne bovina na Amazônia”, concluiu o Ipea.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "high",
-      "source_name": "Agência Brasil Economia",
-      "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil",
-      "published_at": "2026-12-30",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/Sj6HAnwBCfHtufvFv5rOITWhJ1s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/gado_0.jpg?itok=v7SEe1SJ",
-      "image_fallback": "https://imagens.ebc.com.br/Sj6HAnwBCfHtufvFv5rOITWhJ1s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/gado_0.jpg?itok=v7SEe1SJ",
-      "image_alt": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
-      "retention_days": 10,
-      "age_days": 0,
-      "translations": {
-        "pt": {
-          "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
-          "subtitle": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).",
-          "summary": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).\nA legislação exige dos exportadores a comprovação de que os produtos não tenham origem em áreas florestais desmatadas a partir de 1º de janeiro de 2021, independentemente se o desmatamento foi legal ou ilegal no país de origem.\nAs regras passam a valer para grandes e médias empresas a partir de hoje. As pequenas e micro companhias terão até 30 de junho de 2027 para se adaptar.\nO bloco europeu justificou a criação da nova regra para “reduzir a contribuição da UE para o desmatamento e a degradação florestal, a perda de biodiversidade e as emissões de gases de efeito estufa”.\nA Confederação Nacional de Agricultura (CNA) do Brasil, que reúne empresários do setor, tem criticado as novas regras como “unilaterais” e “protecionistas”, destacando que a EUDR não leva em consideração a legislação brasileira.\nUm estudo do Instituto de Pesquisa Econômica Aplicada (Ipea) avaliou que a nova Lei da UE pode ter implicações “significativas” em relação as exportações do Brasil para UE.\n“O Cerrado e a Amazônia têm maior potencial de perda de exportações, com impactos mais pronunciados para a soja no Cerrado e para a carne bovina na Amazônia”, concluiu o Ipea."
-        },
-        "en": {
-          "title": "European Union Anti-Deforestation Law comes into force and affects Brazil",
-          "subtitle": "The rules of the European Union Anti-Deforestation Law (EUDR) came into force this Wednesday (30).",
-          "summary": "The rules of the European Union Anti-Deforestation Law (EUDR) came into force this Wednesday (30).\nThe legislation requires exporters to prove that the products do not originate in forest areas deforested as of January 1, 2021, regardless of whether the deforestation was legal or illegal in the country of origin.\nThe rules come into effect for large and medium-sized companies from today. Small and micro companies will have until June 30, 2027 to adapt.\nThe European bloc justified the creation of the new rule to “reduce the EU's contribution to deforestation and forest degradation, loss of biodiversity and greenhouse gas emissions”.\nThe National Confederation of Agriculture (CNA) of Brazil, which brings together businesspeople in the sector, has criticized the new rules as “unilateral” and “protectionist”, highlighting that the EUDR does not take Brazilian legislation into account.\nA study by the Institute for Applied Economic Research (Ipea) assessed that the new EU Law could have “significant” implications in relation to exports from Brazil to the EU.\n“The Cerrado and the Amazon have greater potential for loss of exports, with more pronounced impacts for soy in the Cerrado and for beef in the Amazon”, concluded Ipea."
-        },
-        "es": {
-          "title": "Entra en vigor Ley Antideforestación de la Unión Europea y afecta a Brasil",
-          "subtitle": "Las normas de la Ley Antideforestación de la Unión Europea (EUDR) entraron en vigor este miércoles (30).",
-          "summary": "Las normas de la Ley Antideforestación de la Unión Europea (EUDR) entraron en vigor este miércoles (30).\nLa legislación exige a los exportadores demostrar que los productos no provienen de áreas forestales deforestadas a partir del 1 de enero de 2021, independientemente de si la deforestación fue legal o ilegal en el país de origen.\nLas normas entran en vigor a partir de hoy para las grandes y medianas empresas. Las pequeñas y micro empresas tendrán hasta el 30 de junio de 2027 para adaptarse.\nEl bloque europeo justificó la creación de la nueva norma para “reducir la contribución de la UE a la deforestación y degradación forestal, la pérdida de biodiversidad y las emisiones de gases de efecto invernadero”.\nLa Confederación Nacional de Agricultura (CNA) de Brasil, que agrupa a empresarios del sector, criticó las nuevas normas por considerarlas “unilaterales” y “proteccionistas”, destacando que el EUDR no tiene en cuenta la legislación brasileña.\nUn estudio del Instituto de Investigaciones Económicas Aplicadas (Ipea) evaluó que la nueva Ley de la UE podría tener implicaciones “significativas” en relación con las exportaciones de Brasil a la UE.\n“El Cerrado y la Amazonía tienen mayor potencial de pérdida de exportaciones, con impactos más pronunciados para la soja en el Cerrado y para la carne vacuna en la Amazonia”, concluyó el Ipea."
-        }
-      },
-      "slug": "lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130"
-    },
-    {
       "id": "live-87a9034681cc",
       "title": "Detergente ecológico é criado com fibra de madeira e milho",
       "subtitle": "Buscando alternativas mais sustentáveis aos detergentes convencionais, cientistas descobriram uma forma de transformar materiais naturais — como fibra de madeira e proteína de milho — em um produto de limpeza mais…",
@@ -260,7 +260,7 @@
       "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2024/05/milho-stephane-silva-unsplash-1024x755.jpg",
       "image_alt": "Detergente ecológico é criado com fibra de madeira e milho",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Detergente ecológico é criado com fibra de madeira e milho",
@@ -299,7 +299,7 @@
       "image_fallback": "https://imagens.ebc.com.br/-IC7pd8EXKCX-RbsWz-Z3C6XlhE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2023-06-22_at_13.02.29.jpeg?itok=l8_cn-vi",
       "image_alt": "Lula telefona para presidente de Cuba e presta solidariedade",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Lula telefona para presidente de Cuba e presta solidariedade",
@@ -338,7 +338,7 @@
       "image_fallback": "https://imagens.ebc.com.br/TTYqGkCSesafQS8WSQ5JmBF5FBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc4326.jpg?itok=No2dIKo-",
       "image_alt": "Calor extremo: Saúde publica orientações para proteger idosos",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Calor extremo: Saúde publica orientações para proteger idosos",
@@ -377,7 +377,7 @@
       "image_fallback": "https://imagens.ebc.com.br/IUOerpXtA8lf8ltDeUvMXXDgBRs=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/29/trem-do-samba-marquinhos-de-oswaldo-cruz-01-credito-fernando-frazao-agencia-brasil.jpg?itok=9QO9pE9F",
       "image_alt": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
@@ -416,7 +416,7 @@
       "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/ordem.jpg",
       "image_alt": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico",
@@ -455,7 +455,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/32b44804-fc91-11f1-9453-c96e65c7c051/w:1024/p:16x9/arabella-stanton-dominic-mclaughlin-alastair-stout.jpg",
       "image_alt": "Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia",
@@ -494,7 +494,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/ks3lRyj5cc3GNviJShtqCm8CJeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/x/1qeuo7QC2HrwN2F0WAGA/1000017567-0.jpg",
       "image_alt": "Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes",
@@ -533,7 +533,7 @@
       "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/flexible-sensor-reveal.jpg",
       "image_alt": "Sensor flexível revela veias e ondas de pulso usando apenas luz natural",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Sensor flexível revela veias e ondas de pulso usando apenas luz natural",
@@ -572,7 +572,7 @@
       "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil/pretinha-futebol-feminino.jpg",
       "image_alt": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
@@ -611,7 +611,7 @@
       "image_fallback": "https://imagens.ebc.com.br/tYA6pa18TEKRkQn3aiy2ba-dRVQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/df_img_3815.jpg?itok=_DAtjm2d",
       "image_alt": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
@@ -650,7 +650,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/3a76/live/c6cef2e0-0313-11f2-b055-89a4f9124f01.jpg",
       "image_alt": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
@@ -689,7 +689,7 @@
       "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
       "image_alt": "Mochilas solares ajudam crianças a lerem à noite",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Mochilas solares ajudam crianças a lerem à noite",
@@ -710,45 +710,6 @@
       "slug": "mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b"
     },
     {
-      "id": "live-28a6d1d1f70a",
-      "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
-      "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
-      "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos.",
-      "region": "Europa",
-      "continent": "Europa",
-      "country": "Portugal",
-      "category": "Curas & Medicina",
-      "impact_level": "standard",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/podcasts/reportagem/20261228-da-medicina-%C3%A0-psicologia-profissionais-brasileiros-conquistam-espa%C3%A7o-na-sa%C3%BAde-em-portugal",
-      "published_at": "2026-12-28",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
-      "image_alt": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
-      "retention_days": 5,
-      "age_days": 2,
-      "translations": {
-        "pt": {
-          "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
-          "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
-          "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos."
-        },
-        "en": {
-          "title": "From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal",
-          "subtitle": "With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of health gain the trust of Portuguese patients…",
-          "summary": "Report From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal Published on: 28/12/2026 - 17:25 Listen - 04:50 With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of healthcare have gained the trust of Portuguese patients and expanded the exchange of knowledge and experiences between the two countries. When Brazilian doctor Rodrigo Ayoub arrived in Portugal, at the turn of the 2000s, there were few professionals with whom he was able to share the experience he brought from Brazil in the area of ​​orthomolecular medicine. More than two decades later, the scenario he finds is quite different. Today, in addition to caring for patients, he dedicates part of his time to training other health professionals and says that around 600 have already taken the course he has been teaching for ten years."
-        },
-        "es": {
-          "title": "De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal",
-          "subtitle": "Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, profesionales brasileños en medicina, nutrición, psicología y otras áreas de la salud se ganan la confianza de los pacientes portugueses…",
-          "summary": "Reportaje De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal Publicado el: 28/12/2026 - 17:25 Escuche - 04:50 Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, los profesionales brasileños de la medicina, la nutrición, la psicología y otras áreas de la salud se ganaron la confianza de los pacientes portugueses y ampliaron el intercambio de conocimientos y experiencias entre los dos países. Cuando el médico brasileño Rodrigo Ayoub llegó a Portugal, a principios de la década de 2000, eran pocos los profesionales con los que podía compartir la experiencia que trajo de Brasil en el área de la medicina ortomolecular. Más de dos décadas después, el escenario que encuentra es bastante diferente. Hoy, además de atender a los pacientes, dedica parte de su tiempo a formar a otros profesionales de la salud y dice que alrededor de 600 ya han realizado el curso que imparte desde hace diez años."
-        }
-      },
-      "slug": "da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a"
-    },
-    {
       "id": "live-b235b7da7953",
       "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
       "subtitle": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor.",
@@ -767,7 +728,7 @@
       "image_fallback": "https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv",
       "image_alt": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
@@ -788,6 +749,45 @@
       "slug": "banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953"
     },
     {
+      "id": "live-28a6d1d1f70a",
+      "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+      "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
+      "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos.",
+      "region": "Europa",
+      "continent": "Europa",
+      "country": "Portugal",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/podcasts/reportagem/20261228-da-medicina-%C3%A0-psicologia-profissionais-brasileiros-conquistam-espa%C3%A7o-na-sa%C3%BAde-em-portugal",
+      "published_at": "2026-12-28",
+      "read_time_min": 3,
+      "verified": 1,
+      "image_url": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
+      "image_alt": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+      "retention_days": 5,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
+          "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
+          "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos."
+        },
+        "en": {
+          "title": "From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal",
+          "subtitle": "With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of health gain the trust of Portuguese patients…",
+          "summary": "Report From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal Published on: 28/12/2026 - 17:25 Listen - 04:50 With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of healthcare have gained the trust of Portuguese patients and expanded the exchange of knowledge and experiences between the two countries. When Brazilian doctor Rodrigo Ayoub arrived in Portugal, at the turn of the 2000s, there were few professionals with whom he was able to share the experience he brought from Brazil in the area of ​​orthomolecular medicine. More than two decades later, the scenario he finds is quite different. Today, in addition to caring for patients, he dedicates part of his time to training other health professionals and says that around 600 have already taken the course he has been teaching for ten years."
+        },
+        "es": {
+          "title": "De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal",
+          "subtitle": "Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, profesionales brasileños en medicina, nutrición, psicología y otras áreas de la salud se ganan la confianza de los pacientes portugueses…",
+          "summary": "Reportaje De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal Publicado el: 28/12/2026 - 17:25 Escuche - 04:50 Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, los profesionales brasileños de la medicina, la nutrición, la psicología y otras áreas de la salud se ganaron la confianza de los pacientes portugueses y ampliaron el intercambio de conocimientos y experiencias entre los dos países. Cuando el médico brasileño Rodrigo Ayoub llegó a Portugal, a principios de la década de 2000, eran pocos los profesionales con los que podía compartir la experiencia que trajo de Brasil en el área de la medicina ortomolecular. Más de dos décadas después, el escenario que encuentra es bastante diferente. Hoy, además de atender a los pacientes, dedica parte de su tiempo a formar a otros profesionales de la salud y dice que alrededor de 600 ya han realizado el curso que imparte desde hace diez años."
+        }
+      },
+      "slug": "da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a"
+    },
+    {
       "id": "live-5ee4df6b4182",
       "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
       "subtitle": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026.",
@@ -806,7 +806,7 @@
       "image_fallback": "https://imagens.ebc.com.br/9D8vazF_dWNGnCvoFkL0035XQ-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7625_1.jpg?itok=v_yccTNK",
       "image_alt": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
@@ -845,7 +845,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
       "image_alt": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
@@ -884,7 +884,7 @@
       "image_fallback": "https://imagens.ebc.com.br/akOnRDZgkY2L-IiVE_N7PQ2pKLY=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/04/08/0d7a0884.jpg.jpg?itok=hceRIURY",
       "image_alt": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Pesquisadores brasileiros propõem reconhecimento da ciência indígena",
@@ -923,7 +923,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/7tV_JtUVKGqCKacnK6hmXoEXjc0=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/j/M/PLNwaBRyutP4lZzCNn3A/thegerontechnologist2026.webp",
       "image_alt": "Projeções para o futuro da gerontecnologia",
       "retention_days": 5,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Projeções para o futuro da gerontecnologia",
@@ -962,7 +962,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/3d19/live/ee7c2700-f980-11f1-857b-116d6e26972c.jpg",
       "image_alt": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
       "retention_days": 5,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027",
@@ -981,201 +981,6 @@
         }
       },
       "slug": "a-historia-de-1-5-bilhao-de-pessoas-como-e-o-maior-museu-do-mundo-qu-768731"
-    },
-    {
-      "id": "live-6fa9cfe9ff2b",
-      "title": "Como os cientistas medem os 'recordes de calor'?",
-      "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
-      "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "G1 Meio Ambiente",
-      "source_url": "https://g1.globo.com/meio-ambiente/noticia/2026/12/26/como-os-cientistas-medem-os-recordes-de-calor.ghtml",
-      "published_at": "2026-12-26",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
-      "image_fallback": "https://s2-g1.glbimg.com/eAV7dP2QlKmr5CNDRQFLJKlgWFU=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/q/M/w7i4tPR6GqOTY8H3ZDDA/67412030-1004.jpg",
-      "image_alt": "Como os cientistas medem os 'recordes de calor'?",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Como os cientistas medem os 'recordes de calor'?",
-          "subtitle": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"?",
-          "summary": "Onda de calor deve persistir até o começo de 2027; SP tem risco de novo recorde Mais um verão, mais uma onda de manchetes sobre temperaturas históricas. Mas o que realmente significam expressões como \"calor recorde\"? Como os cientistas sabem quando uma temperatura quebra uma marca histórica? Por que as cidades costumam ser mais quentes que as áreas rurais? E a umidade realmente faz o calor parecer mais intenso?"
-        },
-        "en": {
-          "title": "How do scientists measure 'heat records'?",
-          "subtitle": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean?",
-          "summary": "Heat wave is expected to persist until the beginning of 2027; SP is at risk of a new record Another summer, another wave of headlines about historic temperatures. But what do expressions like “record heat” really mean? How do scientists know when a temperature breaks a historical mark? Why are cities often hotter than rural areas? And does humidity really make the heat feel more intense?"
-        },
-        "es": {
-          "title": "¿Cómo miden los científicos los 'registros de calor'?",
-          "subtitle": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”?",
-          "summary": "Se espera que la ola de calor persista hasta principios de 2027; SP corre el riesgo de batir un nuevo récord Otro verano, otra oleada de titulares sobre temperaturas históricas. Pero, ¿qué significan realmente expresiones como “calor récord”? ¿Cómo saben los científicos cuándo una temperatura supera una marca histórica? ¿Por qué las ciudades suelen ser más calurosas que las zonas rurales? ¿Y realmente la humedad hace que el calor se sienta más intenso?"
-        }
-      },
-      "slug": "como-os-cientistas-medem-os-recordes-de-calor-e9ff2b"
-    },
-    {
-      "id": "live-b0657ae5eb38",
-      "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
-      "subtitle": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva…",
-      "summary": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada na manhã deste sábado (26).\nNo local, morreram 14 pessoas por causa do incêndio da última sexta-feira (25).\nDe acordo com a imprensa local, o nome desse vizinho seria Paulo Tadeu Feldhaus. Segundo o coronel, ele entrou “algumas vezes” e acabou sendo um dos sete feridos que precisaram de hospitalização.\n\"Cerca de cinco vítimas foram resgatadas por esse vizinho e alguns outros populares que estavam no local\", diz.\nSegundo o corpo de bombeiros, o vizinho foi encaminhado ao Hospital Ruth Cardoso e passa bem.\nNa coletiva, o prefeito Joel Lucinda lamentou as mortes e destacou a mobilização imediata da rede municipal de apoio.\n\"É uma fatalidade triste para o município de Porto Belo. É uma tristeza para mim como cidadão e como prefeito da cidade. No primeiro momento que eu fiquei sabendo, já acionei toda a equipe do município\", afirmou.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Agência Brasil Geral",
-      "source_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-12/vizinho-de-casa-de-repouso-conta-que-salvou-5-idosos-em-porto-belo",
-      "published_at": "2026-12-26",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/eXr5NBeS2ki0ZJ99snVtR8BXK3M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendio-idosos-sc-25dez2026.jpg?itok=5UN-X_py",
-      "image_fallback": "https://imagens.ebc.com.br/eXr5NBeS2ki0ZJ99snVtR8BXK3M=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/12/26/incendio-idosos-sc-25dez2026.jpg?itok=5UN-X_py",
-      "image_alt": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Vizinho de casa de repouso salvou cinco idosos em Porto Belo",
-          "subtitle": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva…",
-          "summary": "Um vizinho da Casa de Repouso Lírio do Campo, em Porto Belo (SC), ajudou a salvar pelo menos cinco pessoas, segundo afirmou o comandante do 13º Batalhão de Bombeiros Militar, tenente-coronel Silva Martins, em coletiva de imprensa realizada na manhã deste sábado (26).\nNo local, morreram 14 pessoas por causa do incêndio da última sexta-feira (25).\nDe acordo com a imprensa local, o nome desse vizinho seria Paulo Tadeu Feldhaus. Segundo o coronel, ele entrou “algumas vezes” e acabou sendo um dos sete feridos que precisaram de hospitalização.\n\"Cerca de cinco vítimas foram resgatadas por esse vizinho e alguns outros populares que estavam no local\", diz.\nSegundo o corpo de bombeiros, o vizinho foi encaminhado ao Hospital Ruth Cardoso e passa bem.\nNa coletiva, o prefeito Joel Lucinda lamentou as mortes e destacou a mobilização imediata da rede municipal de apoio.\n\"É uma fatalidade triste para o município de Porto Belo. É uma tristeza para mim como cidadão e como prefeito da cidade. No primeiro momento que eu fiquei sabendo, já acionei toda a equipe do município\", afirmou."
-        },
-        "en": {
-          "title": "Nursing home neighbor saved five elderly people in Porto Belo",
-          "subtitle": "A neighbor of Casa de Reposo Lírio do Campo, in Porto Belo (SC), helped save at least five people, according to the commander of the 13th Military Fire Brigade, lieutenant colonel Silva Martins, in a press conference…",
-          "summary": "A neighbor of Casa de Reposo Lírio do Campo, in Porto Belo (SC), helped save at least five people, according to the commander of the 13th Military Fire Brigade, lieutenant colonel Silva Martins, in a press conference held this Saturday morning (26).\nAt the site, 14 people died as a result of the fire last Friday (25).\nAccording to the local press, this neighbor's name would be Paulo Tadeu Feldhaus. According to the colonel, he entered “a few times” and ended up being one of the seven injured people who required hospitalization.\n\"Around five victims were rescued by this neighbor and some other people who were there,\" he says.\nAccording to the fire department, the neighbor was taken to Ruth Cardoso Hospital and is doing well.\nAt the press conference, Mayor Joel Lucinda lamented the deaths and highlighted the immediate mobilization of the municipal support network.\n\"It's a sad fatality for the municipality of Porto Belo. It's sad for me as a citizen and as mayor of the city. The first moment I found out, I already contacted the entire municipality team\", he stated."
-        },
-        "es": {
-          "title": "Vecino de una residencia de ancianos salvó a cinco ancianos en Porto Belo",
-          "subtitle": "Un vecino de la Casa de Reposo Lírio do Campo, en Porto Belo (SC), ayudó a salvar al menos cinco personas, según informó el comandante del 13º Cuerpo de Bomberos Militares, teniente coronel Silva Martins, en conferencia de prensa…",
-          "summary": "Un vecino de la Casa de Reposo Lírio do Campo, en Porto Belo (SC), ayudó a salvar al menos a cinco personas, según informó el comandante del 13º Cuerpo de Bomberos Militares, teniente coronel Silva Martins, en conferencia de prensa celebrada este sábado por la mañana (26).\nEn el lugar, 14 personas murieron a consecuencia del incendio del pasado viernes (25).\nSegún la prensa local, el nombre de este vecino sería Paulo Tadeu Feldhaus. Según el coronel, ingresó “un par de veces” y terminó siendo uno de los siete heridos que requirieron hospitalización.\n\"Unas cinco víctimas fueron rescatadas por este vecino y algunas otras personas que se encontraban allí\", afirma.\nSegún los bomberos, el vecino fue trasladado al Hospital Ruth Cardoso y se encuentra bien.\nEn la conferencia de prensa, el alcalde Joel Lucinda lamentó las muertes y destacó la movilización inmediata de la red de apoyo municipal.\n\"Es una triste fatalidad para el municipio de Porto Belo. Es triste para mí como ciudadano y como alcalde de la ciudad. En el primer momento que me enteré, ya contacté a todo el equipo municipal\", afirmó."
-        }
-      },
-      "slug": "vizinho-de-casa-de-repouso-salvou-cinco-idosos-em-porto-belo-e5eb38"
-    },
-    {
-      "id": "live-db91f93ca9fc",
-      "title": "Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha",
-      "subtitle": "O líder norte-coreano Kim Jong Un inaugurou uma nova estação de esqui na cidade de Samjiyon, perto da fronteira com a China.",
-      "summary": "O líder norte-coreano Kim Jong Un inaugurou uma nova estação de esqui na cidade de Samjiyon, perto da fronteira com a China. A cerimônia aconteceu na quinta-feira (24) e contou com a presença de sua filha adolescente, Kim Ju Ae, que foi fotografada descendo uma das pistas.\nAs imagens divulgadas pela agência oficial de notícias KCNA mostram a jovem usando um longo casaco preto de couro e luvas, enquanto esquia sem capacete ou óculos de proteção. Em outra fotografia, Kim Jong Un aparece cortando a fita vermelha de inauguração, ao lado da filha e de altos dirigentes do regime.\nA estação fica próxima ao monte Paektu, considerado sagrado pelos norte-coreanos e associado ao nascimento de Kim Jong Il, pai do atual líder. A família Kim já havia visitado o local em novembro.",
-      "region": "Ásia",
-      "continent": "Ásia",
-      "country": "China",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/mundo/20261226-coreia-do-norte-inaugura-esta%C3%A7%C3%A3o-de-esqui-com-presen%C3%A7a-de-kim-jong-un-e-sua-filha",
-      "published_at": "2026-12-26",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/990caf9a-010c-11f2-af0c-dda51d11c6f2/w:1024/p:16x9/2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/990caf9a-010c-11f2-af0c-dda51d11c6f2/w:1024/p:16x9/2026-12-26T000102Z-1804908814-RC29FPAFJ33G-RTRMADP-3-NORTHKOREA-POLITICS.jpg",
-      "image_alt": "Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha",
-      "retention_days": 10,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Coreia do Norte inaugura estação de esqui com presença de Kim Jong Un e sua filha",
-          "subtitle": "O líder norte-coreano Kim Jong Un inaugurou uma nova estação de esqui na cidade de Samjiyon, perto da fronteira com a China.",
-          "summary": "O líder norte-coreano Kim Jong Un inaugurou uma nova estação de esqui na cidade de Samjiyon, perto da fronteira com a China. A cerimônia aconteceu na quinta-feira (24) e contou com a presença de sua filha adolescente, Kim Ju Ae, que foi fotografada descendo uma das pistas.\nAs imagens divulgadas pela agência oficial de notícias KCNA mostram a jovem usando um longo casaco preto de couro e luvas, enquanto esquia sem capacete ou óculos de proteção. Em outra fotografia, Kim Jong Un aparece cortando a fita vermelha de inauguração, ao lado da filha e de altos dirigentes do regime.\nA estação fica próxima ao monte Paektu, considerado sagrado pelos norte-coreanos e associado ao nascimento de Kim Jong Il, pai do atual líder. A família Kim já havia visitado o local em novembro."
-        },
-        "en": {
-          "title": "North Korea opens ski resort with presence of Kim Jong Un and his daughter",
-          "subtitle": "North Korean leader Kim Jong Un opened a new ski resort in the city of Samjiyon, near the border with China.",
-          "summary": "North Korean leader Kim Jong Un opened a new ski resort in the city of Samjiyon, near the border with China. The ceremony took place on Thursday (24) and was attended by his teenage daughter, Kim Ju Ae, who was photographed walking down one of the runways.\nThe images released by the official KCNA news agency show the young woman wearing a long black leather coat and gloves, while skiing without a helmet or protective glasses. In another photograph, Kim Jong Un appears cutting the red inauguration ribbon, alongside his daughter and senior regime officials.\nThe station is close to Mount Paektu, considered sacred by North Koreans and associated with the birth of Kim Jong Il, father of the current leader. The Kim family had already visited the place in November."
-        },
-        "es": {
-          "title": "Corea del Norte inaugura estación de esquí con presencia de Kim Jong Un y su hija",
-          "subtitle": "El líder norcoreano Kim Jong Un inauguró una nueva estación de esquí en la ciudad de Samjiyon, cerca de la frontera con China.",
-          "summary": "El líder norcoreano Kim Jong Un inauguró una nueva estación de esquí en la ciudad de Samjiyon, cerca de la frontera con China. La ceremonia tuvo lugar el jueves (24) y contó con la presencia de su hija adolescente, Kim Ju Ae, quien fue fotografiada caminando por una de las pasarelas.\nLas imágenes difundidas por la agencia oficial de noticias KCNA muestran a la joven vistiendo un abrigo largo de cuero negro y guantes, mientras esquía sin casco ni gafas protectoras. En otra fotografía, Kim Jong Un aparece cortando la cinta roja de inauguración, junto a su hija y altos funcionarios del régimen.\nLa estación está cerca del monte Paektu, considerado sagrado por los norcoreanos y asociado al nacimiento de Kim Jong Il, padre del actual líder. La familia Kim ya había visitado el lugar en noviembre."
-        }
-      },
-      "slug": "coreia-do-norte-inaugura-estacao-de-esqui-com-presenca-de-kim-jong-u-3ca9fc"
-    },
-    {
-      "id": "live-ae05c2f95c5a",
-      "title": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
-      "subtitle": "Em meio à guerra tarifária promovida pelos Estados Unidos, uma nova disputa se anuncia.",
-      "summary": "Em meio à guerra tarifária promovida pelos Estados Unidos, uma nova disputa se anuncia. Isso porque o presidente norte-americano, Donald Trump, assinou nesta semana um plano interno de apoio a agricultores, autorizando produtores locais a exportarem itens utilizando nomes que, comumente, são protegidos pela denominação de origem, como queijos tradicionais. O que pode abrir caminho para a produção de camembert, parmesão ou gouda no Texas ou em Iowa. A medida é contestada por entidades do setor na Europa. A nova \" Farm Bill \" (lei agrícola) visa defender o uso, por parte dos produtores norte-americanos, de pelo menos 53 denominações de itens alimentícios, como o brie ou o feta, alguns dos quais estão dentro da Denominação de Origem Protegida (DOP) na Europa. O texto autoriza, portanto, o uso de nomes de queijos ou bebidas que os europeus tradicionalmente protegem.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "standard",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/economia/20261226-eua-liberam-exporta%C3%A7%C3%A3o-de-produtos-com-denomina%C3%A7%C3%A3o-de-origem-protegida-como-parmes%C3%A3o-e-camembert",
-      "published_at": "2026-12-26",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/4a298968-0114-11f2-be92-c96e65c7c051/w:1024/p:16x9/AP26232607269564.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/4a298968-0114-11f2-be92-c96e65c7c051/w:1024/p:16x9/AP26232607269564.jpg",
-      "image_alt": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "EUA liberam exportação de produtos com denominação de origem protegida, como parmesão e camembert",
-          "subtitle": "Em meio à guerra tarifária promovida pelos Estados Unidos, uma nova disputa se anuncia.",
-          "summary": "Em meio à guerra tarifária promovida pelos Estados Unidos, uma nova disputa se anuncia. Isso porque o presidente norte-americano, Donald Trump, assinou nesta semana um plano interno de apoio a agricultores, autorizando produtores locais a exportarem itens utilizando nomes que, comumente, são protegidos pela denominação de origem, como queijos tradicionais. O que pode abrir caminho para a produção de camembert, parmesão ou gouda no Texas ou em Iowa. A medida é contestada por entidades do setor na Europa. A nova \" Farm Bill \" (lei agrícola) visa defender o uso, por parte dos produtores norte-americanos, de pelo menos 53 denominações de itens alimentícios, como o brie ou o feta, alguns dos quais estão dentro da Denominação de Origem Protegida (DOP) na Europa. O texto autoriza, portanto, o uso de nomes de queijos ou bebidas que os europeus tradicionalmente protegem."
-        },
-        "en": {
-          "title": "USA allows export of products with protected designation of origin, such as parmesan and camembert",
-          "subtitle": "Amid the tariff war promoted by the United States, a new dispute is announced.",
-          "summary": "Amid the tariff war promoted by the United States, a new dispute is announced. This is because US President Donald Trump this week signed an internal plan to support farmers, authorizing local producers to export items using names that are commonly protected by designation of origin, such as traditional cheeses. Which could pave the way for the production of camembert, parmesan or gouda in Texas or Iowa. The measure is contested by sector entities in Europe. The new \"Farm Bill\" aims to defend the use, by North American producers, of at least 53 denominations of food items, such as brie or feta, some of which are within the Protected Designation of Origin (PDO) in Europe. The text therefore authorizes the use of names of cheeses or drinks that Europeans traditionally protect."
-        },
-        "es": {
-          "title": "EE.UU. permite la exportación de productos con denominación de origen protegida, como el parmesano y el camembert",
-          "subtitle": "En medio de la guerra arancelaria impulsada por Estados Unidos, se anuncia una nueva disputa.",
-          "summary": "En medio de la guerra arancelaria impulsada por Estados Unidos, se anuncia una nueva disputa. Esto se debe a que el presidente estadounidense, Donald Trump, firmó esta semana un plan interno para apoyar a los agricultores, autorizando a los productores locales a exportar productos con nombres que comúnmente están protegidos por denominación de origen, como los quesos tradicionales. Lo que podría allanar el camino para la producción de camembert, parmesano o gouda en Texas o Iowa. La medida es impugnada por entidades del sector en Europa. El nuevo \"Farm Bill\" pretende defender el uso, por parte de los productores norteamericanos, de al menos 53 denominaciones de productos alimenticios, como el brie o el feta, algunos de los cuales están dentro de la Denominación de Origen Protegida (DOP) en Europa. Por tanto, el texto autoriza el uso de nombres de quesos o bebidas que los europeos protegen tradicionalmente."
-        }
-      },
-      "slug": "eua-liberam-exportacao-de-produtos-com-denominacao-de-origem-protegi-f95c5a"
-    },
-    {
-      "id": "live-6c9c9c830042",
-      "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
-      "subtitle": "\"Não é na gravidez que as mulheres deixam de trabalhar, mas na menopausa\", segundo uma profissional. E ignorar esta fase da vida das mulheres traz altos custos financeiros que poderiam ser evitados.",
-      "summary": "Nora Castro deixou seu cargo em um importante banco mexicano durante a perimenopausa . E Isabel López também se demitiu do emprego como funcionária pública na mesma etapa da vida.\nSuas trajetórias pessoais e profissionais eram diferentes, mas ambas contam que os sintomas da transição afetaram tanto sua vida no trabalho que elas decidiram abandonar seus empregos.\nA advogada mexicana Gabriela Rojas começou a a sentir sintomas que ela define como \"descontrolados\". Eles a levaram a visitar cinco médicos até finalmente conseguir um diagnóstico: também no caso dela, a perimenopausa.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Política & Cidadania",
-      "impact_level": "standard",
-      "source_name": "BBC News Brasil",
-      "source_url": "https://www.bbc.com/portuguese/articles/cm742wqxjkz5o?at_medium=RSS&at_campaign=rss",
-      "published_at": "2026-12-26",
-      "read_time_min": 2,
-      "verified": 1,
-      "image_url": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/8b9f/live/ac48f450-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
-      "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/8b9f/live/ac48f450-ef15-11f1-ac3d-8f9cc99cd63e.jpg",
-      "image_alt": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Como a menopausa expulsa mulheres de seus empregos no auge da carreira: 'Empresas não estão preparadas'",
-          "subtitle": "\"Não é na gravidez que as mulheres deixam de trabalhar, mas na menopausa\", segundo uma profissional. E ignorar esta fase da vida das mulheres traz altos custos financeiros que poderiam ser evitados.",
-          "summary": "Nora Castro deixou seu cargo em um importante banco mexicano durante a perimenopausa . E Isabel López também se demitiu do emprego como funcionária pública na mesma etapa da vida.\nSuas trajetórias pessoais e profissionais eram diferentes, mas ambas contam que os sintomas da transição afetaram tanto sua vida no trabalho que elas decidiram abandonar seus empregos.\nA advogada mexicana Gabriela Rojas começou a a sentir sintomas que ela define como \"descontrolados\". Eles a levaram a visitar cinco médicos até finalmente conseguir um diagnóstico: também no caso dela, a perimenopausa."
-        },
-        "en": {
-          "title": "How menopause drives women out of their jobs at the height of their careers: 'Companies are not prepared'",
-          "subtitle": "\"It's not during pregnancy that women stop working, but during menopause\", according to a professional. And ignoring this phase of women's lives brings high financial costs that could be avoided.",
-          "summary": "Nora Castro left her position at a major Mexican bank during perimenopause. And Isabel López also resigned from her job as a public servant at the same stage in her life.\nTheir personal and professional trajectories were different, but both say that the symptoms of the transition affected their work life so much that they decided to leave their jobs.\nMexican lawyer Gabriela Rojas began to experience symptoms that she defines as \"out of control\". They took her to visit five doctors until finally getting a diagnosis: also in her case, perimenopause."
-        },
-        "es": {
-          "title": "Cómo la menopausia expulsa a las mujeres de sus puestos de trabajo en el apogeo de sus carreras: 'Las empresas no están preparadas'",
-          "subtitle": "\"No es durante el embarazo cuando la mujer deja de trabajar, sino durante la menopausia\", según un profesional. E ignorar esta fase de la vida de las mujeres conlleva altos costos financieros que podrían evitarse.",
-          "summary": "Nora Castro dejó su puesto en un importante banco mexicano durante la perimenopausia. E Isabel López también renunció a su trabajo como funcionaria pública en la misma etapa de su vida.\nSus trayectorias personales y profesionales fueron diferentes, pero ambos dicen que los síntomas de la transición afectaron tanto su vida laboral que decidieron dejar sus trabajos.\nLa abogada mexicana Gabriela Rojas comenzó a experimentar síntomas que ella define como \"fuera de control\". La llevaron a visitar a cinco médicos hasta que finalmente dieron un diagnóstico: también en su caso, perimenopausia."
-        }
-      },
-      "slug": "como-a-menopausa-expulsa-mulheres-de-seus-empregos-no-auge-da-carrei-830042"
     }
   ]
 }
