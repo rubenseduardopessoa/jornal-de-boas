@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T17:20:18",
+  "generated_at": "2026-12-31T22:37:40",
   "total": 120,
   "items": [
     {
@@ -75,9 +75,9 @@
       "age_days": 0
     },
     {
-      "id": "conc-f1e4cb786222",
-      "title": "Concurso PGFN Procurador: edital publicado; 50 vagas!",
-      "subtitle": "O concurso PGFN Procurador oferece 50 vagas para o cargo de Procurador da Fazenda Nacional, que integra a carreira jurídica da Procuradoria-Geral da Fazenda Nacional . A seleção será organizada pelo…",
+      "id": "conc-4cd22236adcb",
+      "title": "Concurso Procurador Bacen: edital saiu com 20 vagas e R$ 27,2 mil!",
+      "subtitle": "O edital do concurso Procurador Bacen está oficialmente publicado! Divulgado como parte do edital AGU Unificado , o certame oferece 20 vagas imediatas , além de cadastro de reserva, sob organização…",
       "state": "Nacional",
       "salary_max": 35423.0,
       "salary_band": "acima_30k",
@@ -87,8 +87,8 @@
       "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
       "education_level": "Nível Superior",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-pgfn-procurador/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/01203528/concurso-pgfn-procurador.webp",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-procurador-bacen/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/09/07120507/Concurso-BACEN.jpg",
       "published_at": "2026-12-31",
       "age_days": 0
     },
@@ -111,9 +111,9 @@
       "age_days": 0
     },
     {
-      "id": "conc-4cd22236adcb",
-      "title": "Concurso Procurador Bacen: edital saiu com 20 vagas e R$ 27,2 mil!",
-      "subtitle": "O edital do concurso Procurador Bacen está oficialmente publicado! Divulgado como parte do edital AGU Unificado , o certame oferece 20 vagas imediatas , além de cadastro de reserva, sob organização…",
+      "id": "conc-f1e4cb786222",
+      "title": "Concurso PGFN Procurador: edital publicado; 50 vagas!",
+      "subtitle": "O concurso PGFN Procurador oferece 50 vagas para o cargo de Procurador da Fazenda Nacional, que integra a carreira jurídica da Procuradoria-Geral da Fazenda Nacional . A seleção será organizada pelo…",
       "state": "Nacional",
       "salary_max": 35423.0,
       "salary_band": "acima_30k",
@@ -123,8 +123,8 @@
       "career_area": "Diplomacia, Comércio Ext. & Pesquisa",
       "education_level": "Nível Superior",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-procurador-bacen/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/09/07120507/Concurso-BACEN.jpg",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-pgfn-procurador/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/01203528/concurso-pgfn-procurador.webp",
       "published_at": "2026-12-31",
       "age_days": 0
     },
@@ -219,24 +219,6 @@
       "age_days": 2
     },
     {
-      "id": "conc-e3a4fd67446b",
-      "title": "Concurso Juazeiro do Piauí PI: 99 vagas para todos os níveis!",
-      "subtitle": "O Concurso Juazeiro do Piauí PI , promovido pela Prefeitura Municipal de Juazeiro do Piauí , está com edital publicado com 99 vagas . Ao todo, são 51 vagas imediatas e 48 posições adicionais de…",
-      "state": "Piauí",
-      "salary_max": 30000.0,
-      "salary_band": "acima_20k",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-juazeiro-do-piaui-pi/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
-      "published_at": "2026-12-28",
-      "age_days": 3
-    },
-    {
       "id": "conc-938f0d6d968e",
       "title": "Concurso Júlio Borges PI: SAIU! 100 vagas para todos os níveis!",
       "subtitle": "O Concurso Júlio Borges PI teve edital publicado pela Prefeitura de Júlio Borges para o provimento de 100 vagas efetivas , distribuídas em 65 opções de inscrição e destinadas a candidatos com ensino…",
@@ -255,9 +237,9 @@
       "age_days": 3
     },
     {
-      "id": "conc-6d79fdb2e528",
-      "title": "Concurso Bom Jesus PI: SAIU! 156 vagas; até R$6,1 mil. Veja!",
-      "subtitle": "O Concurso Bom Jesus PI , da Prefeitura de Bom Jesus PI , está com edital publicado e oferece 156 vagas imediatas , além de três posições adicionais de cadastro de reserva , em 46 opções de…",
+      "id": "conc-e3a4fd67446b",
+      "title": "Concurso Juazeiro do Piauí PI: 99 vagas para todos os níveis!",
+      "subtitle": "O Concurso Juazeiro do Piauí PI , promovido pela Prefeitura Municipal de Juazeiro do Piauí , está com edital publicado com 99 vagas . Ao todo, são 51 vagas imediatas e 48 posições adicionais de…",
       "state": "Piauí",
       "salary_max": 30000.0,
       "salary_band": "acima_20k",
@@ -265,12 +247,12 @@
       "banca_definida": 0,
       "banca_nome": "",
       "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
       "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-bom-jesus-pi/",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-juazeiro-do-piaui-pi/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
-      "published_at": "2026-12-24",
-      "age_days": 7
+      "published_at": "2026-12-28",
+      "age_days": 3
     },
     {
       "id": "conc-5679cb10cba1",
@@ -286,6 +268,24 @@
       "education_level": "Nível Médio,Nível Superior,Todas as Formações",
       "source_name": "Gran Cursos",
       "source_url": "https://blog.grancursosonline.com.br/concurso-caparao-mg/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
+      "published_at": "2026-12-24",
+      "age_days": 7
+    },
+    {
+      "id": "conc-6d79fdb2e528",
+      "title": "Concurso Bom Jesus PI: SAIU! 156 vagas; até R$6,1 mil. Veja!",
+      "subtitle": "O Concurso Bom Jesus PI , da Prefeitura de Bom Jesus PI , está com edital publicado e oferece 156 vagas imediatas , além de três posições adicionais de cadastro de reserva , em 46 opções de…",
+      "state": "Piauí",
+      "salary_max": 30000.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-bom-jesus-pi/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
       "published_at": "2026-12-24",
       "age_days": 7
@@ -307,6 +307,24 @@
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
       "published_at": "2026-12-24",
       "age_days": 7
+    },
+    {
+      "id": "conc-750e61659c1e",
+      "title": "Concurso Campo do Meio MG: SAIU! São 226 vagas; saiba mais!",
+      "subtitle": "A Prefeitura de Campo do Meio publicou o edital do Concurso Campo do Meio MG , que oferece 226 vagas para cargos de níveis fundamental I, fundamental completo, médio, médio técnico e superior . A…",
+      "state": "Minas Gerais",
+      "salary_max": 30000.0,
+      "salary_band": "acima_20k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-campo-do-meio-mg/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
+      "published_at": "2026-12-23",
+      "age_days": 8
     },
     {
       "id": "conc-f1c1a0fd1589",
@@ -341,24 +359,6 @@
       "source_name": "Gran Cursos",
       "source_url": "https://blog.grancursosonline.com.br/concurso-pge-ba-procurador/",
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/11/13121442/concurso-pge-ba-procurador.webp",
-      "published_at": "2026-12-23",
-      "age_days": 8
-    },
-    {
-      "id": "conc-750e61659c1e",
-      "title": "Concurso Campo do Meio MG: SAIU! São 226 vagas; saiba mais!",
-      "subtitle": "A Prefeitura de Campo do Meio publicou o edital do Concurso Campo do Meio MG , que oferece 226 vagas para cargos de níveis fundamental I, fundamental completo, médio, médio técnico e superior . A…",
-      "state": "Minas Gerais",
-      "salary_max": 30000.0,
-      "salary_band": "acima_20k",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-campo-do-meio-mg/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2024/02/14132953/saiu-edital-concurso-publicado-gran.jpg",
       "published_at": "2026-12-23",
       "age_days": 8
     },
@@ -957,20 +957,20 @@
       "age_days": 9
     },
     {
-      "id": "conc-bcb985ef4f1f",
-      "title": "Edital Planejamento e Infraestrutura DF: SAIU! 723 vagas!",
-      "subtitle": "O edital Planejamento e Infraestrutura DF foi publicado com 217 vagas imediatas e 506 oportunidades para cadastro de reserva . A seleção da Secretaria de Estado de Economia do Distrito Federal…",
+      "id": "conc-4cadb9c7f6b3",
+      "title": "Concurso SEEC DF: órgão publica edital com 723 vagas",
+      "subtitle": "Concurso SEEC DF tem edital publicado com salários de até R$ 11.433,75 e será organizado pelo Instituto CONSULPAM. O post Concurso SEEC DF: órgão publica edital com 723 vagas apareceu primeiro em…",
       "state": "Distrito Federal",
       "salary_max": 11433.0,
       "salary_band": "10k_15k",
       "status": "Edital Publicado",
       "banca_definida": 0,
       "banca_nome": "",
-      "career_area": "Carreiras Jurídicas",
-      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
-      "source_name": "Gran Cursos",
-      "source_url": "https://blog.grancursosonline.com.br/concurso-planejamento-e-infraestrutura-df-edital-publicado-2026/",
-      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21064005/concurso-planejamento-e-infraestrutura-df.webp",
+      "career_area": "Administrativa & Tribunais",
+      "education_level": "Nível Superior",
+      "source_name": "Concursos no Brasil",
+      "source_url": "https://concursosnobrasil.com/concursos/df/2026/12/21/concurso-seec-df-orgao-publica-edital-com-723-vagas/",
+      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/concurso-publico.jpg",
       "published_at": "2026-12-21",
       "age_days": 10
     },
@@ -993,20 +993,20 @@
       "age_days": 10
     },
     {
-      "id": "conc-4cadb9c7f6b3",
-      "title": "Concurso SEEC DF: órgão publica edital com 723 vagas",
-      "subtitle": "Concurso SEEC DF tem edital publicado com salários de até R$ 11.433,75 e será organizado pelo Instituto CONSULPAM. O post Concurso SEEC DF: órgão publica edital com 723 vagas apareceu primeiro em…",
+      "id": "conc-bcb985ef4f1f",
+      "title": "Edital Planejamento e Infraestrutura DF: SAIU! 723 vagas!",
+      "subtitle": "O edital Planejamento e Infraestrutura DF foi publicado com 217 vagas imediatas e 506 oportunidades para cadastro de reserva . A seleção da Secretaria de Estado de Economia do Distrito Federal…",
       "state": "Distrito Federal",
       "salary_max": 11433.0,
       "salary_band": "10k_15k",
       "status": "Edital Publicado",
       "banca_definida": 0,
       "banca_nome": "",
-      "career_area": "Administrativa & Tribunais",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/df/2026/12/21/concurso-seec-df-orgao-publica-edital-com-723-vagas/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/concurso-publico.jpg",
+      "career_area": "Carreiras Jurídicas",
+      "education_level": "Nível Médio,Nível Superior,Todas as Formações",
+      "source_name": "Gran Cursos",
+      "source_url": "https://blog.grancursosonline.com.br/concurso-planejamento-e-infraestrutura-df-edital-publicado-2026/",
+      "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/21064005/concurso-planejamento-e-infraestrutura-df.webp",
       "published_at": "2026-12-21",
       "age_days": 10
     },
@@ -1191,11 +1191,11 @@
       "age_days": 10
     },
     {
-      "id": "conc-f4051c2298c0",
-      "title": "Concurso PROCON (ES): órgão publica edital com 220 vagas",
-      "subtitle": "Concurso PROCON ES tem edital publicado para Agente em Defesa do Consumidor com salários de até R$ 8.151,60. O post Concurso PROCON (ES): órgão publica edital com 220 vagas apareceu primeiro em…",
-      "state": "Espírito Santo",
-      "salary_max": 8151.0,
+      "id": "conc-c6fa95f21e40",
+      "title": "Processo seletivo SEDUC (MT): edital publicado com 196 vagas",
+      "subtitle": "SEDUC MT abre processo seletivo através de análise curricular, com inscrições gratuitas e salários de até R$ 8.269,16. O post Processo seletivo SEDUC (MT): edital publicado com 196 vagas apareceu…",
+      "state": "Mato Grosso",
+      "salary_max": 8269.0,
       "salary_band": "ate_10k",
       "status": "Edital Publicado",
       "banca_definida": 0,
@@ -1203,10 +1203,10 @@
       "career_area": "Administrativa & Tribunais",
       "education_level": "Nível Superior",
       "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/es/2026/12/30/concurso-procon-es-orgao-publica-edital-com-220-vagas/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/concurso-publico.jpg",
-      "published_at": "2026-12-30",
-      "age_days": 1
+      "source_url": "https://concursosnobrasil.com/concursos/mt/2026/12/31/processo-seletivo-seduc-mt-edital-publicado-com-196-vagas/",
+      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/processo-seletivo.jpg",
+      "published_at": "2026-12-31",
+      "age_days": 0
     },
     {
       "id": "conc-928c4a455327",
@@ -1223,6 +1223,24 @@
       "source_name": "Estratégia Concursos",
       "source_url": "https://concursos.estrategia.com/portal/concurso-ipajm-es/",
       "image_url": "https://dhg1h5j42swfq.cloudfront.net/2021/04/01161145/ficha-tecnica-5-1024x632.png",
+      "published_at": "2026-12-30",
+      "age_days": 1
+    },
+    {
+      "id": "conc-f4051c2298c0",
+      "title": "Concurso PROCON (ES): órgão publica edital com 220 vagas",
+      "subtitle": "Concurso PROCON ES tem edital publicado para Agente em Defesa do Consumidor com salários de até R$ 8.151,60. O post Concurso PROCON (ES): órgão publica edital com 220 vagas apareceu primeiro em…",
+      "state": "Espírito Santo",
+      "salary_max": 8151.0,
+      "salary_band": "ate_10k",
+      "status": "Edital Publicado",
+      "banca_definida": 0,
+      "banca_nome": "",
+      "career_area": "Administrativa & Tribunais",
+      "education_level": "Nível Superior",
+      "source_name": "Concursos no Brasil",
+      "source_url": "https://concursosnobrasil.com/concursos/es/2026/12/30/concurso-procon-es-orgao-publica-edital-com-220-vagas/",
+      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/concurso-publico.jpg",
       "published_at": "2026-12-30",
       "age_days": 1
     },
@@ -2143,24 +2161,6 @@
       "image_url": "https://blog-preparatorio-static.infra.grancursosonline.com.br/wp-content/uploads/2026/12/22185226/guarda-civil-municipal-de-tanquinho-ba-ba_1200x630.webp",
       "published_at": "2026-12-23",
       "age_days": 8
-    },
-    {
-      "id": "conc-355a7065aa06",
-      "title": "Processo seletivo São Francisco PB: Prefeitura abre novo edital",
-      "subtitle": "Processo seletivo Prefeitura de São Francisco, no estado da Paraíba, tem edital publicado com inscrições gratuitas. O post Processo seletivo São Francisco PB: Prefeitura abre novo edital apareceu…",
-      "state": "Paraíba",
-      "salary_max": 0.0,
-      "salary_band": "a_definir",
-      "status": "Edital Publicado",
-      "banca_definida": 0,
-      "banca_nome": "",
-      "career_area": "Administrativa & Tribunais",
-      "education_level": "Nível Superior",
-      "source_name": "Concursos no Brasil",
-      "source_url": "https://concursosnobrasil.com/concursos/pb/2026/12/31/processo-seletivo-sao-francisco-pb-prefeitura-abre-novo-edital/",
-      "image_url": "https://concursosnobrasil.com/wp-content/uploads/2026/04/processo-seletivo.jpg",
-      "published_at": "2026-12-31",
-      "age_days": 0
     }
   ]
 }

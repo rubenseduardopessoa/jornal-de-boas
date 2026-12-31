@@ -2,14 +2,58 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/e-ai-dicas-de-observacao-do-ceu-de-janeiro-de-2027-da-nasa-8ae017.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
+      <news:title>E aí: dicas de observação do céu de janeiro de 2027 da NASA</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/assistente-de-ia-da-spacex-teria-sido-treinado-indevidamente-com-tec-2c2cf3.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
+      <news:title>Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/tregua-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor-e-beneficia-808568.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
+      <news:title>Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/fogos-de-artificio-e-animais-como-proteger-os-pets-e2b505.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
+      <news:title>Fogos de artifício e animais: como proteger os pets?</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA</news:title>
+      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
     </news:news>
   </url>
   <url>
@@ -46,25 +90,25 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo-bfa3e7.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Brasil perde 12 mil empregos em novembro; saldo do ano é positivo</news:title>
+      <news:title>Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA</news:title>
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade-78a5e7.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
+      <news:title>Lula telefona para presidente de Cuba e presta solidariedade</news:title>
     </news:news>
   </url>
   <url>
@@ -90,14 +134,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade-78a5e7.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/brasil-perde-12-mil-empregos-em-novembro-saldo-do-ano-e-positivo-bfa3e7.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Lula telefona para presidente de Cuba e presta solidariedade</news:title>
+      <news:title>Brasil perde 12 mil empregos em novembro; saldo do ano é positivo</news:title>
     </news:news>
   </url>
   <url>
@@ -200,17 +244,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Banco Central amplia proteção ao consumidor em empréstimos pelo Pix</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a.html</loc>
     <news:news>
       <news:publication>
@@ -230,6 +263,17 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
       <news:title>Mercado eleva previsão de inflação e reduz a de crescimento econômico</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
+      <news:title>Banco Central amplia proteção ao consumidor em empréstimos pelo Pix</news:title>
     </news:news>
   </url>
   <url>
