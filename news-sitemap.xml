@@ -2,14 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/tregua-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor-e-beneficia-808568.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/times-square-reune-cerca-de-um-milhao-de-pessoas-para-celebrar-a-che-136685.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
-      <news:title>Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista</news:title>
+      <news:publication_date>2027-01-01T12:00:00-03:00</news:publication_date>
+      <news:title>Times Square reúne cerca de um milhão de pessoas para celebrar a chegada de 2027</news:title>
     </news:news>
   </url>
   <url>
@@ -24,6 +24,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/em-audio-4-pesquisas-cientificas-que-pareciam-absurdas-mas-tiveram-r-7a94a6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
+      <news:title>Em áudio | 4 pesquisas científicas que pareciam absurdas, mas tiveram resultados brilhantes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/assistente-de-ia-da-spacex-teria-sido-treinado-indevidamente-com-tec-2c2cf3.html</loc>
     <news:news>
       <news:publication>
@@ -32,6 +43,17 @@
       </news:publication>
       <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
       <news:title>Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/tregua-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor-e-beneficia-808568.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
+      <news:title>Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista</news:title>
     </news:news>
   </url>
   <url>
