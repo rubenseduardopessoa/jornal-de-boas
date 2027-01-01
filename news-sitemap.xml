@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/tregua-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor-e-beneficia-808568.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
+      <news:title>Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/e-ai-dicas-de-observacao-do-ceu-de-janeiro-de-2027-da-nasa-8ae017.html</loc>
     <news:news>
       <news:publication>
@@ -24,17 +35,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/tregua-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor-e-beneficia-808568.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
-      <news:title>Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/fogos-de-artificio-e-animais-como-proteger-os-pets-e2b505.html</loc>
     <news:news>
       <news:publication>
@@ -43,50 +43,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
       <news:title>Fogos de artifício e animais: como proteger os pets?</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/fiocruz-estabelece-parceria-para-construcao-de-nova-politica-farmace-d409e0.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030-1c2c2f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Incentivo à inovação pelo BNDES é prorrogado até 2030</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Sancionada prioridade habitacional para famílias de jovens com câncer</news:title>
     </news:news>
   </url>
   <url>
@@ -101,14 +57,47 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade-78a5e7.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Lula telefona para presidente de Cuba e presta solidariedade</news:title>
+      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Sancionada prioridade habitacional para famílias de jovens com câncer</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030-1c2c2f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Incentivo à inovação pelo BNDES é prorrogado até 2030</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/fiocruz-estabelece-parceria-para-construcao-de-nova-politica-farmace-d409e0.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau</news:title>
     </news:news>
   </url>
   <url>
@@ -120,6 +109,17 @@
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
       <news:title>Calor extremo: Saúde publica orientações para proteger idosos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade-78a5e7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Lula telefona para presidente de Cuba e presta solidariedade</news:title>
     </news:news>
   </url>
   <url>
@@ -244,6 +244,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
+      <news:title>Banco Central amplia proteção ao consumidor em empréstimos pelo Pix</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a.html</loc>
     <news:news>
       <news:publication>
@@ -266,17 +277,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Banco Central amplia proteção ao consumidor em empréstimos pelo Pix</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab.html</loc>
     <news:news>
       <news:publication>
@@ -285,39 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
       <news:title>EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/pesquisadores-brasileiros-propoem-reconhecimento-da-ciencia-indigena-9914c0.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:00:00-03:00</news:publication_date>
-      <news:title>Pesquisadores brasileiros propõem reconhecimento da ciência indígena</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/projecoes-para-o-futuro-da-gerontecnologia-3b90d3.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:00:00-03:00</news:publication_date>
-      <news:title>Projeções para o futuro da gerontecnologia</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/a-historia-de-1-5-bilhao-de-pessoas-como-e-o-maior-museu-do-mundo-qu-768731.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T12:00:00-03:00</news:publication_date>
-      <news:title>A história de 1,5 bilhão de pessoas: como é o maior museu do mundo, que a Índia quer inaugurar em 2027</news:title>
     </news:news>
   </url>
 </urlset>
