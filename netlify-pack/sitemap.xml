@@ -331,6 +331,18 @@
     <priority>0.90</priority>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde-3d0cba.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/no-conselho-de-seguranca-portugal-promovera-dialogo-e-parcerias-e6607f.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/times-square-reune-cerca-de-um-milhao-de-pessoas-para-celebrar-a-che-136685.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>daily</changefreq>
@@ -373,12 +385,6 @@
     <priority>0.85</priority>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
-    <lastmod>2026-12-30</lastmod>
-    <changefreq>daily</changefreq>
-    <priority>0.85</priority>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
@@ -410,6 +416,12 @@
   </url>
   <url>
     <loc>https://jornaldeboas.com.br/noticia/detergente-ecologico-e-criado-com-fibra-de-madeira-e-milho-4681cc.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.85</priority>

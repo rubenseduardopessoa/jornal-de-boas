@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde-3d0cba.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:00:00-03:00</news:publication_date>
+      <news:title>Limpeza da orla carioca após Ano Novo é feita em tempo recorde</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/no-conselho-de-seguranca-portugal-promovera-dialogo-e-parcerias-e6607f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:00:00-03:00</news:publication_date>
+      <news:title>No Conselho de Segurança, Portugal promoverá diálogo e parcerias</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/times-square-reune-cerca-de-um-milhao-de-pessoas-para-celebrar-a-che-136685.html</loc>
     <news:news>
       <news:publication>
@@ -79,17 +101,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe.html</loc>
     <news:news>
       <news:publication>
@@ -153,6 +164,17 @@
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
       <news:title>Detergente ecológico é criado com fibra de madeira e milho</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/lei-antidesmatamento-da-uniao-europeia-entra-em-vigor-e-afeta-brasil-cbf130.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil</news:title>
     </news:news>
   </url>
   <url>
