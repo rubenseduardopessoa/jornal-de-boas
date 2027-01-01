@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Concursos Abertos em Minas Gerais (MG) (2027) — Jornal De Boas</title>
   <meta name="description" content="Veja concursos públicos abertos, autorizados e previstos em Minas Gerais (MG) e federais com provas no estado, atualizados a cada hora." />
-  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <meta name="robots" content="noindex, follow" />
   <meta name="theme-color" content="#0d2822" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -25,7 +25,7 @@
 --font-masthead:"Playfair Display",Georgia,serif;--font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 [data-theme="dark"]{--bg:#0c1211;--surface:#131d1b;--border:rgba(232,224,206,.12);--ink:#f3efe4;--ink-2:#c2bcb0;--ink-3:#8c867b;--accent:#34d399;--accent-2:#38bdf8}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;transition:background .3s ease,color .3s ease}
+body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.72;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;transition:background .3s ease,color .3s ease}
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .08s linear}
 header{background:var(--surface);backdrop-filter:blur(18px);border-top:2px solid var(--ink);border-bottom:3px double var(--border);position:sticky;top:0;z-index:20}
 .nav{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -66,8 +66,10 @@ a{color:var(--accent)}
 .related{margin-top:42px}
 .related h2{margin:0 0 18px}
 .rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.rel-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);transition:transform .2s ease}
-.rel-card:hover{transform:translateY(-3px)}
+.rel-card{position:relative;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.rel-card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.32) 50%,transparent 70%);transform:translateX(-125%);transition:transform .7s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.rel-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 16px 32px -18px rgba(5,150,105,.22)}
+.rel-card:hover::after{transform:translateX(125%)}
 .rel-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
 .rel-card div{padding:14px 16px}
 .rel-card span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
@@ -101,7 +103,7 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
 </head>
 <body>
   <div class="read-progress" id="readProgress" aria-hidden="true"></div>
-  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a><button type="button" class="theme-btn" id="pageThemeBtn" aria-label="Alternar modo claro e noturno" title="Alternar tema">🌙</button></div></div></header>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a class="back" href="/">Início</a><a class="back" href="/guias.html">Guias</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Cálculos</a><button type="button" class="theme-btn" id="pageThemeBtn" aria-label="Alternar modo claro e noturno" title="Alternar tema">🌙</button></div></div></header>
   <main>
 <div class="card" style="margin-bottom:24px">
     <div class="kicker"><a href="/concursos.html" style="color:var(--accent);text-decoration:none">← Radar Completo de Concursos</a> · Atualizado a cada hora</div>
@@ -145,7 +147,9 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
   <footer>
     <span>© 2027 Jornal De Boas</span>
     <a href="/">Notícias que fazem bem</a>
-    <a href="/concursos.html">Concursos Abertos</a>
+    <a href="/guias.html">Guias Originais</a>
+    <a href="/ferramentas.html">Central de Cálculos</a>
+    <a href="/concursos.html">Radar de Concursos</a>
     <a href="/promocoes.html">Promoções &amp; Milhas</a>
     <a href="/entretenimento.html">Entretenimento</a>
     <a href="/sobre.html">Sobre</a>

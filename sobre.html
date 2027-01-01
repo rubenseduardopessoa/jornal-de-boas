@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sobre &amp; Política Editorial — Jornal De Boas</title>
-  <meta name="description" content="Linha editorial, curadoria, créditos e direitos autorais do Jornal De Boas." />
+  <meta name="description" content="Linha editorial independente, produção autoral, ferramentas financeiras, créditos e direitos autorais do Jornal De Boas." />
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
   <meta name="theme-color" content="#0d2822" />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
@@ -18,7 +18,7 @@
 --font-masthead:"Playfair Display",Georgia,serif;--font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 [data-theme="dark"]{--bg:#0c1211;--surface:#131d1b;--border:rgba(232,224,206,.12);--ink:#f3efe4;--ink-2:#c2bcb0;--ink-3:#8c867b;--accent:#34d399;--accent-2:#38bdf8}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;transition:background .3s ease,color .3s ease}
+body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.72;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;transition:background .3s ease,color .3s ease}
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .08s linear}
 header{background:var(--surface);backdrop-filter:blur(18px);border-top:2px solid var(--ink);border-bottom:3px double var(--border);position:sticky;top:0;z-index:20}
 .nav{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -59,8 +59,10 @@ a{color:var(--accent)}
 .related{margin-top:42px}
 .related h2{margin:0 0 18px}
 .rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.rel-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);transition:transform .2s ease}
-.rel-card:hover{transform:translateY(-3px)}
+.rel-card{position:relative;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.rel-card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.32) 50%,transparent 70%);transform:translateX(-125%);transition:transform .7s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.rel-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 16px 32px -18px rgba(5,150,105,.22)}
+.rel-card:hover::after{transform:translateX(125%)}
 .rel-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
 .rel-card div{padding:14px 16px}
 .rel-card span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
@@ -94,31 +96,31 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
 </head>
 <body>
   <div class="read-progress" id="readProgress" aria-hidden="true"></div>
-  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a><button type="button" class="theme-btn" id="pageThemeBtn" aria-label="Alternar modo claro e noturno" title="Alternar tema">🌙</button></div></div></header>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a class="back" href="/">Início</a><a class="back" href="/guias.html">Guias</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Cálculos</a><button type="button" class="theme-btn" id="pageThemeBtn" aria-label="Alternar modo claro e noturno" title="Alternar tema">🌙</button></div></div></header>
   <main>
 <article class="card">
     <h1>Sobre o Jornal De Boas</h1>
-    <p class="lead">Um jornal digital dedicado a <strong>notícias que fazem bem</strong>: avanços reais em ciência, saúde, inovação tecnológica, meio ambiente, paz e cidadania, livres de violência — no Brasil (por estado) e no mundo (por continente e país).</p>
+    <p class="lead">Um portal brasileiro independente dedicado a <strong>jornalismo construtivo</strong>, <strong>guias educativos 100% originais</strong> e <strong>ferramentas gratuitas de finanças e cidadania</strong> — com leitura leve, visual limpo e zero violência gratuita.</p>
 
-    <h2>Linha editorial</h2>
-    <p>Reconhecemos e valorizamos o papel essencial do jornalismo tradicional em cobrir todos os acontecimentos. O Jornal De Boas é um espaço <strong>complementar</strong>: selecionamos avanços reais e verificáveis, sem violência gratuita, sensacionalismo ou disputas partidárias.</p>
+    <h2>1. Produção editorial autoral e utilidade pública</h2>
+    <p>Além da curadoria de avanços reais no Brasil e no mundo, a equipe do Jornal De Boas produz <a href="/guias.html">Guias Completos 100% originais</a> sobre finanças pessoais, financiamentos (SAC e Price), correção monetária, direitos trabalhistas (CLT), previdência (INSS/MEI), concursos públicos e milhas, integrados à nossa <a href="/ferramentas.html">Central de Cálculos &amp; Finanças</a> gratuita.</p>
 
-    <h2>Como as notícias são selecionadas</h2>
+    <h2>2. Linha editorial de notícias que fazem bem</h2>
+    <p>Reconhecemos e valorizamos o papel indispensável do jornalismo investigativo tradicional. O Jornal De Boas atua como espaço <strong>complementar e apartidário</strong>: selecionamos avanços reais e verificáveis em ciência, medicina, inovação tecnológica, energia limpa, diplomacia, meio ambiente e políticas públicas com resultados concretos, sem sensacionalismo nem polarização partidária.</p>
     <ul>
-      <li>Coleta automática contínua (a cada hora) em canais públicos (RSS) de instituições e veículos reconhecidos, como Agência Brasil, ONU News, NASA, MIT News, BBC News Brasil e publicações científicas.</li>
-      <li>Filtro editorial que prioriza curas, descobertas, inovação, acordos de paz, resgates e políticas públicas com resultado concreto.</li>
-      <li>Notícias comuns ficam no ar por até 3 dias; avanços de altíssimo impacto, por até 30 dias.</li>
-      <li>Tradução automática para português, inglês e espanhol — a versão original sempre está no link da fonte.</li>
+      <li>Atualização contínua em canais públicos (RSS) de instituições científicas e agências reconhecidas (Agência Brasil/EBC, Fiocruz, Câmara, Senado, ONU News, NASA, MIT News, BBC News Brasil, entre outras).</li>
+      <li>Janela de atualidade rigorosa: notícias regulares ficam em destaque por até 5 dias e grandes avanços de alto impacto por até 10 dias, sempre com as novidades de hoje no topo.</li>
+      <li>Leitura acessível em português, inglês e espanhol — o texto original da fonte permanece sempre linkado.</li>
     </ul>
 
-    <h2>Créditos e direitos autorais</h2>
+    <h2>3. Créditos e respeito integral aos direitos autorais (Lei nº 9.610/1998)</h2>
     <ul>
-      <li>Não reproduzimos matérias na íntegra: exibimos título, uma síntese curta e o link para a leitura completa na fonte original.</li>
-      <li>Toda chamada e imagem traz a identificação do veículo ou instituição de origem.</li>
-      <li>Todos os direitos sobre textos e imagens pertencem aos seus respectivos autores e veículos.</li>
+      <li><strong>Fontes públicas de licença aberta</strong> (como Agência Brasil/EBC, Fiocruz, Câmara, Senado, ONU News e NASA): reproduzidas com crédito explícito e link direto à publicação oficial, conforme suas licenças de acesso público.</li>
+      <li><strong>Veículos privados:</strong> exibimos exclusivamente breve síntese factual informativa (Art. 46 da Lei nº 9.610/1998), sempre com identificação clara do veículo e botão direto para a reportagem completa no site original.</li>
+      <li><strong>Guias e calculadoras:</strong> textos em <code>/guias/</code> e ferramentas em <code>/ferramentas.html</code>, <code>/emprestimos.html</code>, <code>/correcao-monetaria.html</code> e demais módulos são de autoria própria do Jornal De Boas.</li>
     </ul>
 
-    <div class="box"><strong>Remoção rápida:</strong> se você representa um veículo, fotógrafo ou instituição e deseja ajustar um crédito ou remover uma chamada/imagem, escreva para <a data-contact-email href="mailto:projectsrubens@gmail.com">projectsrubens@gmail.com</a>. Atendemos em até 24 horas úteis.</div>
+    <div class="box"><strong>Canal direto e remoção rápida:</strong> se você representa um veículo, fotógrafo, autor ou instituição e deseja ajustar um crédito ou solicitar a remoção de qualquer chamada ou imagem, escreva para <a data-contact-email href="mailto:projectsrubens@gmail.com">projectsrubens@gmail.com</a>. Atendemos em até 24 horas úteis.</div>
 </article>
   </main>
   <script>
@@ -135,9 +137,11 @@ footer a,footer button{color:var(--ink-3);font:inherit;background:none;border:0;
     })();
   </script>
   <footer>
-    <span>© 2026 Jornal De Boas</span>
+    <span>© 2027 Jornal De Boas</span>
     <a href="/">Notícias que fazem bem</a>
-    <a href="/concursos.html">Concursos Abertos</a>
+    <a href="/guias.html">Guias Originais</a>
+    <a href="/ferramentas.html">Central de Cálculos</a>
+    <a href="/concursos.html">Radar de Concursos</a>
     <a href="/promocoes.html">Promoções &amp; Milhas</a>
     <a href="/entretenimento.html">Entretenimento</a>
     <a href="/sobre.html">Sobre</a>

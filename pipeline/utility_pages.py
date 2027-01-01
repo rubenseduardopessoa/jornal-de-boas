@@ -409,12 +409,14 @@ def build_ferramentas_page(cfg: dict, page_fn: Callable) -> str:
 
   <section class="card" style="margin-top:24px">
     <div style="display:flex;flex-wrap:wrap;gap:10px">
+      <a class="tool-btn" href="/guias.html">📚 Guias Completos (Originais)</a>
       <a class="tool-btn" href="/cotacoes.html">💵 Dólar &amp; Euro Hoje</a>
       <a class="tool-btn" href="/feriados.html">📅 Próximos Feriados</a>
       <a class="tool-btn" href="/tempo.html">☀️ Previsão do Tempo</a>
-      <a class="tool-btn" href="/concursos.html">🏛️ Concursos Abertos</a>
+      <a class="tool-btn" href="/concursos.html">🏛️ Radar de Concursos</a>
       <a class="tool-btn" href="/promocoes.html">🏷️ Promoções &amp; Milhas</a>
     </div>
+    <p style="font-size:.76rem;color:var(--ink-3);margin:14px 0 0"><strong>Aviso legal:</strong> todas as calculadoras desta página são estimativas educativas gratuitas e não substituem aconselhamento contábil, jurídico, financeiro ou médico. Consulte nossos <a href="/termos.html">Termos de Uso</a>.</p>
   </section>
 
   <script>
@@ -828,11 +830,12 @@ def build_emprestimos_page(cfg: dict, page_fn: Callable) -> str:
     <p><strong>Qual compensa mais: Tabela SAC ou Tabela Price?</strong><br />No <strong>SAC</strong>, você amortiza o mesmo valor da dívida todo mês, por isso a 1ª parcela é mais alta e vai caindo — no final você paga <strong>menos juros</strong>. Na <strong>Price</strong>, todas as parcelas têm o mesmo valor, o que facilita caber no orçamento inicial, mas o total de juros ao fim do contrato é maior.</p>
     <p><strong>Como funciona o cálculo para descobrir a taxa de juros?</strong><br />Com o valor financiado, o número de parcelas e o valor de cada prestação, o simulador resolve a equação financeira da Tabela Price e devolve com precisão a taxa mensal (% a.m.), a taxa efetiva anual (% a.a.) e o total pago apenas em juros.</p>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
-      <a class="tool-btn" href="/ferramentas.html">💼 Calculadora de Salário Líquido &amp; Milhas</a>
+      <a class="tool-btn" href="/guias/tabela-sac-ou-price-qual-escolher.html">📚 Ler Guia Completo: SAC ou Price?</a>
+      <a class="tool-btn" href="/ferramentas.html">🧮 Central de Cálculos &amp; Finanças</a>
+      <a class="tool-btn" href="/correcao-monetaria.html">📊 Correção Monetária (Selic/IPCA)</a>
       <a class="tool-btn" href="/cotacoes.html">💵 Dólar &amp; Euro Hoje</a>
-      <a class="tool-btn" href="/concursos.html">🏛️ Radar de Concursos</a>
-      <a class="tool-btn" href="/promocoes.html">🏷️ Promoções &amp; Milhas</a>
     </div>
+    <p style="font-size:.76rem;color:var(--ink-3);margin:14px 0 0"><strong>Aviso legal:</strong> simulação estritamente educativa e matemática; não constitui oferta de crédito nem substitui o Custo Efetivo Total (CET) oficial do banco. Veja nossos <a href="/termos.html">Termos de Uso</a>.</p>
   </section>
 
   <script>
@@ -1024,11 +1027,12 @@ def build_correcao_page(cfg: dict, page_fn: Callable) -> str:
     <p><strong>IGP-M (FGV):</strong> muito utilizado no reajuste anual de contratos de aluguel e serviços.</p>
     <p><strong>CDI:</strong> principal referência de rendimento de CDBs e aplicações de renda fixa.</p>
     <div style="display:flex;flex-wrap:wrap;gap:10px;margin-top:16px">
+      <a class="tool-btn" href="/guias/correcao-monetaria-selic-ipca-igpm-cdi.html">📚 Ler Guia Completo: Quando Usar Selic, IPCA ou IGP-M?</a>
       <a class="tool-btn" href="/emprestimos.html">🏦 Simulador de Empréstimos (SAC &amp; Price)</a>
-      <a class="tool-btn" href="/ferramentas.html">💼 Salário Líquido, Milhas &amp; Férias</a>
+      <a class="tool-btn" href="/ferramentas.html">🧮 Central de Cálculos &amp; Finanças</a>
       <a class="tool-btn" href="/cotacoes.html">💵 Dólar &amp; Euro Hoje</a>
-      <a class="tool-btn" href="/concursos.html">🏛️ Radar de Concursos</a>
     </div>
+    <p style="font-size:.76rem;color:var(--ink-3);margin:14px 0 0"><strong>Aviso legal:</strong> cálculo informativo baseado nas séries públicas oficiais do Banco Central do Brasil (SGS). Para liquidações judiciais ou contratos formais, confirme sempre com advogado ou contador. Veja nossos <a href="/termos.html">Termos de Uso</a>.</p>
   </section>
 
   <script>

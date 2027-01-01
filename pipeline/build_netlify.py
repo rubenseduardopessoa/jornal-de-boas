@@ -67,7 +67,7 @@ PAGE_CSS = """
 --font-masthead:"Playfair Display",Georgia,serif;--font-serif:"Newsreader",Georgia,serif;--font-sans:"Plus Jakarta Sans",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
 [data-theme="dark"]{--bg:#0c1211;--surface:#131d1b;--border:rgba(232,224,206,.12);--ink:#f3efe4;--ink-2:#c2bcb0;--ink-3:#8c867b;--accent:#34d399;--accent-2:#38bdf8}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.7;-webkit-font-smoothing:antialiased;transition:background .3s ease,color .3s ease}
+body{font-family:var(--font-sans);background-color:var(--bg);color:var(--ink);line-height:1.72;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;transition:background .3s ease,color .3s ease}
 .read-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:99;background:linear-gradient(90deg,var(--accent),var(--accent-2));transition:width .08s linear}
 header{background:var(--surface);backdrop-filter:blur(18px);border-top:2px solid var(--ink);border-bottom:3px double var(--border);position:sticky;top:0;z-index:20}
 .nav{max-width:1040px;margin:0 auto;padding:12px 24px;display:flex;align-items:center;justify-content:space-between;gap:12px}
@@ -108,8 +108,10 @@ a{color:var(--accent)}
 .related{margin-top:42px}
 .related h2{margin:0 0 18px}
 .rel-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
-.rel-card{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);transition:transform .2s ease}
-.rel-card:hover{transform:translateY(-3px)}
+.rel-card{position:relative;display:flex;flex-direction:column;border-radius:16px;overflow:hidden;background:var(--surface);border:1px solid var(--border);text-decoration:none;color:var(--ink);transition:transform .24s ease,border-color .24s ease,box-shadow .24s ease}
+.rel-card::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.32) 50%,transparent 70%);transform:translateX(-125%);transition:transform .7s cubic-bezier(.22,1,.36,1);pointer-events:none}
+.rel-card:hover{transform:translateY(-3px);border-color:var(--accent);box-shadow:0 16px 32px -18px rgba(5,150,105,.22)}
+.rel-card:hover::after{transform:translateX(125%)}
 .rel-card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block}
 .rel-card div{padding:14px 16px}
 .rel-card span{display:block;font-size:.72rem;font-weight:700;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
@@ -163,7 +165,7 @@ def page(title: str, description: str, body: str, robots: str = "index, follow, 
 </head>
 <body>
   <div class="read-progress" id="readProgress" aria-hidden="true"></div>
-  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a class="back" href="/">Página Principal</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Utilidades</a><button type="button" class="theme-btn" id="pageThemeBtn" aria-label="Alternar modo claro e noturno" title="Alternar tema">🌙</button></div></div></header>
+  <header><div class="nav"><a class="brand" href="/"><img src="/favicon.svg" alt="" />Jornal De Boas</a><div style="display:flex;align-items:center;gap:12px;flex-wrap:wrap"><a class="back" href="/">Início</a><a class="back" href="/guias.html">Guias</a><a class="back" href="/concursos.html">Concursos</a><a class="back" href="/entretenimento.html">Entretenimento</a><a class="back" href="/promocoes.html">Promoções</a><a class="back" href="/ferramentas.html">Cálculos</a><button type="button" class="theme-btn" id="pageThemeBtn" aria-label="Alternar modo claro e noturno" title="Alternar tema">🌙</button></div></div></header>
   <main>
 {body}
   </main>
@@ -183,7 +185,9 @@ def page(title: str, description: str, body: str, robots: str = "index, follow, 
   <footer>
     <span>© {year} Jornal De Boas</span>
     <a href="/">Notícias que fazem bem</a>
-    <a href="/concursos.html">Concursos Abertos</a>
+    <a href="/guias.html">Guias Originais</a>
+    <a href="/ferramentas.html">Central de Cálculos</a>
+    <a href="/concursos.html">Radar de Concursos</a>
     <a href="/promocoes.html">Promoções &amp; Milhas</a>
     <a href="/entretenimento.html">Entretenimento</a>
     <a href="/sobre.html">Sobre</a>
@@ -204,84 +208,96 @@ def build_pages(cfg: dict) -> dict[str, str]:
 
     sobre = page(
         "Sobre & Política Editorial",
-        "Linha editorial, curadoria, créditos e direitos autorais do Jornal De Boas.",
+        "Linha editorial independente, produção autoral, ferramentas financeiras, créditos e direitos autorais do Jornal De Boas.",
         f"""<article class="card">
     <h1>Sobre o Jornal De Boas</h1>
-    <p class="lead">Um jornal digital dedicado a <strong>notícias que fazem bem</strong>: avanços reais em ciência, saúde, inovação tecnológica, meio ambiente, paz e cidadania, livres de violência — no Brasil (por estado) e no mundo (por continente e país).</p>
+    <p class="lead">Um portal brasileiro independente dedicado a <strong>jornalismo construtivo</strong>, <strong>guias educativos 100% originais</strong> e <strong>ferramentas gratuitas de finanças e cidadania</strong> — com leitura leve, visual limpo e zero violência gratuita.</p>
 
-    <h2>Linha editorial</h2>
-    <p>Reconhecemos e valorizamos o papel essencial do jornalismo tradicional em cobrir todos os acontecimentos. O Jornal De Boas é um espaço <strong>complementar</strong>: selecionamos avanços reais e verificáveis, sem violência gratuita, sensacionalismo ou disputas partidárias.</p>
+    <h2>1. Produção editorial autoral e utilidade pública</h2>
+    <p>Além da curadoria de avanços reais no Brasil e no mundo, a equipe do Jornal De Boas produz <a href="/guias.html">Guias Completos 100% originais</a> sobre finanças pessoais, financiamentos (SAC e Price), correção monetária, direitos trabalhistas (CLT), previdência (INSS/MEI), concursos públicos e milhas, integrados à nossa <a href="/ferramentas.html">Central de Cálculos &amp; Finanças</a> gratuita.</p>
 
-    <h2>Como as notícias são selecionadas</h2>
+    <h2>2. Linha editorial de notícias que fazem bem</h2>
+    <p>Reconhecemos e valorizamos o papel indispensável do jornalismo investigativo tradicional. O Jornal De Boas atua como espaço <strong>complementar e apartidário</strong>: selecionamos avanços reais e verificáveis em ciência, medicina, inovação tecnológica, energia limpa, diplomacia, meio ambiente e políticas públicas com resultados concretos, sem sensacionalismo nem polarização partidária.</p>
     <ul>
-      <li>Coleta automática contínua (a cada hora) em canais públicos (RSS) de instituições e veículos reconhecidos, como Agência Brasil, ONU News, NASA, MIT News, BBC News Brasil e publicações científicas.</li>
-      <li>Filtro editorial que prioriza curas, descobertas, inovação, acordos de paz, resgates e políticas públicas com resultado concreto.</li>
-      <li>Notícias comuns ficam no ar por até 3 dias; avanços de altíssimo impacto, por até 30 dias.</li>
-      <li>Tradução automática para português, inglês e espanhol — a versão original sempre está no link da fonte.</li>
+      <li>Atualização contínua em canais públicos (RSS) de instituições científicas e agências reconhecidas (Agência Brasil/EBC, Fiocruz, Câmara, Senado, ONU News, NASA, MIT News, BBC News Brasil, entre outras).</li>
+      <li>Janela de atualidade rigorosa: notícias regulares ficam em destaque por até 5 dias e grandes avanços de alto impacto por até 10 dias, sempre com as novidades de hoje no topo.</li>
+      <li>Leitura acessível em português, inglês e espanhol — o texto original da fonte permanece sempre linkado.</li>
     </ul>
 
-    <h2>Créditos e direitos autorais</h2>
+    <h2>3. Créditos e respeito integral aos direitos autorais (Lei nº 9.610/1998)</h2>
     <ul>
-      <li>Não reproduzimos matérias na íntegra: exibimos título, uma síntese curta e o link para a leitura completa na fonte original.</li>
-      <li>Toda chamada e imagem traz a identificação do veículo ou instituição de origem.</li>
-      <li>Todos os direitos sobre textos e imagens pertencem aos seus respectivos autores e veículos.</li>
+      <li><strong>Fontes públicas de licença aberta</strong> (como Agência Brasil/EBC, Fiocruz, Câmara, Senado, ONU News e NASA): reproduzidas com crédito explícito e link direto à publicação oficial, conforme suas licenças de acesso público.</li>
+      <li><strong>Veículos privados:</strong> exibimos exclusivamente breve síntese factual informativa (Art. 46 da Lei nº 9.610/1998), sempre com identificação clara do veículo e botão direto para a reportagem completa no site original.</li>
+      <li><strong>Guias e calculadoras:</strong> textos em <code>/guias/</code> e ferramentas em <code>/ferramentas.html</code>, <code>/emprestimos.html</code>, <code>/correcao-monetaria.html</code> e demais módulos são de autoria própria do Jornal De Boas.</li>
     </ul>
 
-    <div class="box"><strong>Remoção rápida:</strong> se você representa um veículo, fotógrafo ou instituição e deseja ajustar um crédito ou remover uma chamada/imagem, escreva para {mail}. Atendemos em até 24 horas úteis.</div>
+    <div class="box"><strong>Canal direto e remoção rápida:</strong> se você representa um veículo, fotógrafo, autor ou instituição e deseja ajustar um crédito ou solicitar a remoção de qualquer chamada ou imagem, escreva para {mail}. Atendemos em até 24 horas úteis.</div>
 </article>""",
     )
 
     privacidade = page(
         "Política de Privacidade e Cookies",
-        "Como o Jornal De Boas trata dados pessoais, cookies, estatísticas e publicidade, conforme a LGPD.",
+        "Como o Jornal De Boas trata dados pessoais, cookies, Google Analytics, Google AdSense e APIs públicas, conforme a LGPD.",
         f"""<article class="card">
     <h1>Política de Privacidade e Cookies</h1>
     <p class="updated">Última atualização: {today}</p>
-    <p>Esta política explica como o <strong>Jornal De Boas</strong> trata informações dos visitantes, em conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
+    <p>Esta política explica de forma clara como o <strong>Jornal De Boas</strong> (<code>jornaldeboas.com.br</code>) trata informações dos visitantes, em estrita conformidade com a Lei Geral de Proteção de Dados (Lei nº 13.709/2018 — LGPD).</p>
 
-    <h2>1. Dados que coletamos</h2>
+    <h2>1. Dados coletados e princípio da minimização</h2>
     <ul>
-      <li><strong>Não exigimos cadastro</strong> e não pedimos nome, CPF ou telefone para ler o jornal.</li>
-      <li><strong>Preferências locais:</strong> idioma (PT/EN/ES), tema claro/escuro e sua escolha de cookies ficam salvos apenas no seu navegador (armazenamento local).</li>
-      <li><strong>Dados técnicos:</strong> nossa hospedagem (Netlify) pode registrar dados técnicos de acesso, como endereço IP e tipo de navegador, para segurança e funcionamento do site.</li>
-      <li><strong>Contato:</strong> se você nos enviar um e-mail, usaremos seus dados apenas para responder.</li>
+      <li><strong>Sem cadastro obrigatório:</strong> você lê notícias, consulta guias e usa todas as calculadoras gratuitamente sem informar nome, CPF, senha ou telefone.</li>
+      <li><strong>Cálculos locais no navegador:</strong> valores digitados em nossas calculadoras (salário, empréstimos, rescisão, IMC, etc.) são processados localmente no seu próprio dispositivo e <strong>não</strong> são salvos em nenhum banco de dados nosso.</li>
+      <li><strong>Preferências locais:</strong> idioma (PT/EN/ES), tema claro/noturno e sua escolha de cookies ficam salvos apenas no armazenamento local do seu navegador.</li>
+      <li><strong>Hospedagem e registros técnicos:</strong> o portal é hospedado no <strong>GitHub Pages</strong>, que pode processar logs técnicos mínimos (como IP e agente de navegador) para segurança, proteção contra ataques e entrega HTTPS.</li>
+      <li><strong>Formulários voluntários:</strong> caso você envie voluntariamente uma mensagem pela página de Contato ou assine um alerta por e-mail, os dados são encaminhados via <strong>FormSubmit</strong> exclusivamente para responder ou enviar o alerta solicitado.</li>
     </ul>
 
-    <h2>2. Cookies</h2>
-    <p>Ao entrar no site, você escolhe entre <strong>“Aceitar todos”</strong> ou <strong>“Apenas essenciais”</strong>. Você pode mudar a escolha a qualquer momento pelo link “Preferências de cookies” no rodapé.</p>
+    <h2>2. Cookies e gerenciamento de consentimento</h2>
+    <p>Ao acessar o portal, você escolhe livremente entre <strong>“Aceitar todos”</strong> ou <strong>“Apenas essenciais”</strong>, podendo alterar ou revogar sua escolha a qualquer momento pelo botão “Preferências de cookies” no rodapé.</p>
     <ul>
-      <li><strong>Essenciais:</strong> necessários para lembrar suas preferências. Sempre ativos.</li>
-      <li><strong>Estatísticas (Google Analytics):</strong> nos ajudam a entender, de forma agregada, quais conteúdos são mais lidos. Só são ativados com o seu consentimento.</li>
-      <li><strong>Publicidade (Google AdSense):</strong> permitem exibir anúncios que mantêm o jornal gratuito. Sem consentimento, podem ser exibidos anúncios não personalizados.</li>
+      <li><strong>Essenciais:</strong> mantêm suas preferências de tema, idioma e consentimento.</li>
+      <li><strong>Estatísticas (Google Analytics 4 — Consent Mode v2):</strong> métricas agregadas de audiência para melhorar a experiência editorial, ativadas somente mediante seu consentimento.</li>
+      <li><strong>Publicidade (Google AdSense):</strong> viabiliza a manutenção 100% gratuita do jornal. Sem consentimento para personalização, o Google pode exibir apenas anúncios não personalizados.</li>
     </ul>
 
-    <h2>3. Publicidade do Google</h2>
-    <p>O Jornal De Boas pode exibir anúncios do Google AdSense. Fornecedores terceiros, incluindo o Google, usam cookies para veicular anúncios com base em visitas anteriores do usuário a este e a outros sites.</p>
-    <p>Você pode desativar a publicidade personalizada em <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de anúncios do Google</a> e conhecer como o Google usa dados em <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
+    <h2>3. Publicidade de terceiros (Google AdSense)</h2>
+    <p>O Jornal De Boas utiliza o Google AdSense. O Google e fornecedores parceiros podem usar cookies para exibir anúncios relevantes com base em visitas anteriores a este e a outros sites. Você pode gerenciar ou desativar anúncios personalizados em <a href="https://adssettings.google.com" target="_blank" rel="noopener">Configurações de anúncios do Google</a> e saber como o Google trata dados em <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">policies.google.com/technologies/partner-sites</a>.</p>
 
-    <h2>4. Links e imagens de terceiros</h2>
-    <p>As chamadas levam para sites de outros veículos e instituições, que possuem suas próprias políticas de privacidade. Algumas imagens são carregadas diretamente dos servidores das fontes originais.</p>
+    <h2>4. Consultas a APIs públicas e links externos</h2>
+    <p>Para entregar dados ao vivo sem exigir cadastro, módulos específicos consultam diretamente APIs públicas oficiais e abertas pelo seu navegador: <strong>Banco Central do Brasil (SGS)</strong> para Selic/IPCA/IGP-M/CDI, <strong>AwesomeAPI</strong> para câmbio e <strong>Open-Meteo</strong> para previsão do tempo. Links externos (fontes de notícias, editais, parceiros e afiliados) levam a sites de terceiros com políticas próprias.</p>
 
-    <h2>5. Seus direitos (LGPD)</h2>
-    <p>Você pode solicitar confirmação, acesso, correção, anonimização, portabilidade ou exclusão de dados pessoais, além de revogar consentimentos, pelo e-mail {mail}.</p>
+    <h2>5. Seus direitos como titular (LGPD)</h2>
+    <p>Você pode solicitar confirmação de tratamento, acesso, correção, eliminação ou revogação de consentimento a qualquer momento pelo e-mail {mail}.</p>
 </article>""",
     )
 
     termos = page(
-        "Termos de Uso",
-        "Condições de uso do Jornal De Boas.",
+        "Termos de Uso e Isenção de Responsabilidade",
+        "Condições de uso, direitos autorais, isenção de responsabilidade para calculadoras e transparência de afiliados do Jornal De Boas.",
         f"""<article class="card">
-    <h1>Termos de Uso</h1>
+    <h1>Termos de Uso e Isenção de Responsabilidade</h1>
     <p class="updated">Última atualização: {today}</p>
-    <h2>1. Sobre o serviço</h2>
-    <p>O Jornal De Boas é um jornal digital gratuito de curadoria de notícias que fazem bem, com chamadas curtas e links para as publicações originais.</p>
-    <h2>2. Conteúdo de terceiros</h2>
-    <p>Títulos, sínteses e imagens exibidos pertencem aos seus respectivos veículos e autores, sempre creditados. A leitura completa acontece no site da fonte original.</p>
-    <h2>3. Precisão, Concursos, Promoções e Traduções</h2>
-    <p>Trabalhamos apenas com fontes públicas e reconhecidas, mas traduções automáticas podem conter imprecisões; em caso de dúvida, prevalece o texto original. O conteúdo é informativo e não substitui orientação médica ou profissional.</p>
-    <p><strong>Concursos Públicos, Eventos e Promoções:</strong> prazos de inscrição, valores de salários, bancas, datas de espetáculos, preços de passagens aéreas, regras de troca de milhas, pontos, cupons e descontos podem mudar a qualquer momento sem aviso prévio. Confirme sempre as condições finais diretamente no edital oficial, na organizadora do evento ou no site do anunciante/parceiro antes de tomar qualquer decisão ou compra.</p>
-    <h2>4. Publicidade, Links de Afiliado e Contato</h2>
-    <p>Anúncios são identificados como “Publicidade”. Alguns links podem gerar comissão de afiliado (como Amazon Associados e Mercado Livre), sem nenhum custo extra para o leitor. Dúvidas, pedidos de remoção ou contato: {mail}. Estes termos são regidos pelas leis do Brasil.</p>
+
+    <h2>1. Sobre o portal</h2>
+    <p>O <strong>Jornal De Boas</strong> é um portal digital gratuito e independente que reúne guias autorais, calculadoras interativas de utilidade pública e curadoria de notícias positivas verificadas.</p>
+
+    <h2>2. Propriedade intelectual e conteúdo de terceiros</h2>
+    <p>Os guias originais em <code>/guias/</code>, o design, o código das calculadoras e a identidade visual (incluindo o mascote Patinho De Boas) pertencem ao Jornal De Boas. Títulos, sínteses e imagens de notícias curadas pertencem aos seus respectivos veículos e instituições de origem, sempre devidamente creditados com link para a fonte original.</p>
+
+    <h2>3. Calculadoras financeiras, trabalhistas, previdenciárias e de saúde</h2>
+    <p>Todas as ferramentas da Central de Cálculos &amp; Finanças (empréstimos SAC e Price, cálculo de taxa de juros, atualização de valores/correção monetária, salário líquido, rescisão CLT/FGTS, INSS/MEI, milhas, combustível e IMC/hidratação) têm <strong>caráter estritamente educativo, simulatório e informativo</strong>:</p>
+    <ul>
+      <li>Os resultados são estimativas matemáticas e <strong>não substituem</strong> orientação individualizada de contador, advogado, consultor financeiro, instituição bancária ou médico/nutricionista.</li>
+      <li>O Jornal De Boas <strong>não</strong> realiza oferta de crédito, empréstimos, investimentos nem intermediação financeira.</li>
+      <li>Antes de assinar contratos, tomar decisões jurídicas, fiscais ou médicas, confirme sempre os valores oficiais junto ao órgão competente (Banco Central, Receita Federal, Meu INSS, banco ou profissional habilitado).</li>
+    </ul>
+
+    <h2>4. Concursos Públicos, Eventos, Promoções e Traduções</h2>
+    <p>Prazos de inscrição, salários, bancas, datas de eventos, preços de passagens, regras de milhas, cupons e descontos podem ser alterados a qualquer momento pelas organizadoras ou anunciantes sem aviso prévio. Confirme sempre as regras diretamente no edital oficial ou no site do anunciante antes de qualquer pagamento. Traduções automáticas (EN/ES) são oferecidas como conveniência, prevalecendo sempre o texto original da fonte.</p>
+
+    <h2>5. Publicidade, Links de Afiliado e Foro</h2>
+    <p>Espaços publicitários são exibidos via Google AdSense. Em conformidade com o Código de Defesa do Consumidor (Art. 36), informamos com transparência que alguns links externos de parceiros (incluindo <strong>Gran Cursos Online, Amazon Associados e Mercado Livre</strong>) são links de afiliado e podem gerar comissão ao portal caso você realize uma compra qualificada, <strong>sem nenhum custo adicional para você</strong>.</p>
+    <p>Dúvidas, sugestões ou solicitações de remoção: {mail}. Estes termos são regidos pelas leis da República Federativa do Brasil.</p>
 </article>""",
     )
 
@@ -1763,7 +1779,7 @@ def build_concursos_seo_hubs(cfg: dict, conc_data: dict, out_dir: Path) -> list[
     </div>
   </section>"""
 
-        html_out = page(title, desc, body, extra_head=extra_head)
+        html_out = page(title, desc, body, robots="noindex, follow", extra_head=extra_head)
         (hub_dir / f"{slug}.html").write_text(html_out, encoding="utf-8")
         generated.append({"path": rel_path, "lastmod": today})
 
@@ -2019,7 +2035,7 @@ def build_noticias_seo_hubs(cfg: dict, articles: list[dict], out_dir: Path) -> l
   <section class="rel-grid">{''.join(cards)}</section>
   <div class="ad-slot" data-slot="middle" aria-hidden="true"></div>"""
 
-        (hub_dir / f"{slug}.html").write_text(page(title, desc, body, extra_head=extra_head), encoding="utf-8")
+        (hub_dir / f"{slug}.html").write_text(page(title, desc, body, robots="noindex, follow", extra_head=extra_head), encoding="utf-8")
         generated.append({"path": rel_path, "lastmod": today, "url": full_url, "title": title})
     return generated
 
@@ -2064,9 +2080,8 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hub
 
     static_urls = [
         ("/", today, "hourly", "1.0"),
-        ("/concursos.html", today, "hourly", "0.95"),
-        ("/promocoes.html", today, "hourly", "0.95"),
-        ("/cotacoes.html", today, "hourly", "0.95"),
+        ("/guias.html", today, "weekly", "0.95"),
+        ("/ferramentas.html", today, "weekly", "0.95"),
         ("/emprestimos.html", today, "weekly", "0.95"),
         ("/correcao-monetaria.html", today, "weekly", "0.95"),
         ("/rescisao.html", today, "weekly", "0.95"),
@@ -2074,14 +2089,16 @@ def build_seo_files(out: Path, cfg: dict, article_entries: list[dict], extra_hub
         ("/porcentagem.html", today, "weekly", "0.95"),
         ("/combustivel.html", today, "weekly", "0.90"),
         ("/saude.html", today, "weekly", "0.90"),
-        ("/ferramentas.html", today, "weekly", "0.95"),
+        ("/cotacoes.html", today, "hourly", "0.95"),
         ("/feriados.html", today, "weekly", "0.90"),
         ("/tempo.html", today, "hourly", "0.95"),
-        ("/entretenimento.html", today, "hourly", "0.9"),
-        ("/sobre.html", today, "monthly", "0.6"),
-        ("/contato.html", today, "monthly", "0.5"),
-        ("/privacidade.html", today, "yearly", "0.3"),
-        ("/termos.html", today, "yearly", "0.3"),
+        ("/concursos.html", today, "hourly", "0.95"),
+        ("/promocoes.html", today, "hourly", "0.90"),
+        ("/entretenimento.html", today, "hourly", "0.90"),
+        ("/sobre.html", today, "monthly", "0.7"),
+        ("/contato.html", today, "monthly", "0.6"),
+        ("/privacidade.html", today, "yearly", "0.4"),
+        ("/termos.html", today, "yearly", "0.4"),
     ]
     hub_urls = [(h["path"], h["lastmod"], "hourly", "0.90") for h in (extra_hubs or [])]
     all_urls = static_urls + hub_urls + [(a["path"], a["lastmod"], "daily", "0.85") for a in article_entries]
@@ -2244,10 +2261,15 @@ def main() -> None:
         (ROOT / name).write_text(content, encoding="utf-8")
         (PACK / name).write_text(content, encoding="utf-8")
 
-    # 2b. Páginas SEO programáticas de Concursos (/concursos/*.html) e Notícias (/noticias/*.html)
-    conc_hubs = build_concursos_seo_hubs(cfg, conc_data, PACK)
-    news_hubs = build_noticias_seo_hubs(cfg, articles, PACK)
-    all_hubs = news_hubs + conc_hubs
+    # 2b. Guias Completos 100% Originais (/guias.html e /guias/*.html — alto valor editorial AdSense)
+    from original_guides import build_original_guides
+    guide_entries = build_original_guides(cfg, page, PACK)
+    shutil.copy2(PACK / "guias.html", ROOT / "guias.html")
+
+    # 2c. Páginas auxiliares de filtro (mantidas no ar com noindex, follow para evitar thin-content no AdSense)
+    build_concursos_seo_hubs(cfg, conc_data, PACK)
+    build_noticias_seo_hubs(cfg, articles, PACK)
+    all_hubs = guide_entries
 
     for extra_json in ("entertainment.json", "concursos.json", "promocoes.json"):
         src_j = ROOT / "data" / extra_json

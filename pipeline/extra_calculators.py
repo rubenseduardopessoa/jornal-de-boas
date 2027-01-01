@@ -26,8 +26,9 @@ CALC_CSS = """
 
 MOD_NAV_HTML = """
   <section class="card" style="margin-top:24px">
-    <div style="font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-bottom:8px">Central de Cálculos &amp; Finanças</div>
+    <div style="font-size:.74rem;font-weight:800;text-transform:uppercase;letter-spacing:.08em;color:var(--accent);margin-bottom:8px">Central de Cálculos, Finanças &amp; Guias Originais</div>
     <div class="mod-nav">
+      <a class="tool-btn" href="/guias.html">📚 Guias Completos (Originais)</a>
       <a class="tool-btn" href="/ferramentas.html">🧮 Todos os Cálculos</a>
       <a class="tool-btn" href="/emprestimos.html">🏦 Empréstimos (SAC &amp; Price)</a>
       <a class="tool-btn" href="/correcao-monetaria.html">📊 Correção Monetária (Selic/IPCA)</a>
@@ -37,6 +38,7 @@ MOD_NAV_HTML = """
       <a class="tool-btn" href="/combustivel.html">⛽ Álcool ou Gasolina</a>
       <a class="tool-btn" href="/saude.html">💚 IMC &amp; Água Diária</a>
     </div>
+    <p style="font-size:.75rem;color:var(--ink-3);margin:14px 0 0"><strong>Aviso legal:</strong> todas as calculadoras do Jornal De Boas têm caráter exclusivamente informativo e educativo, não substituindo orientação profissional de contador, advogado, banco ou médico. Consulte nossos <a href="/termos.html">Termos de Uso</a>.</p>
   </section>"""
 
 

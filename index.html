@@ -193,11 +193,13 @@
       font-family: var(--font-sans);
       background-color: var(--bg);
       color: var(--ink);
-      line-height: 1.55;
+      line-height: 1.58;
       min-height: 100vh;
       overflow-x: hidden;
+      text-rendering: optimizeLegibility;
       -webkit-font-smoothing: antialiased;
-      transition: background 0.45s ease, color 0.35s ease;
+      -moz-osx-font-smoothing: grayscale;
+      transition: background 0.35s ease, color 0.3s ease;
     }
 
     /* Papel de parede sutil e elegante de jornal impresso bem apagadinho no topo */
@@ -233,8 +235,8 @@
     .ambient-glow {
       position: absolute;
       border-radius: 50%;
-      filter: blur(130px);
-      animation: floatGlow 26s ease-in-out infinite alternate;
+      filter: blur(140px);
+      opacity: 0.72;
     }
     .ambient-glow.a { width: 46vw; height: 46vw; top: -18vw; left: -10vw; background: radial-gradient(circle, var(--aurora-a), transparent 70%); }
     .ambient-glow.b { width: 42vw; height: 42vw; top: 0; right: -12vw; background: radial-gradient(circle, var(--aurora-b), transparent 70%); animation-delay: -8s; }
@@ -1715,6 +1717,45 @@
       .hero-side-stack { grid-template-columns: 1fr 1fr; grid-template-rows: auto; }
     }
 
+    /* Seção Guias Originais 4K (flash especular suave SÓ ao passar o mouse — zero poluição visual) */
+    .home-guides-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+    }
+    .home-guide-card {
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      padding: 20px;
+      border-radius: 16px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      text-decoration: none;
+      color: var(--ink);
+      transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+    }
+    .home-guide-card::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.36) 50%, transparent 70%);
+      transform: translateX(-125%);
+      transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1);
+      pointer-events: none;
+    }
+    .home-guide-card:hover {
+      transform: translateY(-3px);
+      border-color: var(--accent);
+      box-shadow: 0 16px 32px -18px rgba(5, 150, 105, 0.24);
+    }
+    .home-guide-card:hover::after { transform: translateX(125%); }
+    .home-guide-cat { font-size: 0.7rem; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); }
+    .home-guide-card h3 { font-family: var(--font-serif); font-size: 1.08rem; font-weight: 700; line-height: 1.3; margin: 0; }
+    .home-guide-card p { font-size: 0.84rem; color: var(--ink-2); line-height: 1.5; margin: 0; }
+
     .scroll-rail { position: relative; display: flex; align-items: center; min-width: 0; }
     .scroll-hint-btn { display: none; }
     .app-menu-btn, .app-bottom-nav, .app-drawer-backdrop, .app-drawer { display: none; }
@@ -2053,10 +2094,11 @@
       </div>
       <span class="nav-divider" aria-hidden="true"></span>
       <div class="nav-module-group">
+        <a class="nav-module-link" href="./guias.html">Guias</a>
         <a class="nav-module-link" href="./concursos.html">Concursos</a>
         <a class="nav-module-link" href="./entretenimento.html">Entretenimento</a>
         <a class="nav-module-link" href="./promocoes.html">Promoções</a>
-        <a class="nav-module-link" href="./ferramentas.html">Utilidades</a>
+        <a class="nav-module-link" href="./ferramentas.html">Cálculos</a>
       </div>
     </div>
   </div>
@@ -2131,6 +2173,39 @@
       <p class="picks-disclosure" id="picksDisclosure"></p>
     </section>
 
+    <!-- Guias Completos 100% Originais da Redação Jornal De Boas -->
+    <section class="picks-section" style="margin-top:34px" aria-label="Guias originais do Jornal De Boas">
+      <div class="picks-head">
+        <div>
+          <div style="font-size:.72rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:4px">Produção Editorial 100% Original</div>
+          <h2 class="picks-title" style="margin:0">📚 Guias Completos &amp; Análises Práticas (2027)</h2>
+        </div>
+        <a class="r-btn" href="./guias.html">Ver todos os 8 guias originais →</a>
+      </div>
+      <div class="home-guides-grid">
+        <a class="home-guide-card" href="./guias/tabela-sac-ou-price-qual-escolher.html">
+          <span class="home-guide-cat">Finanças · 7 min</span>
+          <h3>Tabela SAC ou Price: Guia Completo com Comparação Real</h3>
+          <p>Simulação numérica lado a lado, CET, taxa reversa da parcela e como economizar milhares em juros.</p>
+        </a>
+        <a class="home-guide-card" href="./guias/correcao-monetaria-selic-ipca-igpm-cdi.html">
+          <span class="home-guide-cat">Economia · 7 min</span>
+          <h3>Quando Usar Selic, IPCA, IGP-M ou CDI na Correção Monetária</h3>
+          <p>Entenda cada indicador oficial do Banco Central e saiba exatamente qual aplicar em contratos e cálculos.</p>
+        </a>
+        <a class="home-guide-card" href="./guias/como-passar-em-concursos-publicos-2027.html">
+          <span class="home-guide-cat">Carreira Pública · 8 min</span>
+          <h3>Como Passar em Concursos em 2027: Bancas e Ciclo de Estudos</h3>
+          <p>O perfil real de Cebraspe, FGV, FCC e Vunesp e o método 40/40/20 para estudar com constância.</p>
+        </a>
+        <a class="home-guide-card" href="./guias/rescisao-trabalhista-clt-direitos-fgts.html">
+          <span class="home-guide-cat">Direitos CLT · 7 min</span>
+          <h3>Rescisão Trabalhista CLT: Verbas, Prazos e Multa de 40% do FGTS</h3>
+          <p>Tabela clara comparando demissão sem justa causa, pedido de demissão, acordo e seguro-desemprego.</p>
+        </a>
+      </div>
+    </section>
+
     <!-- Newsletter gratuita na Capa (construção de audiência recorrente) -->
     <section class="home-nl-box" aria-label="Newsletter gratuita Jornal De Boas">
       <div>
@@ -2148,23 +2223,8 @@
     <section class="picks-section" style="margin-top:28px;padding:20px 24px" aria-label="Guias e serviços mais buscados">
       <div style="font-size:.72rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);margin-bottom:10px">Explorar no Jornal De Boas</div>
       <div style="display:flex;flex-wrap:wrap;gap:7px">
-        <a class="r-btn" href="./noticias/noticias-hoje.html">📰 Notícias Hoje</a>
-        <a class="r-btn" href="./noticias/noticias-boas.html">✨ Notícias Boas</a>
-        <a class="r-btn" href="./noticias/noticias-brasil.html">🇧🇷 Notícias do Brasil</a>
-        <a class="r-btn" href="./noticias/noticias-mundo.html">🌎 Notícias do Mundo</a>
-        <a class="r-btn" href="./noticias/saude-curas.html">🩺 Saúde &amp; Curas</a>
-        <a class="r-btn" href="./noticias/ciencia-tecnologia.html">🔬 Ciência &amp; Tecnologia</a>
-        <a class="r-btn" href="./noticias/meio-ambiente-energia.html">🌿 Meio Ambiente &amp; Energia</a>
-        <a class="r-btn" href="./noticias/diplomacia-economia.html">🤝 Diplomacia &amp; Economia</a>
-        <a class="r-btn" href="./concursos.html">🏛️ Radar de Concursos 2026/2027</a>
-        <a class="r-btn" href="./concursos/edital-publicado.html">Concursos Abertos Hoje</a>
-        <a class="r-btn" href="./concursos/previstos-2027.html">Concursos Previstos 2027</a>
-        <a class="r-btn" href="./concursos/acima-20-mil.html">Concursos +R$ 20 mil</a>
-        <a class="r-btn" href="./concursos/acima-30-mil.html">Concursos +R$ 30 mil</a>
-        <a class="r-btn" href="./concursos/nivel-medio.html">Concursos Nível Médio</a>
-        <a class="r-btn" href="./concursos/banca-cebraspe.html">Banca Cebraspe</a>
-        <a class="r-btn" href="./concursos/banca-fgv.html">Banca FGV</a>
-        <a class="r-btn" href="./concursos/comercio-exterior.html">Diplomacia &amp; Comércio Exterior</a>
+        <a class="r-btn" href="./guias.html">📚 Guias Completos (Originais)</a>
+        <a class="r-btn" href="./concursos.html">🏛️ Radar de Concursos 2027</a>
         <a class="r-btn" href="./promocoes.html">✈️ Promoções de Milhas &amp; Passagens</a>
         <a class="r-btn" href="./cotacoes.html">💵 Dólar Hoje &amp; Euro ao Vivo</a>
         <a class="r-btn" href="./ferramentas.html">🧮 Central de Cálculos &amp; Finanças</a>
@@ -2191,7 +2251,8 @@
       <div style="font-size: 0.8rem; color: var(--ink-3); text-align: right;">
         <div id="footerRight"></div>
         <div class="footer-links">
-          <a href="./concursos.html">Concursos Abertos</a>
+          <a href="./guias.html">Guias Originais</a>
+          <a href="./concursos.html">Radar de Concursos</a>
           <a href="./promocoes.html">Promoções &amp; Milhas</a>
           <a href="./entretenimento.html">Entretenimento</a>
           <a href="./cotacoes.html">Dólar &amp; Euro Hoje</a>
@@ -5189,6 +5250,7 @@ La previsión de inflación era del 5,38%, mientras que la estimación de crecim
     <div>
       <div class="drawer-sec-title">Módulos &amp; Utilidades</div>
       <div class="drawer-grid">
+        <a class="drawer-pill" href="./guias.html" style="grid-column:1/-1">📚 Guias Completos (Originais)</a>
         <a class="drawer-pill" href="./concursos.html">🏛️ Concursos</a>
         <a class="drawer-pill" href="./entretenimento.html">🎬 Entretenimento</a>
         <a class="drawer-pill" href="./promocoes.html">🏷️ Promoções</a>
