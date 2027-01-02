@@ -1,9 +1,9 @@
 {
   "meta": {
-    "generated_at": "2027-01-01T19:40:00",
-    "active_documents": 30,
+    "generated_at": "2027-01-02T01:23:35",
+    "active_documents": 26,
     "high_impact_count": 17,
-    "standard_count": 13,
+    "standard_count": 9,
     "update_mode": "full_refresh"
   },
   "articles": [
@@ -26,7 +26,7 @@
       "image_fallback": "https://imagens.ebc.com.br/V1RCIZJ4mLUsji-hy2-E2CY9sos=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2027/01/01/operacao_limpeza.01.jpg?itok=eK4p29-A",
       "image_alt": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Limpeza da orla carioca após Ano Novo é feita em tempo recorde",
@@ -65,7 +65,7 @@
       "image_fallback": "https://global.unitednations.entermediadb.net/assets/mediadb/services/module/asset/downloads/preset/Collections/Production%20Library/2026/09/25-09-2026-Luis-Montenegro-interview.jpg/image560x340cropped.jpg",
       "image_alt": "No Conselho de Segurança, Portugal promoverá diálogo e parcerias",
       "retention_days": 10,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "No Conselho de Segurança, Portugal promoverá diálogo e parcerias",
@@ -104,7 +104,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/9159199a-05b8-11f2-b60b-59ec80bf33d0/w:1024/p:16x9/2027-01-01T052520Z-1809997285-RC2HJPAORJTZ-RTRMADP-3-NEW-YEAR-USA-NEW-YORK.jpg",
       "image_alt": "Times Square reúne cerca de um milhão de pessoas para celebrar a chegada de 2027",
       "retention_days": 5,
-      "age_days": 0,
+      "age_days": 1,
       "translations": {
         "pt": {
           "title": "Times Square reúne cerca de um milhão de pessoas para celebrar a chegada de 2027",
@@ -143,7 +143,7 @@
       "image_fallback": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/solar-system/skywatching/2027/january/Quadrantid%20fireball_New%20Mexico_20200103_Mike%20Lewinski%20via%20Flickr_CC%20BY.jpg?w=2048&h=2048&fit=clip",
       "image_alt": "E aí: dicas de observação do céu de janeiro de 2027 da NASA",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "E aí: dicas de observação do céu de janeiro de 2027 da NASA",
@@ -182,7 +182,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/b787/live/584d26a0-04f0-11f2-857b-116d6e26972c.jpg",
       "image_alt": "Em áudio | 4 pesquisas científicas que pareciam absurdas, mas tiveram resultados brilhantes",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Em áudio | 4 pesquisas científicas que pareciam absurdas, mas tiveram resultados brilhantes",
@@ -221,7 +221,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/qMUZQovIIJiMZFhXbg4EP0QfA-c=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/3/i/XQEkCVT86apbAqipFRsg/2026-09-30t002232z-896588131-rc28tna9yyzz-rtrmadp-3-usa-ai-whitehouse.jpg",
       "image_alt": "Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
       "retention_days": 10,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Assistente de IA da SpaceX teria sido treinado indevidamente com tecnologia da Anthropic; Musk minimiza o caso",
@@ -242,45 +242,6 @@
       "slug": "assistente-de-ia-da-spacex-teria-sido-treinado-indevidamente-com-tec-2c2cf3"
     },
     {
-      "id": "live-b47ff1808568",
-      "title": "Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista",
-      "subtitle": "A Rússia e a Ucrânia estabeleceram uma trégua de 48 horas, sob mediação dos Estados Unidos, que começou à 0h01 desta quinta-feira (31), pelo horário de Moscou (18h01 de quarta-feira em Brasília), após uma série…",
-      "summary": "A Rússia e a Ucrânia estabeleceram uma trégua de 48 horas, sob mediação dos Estados Unidos, que começou à 0h01 desta quinta-feira (31), pelo horário de Moscou (18h01 de quarta-feira em Brasília), após uma série de ataques entre os dois países. A curta trégua de Ano-Novo é a segunda das três interrupções nos combates mediadas pelos EUA para as festas de fim de ano. Três cessar-fogos foram negociados para o Natal, o Ano-Novo e o Natal ortodoxo (de 6 a 8 de janeiro), mas não há perspectiva de uma pausa duradoura ou de um acordo para encerrar a guerra, que começou em fevereiro de 2022. \"Normalmente, os russos aproveitam esses dois ou três dias sem bombardeios para reabastecer seus estoques de drones e mísseis e lançar um ataque massivo assim que o cessar-fogo termina\", diz Dimitri Vasylev, cientista político ucraniano e diretor da Rada, a Agência de Pesquisa para o Desenvolvimento e Análise.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Distrito Federal",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/mundo/20261231-tr%C3%A9gua-de-ano-novo-entre-ucr%C3%A2nia-e-r%C3%BAssia-entra-em-vigor-e-beneficia-moscou-diz-especialista",
-      "published_at": "2026-12-31",
-      "read_time_min": 2,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/de016e32-0496-11f2-a8e6-59ec80bf33d0/w:1024/p:16x9/2026-12-30T151912Z-1671812078-RC2FIPA4N5RY-RTRMADP-3-UKRAINE-CRISIS-ATTACK.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/de016e32-0496-11f2-a8e6-59ec80bf33d0/w:1024/p:16x9/2026-12-30T151912Z-1671812078-RC2FIPA4N5RY-RTRMADP-3-UKRAINE-CRISIS-ATTACK.jpg",
-      "image_alt": "Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista",
-      "retention_days": 10,
-      "age_days": 1,
-      "translations": {
-        "pt": {
-          "title": "Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista",
-          "subtitle": "A Rússia e a Ucrânia estabeleceram uma trégua de 48 horas, sob mediação dos Estados Unidos, que começou à 0h01 desta quinta-feira (31), pelo horário de Moscou (18h01 de quarta-feira em Brasília), após uma série…",
-          "summary": "A Rússia e a Ucrânia estabeleceram uma trégua de 48 horas, sob mediação dos Estados Unidos, que começou à 0h01 desta quinta-feira (31), pelo horário de Moscou (18h01 de quarta-feira em Brasília), após uma série de ataques entre os dois países. A curta trégua de Ano-Novo é a segunda das três interrupções nos combates mediadas pelos EUA para as festas de fim de ano. Três cessar-fogos foram negociados para o Natal, o Ano-Novo e o Natal ortodoxo (de 6 a 8 de janeiro), mas não há perspectiva de uma pausa duradoura ou de um acordo para encerrar a guerra, que começou em fevereiro de 2022. \"Normalmente, os russos aproveitam esses dois ou três dias sem bombardeios para reabastecer seus estoques de drones e mísseis e lançar um ataque massivo assim que o cessar-fogo termina\", diz Dimitri Vasylev, cientista político ucraniano e diretor da Rada, a Agência de Pesquisa para o Desenvolvimento e Análise."
-        },
-        "en": {
-          "title": "New Year's Truce between Ukraine and Russia comes into force and benefits Moscow, says expert",
-          "subtitle": "Russia and Ukraine established a 48-hour truce, mediated by the United States, which began at 0:01 am this Thursday (31), Moscow time (6:01 pm on Wednesday in Brasília), after a series…",
-          "summary": "Russia and Ukraine established a 48-hour truce, mediated by the United States, which began at 0:01 am this Thursday (31), Moscow time (6:01 pm on Wednesday in Brasília), after a series of attacks between the two countries. The short New Year's truce is the second of three U.S.-mediated interruptions in fighting for the holiday season. Three ceasefires have been negotiated for Christmas, New Year and Orthodox Christmas (January 6-8), but there is no prospect of a lasting pause or an agreement to end the war, which began in February 2022. \"Normally, the Russians take advantage of these two or three bombing-free days to replenish their stocks of drones and missiles and launch a massive attack as soon as the ceasefire ends,\" says Dimitri Vasylev, a scientist Ukrainian politician and director of Rada, the Research Agency for Development and Analysis."
-        },
-        "es": {
-          "title": "La tregua de Año Nuevo entre Ucrania y Rusia entra en vigor y beneficia a Moscú, dice experto",
-          "subtitle": "Rusia y Ucrania establecieron una tregua de 48 horas, mediada por Estados Unidos, que comenzó a las 0:01 horas de este jueves (31), hora de Moscú (18:01 horas del miércoles en Brasilia), después de una serie…",
-          "summary": "Rusia y Ucrania establecieron una tregua de 48 horas, mediada por Estados Unidos, que comenzó a las 0.01 horas de este jueves (31), hora de Moscú (18.01 horas del miércoles en Brasilia), tras una serie de ataques entre ambos países. La breve tregua de Año Nuevo es la segunda de tres interrupciones mediadas por Estados Unidos en los combates por la temporada navideña. Se han negociado tres altos el fuego para Navidad, Año Nuevo y Navidad ortodoxa (del 6 al 8 de enero), pero no hay perspectivas de una pausa duradera ni de un acuerdo para poner fin a la guerra, que comenzó en febrero de 2022. \"Normalmente, los rusos aprovechan estos dos o tres días sin bombardeos para reponer sus reservas de drones y misiles y lanzar un ataque masivo en cuanto termine el alto el fuego\", afirma Dimitri Vasylev, científico político ucraniano y director de Rada. la Agencia de Investigación para el Desarrollo y el Análisis."
-        }
-      },
-      "slug": "tregua-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor-e-beneficia-808568"
-    },
-    {
       "id": "live-5b13f2e2b505",
       "title": "Fogos de artifício e animais: como proteger os pets?",
       "subtitle": "As festas de fim de ano são tradicionalmente marcadas por queimas de fogos de artifício, mas o que representa um momento de celebração para muitas pessoas pode se transformar em uma situação de sofrimento para cães…",
@@ -299,7 +260,7 @@
       "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2024/01/fogos-de-artificio-mike-enerio-unsplash-1024x683.jpg",
       "image_alt": "Fogos de artifício e animais: como proteger os pets?",
       "retention_days": 5,
-      "age_days": 1,
+      "age_days": 2,
       "translations": {
         "pt": {
           "title": "Fogos de artifício e animais: como proteger os pets?",
@@ -320,121 +281,43 @@
       "slug": "fogos-de-artificio-e-animais-como-proteger-os-pets-e2b505"
     },
     {
-      "id": "live-495b3cf36960",
-      "title": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
-      "subtitle": "O short stack Artemis III SLS (Space Launch System) da NASA é visto no Complexo de Lançamento 39B após o lançamento do Vehicle Assembly Building, segunda-feira, 28 de dezembro de 2026, no Kennedy Space Center da NASA, na Flórida.",
-      "summary": "Artigo Antes da missão Artemis III enviar os astronautas da NASA Randy Bresnik, Andre Douglas, Frank Rubio e o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano para testar uma série de objetivos de encontro e ancoragem na órbita baixa da Terra com versões de teste de sistemas comerciais de pouso humano, a equipe de lançamento do Centro Espacial Kennedy da NASA na Flórida e equipes de apoio em todo o país realizarão um teste de tanque não antes de quarta-feira, 6 de janeiro, do foguete SLS (Sistema de Lançamento Espacial) em sua configuração short stack. O short stack SLS é composto pelo estágio central e dois propulsores de foguete sólido sem o espaçador e a espaçonave Orion.\nO Artemis III exigirá que equipes coordenem o lançamento de três foguetes grandes e complexos. A abordagem de lançamento múltiplo continuará com futuras missões lunares, e a execução dessas campanhas exigirá que a NASA e seus parceiros lancem de forma confiável, mantendo equipes altamente proficientes. O teste de tanque short stack oferece uma oportunidade inicial para verificar o foguete SLS e os sistemas terrestres e aprimorar os procedimentos que as equipes usarão durante as operações de lançamento.\nA NASA lançou o short stack SLS em 28 de dezembro, do Edifício de Montagem de Veículos de Kennedy até a Plataforma de Lançamento 39B. Na plataforma, as equipes carregarão o estágio central com hidrogênio líquido superfrio e oxigênio líquido para avaliar as novas interfaces de desconexão rápida que as equipes da NASA fabricaram e demonstrarão procedimentos atualizados de carregamento de propelente desenvolvidos para a configuração short stack.\nO teste de tanque incluirá a prática da contagem de terminais, que são os dez minutos finais da contagem regressiva, trazendo os tanques do estágio central à pressão de vôo e colocando as interfaces de desconexão rápida redesenhadas através de pressões e cargas representativas de uma tentativa de lançamento. Os engenheiros medirão o vazamento nas interfaces para verificar se ele permanece dentro dos limites permitidos enquanto a contagem regressiva continua até T-30 segundos, ou os 30 segundos finais antes que um lançamento real ocorra. Nesse ponto, o sequenciador de lançamento terrestre faz a transição para o sequenciador de lançamento automatizado, demonstrando a transição automatizada e colocando o foguete e os sistemas terrestres em uma configuração segura.\nApós o corte após T-30 segundos, as equipes reciclam o relógio para T-10 minutos para completar objetivos de teste adicionais, incluindo um teste de pressurização de desconexão rápida das linhas criogênicas de suporte de solo para avaliar um método para impedir a entrada de contaminação. As equipes também planejam coletar dados sobre as desconexões rápidas e taxas de carregamento de propelente das novas interfaces, proporcionando uma oportunidade de avaliar o desempenho de seu redesenho sob condições operacionais antes de serem usados ​​em futuras operações de lançamento. Além disso, as equipes praticarão algumas operações de contingência, incluindo cenários que possam exigir a ida para sistemas secundários ou redundantes.\nA contagem regressiva contém os tempos “L menos” e “T menos”. “L menos” indica a que distância a equipe está da decolagem em horas e minutos. O tempo “T menos” é uma sequência de eventos incorporados à contagem regressiva de lançamento. Pausas na contagem regressiva, ou “retenções”, são incorporadas à contagem regressiva para permitir que a equipe de lançamento tenha como meta uma janela de lançamento precisa e para fornecer uma reserva de tempo para determinados momentos.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
+      "id": "live-b47ff1808568",
+      "title": "Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista",
+      "subtitle": "A Rússia e a Ucrânia estabeleceram uma trégua de 48 horas, sob mediação dos Estados Unidos, que começou à 0h01 desta quinta-feira (31), pelo horário de Moscou (18h01 de quarta-feira em Brasília), após uma série…",
+      "summary": "A Rússia e a Ucrânia estabeleceram uma trégua de 48 horas, sob mediação dos Estados Unidos, que começou à 0h01 desta quinta-feira (31), pelo horário de Moscou (18h01 de quarta-feira em Brasília), após uma série de ataques entre os dois países. A curta trégua de Ano-Novo é a segunda das três interrupções nos combates mediadas pelos EUA para as festas de fim de ano. Três cessar-fogos foram negociados para o Natal, o Ano-Novo e o Natal ortodoxo (de 6 a 8 de janeiro), mas não há perspectiva de uma pausa duradoura ou de um acordo para encerrar a guerra, que começou em fevereiro de 2022. \"Normalmente, os russos aproveitam esses dois ou três dias sem bombardeios para reabastecer seus estoques de drones e mísseis e lançar um ataque massivo assim que o cessar-fogo termina\", diz Dimitri Vasylev, cientista político ucraniano e diretor da Rada, a Agência de Pesquisa para o Desenvolvimento e Análise.",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Distrito Federal",
       "category": "Ciência & Tecnologia",
       "impact_level": "high",
-      "source_name": "NASA",
-      "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-      "published_at": "2026-12-30",
-      "read_time_min": 6,
+      "source_name": "RFI Brasil",
+      "source_url": "https://www.rfi.fr/br/mundo/20261231-tr%C3%A9gua-de-ano-novo-entre-ucr%C3%A2nia-e-r%C3%BAssia-entra-em-vigor-e-beneficia-moscou-diz-especialista",
+      "published_at": "2026-12-31",
+      "read_time_min": 2,
       "verified": 1,
-      "image_url": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-      "image_fallback": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
-      "image_alt": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
+      "image_url": "https://s.rfi.fr/media/display/de016e32-0496-11f2-a8e6-59ec80bf33d0/w:1024/p:16x9/2026-12-30T151912Z-1671812078-RC2FIPA4N5RY-RTRMADP-3-UKRAINE-CRISIS-ATTACK.jpg",
+      "image_fallback": "https://s.rfi.fr/media/display/de016e32-0496-11f2-a8e6-59ec80bf33d0/w:1024/p:16x9/2026-12-30T151912Z-1671812078-RC2FIPA4N5RY-RTRMADP-3-UKRAINE-CRISIS-ATTACK.jpg",
+      "image_alt": "Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista",
       "retention_days": 10,
       "age_days": 2,
       "translations": {
         "pt": {
-          "title": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
-          "subtitle": "O short stack Artemis III SLS (Space Launch System) da NASA é visto no Complexo de Lançamento 39B após o lançamento do Vehicle Assembly Building, segunda-feira, 28 de dezembro de 2026, no Kennedy Space Center da NASA, na Flórida.",
-          "summary": "Artigo Antes da missão Artemis III enviar os astronautas da NASA Randy Bresnik, Andre Douglas, Frank Rubio e o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano para testar uma série de objetivos de encontro e ancoragem na órbita baixa da Terra com versões de teste de sistemas comerciais de pouso humano, a equipe de lançamento do Centro Espacial Kennedy da NASA na Flórida e equipes de apoio em todo o país realizarão um teste de tanque não antes de quarta-feira, 6 de janeiro, do foguete SLS (Sistema de Lançamento Espacial) em sua configuração short stack. O short stack SLS é composto pelo estágio central e dois propulsores de foguete sólido sem o espaçador e a espaçonave Orion.\nO Artemis III exigirá que equipes coordenem o lançamento de três foguetes grandes e complexos. A abordagem de lançamento múltiplo continuará com futuras missões lunares, e a execução dessas campanhas exigirá que a NASA e seus parceiros lancem de forma confiável, mantendo equipes altamente proficientes. O teste de tanque short stack oferece uma oportunidade inicial para verificar o foguete SLS e os sistemas terrestres e aprimorar os procedimentos que as equipes usarão durante as operações de lançamento.\nA NASA lançou o short stack SLS em 28 de dezembro, do Edifício de Montagem de Veículos de Kennedy até a Plataforma de Lançamento 39B. Na plataforma, as equipes carregarão o estágio central com hidrogênio líquido superfrio e oxigênio líquido para avaliar as novas interfaces de desconexão rápida que as equipes da NASA fabricaram e demonstrarão procedimentos atualizados de carregamento de propelente desenvolvidos para a configuração short stack.\nO teste de tanque incluirá a prática da contagem de terminais, que são os dez minutos finais da contagem regressiva, trazendo os tanques do estágio central à pressão de vôo e colocando as interfaces de desconexão rápida redesenhadas através de pressões e cargas representativas de uma tentativa de lançamento. Os engenheiros medirão o vazamento nas interfaces para verificar se ele permanece dentro dos limites permitidos enquanto a contagem regressiva continua até T-30 segundos, ou os 30 segundos finais antes que um lançamento real ocorra. Nesse ponto, o sequenciador de lançamento terrestre faz a transição para o sequenciador de lançamento automatizado, demonstrando a transição automatizada e colocando o foguete e os sistemas terrestres em uma configuração segura.\nApós o corte após T-30 segundos, as equipes reciclam o relógio para T-10 minutos para completar objetivos de teste adicionais, incluindo um teste de pressurização de desconexão rápida das linhas criogênicas de suporte de solo para avaliar um método para impedir a entrada de contaminação. As equipes também planejam coletar dados sobre as desconexões rápidas e taxas de carregamento de propelente das novas interfaces, proporcionando uma oportunidade de avaliar o desempenho de seu redesenho sob condições operacionais antes de serem usados ​​em futuras operações de lançamento. Além disso, as equipes praticarão algumas operações de contingência, incluindo cenários que possam exigir a ida para sistemas secundários ou redundantes.\nA contagem regressiva contém os tempos “L menos” e “T menos”. “L menos” indica a que distância a equipe está da decolagem em horas e minutos. O tempo “T menos” é uma sequência de eventos incorporados à contagem regressiva de lançamento. Pausas na contagem regressiva, ou “retenções”, são incorporadas à contagem regressiva para permitir que a equipe de lançamento tenha como meta uma janela de lançamento precisa e para fornecer uma reserva de tempo para determinados momentos."
+          "title": "Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista",
+          "subtitle": "A Rússia e a Ucrânia estabeleceram uma trégua de 48 horas, sob mediação dos Estados Unidos, que começou à 0h01 desta quinta-feira (31), pelo horário de Moscou (18h01 de quarta-feira em Brasília), após uma série…",
+          "summary": "A Rússia e a Ucrânia estabeleceram uma trégua de 48 horas, sob mediação dos Estados Unidos, que começou à 0h01 desta quinta-feira (31), pelo horário de Moscou (18h01 de quarta-feira em Brasília), após uma série de ataques entre os dois países. A curta trégua de Ano-Novo é a segunda das três interrupções nos combates mediadas pelos EUA para as festas de fim de ano. Três cessar-fogos foram negociados para o Natal, o Ano-Novo e o Natal ortodoxo (de 6 a 8 de janeiro), mas não há perspectiva de uma pausa duradoura ou de um acordo para encerrar a guerra, que começou em fevereiro de 2022. \"Normalmente, os russos aproveitam esses dois ou três dias sem bombardeios para reabastecer seus estoques de drones e mísseis e lançar um ataque massivo assim que o cessar-fogo termina\", diz Dimitri Vasylev, cientista político ucraniano e diretor da Rada, a Agência de Pesquisa para o Desenvolvimento e Análise."
         },
         "en": {
-          "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-          "subtitle": "NASA’s Artemis III SLS (Space Launch System) short stack is seen at Launch Complex 39B following rollout from the Vehicle Assembly Building, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida.",
-          "summary": "Article Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration. The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.\nArtemis III will require teams to coordinate the launches of three large, complex rockets. The multi-launch approach will continue with future lunar missions, and executing those campaigns will require NASA and its partners to launch reliably while maintaining highly proficient teams. The short stack tanking test provides an early opportunity to check out the SLS rocket and ground systems and sharpen the procedures teams will use during launch operations.\nNASA rolled the SLS short stack on Dec. 28, from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. At the pad, teams will load the core stage with super-cold liquid hydrogen and liquid oxygen to evaluate the new quick disconnect interfaces that NASA teams manufactured and demonstrate updated propellant loading procedures developed for the short stack configuration.\nThe tanking test will include practicing terminal count, which is the final ten minutes of the countdown, bringing the core stage tanks to flight pressure and putting the redesigned quick disconnect interfaces through pressures and loads representative of a launch attempt. Engineers will measure leakage at the interfaces to verify it remains within allowable limits as the countdown continues to T-30 seconds, or the final 30 seconds before an actual launch would occur. At that point, the ground launch sequencer transitions to the automated launch sequencer, demonstrating the automated transition and putting the rocket and ground systems in a safe configuration.\nFollowing cutoff after T-30 seconds, teams recycle the clock to T-10 minutes to complete additional test objectives, including a quick disconnect pressurization test of the ground support cryogenic lines to evaluate a method for preventing contamination from entering. Teams also plan to gather data on the quick disconnects and propellant loading rates of the new interfaces, providing an opportunity to evaluate the performance of their redesign under operational conditions before they are used in future launch operations. Additionally, teams will practice some contingency operations, including scenarios that might require going to secondary or redundant systems.\nThe countdown contains “L Minus” and “T Minus” times. “L minus” indicates how far the team is from liftoff in hours and minutes. “T minus” time is a sequence of events that are built into the launch countdown. Pauses in the countdown, or “holds,” are built into the countdown to allow the launch team to target a precise launch window, and to provide a cushion of time for certain t"
+          "title": "New Year's Truce between Ukraine and Russia comes into force and benefits Moscow, says expert",
+          "subtitle": "Russia and Ukraine established a 48-hour truce, mediated by the United States, which began at 0:01 am this Thursday (31), Moscow time (6:01 pm on Wednesday in Brasília), after a series…",
+          "summary": "Russia and Ukraine established a 48-hour truce, mediated by the United States, which began at 0:01 am this Thursday (31), Moscow time (6:01 pm on Wednesday in Brasília), after a series of attacks between the two countries. The short New Year's truce is the second of three U.S.-mediated interruptions in fighting for the holiday season. Three ceasefires have been negotiated for Christmas, New Year and Orthodox Christmas (January 6-8), but there is no prospect of a lasting pause or an agreement to end the war, which began in February 2022. \"Normally, the Russians take advantage of these two or three bombing-free days to replenish their stocks of drones and missiles and launch a massive attack as soon as the ceasefire ends,\" says Dimitri Vasylev, a scientist Ukrainian politician and director of Rada, the Research Agency for Development and Analysis."
         },
         "es": {
-          "title": "Explicación de la cuenta regresiva de la prueba de tanque de pila corta Artemis III de la NASA",
-          "subtitle": "La pila corta Artemis III SLS (Sistema de lanzamiento espacial) de la NASA se ve en el Complejo de Lanzamiento 39B luego del lanzamiento desde el Edificio de Ensamblaje de Vehículos, el lunes 28 de diciembre de 2026, en el Centro Espacial Kennedy de la NASA en Florida.",
-          "summary": "Artículo Antes de que la misión Artemis III envíe a los astronautas de la NASA Randy Bresnik, Andre Douglas, Frank Rubio y al astronauta de la ESA (Agencia Espacial Europea) Luca Parmitano a probar una serie de objetivos de encuentro y acoplamiento en órbita terrestre baja con versiones de prueba de sistemas comerciales de aterrizaje humano, el equipo de lanzamiento en el Centro Espacial Kennedy de la NASA en Florida y los equipos de apoyo en todo el país llevarán a cabo una prueba de tanque no antes del miércoles 6 de enero del cohete SLS (Space Launch System) en su configuración de pila corta. La pila corta SLS se compone de la etapa central y dos propulsores de cohetes sólidos sin el espaciador ni la nave espacial Orion.\nArtemis III requerirá que los equipos coordinen los lanzamientos de tres cohetes grandes y complejos. El enfoque de lanzamiento múltiple continuará con futuras misiones lunares, y la ejecución de esas campañas requerirá que la NASA y sus socios realicen lanzamientos de manera confiable y al mismo tiempo mantengan equipos altamente competentes. La prueba de tanque de pila corta brinda una oportunidad temprana para comprobar los sistemas terrestres y de cohetes SLS y perfeccionar los procedimientos que utilizarán los equipos durante las operaciones de lanzamiento.\nLa NASA hizo rodar el SLS short stack el 28 de diciembre, desde el edificio de ensamblaje de vehículos de Kennedy hasta la plataforma de lanzamiento 39B. En la plataforma, los equipos cargarán el escenario central con hidrógeno líquido súper frío y oxígeno líquido para evaluar las nuevas interfaces de desconexión rápida que fabricaron los equipos de la NASA y demostrarán los procedimientos actualizados de carga de propulsor desarrollados para la configuración de pila corta.\nLa prueba de tanque incluirá practicar el conteo de terminales, que son los últimos diez minutos de la cuenta regresiva, llevar los tanques de la etapa central a la presión de vuelo y someter las interfaces de desconexión rápida rediseñadas a presiones y cargas representativas de un intento de lanzamiento. Los ingenieros medirán las fugas en las interfaces para verificar que permanezcan dentro de los límites permitidos mientras la cuenta regresiva continúa hasta T-30 segundos, o los últimos 30 segundos antes de que ocurra un lanzamiento real. En ese punto, el secuenciador de lanzamiento terrestre pasa al secuenciador de lanzamiento automatizado, lo que demuestra la transición automatizada y coloca el cohete y los sistemas terrestres en una configuración segura.\nDespués del corte después de T-30 segundos, los equipos reciclan el reloj a T-10 minutos para completar objetivos de prueba adicionales, incluida una prueba de presurización de desconexión rápida de las líneas criogénicas de soporte terrestre para evaluar un método para evitar la entrada de contaminación. Los equipos también planean recopilar datos sobre las desconexiones rápidas y las tasas de carga de propulsor de las nuevas interfaces, brindando la oportunidad de evaluar el rendimiento de su rediseño en condiciones operativas antes de utilizarlas en futuras operaciones de lanzamiento. Además, los equipos practicarán algunas operaciones de contingencia, incluidos escenarios que podrían requerir recurrir a sistemas secundarios o redundantes.\nLa cuenta regresiva contiene tiempos “L Minus” y “T Minus”. “L menos” indica qué tan lejos está el equipo del despegue en horas y minutos. El tiempo \"T menos\" es una secuencia de eventos que están integrados en la cuenta regresiva del lanzamiento. Las pausas en la cuenta regresiva, o \"esperas\", están integradas en la cuenta regresiva para permitir que el equipo de lanzamiento apunte a una ventana de lanzamiento precisa y para proporcionar un margen de tiempo para ciertos t"
+          "title": "La tregua de Año Nuevo entre Ucrania y Rusia entra en vigor y beneficia a Moscú, dice experto",
+          "subtitle": "Rusia y Ucrania establecieron una tregua de 48 horas, mediada por Estados Unidos, que comenzó a las 0:01 horas de este jueves (31), hora de Moscú (18:01 horas del miércoles en Brasilia), después de una serie…",
+          "summary": "Rusia y Ucrania establecieron una tregua de 48 horas, mediada por Estados Unidos, que comenzó a las 0.01 horas de este jueves (31), hora de Moscú (18.01 horas del miércoles en Brasilia), tras una serie de ataques entre ambos países. La breve tregua de Año Nuevo es la segunda de tres interrupciones mediadas por Estados Unidos en los combates por la temporada navideña. Se han negociado tres altos el fuego para Navidad, Año Nuevo y Navidad ortodoxa (del 6 al 8 de enero), pero no hay perspectivas de una pausa duradera ni de un acuerdo para poner fin a la guerra, que comenzó en febrero de 2022. \"Normalmente, los rusos aprovechan estos dos o tres días sin bombardeos para reponer sus reservas de drones y misiles y lanzar un ataque masivo en cuanto termine el alto el fuego\", afirma Dimitri Vasylev, científico político ucraniano y director de Rada. la Agencia de Investigación para el Desarrollo y el Análisis."
         }
       },
-      "slug": "explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960"
-    },
-    {
-      "id": "live-0cc0b32d1cfe",
-      "title": "Sancionada prioridade habitacional para famílias de jovens com câncer",
-      "subtitle": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer.",
-      "summary": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer. Foi publicada nesta quarta-feira (30), no Diário Oficial da União (DOU) , a Lei 15.620, de 2026 , que dá a essas famílias precedência no acesso ao programa.\nA Lei 14.620, de 2023 , que regula o Minha Casa, Minha Vida, já inclui famílias com crianças e adolescentes e famílias com pessoas com câncer entre os públicos prioritários, mas não estabelece ordem de preferência entre eles. Com a nova lei, famílias em que a criança ou o adolescente tenha câncer terão precedência dentro desses dois grupos.\nDe acordo com a lei de 2023, o Ministério das Cidades poderá estabelecer critérios complementares. Algumas dessas regras estão na Portaria 738/2024, que determina a classificação das famílias pelos municípios de acordo com o número de critérios em que se enquadram.\nA lei teve origem no PL 5.621/2023 , do deputado Reimont (PT-RJ), relatado no Senado pela senadora Dra. Eudócia (PSDB-AL).\nDurante a sessão em que o projeto foi aprovado no Senado, em dezembro, Eudócia registrou que o câncer é a principal causa de morte por doença entre pessoas de 0 a 19 anos. Ela também destacou que muitas crianças e adolescentes em tratamento enfrentam em suas casas condições prejudiciais à saúde, como falta de ventilação adequada, infiltrações e saneamento precário.\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Senadora Dra. Eudócia Adolescentes Câncer Crianças Habitação Ministério das Cidades Programa Minha Casa Minha Vida Saúde",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Curas & Medicina",
-      "impact_level": "high",
-      "source_name": "Agência Senado",
-      "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer",
-      "published_at": "2026-12-30",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer/casa_popular_01___20160128_00136.jpg",
-      "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer/casa_popular_01___20160128_00136.jpg",
-      "image_alt": "Sancionada prioridade habitacional para famílias de jovens com câncer",
-      "retention_days": 10,
-      "age_days": 2,
-      "translations": {
-        "pt": {
-          "title": "Sancionada prioridade habitacional para famílias de jovens com câncer",
-          "subtitle": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer.",
-          "summary": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer. Foi publicada nesta quarta-feira (30), no Diário Oficial da União (DOU) , a Lei 15.620, de 2026 , que dá a essas famílias precedência no acesso ao programa.\nA Lei 14.620, de 2023 , que regula o Minha Casa, Minha Vida, já inclui famílias com crianças e adolescentes e famílias com pessoas com câncer entre os públicos prioritários, mas não estabelece ordem de preferência entre eles. Com a nova lei, famílias em que a criança ou o adolescente tenha câncer terão precedência dentro desses dois grupos.\nDe acordo com a lei de 2023, o Ministério das Cidades poderá estabelecer critérios complementares. Algumas dessas regras estão na Portaria 738/2024, que determina a classificação das famílias pelos municípios de acordo com o número de critérios em que se enquadram.\nA lei teve origem no PL 5.621/2023 , do deputado Reimont (PT-RJ), relatado no Senado pela senadora Dra. Eudócia (PSDB-AL).\nDurante a sessão em que o projeto foi aprovado no Senado, em dezembro, Eudócia registrou que o câncer é a principal causa de morte por doença entre pessoas de 0 a 19 anos. Ela também destacou que muitas crianças e adolescentes em tratamento enfrentam em suas casas condições prejudiciais à saúde, como falta de ventilação adequada, infiltrações e saneamento precário.\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Senadora Dra. Eudócia Adolescentes Câncer Crianças Habitação Ministério das Cidades Programa Minha Casa Minha Vida Saúde"
-        },
-        "en": {
-          "title": "Housing priority sanctioned for families of young people with cancer",
-          "subtitle": "The queue for the Minha Casa, Minha Vida program may become shorter for families of children and adolescents with cancer.",
-          "summary": "The queue for the Minha Casa, Minha Vida program may become shorter for families of children and adolescents with cancer. Law 15,620, of 2026, was published this Wednesday (30), in the Official Gazette of the Union (DOU), which gives these families precedence in access to the program.\nLaw 14,620, of 2023, which regulates Minha Casa, Minha Vida, already includes families with children and adolescents and families with people with cancer among the priority audiences, but does not establish an order of preference between them. With the new law, families where the child or adolescent has cancer will take precedence within these two groups.\nAccording to the 2023 law, the Ministry of Cities will be able to establish additional criteria. Some of these rules are in Ordinance 738/2024, which determines the classification of families by municipalities according to the number of criteria they fit.\nThe law originated in PL 5,621/2023, by deputy Reimont (PT-RJ), reported in the Senate by senator Dr. Eudócia (PSDB-AL).\nDuring the session in which the project was approved in the Senate, in December, Eudócia recorded that cancer is the main cause of death from disease among people aged 0 to 19. She also highlighted that many children and adolescents undergoing treatment face conditions in their homes that are harmful to their health, such as lack of adequate ventilation, infiltrations and poor sanitation.\nSenado Agency (Reproduction authorized upon citation from Senado Agency)\nMORE NEWS ABOUT: Senator Dr. Eudócia Teenagers Cancer Children Housing Ministry of Cities Minha Casa Minha Vida Health Program"
-        },
-        "es": {
-          "title": "Prioridad de vivienda sancionada para familias de jóvenes con cáncer",
-          "subtitle": "La cola para el programa Minha Casa, Minha Vida puede acortarse para las familias de niños y adolescentes con cáncer.",
-          "summary": "La cola para el programa Minha Casa, Minha Vida puede acortarse para las familias de niños y adolescentes con cáncer. La ley 15.620, de 2026, fue publicada este miércoles (30), en el Diario Oficial de la Unión (DOU), que da prioridad a estas familias en el acceso al programa.\nLa Ley 14.620, de 2023, que regula Minha Casa, Minha Vida, ya incluye entre los públicos prioritarios a las familias con niños y adolescentes y a las familias con personas con cáncer, pero no establece un orden de preferencia entre ellas. Con la nueva ley, dentro de estos dos grupos tendrán prioridad las familias donde el niño o adolescente tenga cáncer.\nSegún la ley de 2023, el Ministerio de las Ciudades podrá establecer criterios adicionales. Algunas de estas normas se encuentran en la Ordenanza 738/2024, que determina la clasificación de las familias por municipios según el número de criterios que cumplen.\nLa ley tuvo origen en el PL 5.621/2023, del diputado Reimont (PT-RJ), informado en el Senado por el senador Dr. Eudócia (PSDB-AL).\nDurante la sesión en que el proyecto fue aprobado en el Senado, en diciembre, Eudócia recordó que el cáncer es la principal causa de muerte por enfermedad entre las personas de 0 a 19 años. También destacó que muchos niños y adolescentes en tratamiento enfrentan en sus hogares condiciones perjudiciales para su salud, como falta de ventilación adecuada, infiltraciones y saneamiento deficiente.\nAgencia del Senado (Reproducción autorizada previa cita de la Agencia del Senado)\nMÁS NOTICIAS SOBRE: Senadora Dra. Eudócia Adolescentes Cáncer Niños Vivienda Ministerio de las Ciudades Minha Casa Minha Vida Programa de Salud"
-        }
-      },
-      "slug": "sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe"
-    },
-    {
-      "id": "live-a7e4a91c2c2f",
-      "title": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
-      "subtitle": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação.",
-      "summary": "Já está em vigor a Lei 15.617, de 2026 , que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação. A norma está publicada em edição extra do Diário Oficial da União (DOU) da terça-feira (29).\nO projeto que deu origem à nova lei é de autoria do deputado Alencar Santana (PT-SP) e foi relatado no Senado pela senadora Leany Lemos (PSB-DF). A matéria foi aprovada em 15 de dezembro e seguiu para sanção.\nA norma altera a Lei 13.483, de 2017 , para estender até 2030 a remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e usados em linhas de financiamento à inovação e à digitalização.\nAlém de ampliar a vigência da política até 2030, o texto eleva o teto destinado a essas operações com taxa reduzida de 1,5% para 2,5% do saldo dos recursos do FAT repassados ao BNDES. Esse percentual poderá ser ampliado pelo Conselho Monetário Nacional (CMN). O novo limite foi incorporado durante a tramitação do projeto na Câmara dos Deputados para consolidar em lei o percentual que já vinha sendo praticado em 2025 e 2026 por meio de resoluções do CMN.\nDurante a votação no Senado, o senador Esperidião Amin (PP-SC) afirmou que o texto tem ajudado a incentivar empregos de qualidade. O senador Izalci Lucas (PL-DF) apontou que a lei contribui com a modernização do país. Já o senador Jorge Seif (PL-SC) considerou positivo o aumento do prazo para financiar empresas de tecnologia.\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Senador Izalci Lucas Senador Jorge Seif Senadora Leany Lemos Senador Esperidião Amin Banco Nacional de Desenvolvimento Econômico e Social (BNDES) Conselho Monetário Nacional (CMN) Emprego Fundo de Amparo ao Trabalhador (FAT)",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "high",
-      "source_name": "Agência Senado",
-      "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
-      "published_at": "2026-12-30",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030/bndes_20151127_00255.jpg",
-      "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030/bndes_20151127_00255.jpg",
-      "image_alt": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
-      "retention_days": 10,
-      "age_days": 2,
-      "translations": {
-        "pt": {
-          "title": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
-          "subtitle": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação.",
-          "summary": "Já está em vigor a Lei 15.617, de 2026 , que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação. A norma está publicada em edição extra do Diário Oficial da União (DOU) da terça-feira (29).\nO projeto que deu origem à nova lei é de autoria do deputado Alencar Santana (PT-SP) e foi relatado no Senado pela senadora Leany Lemos (PSB-DF). A matéria foi aprovada em 15 de dezembro e seguiu para sanção.\nA norma altera a Lei 13.483, de 2017 , para estender até 2030 a remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e usados em linhas de financiamento à inovação e à digitalização.\nAlém de ampliar a vigência da política até 2030, o texto eleva o teto destinado a essas operações com taxa reduzida de 1,5% para 2,5% do saldo dos recursos do FAT repassados ao BNDES. Esse percentual poderá ser ampliado pelo Conselho Monetário Nacional (CMN). O novo limite foi incorporado durante a tramitação do projeto na Câmara dos Deputados para consolidar em lei o percentual que já vinha sendo praticado em 2025 e 2026 por meio de resoluções do CMN.\nDurante a votação no Senado, o senador Esperidião Amin (PP-SC) afirmou que o texto tem ajudado a incentivar empregos de qualidade. O senador Izalci Lucas (PL-DF) apontou que a lei contribui com a modernização do país. Já o senador Jorge Seif (PL-SC) considerou positivo o aumento do prazo para financiar empresas de tecnologia.\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Senador Izalci Lucas Senador Jorge Seif Senadora Leany Lemos Senador Esperidião Amin Banco Nacional de Desenvolvimento Econômico e Social (BNDES) Conselho Monetário Nacional (CMN) Emprego Fundo de Amparo ao Trabalhador (FAT)"
-        },
-        "en": {
-          "title": "Incentive to innovation by BNDES is extended until 2030",
-          "subtitle": "Law 15,617, of 2026, is already in force, which extends until 2030 the period for lower remuneration of resources from the Worker Support Fund (FAT) to finance innovation projects.",
-          "summary": "Law 15,617, of 2026, is already in force, which extends until 2030 the period for lower remuneration of resources from the Workers' Support Fund (FAT) to finance innovation projects. The extension preserves reduced cost conditions for higher risk technological projects with long maturation periods. The rule is published in an extra edition of the Official Gazette of the Union (DOU) on Tuesday (29).\nThe project that gave rise to the new law was authored by deputy Alencar Santana (PT-SP) and was reported in the Senate by senator Leany Lemos (PSB-DF). The matter was approved on December 15th and went to sanction.\nThe rule amends Law 13,483, of 2017, to extend until 2030 the remuneration at the Reference Rate (TR) of FAT resources transferred to the National Bank for Economic and Social Development (BNDES) and used in financing lines for innovation and digitalization.\nIn addition to extending the policy's validity until 2030, the text raises the ceiling allocated to these operations with a reduced rate from 1.5% to 2.5% of the balance of FAT resources transferred to BNDES. This percentage may be increased by the National Monetary Council (CMN). The new limit was incorporated during the project's processing in the Chamber of Deputies to consolidate into law the percentage that had already been applied in 2025 and 2026 through CMN resolutions.\nDuring the vote in the Senate, Senator Esperidião Amin (PP-SC) stated that the text has helped to encourage quality jobs. Senator Izalci Lucas (PL-DF) pointed out that the law contributes to the modernization of the country. Senator Jorge Seif (PL-SC) considered the increase in the deadline for financing technology companies to be positive.\nSenado Agency (Reproduction authorized upon citation from Senado Agency)\nMORE NEWS ABOUT: Senator Izalci Lucas Senator Jorge Seif Senator Leany Lemos Senator Esperidião Amin National Bank for Economic and Social Development (BNDES) National Monetary Council (CMN) Employment Workers Support Fund (FAT)"
-        },
-        "es": {
-          "title": "Incentivo a la innovación del BNDES se extiende hasta 2030",
-          "subtitle": "Ya está vigente la ley 15.617, de 2026, que extiende hasta 2030 el plazo de menor remuneración de los recursos del Fondo de Apoyo al Trabajador (FAT) para financiar proyectos de innovación.",
-          "summary": "Ya está vigente la ley 15.617, de 2026, que extiende hasta 2030 el plazo de menor remuneración de los recursos del Fondo de Apoyo a los Trabajadores (FAT) para financiar proyectos de innovación. La extensión preserva condiciones de costos reducidos para proyectos tecnológicos de mayor riesgo y con largos períodos de maduración. La norma se publica en una edición adicional del Boletín Oficial de la Unión (DOU) el martes (29).\nEl proyecto que dio origen a la nueva ley fue elaborado por el diputado Alencar Santana (PT-SP) y fue presentado en el Senado por la senadora Leany Lemos (PSB-DF). El asunto fue aprobado el 15 de diciembre y pasó a sanción.\nLa norma modifica la Ley 13.483, de 2017, para extender hasta 2030 la remuneración a la Tasa de Referencia (TR) de los recursos FAT transferidos al Banco Nacional de Desarrollo Económico y Social (BNDES) y utilizados en líneas de financiamiento para la innovación y la digitalización.\nAdemás de extender la vigencia de la política hasta 2030, el texto eleva el techo asignado a estas operaciones con tasa reducida del 1,5% al ​​2,5% del saldo de los recursos del FAT transferidos al BNDES. Este porcentaje podrá ser incrementado por el Consejo Monetario Nacional (CMN). El nuevo límite fue incorporado durante la tramitación del proyecto en la Cámara de Diputados para consolidar en ley el porcentaje que ya se había aplicado en 2025 y 2026 mediante resoluciones del CMN.\nDurante la votación en el Senado, el senador Esperidião Amin (PP-SC) afirmó que el texto ha contribuido a fomentar el empleo de calidad. La senadora Izalci Lucas (PL-DF) señaló que la ley contribuye a la modernización del país. El senador Jorge Seif (PL-SC) consideró positivo el aumento del plazo para financiar a las empresas de tecnología.\nAgencia del Senado (Reproducción autorizada previa cita de la Agencia del Senado)\nMÁS NOTICIAS SOBRE: Senador Izalci Lucas Senador Jorge Seif Senador Leany Lemos Senador Esperidião Amin Banco Nacional de Desarrollo Económico y Social (BNDES) Consejo Monetario Nacional (CMN) Fondo de Apoyo al Empleo de los Trabajadores (FAT)"
-        }
-      },
-      "slug": "incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030-1c2c2f"
+      "slug": "tregua-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor-e-beneficia-808568"
     },
     {
       "id": "live-eaed5ad409e0",
@@ -455,7 +338,7 @@
       "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/guine.jpeg",
       "image_alt": "Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau",
@@ -476,43 +359,43 @@
       "slug": "fiocruz-estabelece-parceria-para-construcao-de-nova-politica-farmace-d409e0"
     },
     {
-      "id": "live-34f55c3ec76d",
-      "title": "Calor extremo: Saúde publica orientações para proteger idosos",
-      "subtitle": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país.",
-      "summary": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país.\nA nota técnica recomenda ações de prevenção, atendimento e acompanhamento, desde a identificação de quem precisa de mais atenção até a organização da assistência durante e após esse tipo de evento.\nEm nota, a pasta informou que as equipes devem identificar previamente idosos em maior situação de vulnerabilidade, considerando condições de saúde, dificuldades de locomoção e de realização de atividades do dia a dia, condições da moradia e existência de familiares ou outras pessoas que possam oferecer apoio.\n“Entre as pessoas que precisam de atenção prioritária estão aquelas com doenças crônicas, limitações para realizar atividades cotidianas, comprometimento cognitivo, que utilizam vários medicamentos ou necessitam de cuidados especializados”, destacou o ministério.\nIdosos que vivem sozinhos ou que não contam com uma rede de apoio, segundo a pasta, também devem ser acompanhados de perto. “O nível de exposição ao calor e a outros riscos climáticos deve ser considerado nessa avaliação.”\nA nota técnica recomenda ainda o uso do Índice de Vulnerabilidade Clínico-Funcional, instrumento que ajuda profissionais a avaliar as condições de saúde e a identificar as necessidades de cuidado de cada pessoa idosa.\nNo caso específico de agentes comunitários de saúde, a orientação é observar, durante as visitas domiciliares, se os idosos têm acesso à água potável, se a moradia oferece condições para se proteger do calor e se precisam de algum tipo de ajuda.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Curas & Medicina",
-      "impact_level": "standard",
-      "source_name": "Agência Brasil Saúde",
-      "source_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
+      "id": "live-495b3cf36960",
+      "title": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
+      "subtitle": "O short stack Artemis III SLS (Space Launch System) da NASA é visto no Complexo de Lançamento 39B após o lançamento do Vehicle Assembly Building, segunda-feira, 28 de dezembro de 2026, no Kennedy Space Center da NASA, na Flórida.",
+      "summary": "Artigo Antes da missão Artemis III enviar os astronautas da NASA Randy Bresnik, Andre Douglas, Frank Rubio e o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano para testar uma série de objetivos de encontro e ancoragem na órbita baixa da Terra com versões de teste de sistemas comerciais de pouso humano, a equipe de lançamento do Centro Espacial Kennedy da NASA na Flórida e equipes de apoio em todo o país realizarão um teste de tanque não antes de quarta-feira, 6 de janeiro, do foguete SLS (Sistema de Lançamento Espacial) em sua configuração short stack. O short stack SLS é composto pelo estágio central e dois propulsores de foguete sólido sem o espaçador e a espaçonave Orion.\nO Artemis III exigirá que equipes coordenem o lançamento de três foguetes grandes e complexos. A abordagem de lançamento múltiplo continuará com futuras missões lunares, e a execução dessas campanhas exigirá que a NASA e seus parceiros lancem de forma confiável, mantendo equipes altamente proficientes. O teste de tanque short stack oferece uma oportunidade inicial para verificar o foguete SLS e os sistemas terrestres e aprimorar os procedimentos que as equipes usarão durante as operações de lançamento.\nA NASA lançou o short stack SLS em 28 de dezembro, do Edifício de Montagem de Veículos de Kennedy até a Plataforma de Lançamento 39B. Na plataforma, as equipes carregarão o estágio central com hidrogênio líquido superfrio e oxigênio líquido para avaliar as novas interfaces de desconexão rápida que as equipes da NASA fabricaram e demonstrarão procedimentos atualizados de carregamento de propelente desenvolvidos para a configuração short stack.\nO teste de tanque incluirá a prática da contagem de terminais, que são os dez minutos finais da contagem regressiva, trazendo os tanques do estágio central à pressão de vôo e colocando as interfaces de desconexão rápida redesenhadas através de pressões e cargas representativas de uma tentativa de lançamento. Os engenheiros medirão o vazamento nas interfaces para verificar se ele permanece dentro dos limites permitidos enquanto a contagem regressiva continua até T-30 segundos, ou os 30 segundos finais antes que um lançamento real ocorra. Nesse ponto, o sequenciador de lançamento terrestre faz a transição para o sequenciador de lançamento automatizado, demonstrando a transição automatizada e colocando o foguete e os sistemas terrestres em uma configuração segura.\nApós o corte após T-30 segundos, as equipes reciclam o relógio para T-10 minutos para completar objetivos de teste adicionais, incluindo um teste de pressurização de desconexão rápida das linhas criogênicas de suporte de solo para avaliar um método para impedir a entrada de contaminação. As equipes também planejam coletar dados sobre as desconexões rápidas e taxas de carregamento de propelente das novas interfaces, proporcionando uma oportunidade de avaliar o desempenho de seu redesenho sob condições operacionais antes de serem usados ​​em futuras operações de lançamento. Além disso, as equipes praticarão algumas operações de contingência, incluindo cenários que possam exigir a ida para sistemas secundários ou redundantes.\nA contagem regressiva contém os tempos “L menos” e “T menos”. “L menos” indica a que distância a equipe está da decolagem em horas e minutos. O tempo “T menos” é uma sequência de eventos incorporados à contagem regressiva de lançamento. Pausas na contagem regressiva, ou “retenções”, são incorporadas à contagem regressiva para permitir que a equipe de lançamento tenha como meta uma janela de lançamento precisa e para fornecer uma reserva de tempo para determinados momentos.",
+      "region": "América do Norte",
+      "continent": "América do Norte",
+      "country": "Estados Unidos",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "NASA",
+      "source_url": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
       "published_at": "2026-12-30",
       "read_time_min": 6,
       "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/TTYqGkCSesafQS8WSQ5JmBF5FBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc4326.jpg?itok=No2dIKo-",
-      "image_fallback": "https://imagens.ebc.com.br/TTYqGkCSesafQS8WSQ5JmBF5FBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc4326.jpg?itok=No2dIKo-",
-      "image_alt": "Calor extremo: Saúde publica orientações para proteger idosos",
-      "retention_days": 5,
-      "age_days": 2,
+      "image_url": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+      "image_fallback": "https://images-assets.nasa.gov/image/NHQ20261228_admin_0035/NHQ20261228_admin_0035~large.jpg?w=1920&h=1280&fit=clip&crop=faces%2Cfocalpoint",
+      "image_alt": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
+      "retention_days": 10,
+      "age_days": 3,
       "translations": {
         "pt": {
-          "title": "Calor extremo: Saúde publica orientações para proteger idosos",
-          "subtitle": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país.",
-          "summary": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país.\nA nota técnica recomenda ações de prevenção, atendimento e acompanhamento, desde a identificação de quem precisa de mais atenção até a organização da assistência durante e após esse tipo de evento.\nEm nota, a pasta informou que as equipes devem identificar previamente idosos em maior situação de vulnerabilidade, considerando condições de saúde, dificuldades de locomoção e de realização de atividades do dia a dia, condições da moradia e existência de familiares ou outras pessoas que possam oferecer apoio.\n“Entre as pessoas que precisam de atenção prioritária estão aquelas com doenças crônicas, limitações para realizar atividades cotidianas, comprometimento cognitivo, que utilizam vários medicamentos ou necessitam de cuidados especializados”, destacou o ministério.\nIdosos que vivem sozinhos ou que não contam com uma rede de apoio, segundo a pasta, também devem ser acompanhados de perto. “O nível de exposição ao calor e a outros riscos climáticos deve ser considerado nessa avaliação.”\nA nota técnica recomenda ainda o uso do Índice de Vulnerabilidade Clínico-Funcional, instrumento que ajuda profissionais a avaliar as condições de saúde e a identificar as necessidades de cuidado de cada pessoa idosa.\nNo caso específico de agentes comunitários de saúde, a orientação é observar, durante as visitas domiciliares, se os idosos têm acesso à água potável, se a moradia oferece condições para se proteger do calor e se precisam de algum tipo de ajuda."
+          "title": "Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA",
+          "subtitle": "O short stack Artemis III SLS (Space Launch System) da NASA é visto no Complexo de Lançamento 39B após o lançamento do Vehicle Assembly Building, segunda-feira, 28 de dezembro de 2026, no Kennedy Space Center da NASA, na Flórida.",
+          "summary": "Artigo Antes da missão Artemis III enviar os astronautas da NASA Randy Bresnik, Andre Douglas, Frank Rubio e o astronauta da ESA (Agência Espacial Europeia) Luca Parmitano para testar uma série de objetivos de encontro e ancoragem na órbita baixa da Terra com versões de teste de sistemas comerciais de pouso humano, a equipe de lançamento do Centro Espacial Kennedy da NASA na Flórida e equipes de apoio em todo o país realizarão um teste de tanque não antes de quarta-feira, 6 de janeiro, do foguete SLS (Sistema de Lançamento Espacial) em sua configuração short stack. O short stack SLS é composto pelo estágio central e dois propulsores de foguete sólido sem o espaçador e a espaçonave Orion.\nO Artemis III exigirá que equipes coordenem o lançamento de três foguetes grandes e complexos. A abordagem de lançamento múltiplo continuará com futuras missões lunares, e a execução dessas campanhas exigirá que a NASA e seus parceiros lancem de forma confiável, mantendo equipes altamente proficientes. O teste de tanque short stack oferece uma oportunidade inicial para verificar o foguete SLS e os sistemas terrestres e aprimorar os procedimentos que as equipes usarão durante as operações de lançamento.\nA NASA lançou o short stack SLS em 28 de dezembro, do Edifício de Montagem de Veículos de Kennedy até a Plataforma de Lançamento 39B. Na plataforma, as equipes carregarão o estágio central com hidrogênio líquido superfrio e oxigênio líquido para avaliar as novas interfaces de desconexão rápida que as equipes da NASA fabricaram e demonstrarão procedimentos atualizados de carregamento de propelente desenvolvidos para a configuração short stack.\nO teste de tanque incluirá a prática da contagem de terminais, que são os dez minutos finais da contagem regressiva, trazendo os tanques do estágio central à pressão de vôo e colocando as interfaces de desconexão rápida redesenhadas através de pressões e cargas representativas de uma tentativa de lançamento. Os engenheiros medirão o vazamento nas interfaces para verificar se ele permanece dentro dos limites permitidos enquanto a contagem regressiva continua até T-30 segundos, ou os 30 segundos finais antes que um lançamento real ocorra. Nesse ponto, o sequenciador de lançamento terrestre faz a transição para o sequenciador de lançamento automatizado, demonstrando a transição automatizada e colocando o foguete e os sistemas terrestres em uma configuração segura.\nApós o corte após T-30 segundos, as equipes reciclam o relógio para T-10 minutos para completar objetivos de teste adicionais, incluindo um teste de pressurização de desconexão rápida das linhas criogênicas de suporte de solo para avaliar um método para impedir a entrada de contaminação. As equipes também planejam coletar dados sobre as desconexões rápidas e taxas de carregamento de propelente das novas interfaces, proporcionando uma oportunidade de avaliar o desempenho de seu redesenho sob condições operacionais antes de serem usados ​​em futuras operações de lançamento. Além disso, as equipes praticarão algumas operações de contingência, incluindo cenários que possam exigir a ida para sistemas secundários ou redundantes.\nA contagem regressiva contém os tempos “L menos” e “T menos”. “L menos” indica a que distância a equipe está da decolagem em horas e minutos. O tempo “T menos” é uma sequência de eventos incorporados à contagem regressiva de lançamento. Pausas na contagem regressiva, ou “retenções”, são incorporadas à contagem regressiva para permitir que a equipe de lançamento tenha como meta uma janela de lançamento precisa e para fornecer uma reserva de tempo para determinados momentos."
         },
         "en": {
-          "title": "Extreme heat: Health publishes guidelines to protect the elderly",
-          "subtitle": "The Ministry of Health has published guidelines for services in the area to identify and monitor elderly people who may suffer more from heat waves and other extreme weather events recorded in the country.",
-          "summary": "The Ministry of Health has published guidelines for services in the area to identify and monitor elderly people who may suffer more from heat waves and other extreme weather events recorded in the country.\nThe technical note recommends prevention, care and follow-up actions, from identifying who needs more attention to organizing assistance during and after this type of event.\nIn a note, the ministry informed that teams must first identify elderly people in a more vulnerable situation, considering health conditions, difficulties in moving around and carrying out daily activities, housing conditions and the existence of family members or other people who can offer support.\n“Among the people who need priority attention are those with chronic illnesses, limitations in carrying out daily activities, cognitive impairment, who use several medications or require specialized care,” highlighted the ministry.\nElderly people who live alone or who do not have a support network, according to the ministry, should also be closely monitored. “The level of exposure to heat and other climate risks must be considered in this assessment.”\nThe technical note also recommends the use of the Clinical-Functional Vulnerability Index, an instrument that helps professionals assess health conditions and identify the care needs of each elderly person.\nIn the specific case of community health agents, the guidance is to observe, during home visits, whether the elderly have access to drinking water, whether the home offers conditions to protect themselves from the heat and whether they need any type of help."
+          "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
+          "subtitle": "NASA’s Artemis III SLS (Space Launch System) short stack is seen at Launch Complex 39B following rollout from the Vehicle Assembly Building, Monday, Dec. 28, 2026, at NASA’s Kennedy Space Center in Florida.",
+          "summary": "Article Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of commercial human landing systems, the launch team at NASA’s Kennedy Space Center in Florida and supporting teams across the country will conduct a tanking test no earlier than Wednesday, Jan. 6 of the SLS (Space Launch System) rocket in its short stack configuration. The SLS short stack is comprised of the core stage and twin solid rocket boosters without the spacer and Orion spacecraft.\nArtemis III will require teams to coordinate the launches of three large, complex rockets. The multi-launch approach will continue with future lunar missions, and executing those campaigns will require NASA and its partners to launch reliably while maintaining highly proficient teams. The short stack tanking test provides an early opportunity to check out the SLS rocket and ground systems and sharpen the procedures teams will use during launch operations.\nNASA rolled the SLS short stack on Dec. 28, from Kennedy’s Vehicle Assembly Building to Launch Pad 39B. At the pad, teams will load the core stage with super-cold liquid hydrogen and liquid oxygen to evaluate the new quick disconnect interfaces that NASA teams manufactured and demonstrate updated propellant loading procedures developed for the short stack configuration.\nThe tanking test will include practicing terminal count, which is the final ten minutes of the countdown, bringing the core stage tanks to flight pressure and putting the redesigned quick disconnect interfaces through pressures and loads representative of a launch attempt. Engineers will measure leakage at the interfaces to verify it remains within allowable limits as the countdown continues to T-30 seconds, or the final 30 seconds before an actual launch would occur. At that point, the ground launch sequencer transitions to the automated launch sequencer, demonstrating the automated transition and putting the rocket and ground systems in a safe configuration.\nFollowing cutoff after T-30 seconds, teams recycle the clock to T-10 minutes to complete additional test objectives, including a quick disconnect pressurization test of the ground support cryogenic lines to evaluate a method for preventing contamination from entering. Teams also plan to gather data on the quick disconnects and propellant loading rates of the new interfaces, providing an opportunity to evaluate the performance of their redesign under operational conditions before they are used in future launch operations. Additionally, teams will practice some contingency operations, including scenarios that might require going to secondary or redundant systems.\nThe countdown contains “L Minus” and “T Minus” times. “L minus” indicates how far the team is from liftoff in hours and minutes. “T minus” time is a sequence of events that are built into the launch countdown. Pauses in the countdown, or “holds,” are built into the countdown to allow the launch team to target a precise launch window, and to provide a cushion of time for certain t"
         },
         "es": {
-          "title": "Calor extremo: Sanidad publica directrices para proteger a las personas mayores",
-          "subtitle": "El Ministerio de Salud ha publicado directrices para que los servicios de la zona identifiquen y controlen a las personas mayores que puedan sufrir más las olas de calor y otros fenómenos climáticos extremos registrados en el país.",
-          "summary": "El Ministerio de Salud ha publicado directrices para que los servicios de la zona identifiquen y controlen a las personas mayores que puedan sufrir más las olas de calor y otros fenómenos climáticos extremos registrados en el país.\nLa nota técnica recomienda acciones de prevención, atención y seguimiento, desde identificar quién necesita más atención hasta organizar asistencia durante y después de este tipo de eventos.\nEn una nota, el ministerio informó que los equipos deben identificar primero a las personas mayores en situación más vulnerable, considerando las condiciones de salud, las dificultades para desplazarse y realizar las actividades cotidianas, las condiciones de vivienda y la existencia de familiares u otras personas que puedan ofrecer apoyo.\n“Entre las personas que necesitan atención prioritaria se encuentran aquellas que padecen enfermedades crónicas, limitaciones para realizar las actividades diarias, deterioro cognitivo, que utilizan varios medicamentos o requieren atención especializada”, destacó el ministerio.\nSegún el ministerio, también se debe vigilar de cerca a las personas mayores que viven solas o que no tienen una red de apoyo. \"En esta evaluación se debe considerar el nivel de exposición al calor y otros riesgos climáticos\".\nLa nota técnica también recomienda el uso del Índice de Vulnerabilidad Clínico-Funcional, instrumento que ayuda a los profesionales a evaluar las condiciones de salud e identificar las necesidades de cuidado de cada persona mayor.\nEn el caso específico de los agentes comunitarios de salud, la orientación es observar, durante las visitas domiciliarias, si las personas mayores tienen acceso a agua potable, si el hogar ofrece condiciones para protegerse del calor y si necesitan algún tipo de ayuda."
+          "title": "Explicación de la cuenta regresiva de la prueba de tanque de pila corta Artemis III de la NASA",
+          "subtitle": "La pila corta Artemis III SLS (Sistema de lanzamiento espacial) de la NASA se ve en el Complejo de Lanzamiento 39B luego del lanzamiento desde el Edificio de Ensamblaje de Vehículos, el lunes 28 de diciembre de 2026, en el Centro Espacial Kennedy de la NASA en Florida.",
+          "summary": "Artículo Antes de que la misión Artemis III envíe a los astronautas de la NASA Randy Bresnik, Andre Douglas, Frank Rubio y al astronauta de la ESA (Agencia Espacial Europea) Luca Parmitano a probar una serie de objetivos de encuentro y acoplamiento en órbita terrestre baja con versiones de prueba de sistemas comerciales de aterrizaje humano, el equipo de lanzamiento en el Centro Espacial Kennedy de la NASA en Florida y los equipos de apoyo en todo el país llevarán a cabo una prueba de tanque no antes del miércoles 6 de enero del cohete SLS (Space Launch System) en su configuración de pila corta. La pila corta SLS se compone de la etapa central y dos propulsores de cohetes sólidos sin el espaciador ni la nave espacial Orion.\nArtemis III requerirá que los equipos coordinen los lanzamientos de tres cohetes grandes y complejos. El enfoque de lanzamiento múltiple continuará con futuras misiones lunares, y la ejecución de esas campañas requerirá que la NASA y sus socios realicen lanzamientos de manera confiable y al mismo tiempo mantengan equipos altamente competentes. La prueba de tanque de pila corta brinda una oportunidad temprana para comprobar los sistemas terrestres y de cohetes SLS y perfeccionar los procedimientos que utilizarán los equipos durante las operaciones de lanzamiento.\nLa NASA hizo rodar el SLS short stack el 28 de diciembre, desde el edificio de ensamblaje de vehículos de Kennedy hasta la plataforma de lanzamiento 39B. En la plataforma, los equipos cargarán el escenario central con hidrógeno líquido súper frío y oxígeno líquido para evaluar las nuevas interfaces de desconexión rápida que fabricaron los equipos de la NASA y demostrarán los procedimientos actualizados de carga de propulsor desarrollados para la configuración de pila corta.\nLa prueba de tanque incluirá practicar el conteo de terminales, que son los últimos diez minutos de la cuenta regresiva, llevar los tanques de la etapa central a la presión de vuelo y someter las interfaces de desconexión rápida rediseñadas a presiones y cargas representativas de un intento de lanzamiento. Los ingenieros medirán las fugas en las interfaces para verificar que permanezcan dentro de los límites permitidos mientras la cuenta regresiva continúa hasta T-30 segundos, o los últimos 30 segundos antes de que ocurra un lanzamiento real. En ese punto, el secuenciador de lanzamiento terrestre pasa al secuenciador de lanzamiento automatizado, lo que demuestra la transición automatizada y coloca el cohete y los sistemas terrestres en una configuración segura.\nDespués del corte después de T-30 segundos, los equipos reciclan el reloj a T-10 minutos para completar objetivos de prueba adicionales, incluida una prueba de presurización de desconexión rápida de las líneas criogénicas de soporte terrestre para evaluar un método para evitar la entrada de contaminación. Los equipos también planean recopilar datos sobre las desconexiones rápidas y las tasas de carga de propulsor de las nuevas interfaces, brindando la oportunidad de evaluar el rendimiento de su rediseño en condiciones operativas antes de utilizarlas en futuras operaciones de lanzamiento. Además, los equipos practicarán algunas operaciones de contingencia, incluidos escenarios que podrían requerir recurrir a sistemas secundarios o redundantes.\nLa cuenta regresiva contiene tiempos “L Minus” y “T Minus”. “L menos” indica qué tan lejos está el equipo del despegue en horas y minutos. El tiempo \"T menos\" es una secuencia de eventos que están integrados en la cuenta regresiva del lanzamiento. Las pausas en la cuenta regresiva, o \"esperas\", están integradas en la cuenta regresiva para permitir que el equipo de lanzamiento apunte a una ventana de lanzamiento precisa y para proporcionar un margen de tiempo para ciertos t"
         }
       },
-      "slug": "calor-extremo-saude-publica-orientacoes-para-proteger-idosos-3ec76d"
+      "slug": "explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960"
     },
     {
       "id": "live-19371e78a5e7",
@@ -533,7 +416,7 @@
       "image_fallback": "https://imagens.ebc.com.br/-IC7pd8EXKCX-RbsWz-Z3C6XlhE=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/whatsapp_image_2023-06-22_at_13.02.29.jpeg?itok=l8_cn-vi",
       "image_alt": "Lula telefona para presidente de Cuba e presta solidariedade",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Lula telefona para presidente de Cuba e presta solidariedade",
@@ -554,6 +437,45 @@
       "slug": "lula-telefona-para-presidente-de-cuba-e-presta-solidariedade-78a5e7"
     },
     {
+      "id": "live-34f55c3ec76d",
+      "title": "Calor extremo: Saúde publica orientações para proteger idosos",
+      "subtitle": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país.",
+      "summary": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país.\nA nota técnica recomenda ações de prevenção, atendimento e acompanhamento, desde a identificação de quem precisa de mais atenção até a organização da assistência durante e após esse tipo de evento.\nEm nota, a pasta informou que as equipes devem identificar previamente idosos em maior situação de vulnerabilidade, considerando condições de saúde, dificuldades de locomoção e de realização de atividades do dia a dia, condições da moradia e existência de familiares ou outras pessoas que possam oferecer apoio.\n“Entre as pessoas que precisam de atenção prioritária estão aquelas com doenças crônicas, limitações para realizar atividades cotidianas, comprometimento cognitivo, que utilizam vários medicamentos ou necessitam de cuidados especializados”, destacou o ministério.\nIdosos que vivem sozinhos ou que não contam com uma rede de apoio, segundo a pasta, também devem ser acompanhados de perto. “O nível de exposição ao calor e a outros riscos climáticos deve ser considerado nessa avaliação.”\nA nota técnica recomenda ainda o uso do Índice de Vulnerabilidade Clínico-Funcional, instrumento que ajuda profissionais a avaliar as condições de saúde e a identificar as necessidades de cuidado de cada pessoa idosa.\nNo caso específico de agentes comunitários de saúde, a orientação é observar, durante as visitas domiciliares, se os idosos têm acesso à água potável, se a moradia oferece condições para se proteger do calor e se precisam de algum tipo de ajuda.",
+      "region": "Brasil",
+      "continent": "América do Sul",
+      "country": "Nacional",
+      "category": "Curas & Medicina",
+      "impact_level": "standard",
+      "source_name": "Agência Brasil Saúde",
+      "source_url": "https://agenciabrasil.ebc.com.br/saude/noticia/2026-12/saude-publica-orientacoes-para-proteger-idosos-do-calor-extremo",
+      "published_at": "2026-12-30",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://imagens.ebc.com.br/TTYqGkCSesafQS8WSQ5JmBF5FBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc4326.jpg?itok=No2dIKo-",
+      "image_fallback": "https://imagens.ebc.com.br/TTYqGkCSesafQS8WSQ5JmBF5FBo=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/_dsc4326.jpg?itok=No2dIKo-",
+      "image_alt": "Calor extremo: Saúde publica orientações para proteger idosos",
+      "retention_days": 5,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "Calor extremo: Saúde publica orientações para proteger idosos",
+          "subtitle": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país.",
+          "summary": "O Ministério da Saúde publicou orientações para que serviços da área identifiquem e acompanhem pessoas idosas que podem sofrer mais com as ondas de calor e outros eventos climáticos extremos registrados no país.\nA nota técnica recomenda ações de prevenção, atendimento e acompanhamento, desde a identificação de quem precisa de mais atenção até a organização da assistência durante e após esse tipo de evento.\nEm nota, a pasta informou que as equipes devem identificar previamente idosos em maior situação de vulnerabilidade, considerando condições de saúde, dificuldades de locomoção e de realização de atividades do dia a dia, condições da moradia e existência de familiares ou outras pessoas que possam oferecer apoio.\n“Entre as pessoas que precisam de atenção prioritária estão aquelas com doenças crônicas, limitações para realizar atividades cotidianas, comprometimento cognitivo, que utilizam vários medicamentos ou necessitam de cuidados especializados”, destacou o ministério.\nIdosos que vivem sozinhos ou que não contam com uma rede de apoio, segundo a pasta, também devem ser acompanhados de perto. “O nível de exposição ao calor e a outros riscos climáticos deve ser considerado nessa avaliação.”\nA nota técnica recomenda ainda o uso do Índice de Vulnerabilidade Clínico-Funcional, instrumento que ajuda profissionais a avaliar as condições de saúde e a identificar as necessidades de cuidado de cada pessoa idosa.\nNo caso específico de agentes comunitários de saúde, a orientação é observar, durante as visitas domiciliares, se os idosos têm acesso à água potável, se a moradia oferece condições para se proteger do calor e se precisam de algum tipo de ajuda."
+        },
+        "en": {
+          "title": "Extreme heat: Health publishes guidelines to protect the elderly",
+          "subtitle": "The Ministry of Health has published guidelines for services in the area to identify and monitor elderly people who may suffer more from heat waves and other extreme weather events recorded in the country.",
+          "summary": "The Ministry of Health has published guidelines for services in the area to identify and monitor elderly people who may suffer more from heat waves and other extreme weather events recorded in the country.\nThe technical note recommends prevention, care and follow-up actions, from identifying who needs more attention to organizing assistance during and after this type of event.\nIn a note, the ministry informed that teams must first identify elderly people in a more vulnerable situation, considering health conditions, difficulties in moving around and carrying out daily activities, housing conditions and the existence of family members or other people who can offer support.\n“Among the people who need priority attention are those with chronic illnesses, limitations in carrying out daily activities, cognitive impairment, who use several medications or require specialized care,” highlighted the ministry.\nElderly people who live alone or who do not have a support network, according to the ministry, should also be closely monitored. “The level of exposure to heat and other climate risks must be considered in this assessment.”\nThe technical note also recommends the use of the Clinical-Functional Vulnerability Index, an instrument that helps professionals assess health conditions and identify the care needs of each elderly person.\nIn the specific case of community health agents, the guidance is to observe, during home visits, whether the elderly have access to drinking water, whether the home offers conditions to protect themselves from the heat and whether they need any type of help."
+        },
+        "es": {
+          "title": "Calor extremo: Sanidad publica directrices para proteger a las personas mayores",
+          "subtitle": "El Ministerio de Salud ha publicado directrices para que los servicios de la zona identifiquen y controlen a las personas mayores que puedan sufrir más las olas de calor y otros fenómenos climáticos extremos registrados en el país.",
+          "summary": "El Ministerio de Salud ha publicado directrices para que los servicios de la zona identifiquen y controlen a las personas mayores que puedan sufrir más las olas de calor y otros fenómenos climáticos extremos registrados en el país.\nLa nota técnica recomienda acciones de prevención, atención y seguimiento, desde identificar quién necesita más atención hasta organizar asistencia durante y después de este tipo de eventos.\nEn una nota, el ministerio informó que los equipos deben identificar primero a las personas mayores en situación más vulnerable, considerando las condiciones de salud, las dificultades para desplazarse y realizar las actividades cotidianas, las condiciones de vivienda y la existencia de familiares u otras personas que puedan ofrecer apoyo.\n“Entre las personas que necesitan atención prioritaria se encuentran aquellas que padecen enfermedades crónicas, limitaciones para realizar las actividades diarias, deterioro cognitivo, que utilizan varios medicamentos o requieren atención especializada”, destacó el ministerio.\nSegún el ministerio, también se debe vigilar de cerca a las personas mayores que viven solas o que no tienen una red de apoyo. \"En esta evaluación se debe considerar el nivel de exposición al calor y otros riesgos climáticos\".\nLa nota técnica también recomienda el uso del Índice de Vulnerabilidad Clínico-Funcional, instrumento que ayuda a los profesionales a evaluar las condiciones de salud e identificar las necesidades de cuidado de cada persona mayor.\nEn el caso específico de los agentes comunitarios de salud, la orientación es observar, durante las visitas domiciliarias, si las personas mayores tienen acceso a agua potable, si el hogar ofrece condiciones para protegerse del calor y si necesitan algún tipo de ayuda."
+        }
+      },
+      "slug": "calor-extremo-saude-publica-orientacoes-para-proteger-idosos-3ec76d"
+    },
+    {
       "id": "live-87a9034681cc",
       "title": "Detergente ecológico é criado com fibra de madeira e milho",
       "subtitle": "Buscando alternativas mais sustentáveis aos detergentes convencionais, cientistas descobriram uma forma de transformar materiais naturais — como fibra de madeira e proteína de milho — em um produto de limpeza mais…",
@@ -572,7 +494,7 @@
       "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2024/05/milho-stephane-silva-unsplash-1024x755.jpg",
       "image_alt": "Detergente ecológico é criado com fibra de madeira e milho",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Detergente ecológico é criado com fibra de madeira e milho",
@@ -593,6 +515,84 @@
       "slug": "detergente-ecologico-e-criado-com-fibra-de-madeira-e-milho-4681cc"
     },
     {
+      "id": "live-a7e4a91c2c2f",
+      "title": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
+      "subtitle": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação.",
+      "summary": "Já está em vigor a Lei 15.617, de 2026 , que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação. A norma está publicada em edição extra do Diário Oficial da União (DOU) da terça-feira (29).\nO projeto que deu origem à nova lei é de autoria do deputado Alencar Santana (PT-SP) e foi relatado no Senado pela senadora Leany Lemos (PSB-DF). A matéria foi aprovada em 15 de dezembro e seguiu para sanção.\nA norma altera a Lei 13.483, de 2017 , para estender até 2030 a remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e usados em linhas de financiamento à inovação e à digitalização.\nAlém de ampliar a vigência da política até 2030, o texto eleva o teto destinado a essas operações com taxa reduzida de 1,5% para 2,5% do saldo dos recursos do FAT repassados ao BNDES. Esse percentual poderá ser ampliado pelo Conselho Monetário Nacional (CMN). O novo limite foi incorporado durante a tramitação do projeto na Câmara dos Deputados para consolidar em lei o percentual que já vinha sendo praticado em 2025 e 2026 por meio de resoluções do CMN.\nDurante a votação no Senado, o senador Esperidião Amin (PP-SC) afirmou que o texto tem ajudado a incentivar empregos de qualidade. O senador Izalci Lucas (PL-DF) apontou que a lei contribui com a modernização do país. Já o senador Jorge Seif (PL-SC) considerou positivo o aumento do prazo para financiar empresas de tecnologia.\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Senador Izalci Lucas Senador Jorge Seif Senadora Leany Lemos Senador Esperidião Amin Banco Nacional de Desenvolvimento Econômico e Social (BNDES) Conselho Monetário Nacional (CMN) Emprego Fundo de Amparo ao Trabalhador (FAT)",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Ciência & Tecnologia",
+      "impact_level": "high",
+      "source_name": "Agência Senado",
+      "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030",
+      "published_at": "2026-12-30",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030/bndes_20151127_00255.jpg",
+      "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/30/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030/bndes_20151127_00255.jpg",
+      "image_alt": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
+      "retention_days": 10,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "Incentivo à inovação pelo BNDES é prorrogado até 2030",
+          "subtitle": "Já está em vigor a Lei 15.617, de 2026, que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação.",
+          "summary": "Já está em vigor a Lei 15.617, de 2026 , que prorroga até 2030 o prazo de remuneração menor dos recursos do Fundo de Amparo ao Trabalhador (FAT) para financiar projetos de inovação. A prorrogação preserva condições de custo reduzido para projetos tecnológicos de maior risco e prazo longo de maturação. A norma está publicada em edição extra do Diário Oficial da União (DOU) da terça-feira (29).\nO projeto que deu origem à nova lei é de autoria do deputado Alencar Santana (PT-SP) e foi relatado no Senado pela senadora Leany Lemos (PSB-DF). A matéria foi aprovada em 15 de dezembro e seguiu para sanção.\nA norma altera a Lei 13.483, de 2017 , para estender até 2030 a remuneração pela Taxa Referencial (TR) dos recursos do FAT repassados ao Banco Nacional de Desenvolvimento Econômico e Social (BNDES) e usados em linhas de financiamento à inovação e à digitalização.\nAlém de ampliar a vigência da política até 2030, o texto eleva o teto destinado a essas operações com taxa reduzida de 1,5% para 2,5% do saldo dos recursos do FAT repassados ao BNDES. Esse percentual poderá ser ampliado pelo Conselho Monetário Nacional (CMN). O novo limite foi incorporado durante a tramitação do projeto na Câmara dos Deputados para consolidar em lei o percentual que já vinha sendo praticado em 2025 e 2026 por meio de resoluções do CMN.\nDurante a votação no Senado, o senador Esperidião Amin (PP-SC) afirmou que o texto tem ajudado a incentivar empregos de qualidade. O senador Izalci Lucas (PL-DF) apontou que a lei contribui com a modernização do país. Já o senador Jorge Seif (PL-SC) considerou positivo o aumento do prazo para financiar empresas de tecnologia.\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Senador Izalci Lucas Senador Jorge Seif Senadora Leany Lemos Senador Esperidião Amin Banco Nacional de Desenvolvimento Econômico e Social (BNDES) Conselho Monetário Nacional (CMN) Emprego Fundo de Amparo ao Trabalhador (FAT)"
+        },
+        "en": {
+          "title": "Incentive to innovation by BNDES is extended until 2030",
+          "subtitle": "Law 15,617, of 2026, is already in force, which extends until 2030 the period for lower remuneration of resources from the Worker Support Fund (FAT) to finance innovation projects.",
+          "summary": "Law 15,617, of 2026, is already in force, which extends until 2030 the period for lower remuneration of resources from the Workers' Support Fund (FAT) to finance innovation projects. The extension preserves reduced cost conditions for higher risk technological projects with long maturation periods. The rule is published in an extra edition of the Official Gazette of the Union (DOU) on Tuesday (29).\nThe project that gave rise to the new law was authored by deputy Alencar Santana (PT-SP) and was reported in the Senate by senator Leany Lemos (PSB-DF). The matter was approved on December 15th and went to sanction.\nThe rule amends Law 13,483, of 2017, to extend until 2030 the remuneration at the Reference Rate (TR) of FAT resources transferred to the National Bank for Economic and Social Development (BNDES) and used in financing lines for innovation and digitalization.\nIn addition to extending the policy's validity until 2030, the text raises the ceiling allocated to these operations with a reduced rate from 1.5% to 2.5% of the balance of FAT resources transferred to BNDES. This percentage may be increased by the National Monetary Council (CMN). The new limit was incorporated during the project's processing in the Chamber of Deputies to consolidate into law the percentage that had already been applied in 2025 and 2026 through CMN resolutions.\nDuring the vote in the Senate, Senator Esperidião Amin (PP-SC) stated that the text has helped to encourage quality jobs. Senator Izalci Lucas (PL-DF) pointed out that the law contributes to the modernization of the country. Senator Jorge Seif (PL-SC) considered the increase in the deadline for financing technology companies to be positive.\nSenado Agency (Reproduction authorized upon citation from Senado Agency)\nMORE NEWS ABOUT: Senator Izalci Lucas Senator Jorge Seif Senator Leany Lemos Senator Esperidião Amin National Bank for Economic and Social Development (BNDES) National Monetary Council (CMN) Employment Workers Support Fund (FAT)"
+        },
+        "es": {
+          "title": "Incentivo a la innovación del BNDES se extiende hasta 2030",
+          "subtitle": "Ya está vigente la ley 15.617, de 2026, que extiende hasta 2030 el plazo de menor remuneración de los recursos del Fondo de Apoyo al Trabajador (FAT) para financiar proyectos de innovación.",
+          "summary": "Ya está vigente la ley 15.617, de 2026, que extiende hasta 2030 el plazo de menor remuneración de los recursos del Fondo de Apoyo a los Trabajadores (FAT) para financiar proyectos de innovación. La extensión preserva condiciones de costos reducidos para proyectos tecnológicos de mayor riesgo y con largos períodos de maduración. La norma se publica en una edición adicional del Boletín Oficial de la Unión (DOU) el martes (29).\nEl proyecto que dio origen a la nueva ley fue elaborado por el diputado Alencar Santana (PT-SP) y fue presentado en el Senado por la senadora Leany Lemos (PSB-DF). El asunto fue aprobado el 15 de diciembre y pasó a sanción.\nLa norma modifica la Ley 13.483, de 2017, para extender hasta 2030 la remuneración a la Tasa de Referencia (TR) de los recursos FAT transferidos al Banco Nacional de Desarrollo Económico y Social (BNDES) y utilizados en líneas de financiamiento para la innovación y la digitalización.\nAdemás de extender la vigencia de la política hasta 2030, el texto eleva el techo asignado a estas operaciones con tasa reducida del 1,5% al ​​2,5% del saldo de los recursos del FAT transferidos al BNDES. Este porcentaje podrá ser incrementado por el Consejo Monetario Nacional (CMN). El nuevo límite fue incorporado durante la tramitación del proyecto en la Cámara de Diputados para consolidar en ley el porcentaje que ya se había aplicado en 2025 y 2026 mediante resoluciones del CMN.\nDurante la votación en el Senado, el senador Esperidião Amin (PP-SC) afirmó que el texto ha contribuido a fomentar el empleo de calidad. La senadora Izalci Lucas (PL-DF) señaló que la ley contribuye a la modernización del país. El senador Jorge Seif (PL-SC) consideró positivo el aumento del plazo para financiar a las empresas de tecnología.\nAgencia del Senado (Reproducción autorizada previa cita de la Agencia del Senado)\nMÁS NOTICIAS SOBRE: Senador Izalci Lucas Senador Jorge Seif Senador Leany Lemos Senador Esperidião Amin Banco Nacional de Desarrollo Económico y Social (BNDES) Consejo Monetario Nacional (CMN) Fondo de Apoyo al Empleo de los Trabajadores (FAT)"
+        }
+      },
+      "slug": "incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030-1c2c2f"
+    },
+    {
+      "id": "live-0cc0b32d1cfe",
+      "title": "Sancionada prioridade habitacional para famílias de jovens com câncer",
+      "subtitle": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer.",
+      "summary": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer. Foi publicada nesta quarta-feira (30), no Diário Oficial da União (DOU) , a Lei 15.620, de 2026 , que dá a essas famílias precedência no acesso ao programa.\nA Lei 14.620, de 2023 , que regula o Minha Casa, Minha Vida, já inclui famílias com crianças e adolescentes e famílias com pessoas com câncer entre os públicos prioritários, mas não estabelece ordem de preferência entre eles. Com a nova lei, famílias em que a criança ou o adolescente tenha câncer terão precedência dentro desses dois grupos.\nDe acordo com a lei de 2023, o Ministério das Cidades poderá estabelecer critérios complementares. Algumas dessas regras estão na Portaria 738/2024, que determina a classificação das famílias pelos municípios de acordo com o número de critérios em que se enquadram.\nA lei teve origem no PL 5.621/2023 , do deputado Reimont (PT-RJ), relatado no Senado pela senadora Dra. Eudócia (PSDB-AL).\nDurante a sessão em que o projeto foi aprovado no Senado, em dezembro, Eudócia registrou que o câncer é a principal causa de morte por doença entre pessoas de 0 a 19 anos. Ela também destacou que muitas crianças e adolescentes em tratamento enfrentam em suas casas condições prejudiciais à saúde, como falta de ventilação adequada, infiltrações e saneamento precário.\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Senadora Dra. Eudócia Adolescentes Câncer Crianças Habitação Ministério das Cidades Programa Minha Casa Minha Vida Saúde",
+      "region": "Mundo",
+      "continent": "Mundo",
+      "country": "Global",
+      "category": "Curas & Medicina",
+      "impact_level": "high",
+      "source_name": "Agência Senado",
+      "source_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer",
+      "published_at": "2026-12-30",
+      "read_time_min": 6,
+      "verified": 1,
+      "image_url": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer/casa_popular_01___20160128_00136.jpg",
+      "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/30/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cancer/casa_popular_01___20160128_00136.jpg",
+      "image_alt": "Sancionada prioridade habitacional para famílias de jovens com câncer",
+      "retention_days": 10,
+      "age_days": 3,
+      "translations": {
+        "pt": {
+          "title": "Sancionada prioridade habitacional para famílias de jovens com câncer",
+          "subtitle": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer.",
+          "summary": "A fila do programa Minha Casa, Minha Vida poderá ficar menor para famílias de crianças e adolescentes com câncer. Foi publicada nesta quarta-feira (30), no Diário Oficial da União (DOU) , a Lei 15.620, de 2026 , que dá a essas famílias precedência no acesso ao programa.\nA Lei 14.620, de 2023 , que regula o Minha Casa, Minha Vida, já inclui famílias com crianças e adolescentes e famílias com pessoas com câncer entre os públicos prioritários, mas não estabelece ordem de preferência entre eles. Com a nova lei, famílias em que a criança ou o adolescente tenha câncer terão precedência dentro desses dois grupos.\nDe acordo com a lei de 2023, o Ministério das Cidades poderá estabelecer critérios complementares. Algumas dessas regras estão na Portaria 738/2024, que determina a classificação das famílias pelos municípios de acordo com o número de critérios em que se enquadram.\nA lei teve origem no PL 5.621/2023 , do deputado Reimont (PT-RJ), relatado no Senado pela senadora Dra. Eudócia (PSDB-AL).\nDurante a sessão em que o projeto foi aprovado no Senado, em dezembro, Eudócia registrou que o câncer é a principal causa de morte por doença entre pessoas de 0 a 19 anos. Ela também destacou que muitas crianças e adolescentes em tratamento enfrentam em suas casas condições prejudiciais à saúde, como falta de ventilação adequada, infiltrações e saneamento precário.\nAgência Senado (Reprodução autorizada mediante citação da Agência Senado)\nMAIS NOTÍCIAS SOBRE: Senadora Dra. Eudócia Adolescentes Câncer Crianças Habitação Ministério das Cidades Programa Minha Casa Minha Vida Saúde"
+        },
+        "en": {
+          "title": "Housing priority sanctioned for families of young people with cancer",
+          "subtitle": "The queue for the Minha Casa, Minha Vida program may become shorter for families of children and adolescents with cancer.",
+          "summary": "The queue for the Minha Casa, Minha Vida program may become shorter for families of children and adolescents with cancer. Law 15,620, of 2026, was published this Wednesday (30), in the Official Gazette of the Union (DOU), which gives these families precedence in access to the program.\nLaw 14,620, of 2023, which regulates Minha Casa, Minha Vida, already includes families with children and adolescents and families with people with cancer among the priority audiences, but does not establish an order of preference between them. With the new law, families where the child or adolescent has cancer will take precedence within these two groups.\nAccording to the 2023 law, the Ministry of Cities will be able to establish additional criteria. Some of these rules are in Ordinance 738/2024, which determines the classification of families by municipalities according to the number of criteria they fit.\nThe law originated in PL 5,621/2023, by deputy Reimont (PT-RJ), reported in the Senate by senator Dr. Eudócia (PSDB-AL).\nDuring the session in which the project was approved in the Senate, in December, Eudócia recorded that cancer is the main cause of death from disease among people aged 0 to 19. She also highlighted that many children and adolescents undergoing treatment face conditions in their homes that are harmful to their health, such as lack of adequate ventilation, infiltrations and poor sanitation.\nSenado Agency (Reproduction authorized upon citation from Senado Agency)\nMORE NEWS ABOUT: Senator Dr. Eudócia Teenagers Cancer Children Housing Ministry of Cities Minha Casa Minha Vida Health Program"
+        },
+        "es": {
+          "title": "Prioridad de vivienda sancionada para familias de jóvenes con cáncer",
+          "subtitle": "La cola para el programa Minha Casa, Minha Vida puede acortarse para las familias de niños y adolescentes con cáncer.",
+          "summary": "La cola para el programa Minha Casa, Minha Vida puede acortarse para las familias de niños y adolescentes con cáncer. La ley 15.620, de 2026, fue publicada este miércoles (30), en el Diario Oficial de la Unión (DOU), que da prioridad a estas familias en el acceso al programa.\nLa Ley 14.620, de 2023, que regula Minha Casa, Minha Vida, ya incluye entre los públicos prioritarios a las familias con niños y adolescentes y a las familias con personas con cáncer, pero no establece un orden de preferencia entre ellas. Con la nueva ley, dentro de estos dos grupos tendrán prioridad las familias donde el niño o adolescente tenga cáncer.\nSegún la ley de 2023, el Ministerio de las Ciudades podrá establecer criterios adicionales. Algunas de estas normas se encuentran en la Ordenanza 738/2024, que determina la clasificación de las familias por municipios según el número de criterios que cumplen.\nLa ley tuvo origen en el PL 5.621/2023, del diputado Reimont (PT-RJ), informado en el Senado por el senador Dr. Eudócia (PSDB-AL).\nDurante la sesión en que el proyecto fue aprobado en el Senado, en diciembre, Eudócia recordó que el cáncer es la principal causa de muerte por enfermedad entre las personas de 0 a 19 años. También destacó que muchos niños y adolescentes en tratamiento enfrentan en sus hogares condiciones perjudiciales para su salud, como falta de ventilación adecuada, infiltraciones y saneamiento deficiente.\nAgencia del Senado (Reproducción autorizada previa cita de la Agencia del Senado)\nMÁS NOTICIAS SOBRE: Senadora Dra. Eudócia Adolescentes Cáncer Niños Vivienda Ministerio de las Ciudades Minha Casa Minha Vida Programa de Salud"
+        }
+      },
+      "slug": "sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe"
+    },
+    {
       "id": "live-e5749fcbf130",
       "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
       "subtitle": "Entrou em vigor, nesta quarta-feira (30), as regras da Lei Antidesmatamento da União Europeia (EUDR, na sigla em inglês).",
@@ -611,7 +611,7 @@
       "image_fallback": "https://imagens.ebc.com.br/Sj6HAnwBCfHtufvFv5rOITWhJ1s=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/atoms/image/gado_0.jpg?itok=v7SEe1SJ",
       "image_alt": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Lei Antidesmatamento da União Europeia entra em vigor e afeta Brasil",
@@ -650,7 +650,7 @@
       "image_fallback": "https://imagens.ebc.com.br/lh9iAX_rF_gnxfuUATm0TDdT3-w=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/construcao_civil_2306219887_0.jpg?itok=aI_YPIHb",
       "image_alt": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
       "retention_days": 10,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "Brasil perde 12 mil empregos em novembro; saldo do ano é positivo",
@@ -689,7 +689,7 @@
       "image_fallback": "https://imagens.ebc.com.br/IUOerpXtA8lf8ltDeUvMXXDgBRs=/754x0/smart/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2025/12/29/trem-do-samba-marquinhos-de-oswaldo-cruz-01-credito-fernando-frazao-agencia-brasil.jpg?itok=9QO9pE9F",
       "image_alt": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
       "retention_days": 5,
-      "age_days": 2,
+      "age_days": 3,
       "translations": {
         "pt": {
           "title": "TV Brasil celebra 2027 com shows exclusivos do Trem do Samba",
@@ -728,7 +728,7 @@
       "image_fallback": "https://agencia.fiocruz.br/sites/agencia.fiocruz.br/files/imagemDestaque/ordem.jpg",
       "image_alt": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Pesquisadoras da Fiocruz recebem a Grã-Cruz da Ordem Nacional do Mérito Científico",
@@ -767,7 +767,7 @@
       "image_fallback": "https://s2-g1.glbimg.com/ks3lRyj5cc3GNviJShtqCm8CJeg=/i.s3.glbimg.com/v1/AUTH_59edd422c0c84a879bd37670ae4f538a/internal_photos/bs/2026/0/x/1qeuo7QC2HrwN2F0WAGA/1000017567-0.jpg",
       "image_alt": "Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Janeiro deve ter temperaturas acima da média em boa parte do país; últimos dias de 2026 podem registrar novos recordes",
@@ -806,7 +806,7 @@
       "image_fallback": "https://scx1.b-cdn.net/csz/news/tmb/2026/flexible-sensor-reveal.jpg",
       "image_alt": "Sensor flexível revela veias e ondas de pulso usando apenas luz natural",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Sensor flexível revela veias e ondas de pulso usando apenas luz natural",
@@ -845,7 +845,7 @@
       "image_fallback": "https://s.rfi.fr/media/display/32b44804-fc91-11f1-9453-c96e65c7c051/w:1024/p:16x9/arabella-stanton-dominic-mclaughlin-alastair-stout.jpg",
       "image_alt": "Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Apesar dos apelos por boicote, série de Harry Potter bate recorde de audiência na estreia",
@@ -884,7 +884,7 @@
       "image_fallback": "https://www12.senado.leg.br/noticias/materias/2026/12/29/jogadoras-da-selecao-feminina-de-1995-terao-direito-a-premio-de-r-500-mil/pretinha-futebol-feminino.jpg",
       "image_alt": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
       "retention_days": 10,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Jogadoras da seleção feminina de 1995 terão direito a prêmio de R$ 500 mil",
@@ -923,7 +923,7 @@
       "image_fallback": "https://imagens.ebc.com.br/tYA6pa18TEKRkQn3aiy2ba-dRVQ=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/df_img_3815.jpg?itok=_DAtjm2d",
       "image_alt": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
       "retention_days": 5,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "Subsídios aos combustíveis impediram superávit em 2026, diz Tesouro",
@@ -962,7 +962,7 @@
       "image_fallback": "https://ichef.bbci.co.uk/ace/ws/976/cpsprodpb/3a76/live/c6cef2e0-0313-11f2-b055-89a4f9124f01.jpg",
       "image_alt": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
       "retention_days": 5,
-      "age_days": 3,
+      "age_days": 4,
       "translations": {
         "pt": {
           "title": "'São 68 anos da mesma ditadura': cubanos-americanos celebram em Miami após ataque dos EUA a Cuba",
@@ -983,45 +983,6 @@
       "slug": "sao-68-anos-da-mesma-ditadura-cubanos-americanos-celebram-em-miami-a-384976"
     },
     {
-      "id": "live-4deec883688b",
-      "title": "Mochilas solares ajudam crianças a lerem à noite",
-      "subtitle": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling .",
-      "summary": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling . Na Tanzânia, Innocent James fez isso com sacos de cimento usado coletados em canteiros de obras, dando vida a eles como mochilas solares. Depois de perceber que as crianças não liam os livros que ele emprestava de sua biblioteca itinerante por falta de eletricidade, ele decidiu buscar uma solução. Hoje, são cerca de 200.000 sacos de cimento reaproveitados por mês para produzir as mochilas.",
-      "region": "Brasil",
-      "continent": "América do Sul",
-      "country": "Nacional",
-      "category": "Curas & Medicina",
-      "impact_level": "standard",
-      "source_name": "CicloVivo",
-      "source_url": "https://ciclovivo.com.br/inovacao/inspiracao/mochilas-solares-ajudam-criancas-a-lerem-a-noite/",
-      "published_at": "2026-12-28",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
-      "image_fallback": "https://ciclovivo.com.br/wp-content/uploads/2025/01/1-1-1024x684.jpg",
-      "image_alt": "Mochilas solares ajudam crianças a lerem à noite",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Mochilas solares ajudam crianças a lerem à noite",
-          "subtitle": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling .",
-          "summary": "Transformar o que seria lixo em uma solução inovadora e sustentável é o coração do conceito de upcycling . Na Tanzânia, Innocent James fez isso com sacos de cimento usado coletados em canteiros de obras, dando vida a eles como mochilas solares. Depois de perceber que as crianças não liam os livros que ele emprestava de sua biblioteca itinerante por falta de eletricidade, ele decidiu buscar uma solução. Hoje, são cerca de 200.000 sacos de cimento reaproveitados por mês para produzir as mochilas."
-        },
-        "en": {
-          "title": "Solar backpacks help children read at night",
-          "subtitle": "Transforming what would otherwise be waste into an innovative and sustainable solution is the heart of the upcycling concept.",
-          "summary": "Transforming what would otherwise be waste into an innovative and sustainable solution is the heart of the upcycling concept. In Tanzania, Innocent James did this with bags of used cement collected from construction sites, bringing them to life as solar backpacks. After realizing that children weren't reading the books he borrowed from his traveling library due to a lack of electricity, he decided to look for a solution. Today, around 200,000 bags of cement are reused per month to produce backpacks."
-        },
-        "es": {
-          "title": "Las mochilas solares ayudan a los niños a leer por la noche",
-          "subtitle": "Transformar lo que de otro modo serían residuos en una solución innovadora y sostenible es el corazón del concepto de upcycling.",
-          "summary": "Transformar lo que de otro modo serían residuos en una solución innovadora y sostenible es el corazón del concepto de upcycling. En Tanzania, Innocent James hizo esto con bolsas de cemento usado recolectadas en sitios de construcción, dándoles vida como mochilas solares. Después de darse cuenta de que los niños no leían los libros que tomaba prestados de su biblioteca ambulante debido a la falta de electricidad, decidió buscar una solución. Hoy en día, se reutilizan alrededor de 200.000 sacos de cemento al mes para producir mochilas."
-        }
-      },
-      "slug": "mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b"
-    },
-    {
       "id": "live-b235b7da7953",
       "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
       "subtitle": "A oferta de empréstimos durante pagamentos por Pix terá novas regras para ampliar a transparência, a segurança e a proteção ao consumidor.",
@@ -1040,7 +1001,7 @@
       "image_fallback": "https://imagens.ebc.com.br/hOVaqSEKf0kfzYI9qhLH8_qUF5k=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/20/_mg_8269.jpg?itok=NPtc1wBv",
       "image_alt": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
       "retention_days": 5,
-      "age_days": 4,
+      "age_days": 5,
       "translations": {
         "pt": {
           "title": "Banco Central amplia proteção ao consumidor em empréstimos pelo Pix",
@@ -1059,123 +1020,6 @@
         }
       },
       "slug": "banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953"
-    },
-    {
-      "id": "live-28a6d1d1f70a",
-      "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
-      "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
-      "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos.",
-      "region": "Europa",
-      "continent": "Europa",
-      "country": "Portugal",
-      "category": "Curas & Medicina",
-      "impact_level": "standard",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/podcasts/reportagem/20261228-da-medicina-%C3%A0-psicologia-profissionais-brasileiros-conquistam-espa%C3%A7o-na-sa%C3%BAde-em-portugal",
-      "published_at": "2026-12-28",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/d4234c66-f9ea-11f1-88fb-dda51d11c6f2/w:1024/p:16x9/Dr-Rodrigo-Ayoub.jpg",
-      "image_alt": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal",
-          "subtitle": "Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses…",
-          "summary": "Reportagem Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal Publicado em: 28/12/2026 - 17:25 Ouvir - 04:50 Com trajetórias que vão de poucos anos a mais de duas décadas em Portugal, profissionais brasileiros da medicina, da nutrição, da psicologia e de outras áreas da saúde conquistam a confiança de pacientes portugueses e ampliam o intercâmbio de conhecimentos e experiências entre os dois países. Quando o médico brasileiro Rodrigo Ayoub chegou a Portugal, na virada dos anos 2000, eram poucos os profissionais com quem conseguia compartilhar a experiência que trazia do Brasil na área da medicina ortomolecular. Mais de duas décadas depois, o cenário que encontra é bastante diferente. Hoje, além de atender pacientes, dedica parte do seu tempo à formação de outros profissionais de saúde e diz que cerca de 600 já passaram pelo curso que ministra há dez anos."
-        },
-        "en": {
-          "title": "From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal",
-          "subtitle": "With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of health gain the trust of Portuguese patients…",
-          "summary": "Report From medicine to psychology, Brazilian professionals gain space in healthcare in Portugal Published on: 28/12/2026 - 17:25 Listen - 04:50 With trajectories ranging from a few years to more than two decades in Portugal, Brazilian professionals in medicine, nutrition, psychology and other areas of healthcare have gained the trust of Portuguese patients and expanded the exchange of knowledge and experiences between the two countries. When Brazilian doctor Rodrigo Ayoub arrived in Portugal, at the turn of the 2000s, there were few professionals with whom he was able to share the experience he brought from Brazil in the area of ​​orthomolecular medicine. More than two decades later, the scenario he finds is quite different. Today, in addition to caring for patients, he dedicates part of his time to training other health professionals and says that around 600 have already taken the course he has been teaching for ten years."
-        },
-        "es": {
-          "title": "De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal",
-          "subtitle": "Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, profesionales brasileños en medicina, nutrición, psicología y otras áreas de la salud se ganan la confianza de los pacientes portugueses…",
-          "summary": "Reportaje De la medicina a la psicología, los profesionales brasileños ganan espacio en la salud en Portugal Publicado el: 28/12/2026 - 17:25 Escuche - 04:50 Con trayectorias que van desde algunos años hasta más de dos décadas en Portugal, los profesionales brasileños de la medicina, la nutrición, la psicología y otras áreas de la salud se ganaron la confianza de los pacientes portugueses y ampliaron el intercambio de conocimientos y experiencias entre los dos países. Cuando el médico brasileño Rodrigo Ayoub llegó a Portugal, a principios de la década de 2000, eran pocos los profesionales con los que podía compartir la experiencia que trajo de Brasil en el área de la medicina ortomolecular. Más de dos décadas después, el escenario que encuentra es bastante diferente. Hoy, además de atender a los pacientes, dedica parte de su tiempo a formar a otros profesionales de la salud y dice que alrededor de 600 ya han realizado el curso que imparte desde hace diez años."
-        }
-      },
-      "slug": "da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a"
-    },
-    {
-      "id": "live-5ee4df6b4182",
-      "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-      "subtitle": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026.",
-      "summary": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026. Segundo o boletim Focus, divulgado nesta segunda-feira (28) pelo Banco Central (BC), a projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, passou de 5,20% para 5,21%. Há quatro semanas, a expectativa era de inflação de 5,17%.\nJá a previsão de crescimento do Produto Interno Bruto (PIB), a soma de todos os bens e serviços produzidos no país, caiu de 1,69% para 1,67%. Há quatro semanas, o mercado projetava expansão de 1,70%.\nO relatório é o último de 2026 e reúne as expectativas de instituições financeiras para os principais indicadores econômicos do país. Com a proximidade do encerramento do ano, as projeções tendem a se aproximar dos resultados efetivos, uma vez que grande parte das informações econômicas do período já é conhecida.\nPara o dólar, a estimativa apresentada no Focus permaneceu em R$ 5,68 ao final de 2026, mesmo valor da semana anterior – e acima dos R$ 5,60 projetados há quatro semanas.\nO relatório não apresenta, nesta edição, projeção para a taxa básica de juros (Selic) de 2026. Isso ocorre porque o Comitê de Política Monetária (Copom) já fez sua última reunião do ano, em 9 de dezembro, quando decidiu manter a taxa em 13,75% ao ano . Dessa forma, não há mais decisões sobre os juros básicos previstas para 2026.\nPara 2027, as expectativas do mercado para os quatro índices (IPCA, PIB, câmbio e Selic) permaneceram estáveis em relação à semana anterior.\nA previsão de inflação ficou em 5,38%, enquanto a estimativa de crescimento do PIB permaneceu em 0,60%. Para a Selic, a projeção continuou em 12,75% ao ano, e a cotação esperada para o dólar ficou em R$ 5,55.",
-      "region": "Mundo",
-      "continent": "Mundo",
-      "country": "Global",
-      "category": "Ciência & Tecnologia",
-      "impact_level": "standard",
-      "source_name": "Agência Brasil Economia",
-      "source_url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/mercado-eleva-previsao-de-inflacao-e-reduz-de-crescimento-economico",
-      "published_at": "2026-12-28",
-      "read_time_min": 6,
-      "verified": 1,
-      "image_url": "https://imagens.ebc.com.br/9D8vazF_dWNGnCvoFkL0035XQ-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7625_1.jpg?itok=v_yccTNK",
-      "image_fallback": "https://imagens.ebc.com.br/9D8vazF_dWNGnCvoFkL0035XQ-E=/1600x800/https://agenciabrasil.ebc.com.br/sites/default/files/thumbnails/image/2026/07/10/img_7625_1.jpg?itok=v_yccTNK",
-      "image_alt": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "Mercado eleva previsão de inflação e reduz a de crescimento econômico",
-          "subtitle": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026.",
-          "summary": "O mercado financeiro elevou a previsão de inflação e reduziu a estimativa de crescimento da economia brasileira em 2026. Segundo o boletim Focus, divulgado nesta segunda-feira (28) pelo Banco Central (BC), a projeção para o Índice Nacional de Preços ao Consumidor Amplo (IPCA), considerado a inflação oficial do país, passou de 5,20% para 5,21%. Há quatro semanas, a expectativa era de inflação de 5,17%.\nJá a previsão de crescimento do Produto Interno Bruto (PIB), a soma de todos os bens e serviços produzidos no país, caiu de 1,69% para 1,67%. Há quatro semanas, o mercado projetava expansão de 1,70%.\nO relatório é o último de 2026 e reúne as expectativas de instituições financeiras para os principais indicadores econômicos do país. Com a proximidade do encerramento do ano, as projeções tendem a se aproximar dos resultados efetivos, uma vez que grande parte das informações econômicas do período já é conhecida.\nPara o dólar, a estimativa apresentada no Focus permaneceu em R$ 5,68 ao final de 2026, mesmo valor da semana anterior – e acima dos R$ 5,60 projetados há quatro semanas.\nO relatório não apresenta, nesta edição, projeção para a taxa básica de juros (Selic) de 2026. Isso ocorre porque o Comitê de Política Monetária (Copom) já fez sua última reunião do ano, em 9 de dezembro, quando decidiu manter a taxa em 13,75% ao ano . Dessa forma, não há mais decisões sobre os juros básicos previstas para 2026.\nPara 2027, as expectativas do mercado para os quatro índices (IPCA, PIB, câmbio e Selic) permaneceram estáveis em relação à semana anterior.\nA previsão de inflação ficou em 5,38%, enquanto a estimativa de crescimento do PIB permaneceu em 0,60%. Para a Selic, a projeção continuou em 12,75% ao ano, e a cotação esperada para o dólar ficou em R$ 5,55."
-        },
-        "en": {
-          "title": "Market raises inflation forecast and reduces economic growth forecast",
-          "subtitle": "The financial market raised the inflation forecast and reduced the growth estimate for the Brazilian economy in 2026.",
-          "summary": "The financial market raised the inflation forecast and reduced the growth estimate for the Brazilian economy in 2026. According to the Focus bulletin, released this Monday (28) by the Central Bank (BC), the projection for the Broad National Consumer Price Index (IPCA), considered the country's official inflation, went from 5.20% to 5.21%. Four weeks ago, inflation was expected to be 5.17%.\nThe growth forecast for the Gross Domestic Product (GDP), the sum of all goods and services produced in the country, fell from 1.69% to 1.67%. Four weeks ago, the market projected expansion of 1.70%.\nThe report is the last for 2026 and brings together the expectations of financial institutions for the country's main economic indicators. As the end of the year approaches, projections tend to come closer to actual results, since much of the economic information for the period is already known.\nFor the dollar, the estimate presented in Focus remained at R$5.68 at the end of 2026, the same value as the previous week – and above the R$5.60 projected four weeks ago.\nThe report does not present, in this edition, a projection for the basic interest rate (Selic) for 2026. This is because the Monetary Policy Committee (Copom) has already held its last meeting of the year, on December 9, when it decided to maintain the rate at 13.75% per year. Therefore, there are no further decisions on basic interest rates scheduled for 2026.\nFor 2027, market expectations for the four indices (IPCA, GDP, exchange rate and Selic) remained stable in relation to the previous week.\nThe inflation forecast was 5.38%, while the GDP growth estimate remained at 0.60%. For Selic, the projection remained at 12.75% per year, and the expected exchange rate for the dollar was R$5.55."
-        },
-        "es": {
-          "title": "El mercado eleva la previsión de inflación y reduce la previsión de crecimiento económico",
-          "subtitle": "El mercado financiero elevó la previsión de inflación y redujo la estimación de crecimiento de la economía brasileña en 2026.",
-          "summary": "El mercado financiero elevó la previsión de inflación y redujo la estimación de crecimiento de la economía brasileña en 2026. Según el boletín Focus, difundido este lunes (28) por el Banco Central (BC), la proyección del Índice Nacional Amplio de Precios al Consumidor (IPCA), considerado la inflación oficial del país, pasó del 5,20% al 5,21%. Hace cuatro semanas, se esperaba que la inflación fuera del 5,17%.\nLa previsión de crecimiento del Producto Interior Bruto (PIB), suma de todos los bienes y servicios producidos en el país, bajó del 1,69% al 1,67%. Hace cuatro semanas, el mercado proyectaba una expansión del 1,70%.\nEl informe es el último para 2026 y reúne las expectativas de las instituciones financieras sobre los principales indicadores económicos del país. A medida que se acerca el final del año, las proyecciones tienden a acercarse a los resultados reales, ya que gran parte de la información económica del período ya se conoce.\nPara el dólar, la estimación presentada en Focus se mantuvo en R$ 5,68 al final de 2026, el mismo valor que la semana anterior – y por encima de los R$ 5,60 proyectados hace cuatro semanas.\nEl informe no presenta, en esta edición, una proyección de la tasa de interés básica (Selic) para 2026. Esto se debe a que el Comité de Política Monetaria (Copom) ya celebró su última reunión del año, el 9 de diciembre, cuando decidió mantener la tasa en el 13,75% anual. Por lo tanto, no hay más decisiones sobre los tipos de interés básicos previstas para 2026.\nPara 2027, las expectativas del mercado para los cuatro índices (IPCA, PIB, tipo de cambio y Selic) se mantuvieron estables con relación a la semana anterior.\nLa previsión de inflación era del 5,38%, mientras que la estimación de crecimiento del PIB se mantuvo en el 0,60%. Para la Selic, la proyección se mantuvo en el 12,75% anual y el tipo de cambio esperado para el dólar era de R$ 5,55."
-        }
-      },
-      "slug": "mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescimento-economic-6b4182"
-    },
-    {
-      "id": "live-97f642a117ab",
-      "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
-      "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
-      "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva.",
-      "region": "América do Norte",
-      "continent": "América do Norte",
-      "country": "Estados Unidos",
-      "category": "Diplomacia & Comércio Exterior",
-      "impact_level": "standard",
-      "source_name": "RFI Brasil",
-      "source_url": "https://www.rfi.fr/br/mundo/20261228-eua-prejudicam-aliados-ao-dificultar-exporta%C3%A7%C3%A3o-de-chips-eletr%C3%B4nicos-diz-china",
-      "published_at": "2026-12-28",
-      "read_time_min": 3,
-      "verified": 1,
-      "image_url": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
-      "image_fallback": "https://s.rfi.fr/media/display/eb68bac2-ed6b-11f1-9bda-1991d4929b54/w:1024/p:16x9/AP23096307315136.jpg",
-      "image_alt": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
-      "retention_days": 5,
-      "age_days": 4,
-      "translations": {
-        "pt": {
-          "title": "EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China",
-          "subtitle": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento.",
-          "summary": "O governo chinês afirmou nesta segunda-feira (28) que a política comercial de Washington prejudica seus próprios aliados e compromete as cadeias globais de abastecimento. A reação ocorre após o presidente dos Estados Unidos, Donald Trump, afirmar, neste domingo (27), que não sancionará o projeto de lei que restringe as regras de exportação de chips eletrônicos. As novas normas limitariam ainda mais o acesso da China a equipamentos de alta precisão para a fabricação de chip s. \"Para preservar sua hegemonia tecnológica, os Estados Unidos não hesitaram em prejudicar a soberania e os interesses de desenvolvimento de outras nações, incluindo seus próprios aliados, e em comprometer a estabilidade das cadeias globais de produção e abastecimento\", declarou Mao Ning, porta-voz do Ministério das Relações Exteriores da China, durante uma entrevista coletiva."
-        },
-        "en": {
-          "title": "US harms allies by making it difficult to export electronic chips, says China",
-          "subtitle": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains.",
-          "summary": "The Chinese government stated this Monday (28) that Washington's trade policy harms its own allies and compromises global supply chains. The reaction comes after the President of the United States, Donald Trump, stated, this Sunday (27), that he will not sanction the bill that restricts the rules for exporting electronic chips. The new standards would further limit China's access to high-precision chip manufacturing equipment. \"To preserve its technological hegemony, the United States has not hesitated to undermine the sovereignty and development interests of other nations, including its own allies, and to compromise the stability of global production and supply chains,\" said Mao Ning, spokesperson for China's Ministry of Foreign Affairs, during a press conference."
-        },
-        "es": {
-          "title": "Estados Unidos perjudica a sus aliados al dificultar la exportación de chips electrónicos, dice China",
-          "subtitle": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales.",
-          "summary": "El gobierno chino afirmó este lunes (28) que la política comercial de Washington perjudica a sus propios aliados y compromete las cadenas de suministro globales. La reacción se produce después de que el presidente de Estados Unidos, Donald Trump, afirmara, este domingo (27), que no aprobará el proyecto de ley que restringe las reglas para la exportación de chips electrónicos. Los nuevos estándares limitarían aún más el acceso de China a equipos de fabricación de chips de alta precisión. \"Para preservar su hegemonía tecnológica, Estados Unidos no ha dudado en socavar la soberanía y los intereses de desarrollo de otras naciones, incluidos sus propios aliados, y comprometer la estabilidad de las cadenas de producción y suministro globales\", afirmó Mao Ning, portavoz del Ministerio de Asuntos Exteriores de China, durante una rueda de prensa."
-        }
-      },
-      "slug": "eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab"
     }
   ]
 }

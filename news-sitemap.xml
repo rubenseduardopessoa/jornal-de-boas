@@ -68,17 +68,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/tregua-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor-e-beneficia-808568.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
-      <news:title>Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/fogos-de-artificio-e-animais-como-proteger-os-pets-e2b505.html</loc>
     <news:news>
       <news:publication>
@@ -90,36 +79,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/tregua-de-ano-novo-entre-ucrania-e-russia-entra-em-vigor-e-beneficia-808568.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Sancionada prioridade habitacional para famílias de jovens com câncer</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030-1c2c2f.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Incentivo à inovação pelo BNDES é prorrogado até 2030</news:title>
+      <news:publication_date>2026-12-31T12:00:00-03:00</news:publication_date>
+      <news:title>Trégua de Ano-Novo entre Ucrânia e Rússia entra em vigor e beneficia Moscou, diz especialista</news:title>
     </news:news>
   </url>
   <url>
@@ -134,14 +101,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/calor-extremo-saude-publica-orientacoes-para-proteger-idosos-3ec76d.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Calor extremo: Saúde publica orientações para proteger idosos</news:title>
+      <news:title>Explicação da contagem regressiva do teste de tanque curto Artemis III da NASA</news:title>
     </news:news>
   </url>
   <url>
@@ -156,6 +123,17 @@
     </news:news>
   </url>
   <url>
+    <loc>https://jornaldeboas.com.br/noticia/calor-extremo-saude-publica-orientacoes-para-proteger-idosos-3ec76d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Calor extremo: Saúde publica orientações para proteger idosos</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://jornaldeboas.com.br/noticia/detergente-ecologico-e-criado-com-fibra-de-madeira-e-milho-4681cc.html</loc>
     <news:news>
       <news:publication>
@@ -164,6 +142,28 @@
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
       <news:title>Detergente ecológico é criado com fibra de madeira e milho</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/incentivo-a-inovacao-pelo-bndes-e-prorrogado-ate-2030-1c2c2f.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Incentivo à inovação pelo BNDES é prorrogado até 2030</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Sancionada prioridade habitacional para famílias de jovens com câncer</news:title>
     </news:news>
   </url>
   <url>
@@ -277,17 +277,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/mochilas-solares-ajudam-criancas-a-lerem-a-noite-83688b.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Mochilas solares ajudam crianças a lerem à noite</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/banco-central-amplia-protecao-ao-consumidor-em-emprestimos-pelo-pix-da7953.html</loc>
     <news:news>
       <news:publication>
@@ -296,39 +285,6 @@
       </news:publication>
       <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
       <news:title>Banco Central amplia proteção ao consumidor em empréstimos pelo Pix</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/da-medicina-a-psicologia-profissionais-brasileiros-conquistam-espaco-d1f70a.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Da medicina à psicologia, profissionais brasileiros conquistam espaço na saúde em Portugal</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/mercado-eleva-previsao-de-inflacao-e-reduz-a-de-crescimento-economic-6b4182.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>Mercado eleva previsão de inflação e reduz a de crescimento econômico</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/eua-prejudicam-aliados-ao-dificultar-exportacao-de-chips-eletronicos-a117ab.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-28T12:00:00-03:00</news:publication_date>
-      <news:title>EUA prejudicam aliados ao dificultar exportação de chips eletrônicos, diz China</news:title>
     </news:news>
   </url>
 </urlset>
