@@ -2,17 +2,6 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde-3d0cba.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2027-01-01T12:00:00-03:00</news:publication_date>
-      <news:title>Limpeza da orla carioca após Ano Novo é feita em tempo recorde</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/no-conselho-de-seguranca-portugal-promovera-dialogo-e-parcerias-e6607f.html</loc>
     <news:news>
       <news:publication>
@@ -21,6 +10,17 @@
       </news:publication>
       <news:publication_date>2027-01-01T12:00:00-03:00</news:publication_date>
       <news:title>No Conselho de Segurança, Portugal promoverá diálogo e parcerias</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/limpeza-da-orla-carioca-apos-ano-novo-e-feita-em-tempo-recorde-3d0cba.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T12:00:00-03:00</news:publication_date>
+      <news:title>Limpeza da orla carioca após Ano Novo é feita em tempo recorde</news:title>
     </news:news>
   </url>
   <url>
@@ -90,17 +90,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/fiocruz-estabelece-parceria-para-construcao-de-nova-politica-farmace-d409e0.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://jornaldeboas.com.br/noticia/explicacao-da-contagem-regressiva-do-teste-de-tanque-curto-artemis-i-f36960.html</loc>
     <news:news>
       <news:publication>
@@ -112,36 +101,14 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade-78a5e7.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Lula telefona para presidente de Cuba e presta solidariedade</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/calor-extremo-saude-publica-orientacoes-para-proteger-idosos-3ec76d.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Calor extremo: Saúde publica orientações para proteger idosos</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://jornaldeboas.com.br/noticia/detergente-ecologico-e-criado-com-fibra-de-madeira-e-milho-4681cc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Jornal De Boas</news:name>
-        <news:language>pt</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Detergente ecológico é criado com fibra de madeira e milho</news:title>
+      <news:title>Sancionada prioridade habitacional para famílias de jovens com câncer</news:title>
     </news:news>
   </url>
   <url>
@@ -156,14 +123,47 @@
     </news:news>
   </url>
   <url>
-    <loc>https://jornaldeboas.com.br/noticia/sancionada-prioridade-habitacional-para-familias-de-jovens-com-cance-2d1cfe.html</loc>
+    <loc>https://jornaldeboas.com.br/noticia/fiocruz-estabelece-parceria-para-construcao-de-nova-politica-farmace-d409e0.html</loc>
     <news:news>
       <news:publication>
         <news:name>Jornal De Boas</news:name>
         <news:language>pt</news:language>
       </news:publication>
       <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
-      <news:title>Sancionada prioridade habitacional para famílias de jovens com câncer</news:title>
+      <news:title>Fiocruz estabelece parceria para construção de nova política farmacêutica da Guiné-Bissau</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/calor-extremo-saude-publica-orientacoes-para-proteger-idosos-3ec76d.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Calor extremo: Saúde publica orientações para proteger idosos</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/lula-telefona-para-presidente-de-cuba-e-presta-solidariedade-78a5e7.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Lula telefona para presidente de Cuba e presta solidariedade</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://jornaldeboas.com.br/noticia/detergente-ecologico-e-criado-com-fibra-de-madeira-e-milho-4681cc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Jornal De Boas</news:name>
+        <news:language>pt</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T12:00:00-03:00</news:publication_date>
+      <news:title>Detergente ecológico é criado com fibra de madeira e milho</news:title>
     </news:news>
   </url>
   <url>
